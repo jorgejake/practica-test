@@ -42,7 +42,9 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
   --ease-spring: cubic-bezier(0.34, 1.25, 0.64, 1); /* rebote apenas perceptible */
-  --glint: rgb(0 122 255 / 0.14);
+  --glint: rgb(0 122 255 / 0.16);
+  --rim: rgb(255 255 255 / 0.7);
+  --rim-2: rgb(255 255 255 / 0.3);
   --sp-soft: var(--ease-out);
   --sp-soft-d: 0.45s;
   --sp-bouncy: var(--ease-spring);
@@ -85,7 +87,9 @@
     --miss-text: #ffb340;
     --miss-soft: rgb(255 159 10 / 0.2);
     --danger: #ff6961;
-    --glint: rgb(255 255 255 / 0.16);
+    --glint: rgb(255 255 255 / 0.22);
+    --rim: rgb(255 255 255 / 0.1);
+    --rim-2: rgb(255 255 255 / 0.04);
   }
 }
 
@@ -195,7 +199,7 @@ a.row:active, button.row:active:not(:disabled) { background: var(--fill); }
 .btn:active:not(:disabled) { transform: scale(0.97); }
 .btn:disabled { opacity: 0.4; cursor: default; }
 .btn-primary { background: var(--tint); color: #fff; }
-.btn-primary:active:not(:disabled) { background: var(--tint-press); }
+.btn-primary:active:not(:disabled) { filter: brightness(1.12) saturate(1.1); }
 .btn-tinted { background: var(--tint-soft); color: var(--tint-text); }
 .btn-plain { background: none; color: var(--tint-text); font-weight: 400; }
 
@@ -315,7 +319,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
   background: linear-gradient(180deg, color-mix(in srgb, var(--tint) 82%, white), var(--tint) 58%);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.5), inset 0 -1px 0 rgb(0 0 0 / 0.14), 0 10px 22px -10px color-mix(in srgb, var(--tint) 70%, transparent);
 }
-.btn-primary:active:not(:disabled) { background: var(--tint-press); }
+.btn-primary:active:not(:disabled) { filter: brightness(1.12) saturate(1.1); }
 
 .opt.is-selected { border-color: var(--tint); box-shadow: inset 0 1px 0 var(--glass-shine); }
 .opt.is-correct { border-color: var(--ok); box-shadow: inset 0 1px 0 var(--glass-shine); }
@@ -326,8 +330,8 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
    la cabecera de la tanda y la botonera del examen no se mueven. Ver staggerIn() en app.js. */
 .piece-in { animation: piece-in var(--sp-soft-d) var(--sp-soft) calc(var(--k, 0) * 30ms) both; }
 .piece-in-back { animation: piece-in-back var(--sp-soft-d) var(--sp-soft) calc(var(--k, 0) * 30ms) both; }
-@keyframes piece-in { from { opacity: 0; transform: translateX(26px); } }
-@keyframes piece-in-back { from { opacity: 0; transform: translateX(-26px); } }
+@keyframes piece-in { from { opacity: 0; transform: translateX(26px) scale(0.97); } }
+@keyframes piece-in-back { from { opacity: 0; transform: translateX(-26px) scale(0.97); } }
 
 /* Al contestar: la correcta se confirma, la fallada da un pequeño golpe y el resto se aparta. */
 .opts.just .opt { transition: none; }
@@ -336,7 +340,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 .opts.just .opt.is-dim { animation: dim 0.3s ease both; }
 .opts.just :is(.is-correct, .is-wrong, .is-selected) .opt-k { animation: pop var(--sp-bouncy-d) var(--sp-bouncy) var(--fd, 0s) both; }
 .opts.just :is(.is-correct, .is-wrong) .opt-k .ic path { stroke-dasharray: 24; stroke-dashoffset: 24; animation: stroke 0.28s var(--ease-out) 0.12s forwards; }
-@keyframes release { from { transform: scale(0.965); } }
+@keyframes release { from { transform: scale(1.03); } }
 @keyframes nudge { 0% { transform: translateX(0); background-color: var(--card); } 25% { transform: translateX(-5px); } 55% { transform: translateX(4px); } 80% { transform: translateX(-2px); } 100% { transform: translateX(0); } }
 @keyframes dim { from { opacity: 1; } }
 @keyframes pop { from { transform: scale(0.6); opacity: 0.4; } }
@@ -394,7 +398,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 .opt, .btn, a.row, button.row, .chip, .nav-btn, .banner { position: relative; overflow: hidden; }
 :is(.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner)::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
-  background: radial-gradient(9rem circle at var(--px, 50%) var(--py, 50%), var(--glint), transparent 70%);
+  background: radial-gradient(11rem circle at var(--px, 50%) var(--py, 50%), var(--glint), transparent 70%);
   opacity: 0; transition: opacity 0.5s ease;
 }
 :is(.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner):active::after { opacity: 1; transition-duration: 0s; }
@@ -402,9 +406,16 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 .opt:disabled::after, .row:disabled::after { display: none; }
 /* ---------- líquido ---------- */
 /* Al pulsar, el cristal se hunde rápido; al soltar, vuelve con un muelle que rebota apenas. */
-.opt, .btn, .chip, .nav-btn, .banner { transition: transform var(--sp-bouncy-d) var(--sp-bouncy), background-color 0.2s, box-shadow 0.2s, opacity 0.2s; }
-.opt:active:not(:disabled), .btn:active:not(:disabled), .banner:active { transform: scale(0.965); transition: transform 0.12s var(--ease-out); }
-.chip:active, .nav-btn:active { transform: scale(0.9); transition: transform 0.12s var(--ease-out); }
+.opt, .btn, .chip, .nav-btn, .banner { transition: transform var(--sp-bouncy-d) var(--sp-bouncy), background-color 0.2s, box-shadow 0.25s, opacity 0.2s; }
+.btn:active:not(:disabled), .banner:active { transform: scale(1.03); }
+.opt:active:not(:disabled) { transform: scale(1.015); background-color: var(--card); }
+.chip:active, .nav-btn:active { transform: scale(1.16); }
+.btn-primary:active:not(:disabled) { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.6), 0 14px 30px -10px color-mix(in srgb, var(--tint) 85%, transparent); }
+
+/* Vidrio grueso: canto superior izquierdo encendido y reflejo tenue abajo a la derecha. */
+:is(.card, .opt, .fb, .chip, .nav-btn, .btn-tinted, .banner) {
+  background-image: linear-gradient(150deg, var(--rim) 0%, transparent 34%, transparent 72%, var(--rim-2) 100%);
+}
 
 /* El color de la respuesta brota desde donde tocaste y se extiende como un líquido. */
 .opt-k, .opt-t { position: relative; z-index: 1; }
@@ -430,14 +441,16 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
   border-radius: 0.4375rem; background: var(--raised);
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.14), 0 0 0 0.5px rgb(0 0 0 / 0.04), inset 0 1px 0 var(--glass-shine);
   transform: translateX(calc(var(--i) * 100%));
-  transition: transform var(--sp-bouncy-d) var(--sp-bouncy);
+  transition: transform var(--sp-bouncy-d) var(--sp-bouncy), scale var(--sp-bouncy-d) var(--sp-bouncy);
 }
+.seg:active .seg-thumb { scale: 1.06 1.16; }
 .seg-thumb.stretch { animation: stretch 0.36s var(--ease-out); }
 @keyframes stretch { 40% { scale: 1.14 0.92; } }
 
 /* Interruptor: la bola se ensancha al pulsar y se desliza con muelle. */
-.switch::after { transition: transform var(--sp-bouncy-d) var(--sp-bouncy), width 0.2s var(--ease-out); }
-.switch:active::after { width: 2.125rem; }
+.switch { overflow: visible; }
+.switch::after { transition: transform var(--sp-bouncy-d) var(--sp-bouncy), width var(--sp-bouncy-d) var(--sp-bouncy), scale var(--sp-bouncy-d) var(--sp-bouncy), background-color 0.2s, box-shadow 0.2s; }
+.switch:active::after { width: 2.125rem; scale: 1.22; background-color: rgb(255 255 255 / 0.55); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.95), inset 0 0 0 1px rgb(255 255 255 / 0.6), 0 6px 16px rgb(0 0 0 / 0.25); -webkit-backdrop-filter: blur(2px) saturate(1.6); backdrop-filter: blur(2px) saturate(1.6); }
 .switch[aria-checked="true"]:active::after { transform: translateX(0.8125rem); }
 
 @media (hover: hover) {
