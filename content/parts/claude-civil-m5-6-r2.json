@@ -1,0 +1,366 @@
+[
+  {
+    "id": "c-k2-5.1-01",
+    "apdo": "5.1",
+    "stem": "Don Julián, de vecindad civil común, deshereda en testamento a su hijo Andrés por haberle injuriado gravemente de palabra. Un año después, padre e hijo se reconcilian, pero Don Julián fallece sin haber otorgado un nuevo testamento. ¿Qué eficacia tiene la desheredación?",
+    "options": [
+      "Queda sin efecto por la reconciliación, aunque el testamento no se haya modificado.",
+      "Subsiste mientras Don Julián no la revoque expresamente en un testamento posterior.",
+      "Subsiste, salvo que Andrés pruebe ante el juez que la causa expresada no era cierta."
+    ],
+    "correct": 0,
+    "clave": "La reconciliación priva al ofendido del derecho de desheredar y deja sin efecto la desheredación ya hecha (art. 856 CC), sin necesidad de revocarla en otro testamento. Además, si se discutiera la causa, su certeza la prueban los herederos (art. 850), no el desheredado.",
+    "pagina": 64,
+    "cita": "Padre e hijo se reconcilian tras el testamento que deshereda: la desheredación queda sin efecto."
+  },
+  {
+    "id": "c-k2-5.1-02",
+    "apdo": "5.1",
+    "stem": "Doña Núria, de vecindad civil catalana, quiere desheredar a su hijo Jordi, con quien no tiene trato alguno desde hace doce años por decisión exclusiva de él, hecho conocido por toda la familia. No puede acreditar que esa situación le haya causado un daño psicológico. ¿Cabe la desheredación?",
+    "options": [
+      "No: tanto en Cataluña como en el Derecho común es imprescindible probar un daño de entidad.",
+      "No: la falta de relación solo es causa si Jordi ha negado además los alimentos a su madre.",
+      "Sí: el Código Civil catalán la recoge como causa autónoma, sin necesidad de probar daño."
+    ],
+    "correct": 2,
+    "clave": "El art. 451-17.2.e CCCat recoge como causa autónoma de desheredación la ausencia manifiesta y continuada de relación familiar exclusivamente imputable al legitimario, sin necesidad de probar daño. Es en el Derecho común donde la falta de relación solo cuenta como maltrato de obra si causa un daño que se alega y prueba.",
+    "pagina": 63,
+    "cita": "la «ausencia manifiesta y continuada de relación familiar entre el causante y el legitimario, si es por una causa exclusivamente imputable al legitimario» (letra e), como causa autónoma, sin necesidad de probar daño."
+  },
+  {
+    "id": "c-k2-5.1-03",
+    "apdo": "5.1",
+    "stem": "Don Arturo, persona con discapacidad, pasó sus últimos años en una residencia que pagaba íntegramente su hijo Víctor, aunque este nunca le visitaba. Don Arturo no desheredó a Víctor. Al morir, sus otros hijos alegan que Víctor es indigno para sucederle conforme al art. 756.7º CC. ¿Prospera la alegación?",
+    "options": [
+      "Sí: el abandono emocional de una persona con discapacidad es por sí mismo causa de indignidad.",
+      "No: el art. 756.7º se refiere solo a las atenciones patrimoniales, que Víctor sí cubrió.",
+      "Sí, pero solo si Don Arturo hubiera expresado esa causa de indignidad en su testamento."
+    ],
+    "correct": 1,
+    "clave": "El art. 756.7º alude solo a atenciones patrimoniales (alimentos del art. 142): el abandono emocional no es indignidad (STS 2-7-2019), aunque podría fundar una desheredación por maltrato psicológico hecha en testamento. La indignidad opera por ministerio de la ley, sin necesidad de expresarla en testamento.",
+    "pagina": 64,
+    "cita": "Hijo que no visitó a su padre con discapacidad pero le pagaba la residencia: no es indignidad del art. 756.7º (atenciones patrimoniales cubiertas)."
+  },
+  {
+    "id": "c-k2-5.2-01",
+    "apdo": "5.2",
+    "stem": "Don Íñigo, de vecindad civil navarra y con dos hijos, otorga testamento en el que instituye heredero universal a un amigo y deja a sus hijos únicamente la legítima foral navarra. Los hijos le consultan si pueden impugnarlo. ¿Qué les dirá?",
+    "options": [
+      "El testamento es válido: la legítima navarra es solo formal, sin contenido patrimonial exigible.",
+      "Pueden reclamar entre ambos una cuarta parte del haber, configurada como derecho de crédito.",
+      "Pueden reclamar la mitad del haber, porque en Navarra la legítima es colectiva de los hijos."
+    ],
+    "correct": 0,
+    "clave": "Navarra tiene una legítima formal («cinco sueldos febles o carlines» y «una robada de tierra»), sin contenido patrimonial exigible: rige la libertad de testar. La cuarta parte como derecho de crédito es la legítima catalana, y la colectiva de la mitad, la aragonesa.",
+    "pagina": 67,
+    "cita": "Navarro que deja todo a un amigo: válido; la legítima navarra es solo formal."
+  },
+  {
+    "id": "c-k2-5.2-02",
+    "apdo": "5.2",
+    "stem": "Don Ernesto, de vecindad civil común, fallece sin descendientes ni ascendientes. Le sobrevive su esposa, Doña Rosario, con la que convivía. En su testamento había instituido heredero universal a su sobrino. ¿Qué legítima corresponde a Doña Rosario?",
+    "options": [
+      "El usufructo de la mitad de la herencia.",
+      "El usufructo de dos tercios de la herencia.",
+      "El usufructo del tercio destinado a mejora."
+    ],
+    "correct": 1,
+    "clave": "Sin descendientes ni ascendientes, el viudo tiene el usufructo de 2/3 (art. 838). El usufructo del tercio de mejora corresponde si concurre con descendientes (art. 834) y el de la mitad, si concurre con ascendientes (art. 837).",
+    "pagina": 66,
+    "cita": "En usufructo: con descendientes, el tercio de mejora (art. 834); con ascendientes, la mitad (art. 837); sin unos ni otros, 2/3 (art. 838)."
+  },
+  {
+    "id": "c-k2-5.2-03",
+    "apdo": "5.2",
+    "stem": "Don Fausto, soltero, lega a su sobrina Alba, también soltera, el usufructo de un piso «por el tiempo que permanezca soltera». Los herederos sostienen que encubre una condición de no contraer matrimonio y que debe tenerse por no puesta. ¿Tienen razón?",
+    "options": [
+      "Sí: la prohibición de casarse solo es válida si la impone al viudo su difunto consorte.",
+      "Sí, y además la ilicitud de la condición arrastra la nulidad del propio legado de usufructo.",
+      "No: puede legarse a cualquiera un usufructo por el tiempo que permanezca soltero o viudo."
+    ],
+    "correct": 2,
+    "clave": "El art. 793 tiene por no puesta la condición absoluta de no contraer matrimonio (salvo al viudo), pero permite legar a cualquiera el usufructo, uso o habitación, o una pensión, por el tiempo que permanezca soltero o viudo. Además, una condición ilícita nunca anula la disposición, que vale como pura (art. 792).",
+    "pagina": 65,
+    "cita": "Sí puede legarse a cualquiera el usufructo, uso o habitación, o una pensión o prestación personal, por el tiempo que permanezca soltero o viudo."
+  },
+  {
+    "id": "c-k2-5.3-01",
+    "apdo": "5.3",
+    "stem": "Don Abel, de vecindad civil común, muere sin testamento y sin parientes en línea recta. Llevaba tres años separado de hecho de su esposa, Doña Celia, y le sobreviven dos hermanos. ¿Quién hereda abintestato?",
+    "options": [
+      "Doña Celia, porque la separación de hecho no disuelve el vínculo matrimonial.",
+      "Los dos hermanos, porque la cónyuge separada de hecho queda excluida.",
+      "Doña Celia en usufructo y los dos hermanos en nuda propiedad."
+    ],
+    "correct": 1,
+    "clave": "La separación legal o de hecho mantiene el vínculo, pero excluye la legítima y la sucesión intestada del cónyuge: el separado es «saltado» en favor de los colaterales. Solo el viudo no separado hereda antes que los hermanos.",
+    "pagina": 69,
+    "cita": "Esposa separada de hecho al morir el marido sin testamento ni parientes en línea recta: no hereda; pasan los colaterales."
+  },
+  {
+    "id": "c-k2-5.3-02",
+    "apdo": "5.3",
+    "stem": "Doña Pilar, de vecindad civil común y con tres hijos, dispone al amparo del art. 808 CC de la legítima estricta de Rosa y Pedro a favor de su hijo Jaime, que tiene discapacidad, sin añadir ninguna otra previsión. Años después de morir la madre fallece Jaime. ¿Qué reciben Rosa y Pedro de los bienes que Jaime obtuvo de la herencia materna?",
+    "options": [
+      "Lo que quede de la porción de su legítima estricta, pero no la porción propia de Jaime.",
+      "Todo lo recibido por Jaime de su madre, incluida su propia porción de legítima estricta.",
+      "Nada, porque lo recibido por Jaime en virtud del art. 808 lo adquirió en pleno dominio libre."
+    ],
+    "correct": 0,
+    "clave": "Lo recibido queda gravado, salvo disposición contraria, con una sustitución fideicomisaria de residuo a favor de los legitimarios afectados, que reciben «lo que quede». La sustitución afecta solo a la porción de los legitimarios sin discapacidad: la propia de Jaime queda en pleno dominio, libre.",
+    "pagina": 68,
+    "cita": "La sustitución afecta solo a la porción de los legitimarios sin discapacidad: la propia porción del legitimario con discapacidad queda en pleno dominio, libre."
+  },
+  {
+    "id": "c-k2-5.4-01",
+    "apdo": "5.4",
+    "stem": "Don Severino, de vecindad civil común, donó en vida 30.000 € a su nieta Lucía, hija de su hijo Mario, que vive. No dijo nada sobre el carácter de la donación. Al calcular la legítima, ¿a qué tercio se imputa esa donación?",
+    "options": [
+      "A la legítima estricta de Mario, por ser Lucía descendiente suya.",
+      "Al tercio de mejora, porque los nietos siempre pueden ser mejorados.",
+      "Al tercio de libre disposición, porque Lucía es extraña en esa sucesión."
+    ],
+    "correct": 2,
+    "clave": "Las donaciones a extraños se imputan al tercio de libre disposición, y son «extraños» quienes no son legitimarios en esa sucesión, como los nietos si viven sus padres (art. 819). Para imputarla a la mejora habría tenido que tener ese concepto.",
+    "pagina": 70,
+    "cita": "Donación a un nieto viviendo su padre: se imputa al tercio de libre disposición."
+  },
+  {
+    "id": "c-k2-5.4-02",
+    "apdo": "5.4",
+    "stem": "Don Rufino, de vecindad civil común, lega en testamento a su hija Clara un local comercial, sin indicar nada más. El valor del local no excede de la legítima estricta de Clara. ¿Cómo se imputa ese legado?",
+    "options": [
+      "Al tercio de mejora, porque todo legado a un hijo se presume mejora.",
+      "A la legítima de Clara, porque solo es mejora si se declara expresamente.",
+      "Al tercio libre, por tratarse de un legado y no de una donación en vida."
+    ],
+    "correct": 1,
+    "clave": "El legado a un hijo no es mejora salvo que el testador lo declare expresamente (art. 828): se imputa a su legítima y, si la excede, al tercio libre y después al de mejora. Los legados siguen las mismas reglas de imputación que las donaciones.",
+    "pagina": 69,
+    "cita": "el legado a un hijo no es mejora salvo que el testador lo declare expresamente (art. 828)."
+  },
+  {
+    "id": "c-k2-5.5-01",
+    "apdo": "5.5",
+    "stem": "Don Eloy, de vecindad civil común, firma con su hijo Hugo, ante notario, un documento en el que se obliga a dejarle en su herencia la empresa familiar a cambio de que Hugo trabaje en ella. No son capitulaciones matrimoniales ni interviene ningún tercero. ¿Qué validez tiene ese pacto?",
+    "options": [
+      "Es válido, porque consta en documento notarial, forma exigida a los pactos sucesorios.",
+      "Es válido, pero Don Eloy puede revocarlo libremente en un testamento posterior.",
+      "Es nulo, por ser un contrato sobre la herencia futura prohibido por el art. 1271.2 CC."
+    ],
+    "correct": 2,
+    "clave": "En el Código Civil solo se admiten sobre la herencia futura la partición inter vivos (arts. 1271.2 y 1056) y excepciones como la mejora en capitulaciones o en contrato oneroso con un tercero (arts. 826-827). La exigencia de escritura pública para los pactos sucesorios es propia del Derecho balear.",
+    "pagina": 71,
+    "cita": "nulo como pacto sobre herencia futura (art. 1271.2), salvo que se articule como mejora en contrato oneroso con un tercero o en capitulaciones."
+  },
+  {
+    "id": "c-k2-5.5-02",
+    "apdo": "5.5",
+    "stem": "Joan, de vecindad civil mallorquina, recibe en vida de su padre una donación y, a cambio, renuncia en el mismo pacto, otorgado en escritura pública, a sus derechos sucesorios en la herencia paterna. ¿Qué valor tiene ese pacto?",
+    "options": [
+      "Es válido: es la definición, figura tradicional del Derecho de Mallorca y Menorca.",
+      "Es nulo, porque toda renuncia a la legítima futura está prohibida por el art. 816 CC.",
+      "Es válido solo si se otorga en capitulaciones matrimoniales como promesa de mejorar."
+    ],
+    "correct": 0,
+    "clave": "En Mallorca y Menorca la definición es el pacto por el que los descendientes legitimarios renuncian a sus derechos sucesorios a cambio de una donación o atribución en vida; los pactos sucesorios baleares exigen escritura pública (art. 5 Ley 8/2022). La nulidad del art. 816 rige en el Derecho común.",
+    "pagina": 71,
+    "cita": "la definición, pacto por el que los descendientes legitimarios renuncian a sus derechos sucesorios (o a la legítima) en la herencia del ascendiente a cambio de una donación o atribución en vida"
+  },
+  {
+    "id": "c-k2-5.6-01",
+    "apdo": "5.6",
+    "stem": "Los coherederos de Don Matías piden al notario que requiera a Gonzalo, también llamado a la herencia, para que la acepte o la repudie. Gonzalo no contesta en el plazo legal. ¿Qué consecuencia tiene su silencio?",
+    "options": [
+      "Se entiende que repudia la herencia, pasados 30 días naturales sin aceptar.",
+      "Se entiende que acepta pura y simplemente, pasados 30 días naturales.",
+      "Se entiende que acepta a beneficio de inventario, pasados 30 días naturales."
+    ],
+    "correct": 1,
+    "clave": "Interpelatio in iure (art. 1005): si el llamado no contesta en 30 días naturales, la herencia se entiende aceptada pura y simplemente, lo que le hace responder de las deudas también con sus bienes propios (art. 1003). Ni se presume la repudiación ni el beneficio de inventario.",
+    "pagina": 73,
+    "cita": "cualquier interesado puede pedir al notario que requiera al llamado para que en 30 días naturales acepte o repudie; si no contesta, se entiende aceptada pura y simplemente."
+  },
+  {
+    "id": "c-k2-5.6-02",
+    "apdo": "5.6",
+    "stem": "Doña Elena, de vecindad civil común, fallece sin testamento, sin cónyuge, descendientes ni ascendientes. Le sobreviven su hermano Luis, hijo de los mismos padres, y su hermana Marta, solo de padre. ¿Cómo se reparte la herencia?",
+    "options": [
+      "Luis lleva doble porción que Marta, por ser hermano de doble vínculo.",
+      "Por partes iguales, porque los colaterales heredan sin distinción de vínculo.",
+      "Todo para Luis, porque el doble vínculo excluye al de vínculo sencillo."
+    ],
+    "correct": 0,
+    "clave": "Entre hermanos, los de doble vínculo llevan doble porción que los de vínculo sencillo (art. 949). La regla de heredar sin distinción de líneas ni de doble vínculo se aplica a los demás colaterales hasta el cuarto grado, no a los hermanos.",
+    "pagina": 72,
+    "cita": "de doble vínculo llevan doble porción que los de vínculo sencillo"
+  },
+  {
+    "id": "c-k2-5.6-03",
+    "apdo": "5.6",
+    "stem": "Durante una epidemia, Don Ramón otorga testamento ante tres testigos mayores de 16 años, sin notario. Cesa la epidemia y Don Ramón fallece cuatro meses después sin haber otorgado otro testamento. ¿Qué eficacia tiene aquel testamento?",
+    "options": [
+      "Es eficaz, aunque debe protocolizarse ante notario en los 5 años siguientes a la muerte.",
+      "Es nulo desde el principio, porque exigía la presencia de cinco testigos idóneos.",
+      "Es ineficaz, porque han pasado más de 2 meses desde que cesó la epidemia."
+    ],
+    "correct": 2,
+    "clave": "El testamento en epidemia se otorga ante 3 testigos mayores de 16 años (art. 701) y queda ineficaz si pasan 2 meses desde que cesó la epidemia (art. 703). Los cinco testigos son los del peligro inminente de muerte (art. 700) y la protocolización en 5 años es propia del ológrafo.",
+    "pagina": 72,
+    "cita": "quedan ineficaces si pasan 2 meses desde que el testador salió del peligro o cesó la epidemia (art. 703)."
+  },
+  {
+    "id": "c-k2-6.1-01",
+    "apdo": "6.1",
+    "stem": "Sergio fue acogido de niño por Don Antonio Valcárcel y desde entonces usa habitualmente ese apellido, que no le pertenece por filiación. Don Antonio consiente, y también asienten su esposa y sus hijos. ¿Puede Sergio obtener el cambio de apellido por expediente?",
+    "options": [
+      "No: el apellido debe pertenecer legítimamente al peticionario en todo caso.",
+      "Sí: basta el uso habitual con esos consentimientos, sin pertenencia legítima.",
+      "Sí, pero solo por Orden del Ministerio de Justicia, por ser un cambio excepcional."
+    ],
+    "correct": 1,
+    "clave": "Art. 54.3 LRC: basta el uso habitual, sin necesidad de pertenencia legítima ni de que no provengan de la misma línea, si el apellido es el de quien tuvo acogido al interesado y este consiente, con el asentimiento de su cónyuge y descendientes. La Orden ministerial es para casos de urgencia o seguridad (art. 55).",
+    "pagina": 75,
+    "cita": "basta el uso habitual, sin necesidad de b) ni c), si el apellido es el de quien tuvo acogido al interesado y este o, fallecido, sus herederos consienten"
+  },
+  {
+    "id": "c-k2-6.1-02",
+    "apdo": "6.1",
+    "stem": "Leire y Tomás inscribieron a su primera hija con el apellido materno en primer lugar. Al nacer su segundo hijo en común, quieren inscribirlo con el apellido paterno delante. ¿Es posible?",
+    "options": [
+      "Sí: los progenitores pueden decidir de común acuerdo un orden distinto para cada hijo.",
+      "Sí, pero será el Encargado quien decida atendiendo al interés superior del menor.",
+      "No: el orden inscrito para la hija mayor rige para sus hermanos del mismo vínculo."
+    ],
+    "correct": 2,
+    "clave": "El orden de apellidos inscrito para el mayor de los hijos rige para sus hermanos del mismo vínculo (art. 109 CC). Será el propio hijo quien, al alcanzar la mayoría de edad, pueda pedir que se altere el orden de sus apellidos.",
+    "pagina": 74,
+    "cita": "El orden inscrito para el mayor de los hijos rige para sus hermanos del mismo vínculo"
+  },
+  {
+    "id": "c-k2-6.1-03",
+    "apdo": "6.1",
+    "stem": "Kenji, de nacionalidad japonesa, adquiere la nacionalidad española y desea conservar sus apellidos, aunque no se ajustan a la ley española ni son contrarios al orden público internacional. Según el art. 56 LRC, ¿cuándo debe manifestarlo?",
+    "options": [
+      "Al adquirir la nacionalidad o en los dos meses siguientes.",
+      "Al adquirir la nacionalidad o en los tres días siguientes.",
+      "En cualquier momento, mediante expediente ante el Encargado."
+    ],
+    "correct": 0,
+    "clave": "El extranjero que adquiere la nacionalidad española puede conservar sus apellidos aunque no se ajusten a la ley española si lo declara al adquirirla o en los dos meses siguientes, salvo que sean contrarios al orden público internacional (art. 56 LRC). El plazo de tres días es el del requerimiento a los padres sobre el orden de apellidos.",
+    "pagina": 75,
+    "cita": "puede conservarlos aunque no se ajusten a la ley española si lo declara al adquirirla o en los dos meses siguientes, salvo que sean contrarios al orden público internacional."
+  },
+  {
+    "id": "c-k2-6.2-01",
+    "apdo": "6.2",
+    "stem": "Los padres de Álex, de 13 años, que siente como propio de forma clara e incontestable el sexo distinto del inscrito, piden conjuntamente su cambio de nombre conforme a la Instrucción DGRN de 23-10-2018, sin pedir la rectificación del sexo. ¿Qué intervención corresponde a Álex?",
+    "options": [
+      "Debe firmar la solicitud, porque tiene más de 12 años.",
+      "Solo es oído, con una comunicación adaptada a su edad.",
+      "Ninguna, porque la solicitud corresponde solo a sus padres."
+    ],
+    "correct": 0,
+    "clave": "Según la directriz 2ª de la Instrucción de 23-10-2018, el menor firma la solicitud si tiene más de 12 años; solo si es menor de 12 es oído mediante una comunicación adaptada a su edad y madurez.",
+    "pagina": 77,
+    "cita": "El menor firma la solicitud si tiene más de 12 años; si es menor de 12, es oído con una comunicación adaptada a su edad y madurez."
+  },
+  {
+    "id": "c-k2-6.2-02",
+    "apdo": "6.2",
+    "stem": "Tras la STC 99/2019, el Pleno del Tribunal Supremo resolvió en su STS 685/2019, de 17 de diciembre, el recurso de los padres del menor que había pedido la rectificación del sexo, que ya tenía 17 años. ¿Qué decidió?",
+    "options": [
+      "Ordenó directamente la rectificación registral, sin necesidad de oír al menor.",
+      "Desestimó el recurso hasta que el menor alcanzase la mayoría de edad.",
+      "Devolvió el asunto a la Audiencia para comprobar su madurez y estabilidad."
+    ],
+    "correct": 2,
+    "clave": "La STS (Pleno) 685/2019 casó la sentencia y devolvió el asunto a la Audiencia para que, previa audiencia del menor, comprobara su madurez y la estabilidad de su situación, sin exigir los 2 años de tratamiento. Se apoyó en el art. 162 CC, que excluye de la representación paterna los derechos de la personalidad.",
+    "pagina": 77,
+    "cita": "casa la sentencia y devuelve el asunto a la Audiencia para que, previa audiencia del menor (ya de 17 años), compruebe su madurez y la estabilidad de su situación"
+  },
+  {
+    "id": "c-k2-6.3-01",
+    "apdo": "6.3",
+    "stem": "Martina, española de 15 años, quiere rectificar la mención registral de su sexo. Su madre la apoya, pero su padre se opone. Conforme al art. 43 de la Ley 4/2023, ¿cómo puede proceder?",
+    "options": [
+      "No puede: hasta los 16 años necesita la conformidad de ambos progenitores.",
+      "Por sí misma, asistida por un defensor judicial ante la discrepancia de sus padres.",
+      "Solo con autorización judicial, en un expediente de jurisdicción voluntaria."
+    ],
+    "correct": 1,
+    "clave": "Entre 14 y 16 años la persona solicita por sí misma, asistida por sus representantes legales (no cabe representación); si discrepan entre ellos o con el menor, se nombra defensor judicial. La autorización judicial es para los menores de 12 a 14 años.",
+    "pagina": 78,
+    "cita": "Por sí mismas, asistidas por sus representantes legales (acto personalísimo: no cabe representación; si hay dos, asisten ambos). Si discrepan entre ellos o con el menor, defensor judicial."
+  },
+  {
+    "id": "c-k2-6.3-02",
+    "apdo": "6.3",
+    "stem": "Hugo, de 30 años, comparece el 10 de enero ante el Encargado del Registro Civil para solicitar la rectificación registral de la mención de su sexo conforme a la Ley 4/2023. ¿En qué plazo debe realizarse la comparecencia de ratificación?",
+    "options": [
+      "En un plazo máximo de 6 meses desde la primera comparecencia.",
+      "En un plazo máximo de 1 mes desde la primera comparecencia.",
+      "En un plazo máximo de 3 meses desde la primera comparecencia."
+    ],
+    "correct": 2,
+    "clave": "La segunda comparecencia, de ratificación, se hace en un plazo máximo de 3 meses desde la primera; después, la resolución se dicta en el plazo máximo de un mes. Los 6 meses son los que deben pasar desde la inscripción para poder revertir la rectificación.",
+    "pagina": 78,
+    "cita": "Segunda comparecencia de ratificación, en un plazo máximo de 3 meses desde la primera."
+  },
+  {
+    "id": "c-k2-6.4-01",
+    "apdo": "6.4",
+    "stem": "Don Iván es el padre biológico, ya reconocido, de un niño nacido en el extranjero por gestación por sustitución. Su marido, Don Óscar, sin vínculo biológico con el menor, promueve su adopción. ¿Cuándo puede prestar válidamente su asentimiento la mujer gestante?",
+    "options": [
+      "Pasadas 6 semanas desde el parto, en documento fehaciente.",
+      "Pasados 6 meses desde el parto, ante el juez de la adopción.",
+      "En cualquier momento, incluso en el propio contrato de gestación."
+    ],
+    "correct": 0,
+    "clave": "En la adopción por el comitente no biológico (art. 176.2.2ª CC, hijo del cónyuge) se requiere el asentimiento del padre y de la gestante, esta pasadas 6 semanas desde el parto y en documento fehaciente, que puede otorgarse ante el cónsul. El contrato de gestación es nulo de pleno derecho (art. 10 LTRHA).",
+    "pagina": 82,
+    "cita": "con asentimiento del padre y de la gestante, esta pasadas 6 semanas desde el parto, en documento fehaciente (puede ser ante el cónsul)."
+  },
+  {
+    "id": "c-k2-6.4-02",
+    "apdo": "6.4",
+    "stem": "Según el dictamen consultivo del TEDH de 10-4-2019, ¿qué debe garantizar el Estado respecto de la madre de intención, sin vínculo genético, de un niño nacido en el extranjero por gestación por sustitución?",
+    "options": [
+      "La transcripción directa del certificado extranjero en el que figura como madre.",
+      "Una vía de reconocimiento de la filiación, como la adopción, efectiva y rápida.",
+      "Nada, porque sin vínculo genético el art. 8 CEDH no protege esa relación."
+    ],
+    "correct": 1,
+    "clave": "El dictamen de 10-4-2019 exige que pueda reconocerse la filiación de la madre de intención aunque no sea genética, pero deja al Estado elegir la vía (por ejemplo, la adopción), siempre que sea efectiva y rápida; no obliga a transcribir el certificado extranjero y mantiene que madre es la que pare.",
+    "pagina": 83,
+    "cita": "¿Exige el TEDH que se transcriba el certificado extranjero de la madre de intención? No: basta una vía efectiva, como la adopción."
+  },
+  {
+    "id": "c-k2-6.5-01",
+    "apdo": "6.5",
+    "stem": "El hijo de Diana y Pau nace en un hospital, pero el nacimiento no se comunica al Registro Civil desde el propio centro sanitario. Según la LRC, ¿en qué plazo deben los obligados hacer la declaración del nacimiento?",
+    "options": [
+      "En 72 horas desde el parto, sin posibilidad de ampliación.",
+      "En 30 días, ampliables a 60 si concurre justa causa.",
+      "En 10 días, ampliables a 30 si concurre justa causa."
+    ],
+    "correct": 2,
+    "clave": "Si el nacimiento no se comunica desde el centro, la declaración debe hacerse en 10 días, ampliables a 30 con justa causa. Las 72 horas son el plazo de la comunicación electrónica del propio centro sanitario (arts. 45-46 LRC).",
+    "pagina": 85,
+    "cita": "si no se comunica desde el centro, la declaración debe hacerse en 10 días (ampliables a 30 con justa causa)."
+  },
+  {
+    "id": "c-k2-6.5-02",
+    "apdo": "6.5",
+    "stem": "Doña Ofelia otorga ante notario un poder preventivo para el caso de que en el futuro necesite apoyos. Conforme al art. 4 LRC, en la redacción dada por la Ley 8/2021, ¿tiene acceso al Registro Civil?",
+    "options": [
+      "No: solo acceden los estados civiles, y la discapacidad no lo es.",
+      "Sí: el art. 4.10º incluye los poderes y mandatos preventivos.",
+      "No: solo acceden las resoluciones judiciales de provisión de apoyos."
+    ],
+    "correct": 1,
+    "clave": "Tras la Ley 8/2021, el art. 4.10º LRC incluye los poderes y mandatos preventivos, la propuesta de nombramiento de curador y las medidas de apoyo previstas por la persona respecto de sí misma. Aunque la discapacidad no es un estado civil, acceden también situaciones conectadas con él.",
+    "pagina": 86,
+    "cita": "¿Accede al RC el poder preventivo? Sí (art. 4.10º)."
+  }
+]

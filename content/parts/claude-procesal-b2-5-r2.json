@@ -1,0 +1,377 @@
+[
+  {
+    "id": "p-k2-2.1-01",
+    "apdo": "2.1",
+    "stem": "Durante el plazo para contestar a la demanda, un incendio en el edificio del despacho de Rocío, abogada de la demandada, impide durante varios días cualquier actuación. Según el artículo 134 LEC, ¿cómo opera la interrupción del plazo por esta fuerza mayor?",
+    "options": [
+      "La aprecia el juez por auto, recurrible en reposición sin efecto suspensivo.",
+      "Opera por sí sola durante tres días hábiles, sin necesidad de resolución.",
+      "La aprecia el LAJ por decreto, recurrible en revisión con efecto suspensivo.",
+      "La aprecia el LAJ por diligencia de ordenación, recurrible en reposición."
+    ],
+    "correct": 2,
+    "clave": "Art. 134 LEC: los plazos son improrrogables, pero se interrumpen por fuerza mayor, que aprecia el LAJ por decreto, recurrible en revisión con efecto suspensivo. La interrupción de 3 días hábiles del art. 134.3 se refiere a causas personales del abogado o procurador (nacimiento, hospitalización, fallecimiento de familiares, baja), no a un supuesto como este.",
+    "pagina": 32,
+    "cita": "pero se interrumpen por fuerza mayor, que aprecia el LAJ por decreto, recurrible en revisión con efecto suspensivo."
+  },
+  {
+    "id": "p-k2-2.1-02",
+    "apdo": "2.1",
+    "stem": "En un juicio ordinario que se sigue en Zaragoza se ha admitido la declaración testifical de Anselmo, que reside en Teruel. Conforme al artículo 129 bis LEC, y salvo que el tribunal exija su presencia por resolución motivada, ¿cómo declarará Anselmo?",
+    "options": [
+      "Telemáticamente, desde un punto seguro situado en su municipio de residencia.",
+      "Presencialmente en la sede del tribunal, porque es un interrogatorio de testigos.",
+      "Telemáticamente, desde su domicilio o desde cualquier otro lugar que elija.",
+      "Ante el tribunal de su domicilio, mediante exhorto de auxilio judicial."
+    ],
+    "correct": 0,
+    "clave": "Art. 129 bis.2 LEC: la declaración de testigos exige en principio presencia física, pero se exceptúa cuando el interviniente reside en otro municipio: declara desde un punto seguro de su municipio (el tribunal puede, por resolución motivada, exigir igualmente la presencia). No basta cualquier lugar, y el exhorto solo procede si no cabe la videoconferencia.",
+    "pagina": 31,
+    "cita": "que el interviniente resida en otro municipio (declara desde un punto seguro de su municipio)"
+  },
+  {
+    "id": "p-k2-2.1-03",
+    "apdo": "2.1",
+    "stem": "A Bárbara le notifican el 14 de marzo una resolución que le concede un plazo de un mes. Ese año el 14 de abril cae en sábado, y ni ese fin de semana ni el lunes 16 son festivos. Según el artículo 133 LEC, ¿cuándo vence el plazo?",
+    "options": [
+      "El viernes 13 de abril, último día hábil anterior a la fecha de vencimiento.",
+      "El sábado 14 de abril, porque los plazos por meses se cuentan de fecha a fecha.",
+      "El lunes 16 de abril, pero solo si el juez acuerda la prórroga a petición de parte.",
+      "El lunes 16 de abril, primer día hábil siguiente, por prórroga legal."
+    ],
+    "correct": 3,
+    "clave": "Art. 133.4 LEC: los plazos por meses se cuentan de fecha a fecha, pero si el último día es inhábil el plazo se prorroga al primer día hábil siguiente, sin necesidad de petición ni de resolución (los plazos procesales no se prorrogan a instancia de parte).",
+    "pagina": 32,
+    "cita": "Si el último día es inhábil, se prorroga al primer día hábil siguiente (art. 133.4)."
+  },
+  {
+    "id": "p-k2-2.2-01",
+    "apdo": "2.2",
+    "stem": "En un juicio verbal que se sigue en Burgos debe practicarse una diligencia en Málaga mediante exhorto. El procurador de Ismael pide que se le entregue el exhorto para presentarlo él mismo ante el tribunal exhortado. Según el artículo 176 LEC:",
+    "options": [
+      "Debe presentarlo en 10 días; si se retrasa sin causa, multa de 60 € por día de retraso.",
+      "Debe presentarlo en 5 días; si se retrasa sin causa, multa de 30 € por día de retraso.",
+      "Debe presentarlo en 20 días; si se retrasa sin causa, el exhorto se tiene por caducado.",
+      "Debe presentarlo en 3 días; si se retrasa sin causa, se tiene por renunciada la diligencia."
+    ],
+    "correct": 1,
+    "clave": "Art. 176 LEC: la parte puede pedir que se le entregue el exhorto para presentarlo ella misma en 5 días; si se retrasa sin causa, se le impone una multa de 30 € por día. Los 20 días son el plazo máximo para que el tribunal exhortado lo cumplimente.",
+    "pagina": 36,
+    "cita": "La parte puede pedir que se le entregue para presentarlo ella misma en 5 días; si se retrasa sin causa, multa de 30 € por día (art. 176)."
+  },
+  {
+    "id": "p-k2-2.2-02",
+    "apdo": "2.2",
+    "stem": "Un funcionario del Cuerpo de Auxilio Judicial acude al domicilio de Fermina para entregarle una cédula de citación. Fermina está en casa, pero se niega a recibir la cédula y a firmar la diligencia. Según la LEC, ¿cómo debe proceder el funcionario?",
+    "options": [
+      "Entregar la cédula en sobre cerrado al conserje, advirtiéndole de que debe hacérsela llegar.",
+      "Tener por no practicada la citación y proponer que se acuda directamente a los edictos.",
+      "Extender diligencia negativa para que el LAJ averigüe otro domicilio en el Punto Neutro Judicial.",
+      "Advertirle de que la cédula queda a su disposición en la oficina judicial y surte efectos."
+    ],
+    "correct": 3,
+    "clave": "Arts. 158 y 161 LEC: si el destinatario se niega a recibir o a firmar, se le advierte de que la cédula queda a su disposición en la oficina judicial y de que surte efectos. La entrega a un empleado, familiar o conserje es para cuando el destinatario está ausente.",
+    "pagina": 36,
+    "cita": "se le advierte de que la cédula queda a su disposición en la oficina judicial y surte efectos"
+  },
+  {
+    "id": "p-k2-2.2-03",
+    "apdo": "2.2",
+    "stem": "VIVIENDAS NORTE, S.L. demanda el desahucio por falta de pago de su inquilino Rafael. En el contrato de arrendamiento no se pactó ningún domicilio a efectos de notificaciones. Según el artículo 155 LEC, ¿qué domicilio sirve para comunicarse con Rafael?",
+    "options": [
+      "El del arrendador, donde Rafael venía abonando la renta mensual.",
+      "El de cualquier lugar en que Rafael haya trabajado de forma ocasional.",
+      "El de la vivienda arrendada, salvo que se hubiera pactado otro.",
+      "El que resulte de la averiguación del LAJ, que es obligatoria en todo caso."
+    ],
+    "correct": 2,
+    "clave": "Art. 155 LEC: en los arrendamientos del art. 250.1.1.º, si no se pactó otro domicilio, se tiene por tal el de la vivienda o local arrendado. El lugar de trabajo solo vale si no es ocasional, y la averiguación domiciliaria procede solo cuando el domicilio es desconocido.",
+    "pagina": 35,
+    "cita": "en los arrendamientos (art. 250.1.1.º), si no se pactó otro, el de la vivienda o local arrendado."
+  },
+  {
+    "id": "p-k2-2.2-04",
+    "apdo": "2.2",
+    "stem": "Clemente, persona física sin procurador y no obligada a relacionarse electrónicamente con la Administración de Justicia, es demandado en un juicio ordinario. El juzgado le remite el primer emplazamiento por vía telemática. Según el artículo 155 LEC, ¿cuándo surte efecto?",
+    "options": [
+      "Solo si Clemente lo acepta voluntariamente; sin constancia de recepción, se remite a su domicilio.",
+      "A los 3 días de su puesta a disposición, aunque Clemente no haya accedido a su contenido.",
+      "Desde que se envía el aviso por SMS o correo electrónico al canal de contacto de Clemente.",
+      "Desde su remisión, si se acredita que se envió correctamente aunque no conste la recepción."
+    ],
+    "correct": 0,
+    "clave": "Art. 155 LEC: para quien no está obligado a comunicarse electrónicamente, el primer emplazamiento por vía telemática solo surte efecto si el destinatario lo acepta voluntariamente; si no consta la recepción, se remite al domicilio. La regla de los 3 días es para los obligados, los avisos son meramente informativos y la «correcta remisión» basta solo para los demás actos.",
+    "pagina": 35,
+    "cita": "Por vía telemática solo surte efecto si el destinatario la acepta voluntariamente."
+  },
+  {
+    "id": "p-k2-5.1-01",
+    "apdo": "5.1",
+    "stem": "Pedro gana íntegramente un juicio ordinario en el que reclamaba 60.000 € a Lidia, que es condenada en costas sin que se aprecie temeridad. La minuta del abogado de Pedro asciende a 25.000 €. Según el artículo 394.3 LEC, ¿cuánto pagará Lidia, como máximo, por esos honorarios?",
+    "options": [
+      "25.000 €, porque el límite solo rige si hay temeridad.",
+      "20.000 €, la tercera parte de la cuantía del proceso.",
+      "24.000 €, tope legal fijo de los honorarios de abogado.",
+      "30.000 €, la mitad de la cuantía reclamada en la demanda."
+    ],
+    "correct": 1,
+    "clave": "Art. 394.3 LEC: el vencido paga, por honorarios de profesionales no sujetos a arancel, como máximo 1/3 de la cuantía por cada litigante vencedor (60.000 / 3 = 20.000 €). El límite no rige precisamente cuando hay temeridad; los 24.000 € son el valor de las pretensiones inestimables a estos efectos.",
+    "pagina": 72,
+    "cita": "El vencido paga, por honorarios de profesionales no sujetos a arancel, como máximo 1/3 de la cuantía por cada litigante vencedor."
+  },
+  {
+    "id": "p-k2-5.1-02",
+    "apdo": "5.1",
+    "stem": "ALFA, S.A. interpuso una demanda de juicio ordinario y autoliquidó la tasa judicial. Antes de contestar, la demandada se allana totalmente a sus pretensiones. Según la Ley 10/2012, ¿qué ocurre con la tasa abonada por ALFA, S.A.?",
+    "options": [
+      "Tiene derecho a la devolución del 20 % de la cuota.",
+      "Tiene derecho a la devolución íntegra de la cuota.",
+      "No tiene derecho a ninguna devolución de la cuota.",
+      "Tiene derecho a la devolución del 60 % de la cuota."
+    ],
+    "correct": 3,
+    "clave": "Ley 10/2012: se devuelve el 60 % de la tasa si hay allanamiento total o acuerdo que pone fin al litigio; el 20 % corresponde a la acumulación de procesos.",
+    "pagina": 75,
+    "cita": "Devoluciones: el 60 % si hay allanamiento total o acuerdo que pone fin al litigio; el 20 % si se acumulan procesos."
+  },
+  {
+    "id": "p-k2-5.1-03",
+    "apdo": "5.1",
+    "stem": "Tecla interpone por escrito recurso de apelación contra la sentencia de un juicio ordinario, pero no acredita haber constituido el depósito de 50 € exigido por la DA 15.ª LOPJ. ¿Qué consecuencia tiene esta omisión?",
+    "options": [
+      "No es subsanable: el recurso se inadmite de plano y la sentencia es firme.",
+      "Es subsanable en 10 días; si no se subsana, el depósito se exige por apremio.",
+      "Es subsanable en 2 días; si no se subsana, auto que pone fin al recurso.",
+      "Es subsanable en el plazo que fije el LAJ, de hasta 5 días; si no, decreto de inadmisión."
+    ],
+    "correct": 2,
+    "clave": "DA 15.ª LOPJ: el depósito es condición de admisibilidad, pero el defecto es subsanable en 2 días; si no se subsana, se dicta auto que pone fin al recurso y la resolución queda firme. El plazo que fija el LAJ, de hasta 5 días, es el de la revisión (art. 513).",
+    "pagina": 76,
+    "cita": "Es condición de admisibilidad, pero el defecto es subsanable en 2 días; si no se subsana, auto que pone fin al recurso y la resolución queda firme."
+  },
+  {
+    "id": "p-k2-5.1-04",
+    "apdo": "5.1",
+    "stem": "En un juicio ordinario, el juez aprecia que Gonzalo, parte demandada, ha actuado con mala fe procesal y decide sancionarlo conforme al artículo 247 LEC. ¿Qué multa puede imponerle?",
+    "options": [
+      "De 180 a 6.000 €, sin superar la tercera parte de la cuantía del litigio.",
+      "De 90 a 600 €, sin superar la tercera parte de la cuantía del litigio.",
+      "De 180 a 6.000 €, cualquiera que sea la cuantía del litigio en cuestión.",
+      "De 30 a 3.000 €, sin superar la mitad de la cuantía del litigio en cuestión."
+    ],
+    "correct": 0,
+    "clave": "Art. 247 LEC: la multa por mala fe procesal o abuso se impone solo a las partes, en pieza separada, y va de 180 a 6.000 €, sin superar 1/3 de la cuantía. La de 90 a 600 € es la del incidente de nulidad de actuaciones desestimado con temeridad.",
+    "pagina": 76,
+    "cita": "Multa de 180 a 6.000 €, sin superar 1/3 de la cuantía."
+  },
+  {
+    "id": "p-k2-5.1-05",
+    "apdo": "5.1",
+    "stem": "Natalia, procuradora, no ha cobrado sus derechos de su antiguo poderdante y presenta ante el LAJ una cuenta detallada y justificada (jura de cuentas, art. 34 LEC). Una vez requerido, ¿de qué plazo dispone el poderdante y con qué apercibimiento?",
+    "options": [
+      "5 días para pagar o impugnar la cuenta, bajo apercibimiento de multa.",
+      "10 días para pagar o impugnar la cuenta, bajo apercibimiento de apremio.",
+      "20 días para contestar a la reclamación, bajo apercibimiento de rebeldía.",
+      "3 días para pagar la cuenta, sin posibilidad de impugnarla en este trámite."
+    ],
+    "correct": 1,
+    "clave": "Art. 34 LEC: el requerido debe pagar o impugnar en 10 días, bajo apercibimiento de apremio, sin necesidad de abogado ni procurador. Si impugna, hay traslado de 3 días y decreto del LAJ en 10.",
+    "pagina": 76,
+    "cita": "Pagar o impugnar en 10 días, bajo apercibimiento de apremio."
+  },
+  {
+    "id": "p-k2-5.2-01",
+    "apdo": "5.2",
+    "stem": "La sentencia estima en parte la demanda de Rosana contra Carmelo. Carmelo apela. Rosana no apeló en plazo, pero también discrepa del pronunciamiento que le es desfavorable. ¿Qué puede hacer Rosana cuando se le da traslado del recurso?",
+    "options": [
+      "Solo oponerse al recurso, porque ha dejado pasar el plazo para apelar por sí misma.",
+      "En 20 días, interponer su propia apelación desde que se le notifique la de Carmelo.",
+      "En 5 días, adherirse a la apelación mediante recurso de reposición ante el juzgado.",
+      "En 10 días, oponerse al recurso e impugnar la sentencia en lo que le perjudique."
+    ],
+    "correct": 3,
+    "clave": "En la apelación, el apelado tiene 10 días para oponerse o para impugnar la resolución en lo que le perjudique (adhesión a la apelación); si impugna, el apelante principal dispone de otros 10 días para alegar sobre ello.",
+    "pagina": 81,
+    "cita": "el apelado tiene 10 días para oponerse o para impugnar la resolución en lo que le perjudique (adhesión a la apelación)."
+  },
+  {
+    "id": "p-k2-5.2-02",
+    "apdo": "5.2",
+    "stem": "El juzgado dicta auto de sobreseimiento en el juicio ordinario promovido por Leire, que lo apela ante la Audiencia Provincial. ¿Sobre qué se pronuncia la Audiencia al resolver este recurso?",
+    "options": [
+      "Sobre el sobreseimiento y, si lo revoca, entra a resolver directamente el fondo del asunto.",
+      "Sobre nada, porque el auto de sobreseimiento es interlocutorio y no es apelable.",
+      "Solo sobre si el sobreseimiento procedía; si no, devuelve los autos para que siga el proceso.",
+      "Sobre el sobreseimiento y, si lo revoca, anula todo lo actuado desde la presentación de la demanda."
+    ],
+    "correct": 2,
+    "clave": "Art. 456 LEC: si se apela un sobreseimiento, solo se decide si fue procedente y, si no lo fue, se devuelven los autos para que el proceso continúe. El auto de sobreseimiento es un auto definitivo y, por tanto, apelable.",
+    "pagina": 80,
+    "cita": "Si se apela un sobreseimiento, solo se decide si fue procedente y, si no lo fue, se devuelven los autos para que siga el proceso."
+  },
+  {
+    "id": "p-k2-5.2-03",
+    "apdo": "5.2",
+    "stem": "Al resolver la apelación de Abel, la Audiencia Provincial estima la infracción procesal denunciada y aprecia que se cometió en la propia sentencia de primera instancia. ¿Cómo debe proceder?",
+    "options": [
+      "Revocar la sentencia y resolver ella misma sobre el fondo del asunto.",
+      "Reponer las actuaciones al momento en que se cometió la infracción.",
+      "Devolver los autos al juzgado para que dicte una nueva sentencia.",
+      "Conceder a las partes 10 días para subsanar y resolver después."
+    ],
+    "correct": 0,
+    "clave": "Si la infracción procesal se cometió en la sentencia, la AP la revoca y resuelve el fondo. Reponer actuaciones procede si la infracción causa nulidad insubsanable, y el plazo de hasta 10 días, si es subsanable.",
+    "pagina": 81,
+    "cita": "si se cometió en la sentencia, la AP revoca y resuelve el fondo;"
+  },
+  {
+    "id": "p-k2-5.2-04",
+    "apdo": "5.2",
+    "stem": "La Audiencia Provincial tiene por interpuesto el recurso de casación de Sabina y remite las actuaciones al Tribunal Supremo, emplazando a las partes. ¿De qué plazo dispone Sabina para comparecer y qué ocurre si no lo hace?",
+    "options": [
+      "10 días; si no comparece, el recurso se declara desierto.",
+      "30 días; si no comparece, el recurso se declara desierto.",
+      "30 días; si no comparece, el recurso sigue sin su intervención.",
+      "20 días; si no comparece, se la tiene por desistida con costas."
+    ],
+    "correct": 1,
+    "clave": "En la casación, la AP remite las actuaciones en 5 días y emplaza a las partes por 30 días; si el recurrente no comparece, el recurso es desierto. Los 20 días son el plazo de interposición y el de oposición.",
+    "pagina": 83,
+    "cita": "Remisión en 5 días y emplazamiento de 30 días; si el recurrente no comparece, el recurso es desierto."
+  },
+  {
+    "id": "p-k2-5.2-05",
+    "apdo": "5.2",
+    "stem": "Contra la misma sentencia de la Audiencia Provincial de Barcelona, Jordi interpone primero recurso de casación ante la Sala 1.ª del Tribunal Supremo y después otro ante la Sala Civil y Penal del TSJ de Cataluña. ¿Qué consecuencia prevé la LEC?",
+    "options": [
+      "Se tiene por no presentado el segundo, el interpuesto ante el TSJ de Cataluña.",
+      "Ambos se acumulan y los resuelve conjuntamente la Sala 1.ª del Tribunal Supremo.",
+      "Ambos se inadmiten y la sentencia de la Audiencia Provincial queda firme.",
+      "Se tiene por no presentado el primero, el interpuesto ante el Tribunal Supremo."
+    ],
+    "correct": 3,
+    "clave": "Si la misma parte recurre la misma sentencia ante el TS y ante el TSJ, se tiene por no presentado el primero, de modo que sigue adelante el recurso ante el TSJ.",
+    "pagina": 83,
+    "cita": "Si la misma parte recurre la misma sentencia ante el TS y ante el TSJ, se tiene por no presentado el primero."
+  },
+  {
+    "id": "p-k2-5.2-06",
+    "apdo": "5.2",
+    "stem": "Admitida la demanda de Benigno, el LAJ dicta una diligencia de ordenación que da al asunto la tramitación del juicio verbal por razón de la cuantía. Benigno sostiene que corresponde el juicio ordinario. ¿Qué recurso procede contra esa diligencia?",
+    "options": [
+      "Recurso de reposición ante el propio LAJ, en 5 días.",
+      "Recurso de apelación ante la Audiencia, en 20 días.",
+      "Recurso de revisión directo ante el tribunal, en 5 días.",
+      "Ninguno: solo podrá alegarlo al recurrir la sentencia."
+    ],
+    "correct": 2,
+    "clave": "Aunque contra las diligencias de ordenación cabe, como regla, reposición ante el LAJ, la diligencia que da al asunto el procedimiento que corresponde por cuantía o materia (art. 254.1 LEC) es uno de los casos expresos de revisión directa ante el tribunal, en 5 días.",
+    "pagina": 80,
+    "cita": "la diligencia que da al asunto el procedimiento que corresponde por cuantía o materia (art. 254.1)."
+  },
+  {
+    "id": "p-k2-5.2-07",
+    "apdo": "5.2",
+    "stem": "En un juicio ordinario, el juez resuelve por auto una cuestión incidental de previo pronunciamiento planteada por Teodoro, la desestima y acuerda que el proceso continúe. ¿Qué recurso cabe contra ese auto?",
+    "options": [
+      "Ninguno: es uno de los autos que la ley declara irrecurribles.",
+      "Recurso de reposición ante el mismo juez, en el plazo de 5 días.",
+      "Recurso de apelación ante la Audiencia Provincial, en 20 días.",
+      "Recurso de revisión ante el tribunal, en el plazo de 5 días."
+    ],
+    "correct": 0,
+    "clave": "El auto que resuelve una cuestión incidental de previo pronunciamiento acordando seguir el proceso es irrecurrible; solo si pone término al proceso cabe apelación. La revisión es un recurso contra resoluciones del LAJ, no del juez.",
+    "pagina": 79,
+    "cita": "el auto que resuelve una cuestión incidental de previo pronunciamiento acordando seguir el proceso (si lo termina, cabe apelación)"
+  },
+  {
+    "id": "p-k2-5.2-08",
+    "apdo": "5.2",
+    "stem": "Al terminar la vista de un juicio verbal, la jueza dicta sentencia oralmente. Ulises, presente en la vista, no renuncia a recurrir. Según el artículo 210 LEC, ¿qué debe hacer si quiere apelar?",
+    "options": [
+      "Interponer la apelación en 20 días contados desde el pronunciamiento oral de la sentencia.",
+      "Presentar en 5 días desde la vista un escrito anunciando que recurrirá y qué pronunciamientos.",
+      "Formular protesta en el acto de la vista, sin la cual no podrá recurrir la sentencia escrita.",
+      "Presentar en 10 días desde la vista un escrito anunciando que recurrirá y qué pronunciamientos."
+    ],
+    "correct": 1,
+    "clave": "Art. 210 LEC: si no hay renuncia a recurrir, las partes tienen 5 días desde la vista para presentar un escrito manifestando su interés en recurrir y los pronunciamientos que impugnarán; el plazo para apelar corre después, desde la notificación de la sentencia escrita.",
+    "pagina": 77,
+    "cita": "Las partes tienen 5 días desde la vista para presentar un escrito manifestando su interés en recurrir y los pronunciamientos que recurrirán"
+  },
+  {
+    "id": "p-k2-5.2-09",
+    "apdo": "5.2",
+    "stem": "Notificada la sentencia de un juicio ordinario, el abogado de Celia advierte un concepto oscuro en el fallo y quiere pedir su aclaración. Según el artículo 214 LEC, ¿en qué plazo debe solicitarla y en cuánto se resuelve?",
+    "options": [
+      "En 5 días, con traslado a la contraria por otros 5 y auto posterior.",
+      "En cualquier momento, de oficio o a instancia de parte, sin límite.",
+      "En 2 días hábiles, y el tribunal la resuelve en los 3 días siguientes.",
+      "En 20 días, dentro del plazo para interponer el recurso de apelación."
+    ],
+    "correct": 2,
+    "clave": "Arts. 214 LEC y 267 LOPJ: la aclaración a instancia de parte se pide en el mismo plazo de 2 días hábiles previsto para la de oficio y se resuelve en 3 días. Los 5 días con traslado son del complemento, y el «en cualquier momento», de la rectificación de errores materiales.",
+    "pagina": 78,
+    "cita": "De oficio: 2 días hábiles desde la publicación. A instancia de parte o del MF: en el mismo plazo, y se resuelve en 3 días"
+  },
+  {
+    "id": "p-k2-5.3-01",
+    "apdo": "5.3",
+    "stem": "El tribunal desestima el incidente de nulidad de actuaciones promovido por Remedios contra una sentencia firme y aprecia temeridad en su planteamiento. ¿Qué consecuencias prevé la ley?",
+    "options": [
+      "Costas a Remedios y multa de 180 a 6.000 €.",
+      "Sin costas, pero multa de 90 a 600 €.",
+      "Costas a Remedios y pérdida del depósito de 300 €.",
+      "Costas a Remedios y multa de 90 a 600 €."
+    ],
+    "correct": 3,
+    "clave": "Art. 241 LOPJ y 228 LEC: si se desestima el incidente, se imponen las costas al solicitante y, si hubo temeridad, una multa de 90 a 600 €. La multa de 180 a 6.000 € es la del art. 247 LEC, y el depósito de 300 € es el de la revisión; el incidente no exige depósito.",
+    "pagina": 85,
+    "cita": "Desestimación: costas al solicitante y, si hubo temeridad, multa de 90 a 600 €."
+  },
+  {
+    "id": "p-k2-5.3-02",
+    "apdo": "5.3",
+    "stem": "Fidel, demandado constantemente en rebeldía, fue notificado de la sentencia firme por edicto. Una fuerza mayor ininterrumpida le impide pedir la rescisión dentro del plazo ordinario. ¿Puede prolongarse ese plazo?",
+    "options": [
+      "Sí, se prorroga mientras dure la fuerza mayor, con un máximo de 16 meses.",
+      "Sí, se prorroga mientras dure la fuerza mayor, con un máximo de 5 años.",
+      "Sí, se prorroga mientras dure la fuerza mayor, con un máximo de 1 año.",
+      "No: el plazo de 4 meses desde el edicto es improrrogable en todo caso."
+    ],
+    "correct": 0,
+    "clave": "El plazo para pedir la rescisión es de 20 días desde la notificación personal o 4 meses desde el edicto, prorrogable por fuerza mayor con un máximo de 16 meses. Los 5 años son el tope de la revisión y del incidente de nulidad.",
+    "pagina": 84,
+    "cita": "20 días desde la notificación personal; 4 meses desde el edicto. Prorrogable por fuerza mayor, con un máximo de 16 meses"
+  },
+  {
+    "id": "p-k2-5.3-03",
+    "apdo": "5.3",
+    "stem": "Estimada la rescisión pedida por Gaspar, rebelde involuntario, se le entregan los autos ante el tribunal de primera instancia para que conteste, pero no alega nada en el plazo concedido. ¿Qué ocurre?",
+    "options": [
+      "Se le declara otra vez en rebeldía y el juicio sigue desde la audiencia previa.",
+      "Se dicta sentencia igual a la rescindida, contra la que no cabe recurso.",
+      "Se dicta sentencia igual a la rescindida, apelable por los cauces ordinarios.",
+      "Se archiva el proceso y la sentencia rescindida queda definitivamente sin efecto."
+    ],
+    "correct": 1,
+    "clave": "En la fase rescisoria se entregan los autos al demandado por 10 días para contestar; si no alega nada, se dicta sentencia igual a la rescindida, sin recurso. Solo si contesta se siguen los trámites del juicio que corresponda, con los recursos ordinarios.",
+    "pagina": 85,
+    "cita": "Si el demandado no alega nada, se dicta sentencia igual a la rescindida, sin recurso."
+  },
+  {
+    "id": "p-k2-5.3-04",
+    "apdo": "5.3",
+    "stem": "La Sala 1.ª del Tribunal Supremo desestima la demanda de revisión interpuesta por Herminia contra una sentencia firme. ¿Qué pronunciamiento procede sobre las costas y el depósito?",
+    "options": [
+      "Costas a Herminia, pero se le devuelve el depósito.",
+      "Sin costas, aunque Herminia pierde el depósito constituido.",
+      "Sin costas salvo temeridad, y se le devuelve el depósito.",
+      "Costas a Herminia, que pierde el depósito constituido."
+    ],
+    "correct": 3,
+    "clave": "Si se desestima la revisión, se condena en costas al demandante, que pierde el depósito de 300 €. «Sin costas salvo temeridad» es el criterio de la rescisión a instancia del rebelde cuando se estima.",
+    "pagina": 85,
+    "cita": "si se desestima, costas al demandante, que pierde el depósito;"
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "c-k2-3.1-01",
+    "apdo": "3.1",
+    "stem": "Lucas y Paula otorgaron capitulaciones en escritura pública en marzo de 2024, pensando casarse ese verano. Aplazaron la boda y finalmente se casan en junio de 2025, sin otorgar nuevas capitulaciones. ¿Qué ocurre con aquellas capitulaciones?",
+    "options": [
+      "Han caducado, porque no se contrajo matrimonio en el plazo de un año.",
+      "Siguen vigentes, porque las capitulaciones pueden otorgarse antes o después de casarse.",
+      "Siguen vigentes, siempre que se inscriban en el Registro Civil tras la boda."
+    ],
+    "correct": 0,
+    "clave": "Las capitulaciones otorgadas antes del matrimonio caducan si este no se contrae en un año (art. 1334 CC); aquí pasaron unos quince meses. Que puedan otorgarse antes o después de la boda (art. 1326) no evita esa caducidad, y la inscripción no es requisito de validez.",
+    "pagina": 38,
+    "cita": "Las otorgadas antes caducan si no se contrae en un año (art. 1334)."
+  },
+  {
+    "id": "c-k2-3.1-02",
+    "apdo": "3.1",
+    "stem": "Ramón, casado en gananciales con Teresa, dona a su hermano un apartamento ganancial sin el consentimiento de Teresa. Esa donación es:",
+    "options": [
+      "Anulable a instancia de Teresa, como cónyuge que debió consentir.",
+      "Nula, por ser un acto a título gratuito sobre un bien común sin consentimiento.",
+      "Válida, aunque su valor se computará en la liquidación de la sociedad."
+    ],
+    "correct": 1,
+    "clave": "Los actos a título gratuito sobre bienes comunes sin el consentimiento del otro cónyuge son nulos (arts. 1322 y 1378 CC). La anulabilidad a instancia del cónyuge que debió consentir es la regla de los actos de administración o disposición, no de los gratuitos; computar el valor es la técnica del régimen de participación.",
+    "pagina": 41,
+    "cita": "Donación de un bien ganancial por un cónyuge sin el consentimiento del otro: nula (arts. 1322 y 1378)."
+  },
+  {
+    "id": "c-k2-3.1-03",
+    "apdo": "3.1",
+    "stem": "Diana y Marcos, de vecindad civil común, firman antes de casarse unas capitulaciones en documento privado ante dos testigos, en las que pactan la separación de bienes. ¿Qué régimen rige su matrimonio?",
+    "options": [
+      "Separación de bienes entre ellos, aunque no sea oponible a terceros sin inscripción.",
+      "Separación de bienes, porque la inscripción registral no es requisito de validez.",
+      "Gananciales: las capitulaciones son nulas por no constar en escritura pública."
+    ],
+    "correct": 2,
+    "clave": "La escritura pública es forma ad solemnitatem de las capitulaciones (art. 1327 CC): en documento privado son nulas y rige el supletorio, que para la vecindad común es la sociedad de gananciales (art. 1316). Lo que no es requisito de validez es la inscripción, no la escritura.",
+    "pagina": 41,
+    "cita": "Capitulaciones firmadas en documento privado ante dos testigos: nulas por falta de escritura pública; rige el supletorio."
+  },
+  {
+    "id": "c-k2-3.1-04",
+    "apdo": "3.1",
+    "stem": "Vicent y Amparo, ambos de vecindad civil valenciana, se casaron en 2012 sin otorgar capitulaciones. ¿Cuál es su régimen económico matrimonial?",
+    "options": [
+      "Separación de bienes, aunque la Ley 10/2007 fuera anulada después por el TC.",
+      "Gananciales, porque la anulación de la Ley 10/2007 alcanza a todos los matrimonios.",
+      "Consorcio conyugal, como régimen supletorio propio de su territorio."
+    ],
+    "correct": 0,
+    "clave": "La Ley valenciana 10/2007 (separación de bienes) fue anulada por la STC 82/2016, pero los casados entre el 1-7-2008 y el 31-5-2016 sin capítulos siguen en separación; los demás, gananciales. El consorcio conyugal es el supletorio de Aragón.",
+    "pagina": 40,
+    "cita": "los casados entre el 1-7-2008 y el 31-5-2016 sin capítulos siguen en separación; los demás, gananciales."
+  },
+  {
+    "id": "c-k2-3.2-01",
+    "apdo": "3.2",
+    "stem": "Lucía y Fernando se divorcian sin acuerdo. Su único hijo común, Mario, tiene 19 años, estudia, no tiene ninguna discapacidad y vive con su madre. ¿Corresponde a Mario y a Lucía el uso de la vivienda familiar conforme al art. 96.1 CC?",
+    "options": [
+      "Sí, hasta que Mario termine sus estudios y tenga ingresos propios.",
+      "No: su necesidad de vivienda se cubre con la pensión de alimentos.",
+      "Sí, por el plazo que fije el juez según las circunstancias concurrentes."
+    ],
+    "correct": 1,
+    "clave": "El art. 96.1 atribuye el uso a los hijos comunes menores hasta su mayoría de edad; el hijo mayor sin discapacidad tiene derecho a alimentos, no a residir gratuitamente en la vivienda (STS Pleno 5-9-2011). El plazo fijado por el juez solo se prevé para el hijo con discapacidad.",
+    "pagina": 44,
+    "cita": "Hijo de 19 años sin discapacidad, estudiante: no le corresponde el uso; su necesidad se cubre con alimentos."
+  },
+  {
+    "id": "c-k2-3.2-02",
+    "apdo": "3.2",
+    "stem": "Alberto y Sofía, sin hijos, se divorcian sin acuerdo sobre la vivienda familiar, que es privativa de Alberto. Sofía, sin ingresos ni otra vivienda, tiene el interés más necesitado de protección. ¿Qué puede acordar el juez?",
+    "options": [
+      "Atribuir el uso a Sofía con carácter indefinido, mientras subsista su necesidad.",
+      "Nada: sin hijos, el uso corresponde siempre al cónyuge titular de la vivienda.",
+      "Atribuir el uso a Sofía por el tiempo que se fije prudencialmente."
+    ],
+    "correct": 2,
+    "clave": "Sin hijos, el art. 96.2 CC permite atribuir el uso al cónyuge no titular cuyo interés sea el más necesitado de protección, pero solo por el tiempo que se fije prudencialmente, no de forma indefinida.",
+    "pagina": 42,
+    "cita": "Sin hijos (art. 96.2): uso al cónyuge no titular por el tiempo que se fije prudencialmente, si su interés es el más necesitado de protección."
+  },
+  {
+    "id": "c-k2-3.3-01",
+    "apdo": "3.3",
+    "stem": "Elena y Jaime están casados en régimen de participación. Sin el consentimiento de Jaime, Elena dona a su sobrino un piso que le pertenecía. ¿Qué consecuencia tiene esa donación al liquidar el régimen?",
+    "options": [
+      "Su valor se añade al patrimonio final de Elena.",
+      "Es nula y el piso debe volver al patrimonio de Elena.",
+      "Ninguna, pues cada cónyuge dispone libremente de sus bienes."
+    ],
+    "correct": 0,
+    "clave": "Las donaciones hechas sin consentimiento del otro cónyuge (salvo liberalidades de uso) se suman al patrimonio final por su valor al tiempo de la enajenación (arts. 1423-1424 CC). Es una limitación suave: se computa el valor, no se anula el acto; por eso la libre disposición del art. 1412 no es absoluta.",
+    "pagina": 46,
+    "cita": "Un cónyuge dona un piso a su sobrino sin consentimiento del otro: su valor se añade a su patrimonio final."
+  },
+  {
+    "id": "c-k2-3.3-02",
+    "apdo": "3.3",
+    "stem": "Los acreedores de Rubén, casado en régimen de participación con Elsa, quieren embargar, mientras el régimen sigue vigente, el futuro crédito de participación de Rubén frente a Elsa. ¿Pueden hacerlo?",
+    "options": [
+      "Sí, y pueden anotar el embargo en el Registro para asegurarlo.",
+      "No: el crédito es personalísimo e inembargable inter vivos.",
+      "Sí, pero solo hasta la mitad de las ganancias de Elsa a esa fecha."
+    ],
+    "correct": 1,
+    "clave": "Durante la vigencia del régimen, el crédito de participación (art. 1431 CC) es eventual, personalísimo, indisponible e inembargable inter vivos; tampoco admite anotación de embargo (RDGRN 17-12-2004).",
+    "pagina": 44,
+    "cita": "personalísimo, indisponible e inembargable inter vivos"
+  },
+  {
+    "id": "c-k2-3.4-01",
+    "apdo": "3.4",
+    "stem": "Laura y Diego tuvieron su último domicilio común en Valencia. Hoy Laura reside en Sevilla y Diego en Bilbao. Quieren divorciarse de mutuo acuerdo ante un notario de Madrid, ciudad donde trabaja su abogada. ¿Es posible?",
+    "options": [
+      "Sí: rige la libre elección de notario del art. 126 RN.",
+      "No: solo es competente un notario de Valencia, último domicilio común.",
+      "No: deben acudir a un notario de Valencia, Sevilla o Bilbao."
+    ],
+    "correct": 2,
+    "clave": "El art. 54 LN es una excepción a la libre elección de notario: es competente, a elección de los cónyuges, el notario del último domicilio común o el del domicilio o residencia habitual de cualquiera de ellos. Madrid no encaja en ninguno de esos fueros.",
+    "pagina": 48,
+    "cita": "Notario competente: el del último domicilio común o el del domicilio o residencia habitual de cualquiera de los cónyuges."
+  },
+  {
+    "id": "c-k2-3.4-02",
+    "apdo": "3.4",
+    "stem": "En un divorcio de mutuo acuerdo ante notario, este aprecia que uno de los pactos del convenio regulador es gravemente perjudicial para uno de los cónyuges. ¿Qué debe hacer el notario?",
+    "options": [
+      "Advertirlo y dar por terminado el expediente; solo cabrá acudir al juez.",
+      "Conceder a los cónyuges un plazo de 5 días para que subsanen el pacto.",
+      "Autorizar la escritura, dejando constancia expresa de su advertencia."
+    ],
+    "correct": 0,
+    "clave": "Si el notario aprecia un pacto dañoso o gravemente perjudicial para uno de los cónyuges o para los hijos afectados, lo advierte y da por terminado el expediente; los cónyuges solo podrán acudir al juez. El plazo de 5 días para subsanar es propio del LAJ, no del notario.",
+    "pagina": 48,
+    "cita": "si el notario aprecia que algún pacto es dañoso o gravemente perjudicial para uno de los cónyuges o para los hijos afectados, lo advierte y da por terminado el expediente"
+  },
+  {
+    "id": "c-k2-4.1-01",
+    "apdo": "4.1",
+    "stem": "Pablo nació vivo en 2009 y falleció a las diez horas; quedó anotado en el antiguo legajo, sin nombre. Sus padres quieren que conste con su nombre. Según los apuntes:",
+    "options": [
+      "No es posible, porque la DGRN negó la aplicación retroactiva del art. 30.",
+      "Puede trasladarse a la sección general del Registro Civil y recibir nombre.",
+      "Solo puede constar con nombre en el archivo de fallecimientos, sin efectos jurídicos."
+    ],
+    "correct": 1,
+    "clave": "Los nacidos vivos antes del 23-7-2011 que murieron en las primeras 24 horas (anotados en el legajo) pueden trasladarse a la sección general del RC y recibir nombre, pese a que la DGRN había negado la aplicación retroactiva del art. 30. El archivo sin efectos jurídicos es para los fallecidos sin vida o intraútero.",
+    "pagina": 50,
+    "cita": "pueden trasladarse a la sección general del RC y recibir nombre, pese a que la DGRN había negado la aplicación retroactiva del art. 30."
+  },
+  {
+    "id": "c-k2-4.1-02",
+    "apdo": "4.1",
+    "stem": "Marina da a luz sin vida a su hija tras siete meses de gestación y pregunta si tiene derecho a la prestación y al permiso por nacimiento. Señale la respuesta correcta:",
+    "options": [
+      "No, porque la hija no llegó a adquirir personalidad al no nacer con vida.",
+      "No, salvo que la hija se inscriba en la sección general del Registro Civil.",
+      "Sí, porque la gestación alcanzó 180 días, aunque la hija no naciera viva."
+    ],
+    "correct": 2,
+    "clave": "En el ámbito laboral y de Seguridad Social, la prestación y el permiso por nacimiento se reconocen aunque el hijo fallezca, si la gestación alcanzó 180 días (RD 295/2009). No depende de la personalidad civil del art. 30 CC.",
+    "pagina": 51,
+    "cita": "prestación y permiso por nacimiento aunque el hijo fallezca, si la gestación alcanzó 180 días"
+  },
+  {
+    "id": "c-k2-4.1-03",
+    "apdo": "4.1",
+    "stem": "Durante el parto, ya iniciadas las contracciones y antes del entero desprendimiento del seno materno, una negligencia grave causa la muerte del niño. Desde la perspectiva penal, según los apuntes:",
+    "options": [
+      "Puede haber homicidio, porque penalmente se es persona desde el inicio del parto.",
+      "Solo cabe un delito contra el feto, al no haberse producido el entero desprendimiento.",
+      "Solo habría homicidio si el niño hubiera llegado a vivir veinticuatro horas."
+    ],
+    "correct": 0,
+    "clave": "En Derecho penal se es persona desde el inicio del parto (primeras contracciones): desde entonces hay homicidio o lesiones, no delitos contra el feto. El entero desprendimiento es el criterio civil del art. 30 CC, y las 24 horas eran un requisito de su redacción de 1889.",
+    "pagina": 50,
+    "cita": "Penal: se es persona desde el inicio del parto (primeras contracciones); desde entonces hay homicidio o lesiones, no delitos contra el feto."
+  },
+  {
+    "id": "c-k2-4.2-01",
+    "apdo": "4.2",
+    "stem": "Andrés, obligado a pagar alimentos a su hija menor, se queda en paro y pide que se suspenda la pensión. Es propietario de varios inmuebles. ¿Procede la suspensión?",
+    "options": [
+      "Sí, temporalmente, mientras carezca de ingresos periódicos.",
+      "No: se atiende a su capacidad patrimonial global, no solo a sus ingresos.",
+      "Sí, aunque fijando un mínimo vital de entre 100 y 150 € al mes."
+    ],
+    "correct": 1,
+    "clave": "La suspensión exige un estado de absoluta pobreza y no basta la falta de liquidez: se mira la capacidad patrimonial global del alimentante, no solo sus ingresos periódicos, y no procede si tiene patrimonio.",
+    "pagina": 53,
+    "cita": "Alimentante en paro pero propietario de varios inmuebles: no procede la suspensión (capacidad patrimonial global)."
+  },
+  {
+    "id": "c-k2-4.2-02",
+    "apdo": "4.2",
+    "stem": "En el divorcio contencioso de Celia y Rubén, ninguno de los dos solicita expresamente una pensión de alimentos para su hijo menor. ¿Puede el juez fijarla?",
+    "options": [
+      "No, porque rige el principio de rogación como en cualquier litigio civil.",
+      "Solo si la solicita el Ministerio Fiscal dentro del propio proceso.",
+      "Sí: en los procesos de familia el juez no está vinculado por la rogación."
+    ],
+    "correct": 2,
+    "clave": "Los alimentos a los hijos menores son un deber de la patria potestad y de orden público; por eso, en los procesos de familia el juez no está vinculado por el principio de rogación, a diferencia de los litigios estrictamente privados.",
+    "pagina": 52,
+    "cita": "En los procesos de familia el juez no está vinculado por el principio de rogación"
+  },
+  {
+    "id": "c-k2-4.3-01",
+    "apdo": "4.3",
+    "stem": "Un compañero sostiene que el anonimato del donante de gametos vulnera la Constitución por impedir al hijo conocer sus orígenes. ¿Qué ha dicho el Tribunal Constitucional?",
+    "options": [
+      "La STC 116/1999 declaró constitucional el anonimato del donante.",
+      "La STC 116/1999 lo declaró inconstitucional por vulnerar el art. 10 CE.",
+      "No se ha pronunciado; la cuestión sigue pendiente ante el TC."
+    ],
+    "correct": 0,
+    "clave": "La STC 116/1999 declaró constitucional el anonimato. Por eso el derecho a conocer los orígenes existe pero no está suficientemente protegido en la reproducción asistida, a diferencia de la adopción (art. 180.6 CC).",
+    "pagina": 54,
+    "cita": "La STC 116/1999 declaró constitucional el anonimato."
+  },
+  {
+    "id": "c-k2-4.3-02",
+    "apdo": "4.3",
+    "stem": "Según la propuesta de reforma del art. 5.5 LTRHA que defiende la autora del documento, la supresión del anonimato del donante debería:",
+    "options": [
+      "Aplicarse también a las donaciones anteriores, para proteger a todos los hijos.",
+      "Aplicarse solo a donaciones futuras, sin efectos de filiación ni sucesorios.",
+      "Aplicarse a las donaciones futuras, con efectos de filiación respecto del donante."
+    ],
+    "correct": 1,
+    "clave": "La autora propone suprimir el anonimato solo para las donaciones futuras, con carácter irretroactivo (para no romper los compromisos de confidencialidad anteriores), sin efectos de filiación ni sucesorios y con asesoramiento previo a los donantes.",
+    "pagina": 54,
+    "cita": "suprimir el anonimato para las donaciones futuras, con carácter irretroactivo"
+  },
+  {
+    "id": "c-k2-4.4-01",
+    "apdo": "4.4",
+    "stem": "Íñigo, con discapacidad intelectual y sin medidas de apoyo, acude al notario para comprar un piso. El notario duda si puede autorizar la escritura. Señale la respuesta correcta:",
+    "options": [
+      "Solo puede otorgarla si aporta un dictamen médico que acredite su capacidad.",
+      "Solo puede otorgarla asistido por un curador nombrado judicialmente.",
+      "La discapacidad no es un estado civil ni impide, por sí, otorgar escritura."
+    ],
+    "correct": 2,
+    "clave": "Según la Circular informativa 3/2021 del Consejo General del Notariado, la discapacidad no es un estado civil ni impide otorgar escritura: acceso en igualdad, sin exigencias adicionales ni presunciones de incapacidad. El notario hace un juicio de discernimiento con el apoyo institucional que presta.",
+    "pagina": 55,
+    "cita": "La discapacidad no es un estado civil ni impide otorgar escritura"
+  },
+  {
+    "id": "c-k2-4.4-02",
+    "apdo": "4.4",
+    "stem": "Carmen, persona con discapacidad, acude al notario acompañada de su hijo, que es su guardador de hecho, para otorgar una escritura. ¿Qué papel tiene la guarda ante el notario?",
+    "options": [
+      "No tiene que acreditarse; el hijo presta un apoyo instrumental, sin aprobar la decisión.",
+      "Debe acreditarse con resolución judicial, y el hijo ha de aprobar la decisión.",
+      "El hijo otorga la escritura en representación de Carmen, sin autorización judicial."
+    ],
+    "correct": 0,
+    "clave": "Con guardador de hecho, el notario se entrevista directamente con la persona; la guarda no tiene que acreditarse ante notario y el guardador presta apoyo instrumental, sin condicionar ni aprobar la decisión. Para actos representativos haría falta autorización judicial (art. 264), salvo actos cotidianos o de escasa relevancia.",
+    "pagina": 57,
+    "cita": "La guarda no tiene que acreditarse ante notario"
+  },
+  {
+    "id": "c-k2-4.5-01",
+    "apdo": "4.5",
+    "stem": "Jorge, guardador de hecho de su hermano Luis, quiere solicitar para él una pensión no contributiva que no supone un cambio significativo en su forma de vida. ¿Qué necesita?",
+    "options": [
+      "Autorización judicial previa, en expediente de jurisdicción voluntaria.",
+      "Puede solicitarla sin necesidad de autorización judicial.",
+      "Que se constituya una curatela representativa a su favor."
+    ],
+    "correct": 1,
+    "clave": "El art. 264.3 CC permite al guardador, sin autorización judicial, solicitar prestaciones económicas a favor de la persona que no supongan un cambio significativo en su forma de vida. La autorización judicial (art. 264.1) se reserva para otros actos representativos concretos.",
+    "pagina": 60,
+    "cita": "Guardador que solicita una pensión no contributiva para la persona: sin autorización judicial (art. 264.3)."
+  },
+  {
+    "id": "c-k2-4.5-02",
+    "apdo": "4.5",
+    "stem": "La madre de Ana, con demencia, vive en una residencia contratada que la atiende. Además, una ONG de voluntariado, sin contrato con ella, le ayuda con sus gestiones bancarias y médicas. ¿Cuál de estas entidades puede ser su guardadora de hecho?",
+    "options": [
+      "La residencia, porque le presta asistencia de forma habitual.",
+      "Solo una persona física; las entidades no pueden ser guardadoras.",
+      "La ONG; la residencia no, por su relación contractual con ella."
+    ],
+    "correct": 2,
+    "clave": "El guardador presta asistencia espontánea, habitual y desinteresada, sin relación contractual: una residencia contratada no puede serlo (art. 250). Sí puede serlo una persona jurídica sin contrato, como una ONG de voluntariado (SAP A Coruña 17-7-2022).",
+    "pagina": 60,
+    "cita": "¿Puede ser guardadora la residencia contratada? No. ¿Una ONG sin contrato? Sí."
+  }
+]

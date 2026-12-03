@@ -1,0 +1,377 @@
+[
+  {
+    "id": "p-k2-3.1-01",
+    "apdo": "3.1",
+    "stem": "Benigno, arrendatario de un local por 900 euros al mes, demanda a su arrendadora en relación con el contrato, sin reclamar rentas. Según las reglas de los artículos 251 y 252 LEC, ¿cómo se fija la cuantía de la demanda?",
+    "options": [
+      "Por el importe de una anualidad de renta.",
+      "Por diez anualidades de renta, como prestación periódica.",
+      "Por el valor de mercado del local al interponer la demanda.",
+      "Por el valor catastral del local, como mínimo legal."
+    ],
+    "correct": 0,
+    "clave": "En los arrendamientos, salvo que se reclamen rentas, la cuantía es una anualidad de renta (art. 251 LEC). La anualidad multiplicada por diez es la regla de las prestaciones periódicas, y el valor de mercado es la de la entrega de bienes.",
+    "pagina": 39,
+    "cita": "Arrendamientos (salvo reclamación de rentas): una anualidad de renta."
+  },
+  {
+    "id": "p-k2-3.1-02",
+    "apdo": "3.1",
+    "stem": "Un diario publica una información inexacta y perjudicial sobre Remedios, que quiere ejercitar únicamente el derecho de rectificación. ¿Qué procedimiento corresponde?",
+    "options": [
+      "Juicio ordinario por razón de la materia, como tutela civil del honor.",
+      "Juicio verbal por razón de la materia, cualquiera que sea la cuantía.",
+      "Juicio ordinario o verbal, según la indemnización que se pida.",
+      "Juicio ordinario preferente, con intervención del Ministerio Fiscal."
+    ],
+    "correct": 1,
+    "clave": "La rectificación de hechos inexactos y perjudiciales va al juicio verbal por razón de la materia (art. 250.1.9.º LEC). La tutela del honor y demás derechos fundamentales va al ordinario (art. 249.1), pero precisamente «salvo la rectificación».",
+    "pagina": 38,
+    "cita": "Honor, intimidad, propia imagen y tutela civil de cualquier otro derecho fundamental, salvo la rectificación."
+  },
+  {
+    "id": "p-k2-3.1-03",
+    "apdo": "3.1",
+    "stem": "Una asociación de consumidores ejercita una acción colectiva de nulidad de una cláusula que un banco utiliza como condición general en sus préstamos. ¿Cuál es el procedimiento adecuado?",
+    "options": [
+      "Juicio verbal por razón de la materia, como las acciones individuales.",
+      "Juicio verbal, siempre que la cuantía no supere los 15.000 euros.",
+      "Juicio ordinario por razón de la materia, cualquiera que sea la cuantía.",
+      "El procedimiento testigo del artículo 438 bis LEC."
+    ],
+    "correct": 2,
+    "clave": "Las acciones colectivas sobre condiciones generales van al ordinario por razón de la materia (art. 249.1 LEC); al verbal van la acción individual y la de cesación (art. 250.1). El procedimiento testigo solo se aplica a acciones individuales.",
+    "pagina": 38,
+    "cita": "Lo mismo con las condiciones generales: acción individual, verbal; acción colectiva de nulidad, ordinario; acción de cesación, verbal."
+  },
+  {
+    "id": "p-k2-3.1-04",
+    "apdo": "3.1",
+    "stem": "Ezequiel demanda a Pilar para que le entregue un piso y fija la cuantía según un informe de tasación que da al inmueble un valor inferior al catastral. ¿Qué regla de cuantía rige?",
+    "options": [
+      "El valor que indique el actor, porque vincula al tribunal.",
+      "La base imponible del impuesto de transmisión del inmueble.",
+      "La cuantía es indeterminada y el juicio será siempre ordinario.",
+      "El valor de mercado, pero nunca inferior al valor catastral."
+    ],
+    "correct": 3,
+    "clave": "Si se pide la entrega de un inmueble, la cuantía es su valor de mercado al interponer la demanda, pero nunca menor que su valor catastral (art. 251 LEC). La base imponible es la regla del usufructo y demás derechos reales limitativos, y el tribunal no está vinculado por la cuantía del actor.",
+    "pagina": 39,
+    "cita": "Pueden usarse valoraciones oficiales, pero el inmueble nunca vale menos que su valor catastral."
+  },
+  {
+    "id": "p-k2-3.2-01",
+    "apdo": "3.2",
+    "stem": "El juzgado deniega por auto la diligencia preliminar de exhibición del contrato de seguro de responsabilidad civil que había solicitado Graciela. ¿Qué recurso cabe contra esa resolución?",
+    "options": [
+      "Ninguno, porque las resoluciones sobre diligencias preliminares son firmes.",
+      "Recurso de apelación contra el auto denegatorio.",
+      "Recurso de reposición ante el mismo juzgado.",
+      "Recurso directo de revisión ante el tribunal."
+    ],
+    "correct": 1,
+    "clave": "Contra el auto que deniega las diligencias preliminares cabe apelación; contra el que las acuerda no cabe recurso alguno. Por eso la opción «ninguno» solo sería correcta si se hubieran acordado.",
+    "pagina": 42,
+    "cita": "Recursos: contra el auto que acuerda, ninguno; contra el que deniega, apelación."
+  },
+  {
+    "id": "p-k2-3.2-02",
+    "apdo": "3.2",
+    "stem": "Acordada la diligencia preliminar de que Octavio declare sobre hechos relativos a su legitimación, este se niega a hacerlo sin haber formulado oposición. Según el artículo 261 LEC, ¿qué consecuencia tiene su negativa?",
+    "options": [
+      "Se acuerda la entrada y registro y la ocupación de los documentos.",
+      "Se tienen por ciertas las cuentas que presente el solicitante.",
+      "Se archiva la diligencia y el solicitante recupera la caución.",
+      "Se tienen por respondidas afirmativamente las preguntas formuladas."
+    ],
+    "correct": 3,
+    "clave": "Si se pidió declaración sobre capacidad o legitimación, la negativa lleva a tener por respondidas afirmativamente las preguntas (ficta confessio, art. 261 LEC). La entrada y registro corresponde a la negativa a exhibir documentos o la cosa, y tener por ciertas las cuentas, a los documentos contables.",
+    "pagina": 42,
+    "cita": "se tienen por respondidas afirmativamente las preguntas (ficta confessio)"
+  },
+  {
+    "id": "p-k2-3.2-03",
+    "apdo": "3.2",
+    "stem": "Antes de presentar su demanda, Florencio obtiene del tribunal una medida de aseguramiento de la prueba sobre unas mercancías deterioradas. ¿Qué ocurre si no presenta la demanda en los 20 días siguientes a su adopción?",
+    "options": [
+      "El tribunal la alza de oficio, con costas y responsabilidad por daños.",
+      "Nada: el plazo para demandar tras el aseguramiento es de dos meses.",
+      "La medida se mantiene hasta que el afectado pida su alzamiento.",
+      "Solo pierde la caución prestada, salvo que justifique el retraso."
+    ],
+    "correct": 0,
+    "clave": "Si el aseguramiento se acordó antes del proceso y la demanda no se presenta en 20 días, el tribunal, de oficio y por auto, alza la medida, condena en costas y declara la responsabilidad por daños. Los 2 meses son el plazo de la prueba anticipada (art. 295.4) y la pérdida de la caución es propia de las diligencias preliminares.",
+    "pagina": 43,
+    "cita": "Si se acuerda antes del proceso y la demanda no se presenta en 20 días desde su adopción, el tribunal, de oficio y por auto, alza la medida, condena en costas y declara la responsabilidad por daños."
+  },
+  {
+    "id": "p-k2-3.3-01",
+    "apdo": "3.3",
+    "stem": "Celebrada la vista, el juzgado acuerda por auto el embargo preventivo solicitado por Teodoro contra OMICRON, S. L. ¿Qué recurso puede interponer la demandada contra ese auto?",
+    "options": [
+      "Ninguno, porque las decisiones cautelares no son recurribles.",
+      "Recurso de apelación, con efectos suspensivos.",
+      "Recurso de apelación, sin efectos suspensivos.",
+      "Oposición en veinte días, como en las medidas inaudita parte."
+    ],
+    "correct": 2,
+    "clave": "El auto que acuerda la medida tras la vista es apelable sin efectos suspensivos (art. 735.2 LEC). La oposición en 20 días es el cauce frente a la medida acordada inaudita parte, y la falta de recurso es propia del auto sobre la caución sustitutoria.",
+    "pagina": 45,
+    "cita": "Apelación sin efectos suspensivos (art. 735.2)"
+  },
+  {
+    "id": "p-k2-3.3-02",
+    "apdo": "3.3",
+    "stem": "Lucía solicita una medida cautelar con su demanda sin alegar razones de urgencia, de modo que el tribunal sigue la regla general de audiencia al demandado. ¿Cuándo debe celebrarse la vista?",
+    "options": [
+      "Dentro de los diez días siguientes a la providencia que la convoca.",
+      "Dentro de los veinte días siguientes a la notificación de la solicitud.",
+      "En el plazo de un mes desde la admisión de la demanda principal.",
+      "Dentro de los tres días siguientes a la presentación de la solicitud."
+    ],
+    "correct": 0,
+    "clave": "Con audiencia, el tribunal convoca por providencia una vista que se celebra dentro de los 10 días siguientes y resuelve por auto en 5 días. Los 20 días son el plazo de oposición frente a la medida acordada inaudita parte.",
+    "pagina": 45,
+    "cita": "por providencia se convoca una vista que se celebra dentro de los 10 días siguientes."
+  },
+  {
+    "id": "p-k2-3.3-03",
+    "apdo": "3.3",
+    "stem": "Leonor pide como medida cautelar la anotación preventiva de su demanda sobre una finca. El juez considera que sería más eficaz un embargo preventivo, medida más gravosa para el demandado. ¿Puede acordarlo?",
+    "options": [
+      "Sí, porque el art. 727 recoge una lista abierta de medidas.",
+      "Sí, siempre que Leonor preste una caución suficiente.",
+      "Sí, porque puede adoptar de oficio la medida más eficaz.",
+      "No, porque no puede acordar una medida más gravosa que la pedida."
+    ],
+    "correct": 3,
+    "clave": "Por el principio de congruencia, el tribunal no puede acordar una medida más gravosa que la solicitada; además, las medidas cautelares son rogadas y no se acuerdan de oficio en los procesos dispositivos (art. 721). Que la lista del art. 727 sea abierta permite pedir medidas innominadas, no exceder lo pedido.",
+    "pagina": 43,
+    "cita": "Congruencia: no puede acordarse una medida más gravosa que la pedida."
+  },
+  {
+    "id": "p-k2-3.3-04",
+    "apdo": "3.3",
+    "stem": "Antes de presentar la demanda, Saturnino pide una medida cautelar urgente a un juzgado que, al examinar de oficio su competencia, se considera territorialmente incompetente. No hubo sumisión expresa. ¿Qué puede hacer el juzgado?",
+    "options": [
+      "Inadmitir la solicitud y archivarla, sin pronunciarse sobre las medidas.",
+      "Acordar en prevención las medidas más urgentes y remitir los autos.",
+      "Esperar a que el futuro demandado plantee la declinatoria.",
+      "Tramitarla, porque antes de la demanda no se examina la competencia."
+    ],
+    "correct": 1,
+    "clave": "Pedidas las medidas antes de la demanda no cabe declinatoria, pero el juez examina de oficio su competencia; si es territorialmente incompetente, puede acordar en prevención las medidas más urgentes y remitir los autos al competente.",
+    "pagina": 44,
+    "cita": "Si es territorialmente incompetente, puede acordar en prevención las medidas más urgentes y remitir los autos."
+  },
+  {
+    "id": "p-k2-3.3-05",
+    "apdo": "3.3",
+    "stem": "Ángela solicita un embargo preventivo y pide que se acuerde sin oír previamente al demandado. Según el artículo 733 LEC, ¿cuándo puede el tribunal acordarlo inaudita parte?",
+    "options": [
+      "Siempre que Ángela ofrezca caución y se asegure una condena dineraria.",
+      "Solo si la cuantía del proceso principal supera los 15.000 euros.",
+      "Si hay urgencia o la audiencia comprometería el buen fin de la medida.",
+      "Solo si el demandado ha sido declarado en rebeldía en el proceso principal."
+    ],
+    "correct": 2,
+    "clave": "La medida se acuerda inaudita parte, por auto en 5 días razonado por separado, si el solicitante acredita razones de urgencia o que la audiencia puede comprometer el buen fin de la medida (art. 733 LEC). Ofrecer caución es un presupuesto general, no la razón para prescindir de la audiencia.",
+    "pagina": 45,
+    "cita": "si el solicitante acredita razones de urgencia o si la audiencia puede comprometer el buen fin de la medida"
+  },
+  {
+    "id": "p-k2-3.4-01",
+    "apdo": "3.4",
+    "stem": "Ramona promueve un acto de conciliación ante el LAJ frente a Celso. Celso, debidamente citado, no comparece ni acredita justa causa. ¿Qué consecuencia tiene su incomparecencia?",
+    "options": [
+      "Se tiene a Celso por desistido y debe indemnizar a Ramona.",
+      "Se declara a Celso en rebeldía y se celebra el acto sin él.",
+      "Se hace un nuevo señalamiento en el plazo de cinco días.",
+      "Se tiene por intentada la conciliación respecto de Celso."
+    ],
+    "correct": 3,
+    "clave": "Si falta sin justa causa el requerido, la conciliación se tiene por intentada. Tener por desistido es la consecuencia de la incomparecencia del solicitante, y el nuevo señalamiento en 5 días solo procede si se acredita justa causa.",
+    "pagina": 47,
+    "cita": "si falta el requerido, la conciliación se tiene por intentada"
+  },
+  {
+    "id": "p-k2-3.4-02",
+    "apdo": "3.4",
+    "stem": "En un acto de conciliación, Marina y Paulino alcanzan un acuerdo que consta en acta firmada. Días después, Paulino sostiene que prestó su consentimiento por error. ¿Cómo puede impugnar lo convenido?",
+    "options": [
+      "Por nulidad, en 15 días, por el juicio que corresponda.",
+      "Por recurso de revisión ante el juez, en 5 días.",
+      "Por acción de anulación ante el TSJ, en 2 meses.",
+      "Por recurso de apelación ante la AP, en 20 días."
+    ],
+    "correct": 0,
+    "clave": "Lo convenido en conciliación solo puede impugnarse por nulidad, por las causas que invalidan los contratos, en 15 días y por el juicio que corresponda; entretanto se suspende su ejecución. La acción de anulación ante el TSJ es propia del laudo arbitral.",
+    "pagina": 47,
+    "cita": "solo puede impugnarse por nulidad por las causas que invalidan los contratos, en 15 días, por el juicio que corresponda"
+  },
+  {
+    "id": "p-k2-3.4-03",
+    "apdo": "3.4",
+    "stem": "ÉPSILON, S. A. inicia un arbitraje contra Valentín y, en su demanda arbitral, afirma la existencia de un convenio arbitral que no consta en documento alguno. Valentín contesta sin negar su existencia. ¿Hay convenio arbitral?",
+    "options": [
+      "No, porque el convenio debe constar siempre en un documento firmado.",
+      "Sí, hay convenio tácito conforme al art. 9.5 de la Ley de Arbitraje.",
+      "Solo si Valentín lo ratifica después en escritura ante notario.",
+      "Solo si un tribunal civil lo declara al resolver una declinatoria."
+    ],
+    "correct": 1,
+    "clave": "Además del convenio escrito en cualquier soporte, hay convenio tácito si una parte afirma su existencia en la demanda y la otra no lo niega en la contestación (art. 9.5 Ley 60/2003).",
+    "pagina": 48,
+    "cita": "Hay también convenio tácito si una parte afirma su existencia en la demanda y la otra no lo niega en la contestación (art. 9.5)."
+  },
+  {
+    "id": "p-k2-3.4-04",
+    "apdo": "3.4",
+    "stem": "Tras la LO 1/2025, ¿en cuál de las siguientes demandas NO es requisito de procedibilidad haber intentado previamente un MASC?",
+    "options": [
+      "Una demanda de juicio verbal en reclamación de 8.000 euros.",
+      "Una demanda de división de cosa común entre copropietarios.",
+      "Una demanda de juicio cambiario basada en una letra de cambio.",
+      "Una demanda de impugnación de acuerdos de una sociedad limitada."
+    ],
+    "correct": 2,
+    "clave": "El intento de MASC es requisito de los procesos civiles y mercantiles dispositivos, pero quedan excluidos, entre otros, los procesos ejecutivos, el cambiario y el proceso europeo de escasa cuantía. Las demás demandas son declarativas dispositivas no excluidas.",
+    "pagina": 46,
+    "cita": "procesos ejecutivos, el cambiario y el proceso europeo de escasa cuantía."
+  },
+  {
+    "id": "p-k2-3.5-01",
+    "apdo": "3.5",
+    "stem": "Contestada por Dorotea la demanda de juicio ordinario, ¿en qué plazos convoca el LAJ la audiencia previa y debe celebrarse esta?",
+    "options": [
+      "La convoca en 5 días, para celebrarla en 1 mes.",
+      "La convoca en 10 días, para celebrarla en 20 días.",
+      "La convoca en 3 días, para celebrarla en 10 días.",
+      "La convoca en 3 días, para celebrarla en 20 días."
+    ],
+    "correct": 3,
+    "clave": "Contestada la demanda (y la reconvención) o transcurridos los plazos, el LAJ convoca la audiencia previa en 3 días para celebrarla en 20 días (art. 414 LEC). Citar en 5 días para celebrar en 1 mes es el régimen de la vista del juicio verbal.",
+    "pagina": 49,
+    "cita": "el LAJ convoca la audiencia en 3 días, para celebrarla en 20 días."
+  },
+  {
+    "id": "p-k2-3.5-02",
+    "apdo": "3.5",
+    "stem": "En la audiencia previa, el demandado alega falta del debido litisconsorcio pasivo. El actor, Isidoro, se opone, pero el tribunal estima procedente el litisconsorcio. ¿Qué sigue?",
+    "options": [
+      "Se dicta de inmediato auto de sobreseimiento y archivo.",
+      "Se da a Isidoro un plazo de al menos 10 días para constituirlo.",
+      "El tribunal emplaza de oficio a los nuevos demandados.",
+      "Se continúa sin ellos y se condena en costas a Isidoro."
+    ],
+    "correct": 1,
+    "clave": "Si el tribunal estima procedente el litisconsorcio, da al actor un plazo de al menos 10 días para constituirlo, y los nuevos demandados contestan en 20 días (art. 420 LEC). Solo si el actor no lo constituye se dicta auto de terminación y archivo.",
+    "pagina": 50,
+    "cita": "Si estima procedente el litisconsorcio, da al actor un plazo de al menos 10 días para constituirlo; los nuevos demandados contestan en 20 días."
+  },
+  {
+    "id": "p-k2-3.5-03",
+    "apdo": "3.5",
+    "stem": "En la audiencia previa de un juicio ordinario, el abogado del demandado Baltasar alega por primera vez que el juzgado carece de competencia territorial; no formuló declinatoria. ¿Se examinará esta cuestión en la audiencia previa?",
+    "options": [
+      "No, porque la competencia debió plantearse mediante declinatoria.",
+      "Sí, como primera cuestión procesal, antes que la capacidad.",
+      "Sí, y se resolverá por auto en 5 días con suspensión de la audiencia.",
+      "Solo si el actor no se opone a que se examine en ese momento."
+    ],
+    "correct": 0,
+    "clave": "En la audiencia previa se examinan todas las cuestiones procesales excepto la jurisdicción y la competencia, que debieron plantearse mediante declinatoria en los 10 primeros días del plazo para contestar.",
+    "pagina": 50,
+    "cita": "Se examinan todas, excepto la jurisdicción y la competencia, que debieron plantearse mediante declinatoria."
+  },
+  {
+    "id": "p-k2-3.5-04",
+    "apdo": "3.5",
+    "stem": "En la audiencia previa de un juicio ordinario se admiten pruebas que han de practicarse fuera de la sede del tribunal. ¿En qué plazo debe señalarse el juicio?",
+    "options": [
+      "En el plazo de veinte días.",
+      "En el plazo de un mes.",
+      "En el plazo de dos meses.",
+      "En el plazo de tres meses."
+    ],
+    "correct": 2,
+    "clave": "El juicio se señala, como regla, en el plazo de 1 mes, pero en el de 2 meses si la prueba ha de practicarse fuera del tribunal (art. 429 LEC).",
+    "pagina": 51,
+    "cita": "Se señala el juicio en el plazo de 1 mes (o de 2 meses si la prueba ha de practicarse fuera del tribunal)."
+  },
+  {
+    "id": "p-k2-3.6-01",
+    "apdo": "3.6",
+    "stem": "Admitida la demanda de desahucio por falta de pago contra Fausto, el LAJ le requiere conforme al artículo 440.3 LEC. Pasan los 10 días sin que Fausto desaloje, pague ni se oponga. ¿Qué procede?",
+    "options": [
+      "Se celebra la vista sin él y el juez dicta sentencia de desahucio en cinco días.",
+      "El juez dicta sentencia en rebeldía sin vista y fija después el lanzamiento.",
+      "Decreto del LAJ que da por terminado el juicio y lanzamiento en la fecha fijada.",
+      "Se le hace un segundo requerimiento, con nuevo plazo de diez días para enervar."
+    ],
+    "correct": 2,
+    "clave": "Si el demandado no atiende el requerimiento ni se opone, el LAJ dicta decreto dando por terminado el juicio y el lanzamiento se practica en la fecha ya fijada en el requerimiento, con costas y rentas hasta la entrega. Solo si se opone se celebra la vista.",
+    "pagina": 53,
+    "cita": "Si el demandado no atiende el requerimiento ni se opone: decreto del LAJ que da por terminado el juicio y lanzamiento en la fecha fijada."
+  },
+  {
+    "id": "p-k2-3.6-02",
+    "apdo": "3.6",
+    "stem": "Celestino quiere reclamar a un vecino una pequeña cantidad mediante una demanda sucinta, con impresos normalizados, en el juicio verbal. ¿Hasta qué cuantía es posible esa demanda sucinta?",
+    "options": [
+      "Hasta 15.000 euros.",
+      "Hasta 6.000 euros.",
+      "Hasta 3.000 euros.",
+      "Hasta 2.000 euros."
+    ],
+    "correct": 3,
+    "clave": "La demanda sucinta, con impresos normalizados, cabe en los verbales de hasta 2.000 euros; por encima se usa la demanda con la forma del ordinario. Los 15.000 euros son el límite del verbal por cuantía, y 6.000 y 3.000 euros, límites anteriores.",
+    "pagina": 52,
+    "cita": "Demanda sucinta (con impresos normalizados) en los verbales de hasta 2.000 €"
+  },
+  {
+    "id": "p-k2-3.6-03",
+    "apdo": "3.6",
+    "stem": "Celebrada la vista de un juicio verbal en reclamación de 12.000 euros, que no es un desahucio, el tribunal no dicta sentencia oral. ¿En qué plazo debe dictar sentencia?",
+    "options": [
+      "En diez días.",
+      "En cinco días.",
+      "En veinte días.",
+      "En un mes."
+    ],
+    "correct": 0,
+    "clave": "En el juicio verbal la sentencia se dicta en 10 días, o en 5 en los desahucios. Los 20 días son el plazo de la sentencia en el juicio ordinario.",
+    "pagina": 54,
+    "cita": "La sentencia se dicta en 10 días, o en 5 en los desahucios"
+  },
+  {
+    "id": "p-k2-3.7-01",
+    "apdo": "3.7",
+    "stem": "Un juzgado con numerosas demandas individuales sobre una misma cláusula decide tramitar una de ellas como procedimiento testigo (art. 438 bis LEC). ¿Qué criterio sigue para elegirla?",
+    "options": [
+      "La más antigua, por orden de presentación.",
+      "La de mayor alcance o complejidad.",
+      "La de mayor cuantía reclamada.",
+      "La que elija la mayoría de los actores."
+    ],
+    "correct": 1,
+    "clave": "El tribunal elige como testigo el procedimiento de mayor alcance o complejidad, no necesariamente el más antiguo, y lo tramita con preferencia.",
+    "pagina": 55,
+    "cita": "El tribunal elige como testigo el de mayor alcance o complejidad, no necesariamente el más antiguo, y lo tramita con preferencia."
+  },
+  {
+    "id": "p-k2-3.7-02",
+    "apdo": "3.7",
+    "stem": "Ha quedado firme la sentencia del procedimiento testigo, que ha sido íntegramente desestimatoria. Rosendo, cuyo proceso estaba suspendido, quiere pedir la extensión de sus efectos (art. 519 LEC). ¿Puede hacerlo?",
+    "options": [
+      "Sí, porque procede tras cualquier sentencia testigo firme.",
+      "Sí, dentro de los cinco días para elegir, sin otro requisito.",
+      "Sí, siempre que no haga falta un control de transparencia.",
+      "No, porque exige una sentencia testigo al menos en parte estimatoria."
+    ],
+    "correct": 3,
+    "clave": "Firme la sentencia testigo, el actor puede desistir, continuar o pedir la extensión de efectos, pero esta última solo es posible si la sentencia testigo es firme y al menos en parte estimatoria.",
+    "pagina": 55,
+    "cita": "pedir la extensión de efectos de la sentencia (art. 519), que solo es posible si la sentencia testigo es firme y al menos en parte estimatoria."
+  }
+]

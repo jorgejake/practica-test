@@ -1,0 +1,287 @@
+[
+  {
+    "id": "p-k2-3.8-01",
+    "apdo": "3.8",
+    "stem": "Celebrada ya la audiencia previa de un juicio ordinario, Rocío encuentra una carta de fecha anterior a la demanda, relevante para el pleito, cuya existencia desconocía hasta entonces. Según el artículo 270 LEC, ¿puede aportarla?",
+    "options": [
+      "No; después de la audiencia previa solo pueden aportarse documentos de fecha posterior a ella.",
+      "Sí, siempre que justifique que desconocía la existencia del documento hasta ese momento.",
+      "Sí, en cualquier momento antes de la sentencia y sin justificar nada, por el principio pro actione.",
+      "No; solo podría aportarla si en la demanda hubiera designado el archivo donde se encontraba."
+    ],
+    "correct": 1,
+    "clave": "Tras la demanda, la contestación o la audiencia previa caben, entre otros, los documentos anteriores cuya existencia se desconocía, justificándolo (art. 270 LEC). La designación previa del lugar donde estaban solo se exige para los que no pudieron obtenerse por causa no imputable a la parte.",
+    "pagina": 56,
+    "cita": "después de la demanda, la contestación o la audiencia previa solo pueden aportarse documentos de fecha posterior que no pudieron obtenerse antes, los anteriores cuya existencia se desconocía (justificándolo)"
+  },
+  {
+    "id": "p-k2-3.8-02",
+    "apdo": "3.8",
+    "stem": "Aurelio, arrendatario de una finca, interpone una demanda de retracto. Conforme al artículo 266 LEC, ¿qué debe acompañar a la demanda bajo pena de inadmisión?",
+    "options": [
+      "El título en que funda su derecho, sin que se le exija consignar ni afianzar el precio.",
+      "La relación de testigos que puedan declarar sobre la falta de poseedor a título de dueño.",
+      "Un dictamen pericial que acredite el valor de la finca a efectos de competencia.",
+      "El principio de prueba del título y la consignación o caución del precio."
+    ],
+    "correct": 3,
+    "clave": "En el retracto, el art. 266 LEC exige bajo pena de inadmisión el principio de prueba del título y la consignación o caución del precio. La relación de testigos es propia de la posesión hereditaria, y el valor de la cosa es un documento procesal del art. 264.",
+    "pagina": 56,
+    "cita": "el principio de prueba del título y la consignación o caución del precio en el retracto"
+  },
+  {
+    "id": "p-k2-3.9-01",
+    "apdo": "3.9",
+    "stem": "En un juicio ordinario, Jacinto contesta a la demanda de Lucía y formula, a continuación, reconvención contra ella. ¿De qué plazo dispone Lucía para contestar a la reconvención?",
+    "options": [
+      "Diez días desde la notificación de la reconvención.",
+      "Cinco días desde la notificación de la reconvención.",
+      "Veinte días desde la notificación de la reconvención.",
+      "Treinta días desde la notificación de la reconvención."
+    ],
+    "correct": 2,
+    "clave": "La reconvención se contesta en 20 días desde su notificación en el juicio ordinario; el plazo de 10 días es el del juicio verbal.",
+    "pagina": 59,
+    "cita": "Se contesta en 20 días desde su notificación (en el verbal, 10)."
+  },
+  {
+    "id": "p-k2-3.9-02",
+    "apdo": "3.9",
+    "stem": "Lorena demanda a Fidel en un juicio ordinario. Fidel, emplazado en forma, no comparece y es declarado en rebeldía. Días después, Lorena presenta un escrito por el que desiste del proceso. ¿Cómo se tramita el desistimiento?",
+    "options": [
+      "Es unilateral: no es preciso dar traslado al demandado, al encontrarse en rebeldía.",
+      "Se da traslado al rebelde por diez días y, si no se opone, decreto de sobreseimiento.",
+      "No cabe desistir una vez emplazado el demandado; solo es posible renunciar a la acción.",
+      "Se notifica al rebelde por edictos y el juez resuelve por sentencia con cosa juzgada."
+    ],
+    "correct": 0,
+    "clave": "El desistimiento es unilateral si se produce antes de emplazar o citar al demandado o, en cualquier momento, si este es rebelde (art. 20.2 LEC). El traslado por 10 días solo procede cuando el demandado ha sido emplazado y no está en rebeldía.",
+    "pagina": 58,
+    "cita": "Unilateral si es antes de emplazar o citar al demandado o en cualquier momento si este es rebelde."
+  },
+  {
+    "id": "p-k2-3.9-03",
+    "apdo": "3.9",
+    "stem": "Rigoberto, demandado en paradero desconocido, fue declarado en rebeldía. La sentencia se le notifica por extracto en el Tablón Edictal Judicial Único. Si quiere apelarla, ¿desde cuándo se cuenta el plazo?",
+    "options": [
+      "Desde que tenga conocimiento efectivo de la sentencia por cualquier medio.",
+      "Desde la fecha en que se dictó la sentencia, se haya publicado o no.",
+      "Desde su inscripción en el Registro Central de Rebeldes Civiles.",
+      "Desde la publicación del edicto, al no habérsele notificado personalmente."
+    ],
+    "correct": 3,
+    "clave": "El rebelde puede apelar dentro de plazo; si la sentencia no se le notificó personalmente, el plazo se cuenta desde la publicación del edicto (art. 500 LEC). La inscripción en el Registro Central de Rebeldes Civiles no abre ningún plazo de recurso.",
+    "pagina": 57,
+    "cita": "si no se le notificó personalmente, el plazo cuenta desde la publicación del edicto (art. 500)"
+  },
+  {
+    "id": "p-k2-3.9-04",
+    "apdo": "3.9",
+    "stem": "Prudencio, demandado en un juicio ordinario, comparece en plazo con abogado y procurador, pero no presenta contestación a la demanda. ¿Cuál es su situación procesal?",
+    "options": [
+      "Se le declara en rebeldía, pues no ha contestado dentro del plazo concedido.",
+      "No es rebelde, por lo que se le siguen notificando las actuaciones del proceso.",
+      "Se le tiene por allanado a las pretensiones de la demanda, al no oponerse a ellas.",
+      "Se le tiene por conforme con los hechos y se dicta sentencia sin más trámites."
+    ],
+    "correct": 1,
+    "clave": "La rebeldía se declara al demandado que no comparece en forma en plazo. El que comparece pero no se defiende no es rebelde y se le siguen notificando las actuaciones; su pasividad tampoco equivale a allanamiento.",
+    "pagina": 57,
+    "cita": "Hay que distinguirla del demandado que comparece pero no se defiende: este no es rebelde y se le siguen notificando las actuaciones."
+  },
+  {
+    "id": "p-k2-3.10-01",
+    "apdo": "3.10",
+    "stem": "En un juicio ordinario, el tribunal deduce, a partir de varios hechos probados, la existencia de otro hecho no acreditado directamente (presunción judicial, art. 386 LEC). ¿Qué afirmación es correcta?",
+    "options": [
+      "Admite prueba en contrario solo si la ley lo permite expresamente para ese caso.",
+      "No admite prueba en contrario una vez que el hecho base ha quedado probado.",
+      "Es siempre iuris tantum y el tribunal debe razonar el enlace entre ambos hechos.",
+      "Es iuris et de iure, salvo que se funde en un hecho base meramente admitido."
+    ],
+    "correct": 2,
+    "clave": "Las presunciones judiciales son siempre iuris tantum y el tribunal debe razonar el enlace (art. 386 LEC). Solo las legales pueden ser iuris et de iure, cuando la ley prohíbe expresamente la prueba en contrario.",
+    "pagina": 60,
+    "cita": "Judiciales: son siempre iuris tantum, y el tribunal debe razonar el enlace."
+  },
+  {
+    "id": "p-k2-3.10-02",
+    "apdo": "3.10",
+    "stem": "En un juicio ordinario, Noemí alega que una grabación aportada por la contraria se obtuvo vulnerando su derecho a la intimidad. Según el artículo 287 LEC, ¿cuándo se resuelve esta cuestión?",
+    "options": [
+      "En el acto del juicio, antes de practicar la prueba, oídas las partes.",
+      "En la sentencia, al valorar conjuntamente toda la prueba practicada.",
+      "En un incidente separado, con suspensión del proceso hasta su resolución.",
+      "En la audiencia previa, mediante auto que solo es recurrible en apelación."
+    ],
+    "correct": 0,
+    "clave": "La ilicitud de la prueba se resuelve en el acto del juicio o al comienzo de la vista, antes de practicar la prueba y oídas las partes (art. 287 LEC). Contra esa decisión solo cabe reposición en el acto, sin perjuicio de reproducir la cuestión en la apelación.",
+    "pagina": 60,
+    "cita": "se resuelve en el acto del juicio o al comienzo de la vista, antes de practicar la prueba, oídas las partes"
+  },
+  {
+    "id": "p-k2-3.11-01",
+    "apdo": "3.11",
+    "stem": "Según el artículo 339 LEC, ¿en cuál de los siguientes procesos puede el tribunal designar un perito de oficio?",
+    "options": [
+      "En una reclamación de cantidad por defectos constructivos de una vivienda.",
+      "En un juicio verbal de desahucio por falta de pago de las rentas.",
+      "En un proceso de competencia desleal por publicidad engañosa.",
+      "En un proceso sobre la determinación de la filiación de un menor."
+    ],
+    "correct": 3,
+    "clave": "La designación judicial de perito de oficio solo cabe en los procesos de filiación, de apoyos a personas con discapacidad y matrimoniales (art. 339 LEC). En los demás, el perito judicial se designa a instancia de parte.",
+    "pagina": 64,
+    "cita": "de oficio solo en filiación, apoyos a personas con discapacidad y procesos matrimoniales"
+  },
+  {
+    "id": "p-k2-3.11-02",
+    "apdo": "3.11",
+    "stem": "Ramón impugna una característica de un documento electrónico aportado por la contraria, acreditada mediante un servicio de confianza cualificado (Reglamento eIDAS). La comprobación resulta negativa para él y el tribunal aprecia temeridad. ¿Qué consecuencia tiene?",
+    "options": [
+      "Se presume inexacta la característica y la contraria paga las costas de la comprobación.",
+      "Paga las costas de la comprobación y se le impone una multa de 300 a 1.200 €.",
+      "Paga las costas de la comprobación y se le impone una multa de 120 a 600 €.",
+      "No paga costas, pues la comprobación correspondía a quien aportó el documento."
+    ],
+    "correct": 1,
+    "clave": "Con un servicio de confianza cualificado se presume la característica discutida y la comprobación es carga del impugnante, que paga sus costas si el resultado le es negativo y, si es temerario, una multa de 300 a 1.200 €. La multa de 120 a 600 € es la del cotejo ordinario.",
+    "pagina": 63,
+    "cita": "si el resultado es negativo para él, paga sus costas y, si es temerario, multa de 300 a 1.200 €"
+  },
+  {
+    "id": "p-k2-3.11-03",
+    "apdo": "3.11",
+    "stem": "En un juicio ordinario, Saúl quiere tachar a un testigo propuesto por la contraria, que es primo hermano de esta. Según el artículo 377 LEC, ¿en qué momento puede formular la tacha?",
+    "options": [
+      "Desde la admisión de la prueba hasta el comienzo del juicio.",
+      "Hasta el momento en que el testigo concluya su declaración.",
+      "En los cinco días siguientes a la celebración del juicio.",
+      "Solo en la audiencia previa, al proponerse la prueba testifical."
+    ],
+    "correct": 0,
+    "clave": "Las tachas de testigos se formulan desde la admisión de la prueba hasta el comienzo del juicio o vista (art. 377 LEC). Si la contraria no se opone en 3 días, se entiende que reconoce la tacha.",
+    "pagina": 65,
+    "cita": "Se formulan desde la admisión de la prueba hasta el comienzo del juicio o vista"
+  },
+  {
+    "id": "p-k2-3.11-04",
+    "apdo": "3.11",
+    "stem": "En un juicio ordinario, la actora propone el interrogatorio del Ayuntamiento demandado. Según el artículo 315 LEC, ¿cómo se practica?",
+    "options": [
+      "Declara en el juicio el alcalde en persona, bajo apercibimiento de ficta confessio.",
+      "Se cita como testigo al funcionario que intervino, sin interrogatorio de la parte.",
+      "Recibe antes del juicio la lista de preguntas pertinentes y responde por escrito.",
+      "Se sustituye por una certificación administrativa, sin preguntas complementarias."
+    ],
+    "correct": 2,
+    "clave": "Las Administraciones públicas reciben antes del juicio la lista de preguntas declaradas pertinentes y responden por escrito (art. 315 LEC). En el juicio se leen las respuestas y caben preguntas complementarias a su representación.",
+    "pagina": 62,
+    "cita": "Las Administraciones públicas (art. 315) reciben antes del juicio la lista de preguntas declaradas pertinentes y responden por escrito."
+  },
+  {
+    "id": "p-k2-3.11-05",
+    "apdo": "3.11",
+    "stem": "Logística Norte, S.L., demandada en un juicio ordinario, es llamada a interrogatorio de parte. Su representante legal no intervino personalmente en los hechos litigiosos. ¿Qué debe hacer?",
+    "options": [
+      "Negarse a declarar sobre esos hechos, sin otra consecuencia procesal para la sociedad.",
+      "Responder por escrito en los diez días anteriores al juicio, como si fuera un testigo.",
+      "Designar libremente a cualquier empleado para que declare en su lugar en el juicio.",
+      "Decirlo en la audiencia previa e identificar a quien intervino, para citarlo al juicio."
+    ],
+    "correct": 3,
+    "clave": "Si el representante de la persona jurídica no intervino en los hechos, debe decirlo en la audiencia previa e identificar a quien intervino, para citarlo al juicio. Si dice no saber quién fue, se considera respuesta evasiva o resistencia a declarar; la respuesta escrita en 10 días es el régimen de las personas jurídicas como testigos (art. 381).",
+    "pagina": 62,
+    "cita": "si su representante no intervino en los hechos, debe decirlo en la audiencia previa e identificar a quien intervino, para citarlo al juicio."
+  },
+  {
+    "id": "p-k2-3.12-01",
+    "apdo": "3.12",
+    "stem": "Admitida una prueba pericial propuesta por Valentina, esta no llega a practicarse a tiempo por causa imputable a ella. Según el artículo 288 LEC, ¿qué consecuencia puede tener?",
+    "options": [
+      "Una multa de 180 a 600 €, previa audiencia de cinco días, y una nueva citación.",
+      "Una multa de 60 a 600 €, salvo que acredite falta de culpa o desista de la prueba.",
+      "Una multa de 120 a 600 €, por apreciarse ánimo dilatorio o mala fe procesal.",
+      "La pérdida del derecho a proponer pruebas en la segunda instancia, sin multa."
+    ],
+    "correct": 1,
+    "clave": "Al litigante por cuya causa no se practica a tiempo una prueba admitida se le impone una multa de 60 a 600 €, salvo que acredite falta de culpa o desista de la prueba (art. 288 LEC). La de 180 a 600 € es la de testigos, peritos o partes que no comparecen (art. 292).",
+    "pagina": 68,
+    "cita": "se le impone, en el juicio o la vista y previa audiencia, una multa de 60 a 600 €, salvo que acredite falta de culpa o desista de la prueba que él propuso (art. 288)"
+  },
+  {
+    "id": "p-k2-3.12-02",
+    "apdo": "3.12",
+    "stem": "Concluido el juicio de un proceso ordinario, el tribunal acuerda por auto la práctica de diligencias finales. ¿En qué plazo se practican y qué sucede después?",
+    "options": [
+      "Se practican en diez días y, a continuación, se dicta sentencia sin más trámite.",
+      "Se practican en cinco días y las partes formulan conclusiones orales en una nueva vista.",
+      "Se practican en veinte días y las partes valoran su resultado por escrito en cinco días.",
+      "Se practican en veinte días y las partes tienen diez días para recurrir el auto que las acordó."
+    ],
+    "correct": 2,
+    "clave": "Las diligencias finales se practican en 20 días; después, las partes presentan en 5 días un escrito resumiendo y valorando el resultado, y vuelve a correr el plazo para dictar sentencia (arts. 435 y 436 LEC).",
+    "pagina": 68,
+    "cita": "Se practican en 20 días. Después, las partes presentan en 5 días un escrito resumiendo y valorando el resultado, y vuelve a correr el plazo para dictar sentencia."
+  },
+  {
+    "id": "p-k2-3.12-03",
+    "apdo": "3.12",
+    "stem": "Conforme al artículo 289 LEC, ¿cuál de las siguientes actuaciones probatorias puede llevarse a cabo ante el letrado de la Administración de Justicia, fuera de la vista?",
+    "options": [
+      "La ratificación del dictamen pericial.",
+      "El interrogatorio de los testigos.",
+      "Las explicaciones de los peritos.",
+      "El reconocimiento judicial de un lugar."
+    ],
+    "correct": 0,
+    "clave": "Ante el LAJ pueden hacerse la presentación de documentos, el reconocimiento de la autenticidad de un documento privado, la formación de cuerpos de escritura y la ratificación del dictamen. En cambio, la inmediación del tribunal es inexcusable en el interrogatorio de testigos, el reconocimiento judicial y las explicaciones de los peritos.",
+    "pagina": 67,
+    "cita": "Ante el LAJ, fuera de la vista, pueden hacerse la presentación de documentos, el reconocimiento de la autenticidad de un documento privado, la formación de cuerpos de escritura para el cotejo de letras y la ratificación del dictamen."
+  },
+  {
+    "id": "p-k2-3.13-01",
+    "apdo": "3.13",
+    "stem": "Interpuesto recurso de apelación por Gonzalo, las actuaciones quedan paralizadas, sin actividad alguna pese al impulso de oficio, durante más de un año desde la última notificación. Según el artículo 237 LEC, ¿qué efecto tiene la caducidad?",
+    "options": [
+      "Equivale al desistimiento y Gonzalo puede interponer de nuevo la apelación.",
+      "No se produce caducidad, pues en segunda instancia el plazo es de dos años.",
+      "Se archivan las actuaciones y la sentencia de primera instancia queda sin efecto.",
+      "Se tiene por desistido a Gonzalo y la resolución recurrida queda firme."
+    ],
+    "correct": 3,
+    "clave": "En segunda instancia o casación la caducidad se produce al año; en el recurso se tiene por desistido al recurrente, la resolución recurrida queda firme y no cabe volver a recurrir (art. 237 LEC). Solo en primera instancia equivale a un desistimiento que permite nueva demanda.",
+    "pagina": 70,
+    "cita": "En el recurso, se tiene por desistido al recurrente: la resolución recurrida queda firme, se devuelven las actuaciones y no cabe volver a recurrir."
+  },
+  {
+    "id": "p-k2-3.13-02",
+    "apdo": "3.13",
+    "stem": "Silvia ejercita en su demanda dos pretensiones acumuladas. La sentencia estima la primera, pero no se pronuncia sobre la segunda. ¿Qué tipo de incongruencia se produce y cómo se remedia?",
+    "options": [
+      "Incongruencia omisiva, que se remedia con el complemento de la sentencia.",
+      "Incongruencia infra petita, que se remedia con la aclaración de la sentencia.",
+      "Incongruencia extra petita, que solo puede remediarse mediante amparo.",
+      "Incongruencia ultra petita, que se remedia con la rescisión de la sentencia."
+    ],
+    "correct": 0,
+    "clave": "No pronunciarse sobre alguna pretensión es incongruencia omisiva o ex silentio, que se remedia con el complemento de la sentencia (art. 215 LEC). La infra petita es conceder menos de lo admitido por el demandado.",
+    "pagina": 69,
+    "cita": "Se remedia con el complemento de la sentencia (art. 215)"
+  },
+  {
+    "id": "p-k2-3.13-03",
+    "apdo": "3.13",
+    "stem": "Una sentencia firme declaró válido el contrato de arrendamiento entre Ismael y Paula. En un proceso posterior entre ambos, en el que Ismael reclama rentas, Paula vuelve a alegar la nulidad del contrato. ¿Qué efecto de la cosa juzgada opera?",
+    "options": [
+      "El efecto negativo o excluyente, que impide tramitar el segundo proceso.",
+      "El efecto positivo o prejudicial: lo resuelto vincula al tribunal del segundo proceso.",
+      "Ninguno, porque el objeto del segundo proceso es distinto del primero.",
+      "La cosa juzgada formal, que solo vincula al tribunal que dictó la sentencia."
+    ],
+    "correct": 1,
+    "clave": "Por el efecto positivo o prejudicial (art. 222.4 LEC), lo resuelto vincula al tribunal de un proceso posterior cuando aparece como antecedente lógico y las partes son las mismas. El efecto negativo exige identidad de objeto, que aquí no existe.",
+    "pagina": 70,
+    "cita": "lo resuelto vincula al tribunal de un proceso posterior cuando aparezca como antecedente lógico, si las partes son las mismas"
+  }
+]

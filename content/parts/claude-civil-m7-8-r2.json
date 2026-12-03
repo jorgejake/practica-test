@@ -1,0 +1,352 @@
+[
+  {
+    "id": "c-k2-7.1-01",
+    "apdo": "7.1",
+    "stem": "Lucía, de 17 años y no emancipada, ha ganado una cantidad importante como modelo publicitaria. Quiere realizar, con los bienes adquiridos con ese trabajo, un acto de administración extraordinaria. ¿Qué necesita?",
+    "options": [
+      "Nada: puede hacerlo sola por tener más de 16 años y proceder los bienes de su trabajo.",
+      "El consentimiento de sus padres, aunque los bienes procedan de su trabajo.",
+      "Autorización judicial, aunque sus padres consientan el acto."
+    ],
+    "correct": 1,
+    "clave": "El mayor de 16 años realiza por sí los actos de administración ordinaria de lo adquirido con su trabajo o industria (art. 164.2.3º CC), pero los de administración extraordinaria requieren el consentimiento de los padres. La autorización judicial es otra cosa (art. 166, actos de disposición de los padres).",
+    "pagina": 87,
+    "cita": "los de administración extraordinaria requieren el consentimiento de los padres"
+  },
+  {
+    "id": "c-k2-7.1-02",
+    "apdo": "7.1",
+    "stem": "Hugo, de 16 años y con discapacidad intelectual, compra unas zapatillas deportivas en una tienda. Después la tienda sostiene que el contrato es nulo porque, por su discapacidad, Hugo carecía de capacidad natural. ¿Quién debe probar esa falta de capacidad?",
+    "options": [
+      "Hugo, porque la discapacidad hace presumir la falta de capacidad natural.",
+      "Nadie: los contratos de menores con discapacidad son nulos de pleno derecho.",
+      "La tienda, porque quien alega la falta de capacidad debe probarla."
+    ],
+    "correct": 2,
+    "clave": "La discapacidad no equivale a falta de capacidad natural ni la presume (presumirlo vulneraría la dignidad, arts. 1 y 3 CNY): hay que valorar su grado y quien alegue la falta de capacidad debe probarla. El menor con discapacidad tiene la misma capacidad contractual que el menor sin ella.",
+    "pagina": 88,
+    "cita": "hay que valorar su grado y quien alegue la falta de capacidad debe probarla."
+  },
+  {
+    "id": "c-k2-7.2-01",
+    "apdo": "7.2",
+    "stem": "Según la interpretación histórica y teleológica del art. 633 CC que recoge la doctrina del curso, ¿por qué la escritura de una compraventa simulada no basta como forma de la donación de inmueble que encubre?",
+    "options": [
+      "Porque no advierte a terceros como acreedores, legitimarios o fideicomisarios.",
+      "Porque no asegura la reflexión y seriedad del donante ante el acto gratuito.",
+      "Porque la compraventa de inmuebles no exige otorgar escritura pública."
+    ],
+    "correct": 0,
+    "clave": "La escritura de donación cumple una doble función: asegurar la reflexión y seriedad del donante y advertir a los terceros. La escritura de compraventa cumple la primera, pero no la segunda; por eso es insuficiente.",
+    "pagina": 90,
+    "cita": "Una escritura de compraventa cumple lo primero, pero no lo segundo; por eso es insuficiente."
+  },
+  {
+    "id": "c-k2-7.2-02",
+    "apdo": "7.2",
+    "stem": "Don Rufino «vendió» en escritura su piso a su sobrina, con un precio solo confesado. Años después, el propio Rufino pide la nulidad alegando que en realidad fue una donación disimulada. Según la propuesta del autor de la doctrina del curso (abuso de la nulidad por motivos formales), ¿qué puede hacer la sobrina?",
+    "options": [
+      "Alegar que el donante carece de legitimación para pedir la nulidad, como declara la jurisprudencia.",
+      "Invocar y probar que la escritura de venta cubre los elementos esenciales de la donación.",
+      "Pedir que, en lugar de anular el negocio, se reduzca la donación por inoficiosidad."
+    ],
+    "correct": 1,
+    "clave": "Para el autor, si quien alega la simulación es el propio donante o su heredero no legitimario, el demandado puede invocar y probar una donación disimulada cuyos elementos esenciales cubre la escritura de venta (buena fe, art. 7 CC). La jurisprudencia, en cambio, admite la legitimación de todos desde 2007.",
+    "pagina": 90,
+    "cita": "Pero si la alega el propio donante o su heredero no legitimario, el demandado puede invocar y probar que hay una donación disimulada cuyos elementos esenciales cubre la escritura de venta"
+  },
+  {
+    "id": "c-k2-7.3-01",
+    "apdo": "7.3",
+    "stem": "Doña Paz dona un apartamento a Rosa, su vecina, en agradecimiento por haber cuidado gratuitamente durante años a la madre de Paz. ¿Puede calificarse como donación remuneratoria?",
+    "options": [
+      "No: el servicio ha de haberse prestado al propio donante.",
+      "No: es una donación modal, porque el servicio es un gravamen.",
+      "Sí: caben servicios prestados a un tercero, como la madre del donante."
+    ],
+    "correct": 2,
+    "clave": "Los servicios remunerados pueden haberse prestado a un tercero; el ejemplo de la doctrina es precisamente cuidar a la madre del donante. No es modal: el servicio ya prestado no es un gravamen impuesto al donatario.",
+    "pagina": 91,
+    "cita": "Caben servicios prestados a un tercero (p. ej., cuidar a la madre del donante)."
+  },
+  {
+    "id": "c-k2-7.3-02",
+    "apdo": "7.3",
+    "stem": "Tomás dona a Luis, su amigo de la infancia, un cuadro valioso «en agradecimiento por su amistad y por las cortesías que siempre ha tenido conmigo». Luis nunca le prestó ningún servicio concreto. ¿Es una donación remuneratoria?",
+    "options": [
+      "No: las simples atenciones de amistad o corrección no bastan.",
+      "Sí: basta cualquier atención que el donante quiera agradecer.",
+      "Sí: su causa es remunerar, no enriquecer al donatario."
+    ],
+    "correct": 0,
+    "clave": "Los servicios que justifican la donación remuneratoria deben generar un deber de gratitud; no bastan las simples atenciones de amistad, benevolencia o corrección. Sin servicio que remunerar, es una donación simple.",
+    "pagina": 91,
+    "cita": "deben generar un deber de gratitud (no bastan las simples atenciones de amistad, benevolencia o corrección)"
+  },
+  {
+    "id": "c-k2-7.3-03",
+    "apdo": "7.3",
+    "stem": "Doña Inés donó un piso a su vecino por los cuidados que este le prestó durante años, de valor equivalente al del piso. Tiempo después tiene un hijo y quiere revocar la donación por superveniencia de hijos. Según la autora de la doctrina del curso:",
+    "options": [
+      "Puede revocarla entera: la superveniencia de hijos, a diferencia de la ingratitud, sí opera.",
+      "No puede revocar la parte remuneratoria, ni por superveniencia de hijos ni por ingratitud.",
+      "Puede revocarla, pero solo si el vecino acepta expresamente la revocación."
+    ],
+    "correct": 1,
+    "clave": "Algunos autores admiten la revocación por superveniencia de hijos (no por ingratitud), pero la autora rechaza ambas en la parte remuneratoria; a lo sumo cabría revocar el exceso sobre el valor del servicio, que aquí no existe.",
+    "pagina": 92,
+    "cita": "Algunos autores admiten la revocación por supervivencia o superveniencia de hijos pero no por ingratitud; la autora rechaza ambas en la parte remuneratoria."
+  },
+  {
+    "id": "c-k2-7.4-01",
+    "apdo": "7.4",
+    "stem": "Ramón es propietario de 8 pisos y 4 plazas de garaje, todos situados en una zona de mercado residencial tensionado en la que la comunidad autónoma ha rebajado motivadamente el umbral de gran tenedor al mínimo que permite la Ley 12/2023. ¿Es Ramón gran tenedor en esa zona?",
+    "options": [
+      "No: hacen falta, en todo caso, más de diez inmuebles residenciales.",
+      "Sí, pero solo porque, sumando los garajes, supera los diez inmuebles.",
+      "Sí: en zona tensionada el umbral puede rebajarse a cinco o más inmuebles."
+    ],
+    "correct": 2,
+    "clave": "La regla general es más de 10 inmuebles urbanos residenciales o más de 1.500 m², excluidos siempre garajes y trasteros (art. 3.k); pero en zona tensionada la comunidad autónoma puede rebajarlo a titulares de cinco o más inmuebles residenciales. Ramón lo es por sus 8 pisos, no por los garajes.",
+    "pagina": 93,
+    "cita": "En las zonas tensionadas, la comunidad autónoma puede, motivadamente, rebajarlo a titulares de cinco o más inmuebles urbanos de uso residencial en ese ámbito."
+  },
+  {
+    "id": "c-k2-7.4-02",
+    "apdo": "7.4",
+    "stem": "Carmen, pequeña propietaria, tuvo alquilado su piso, situado en zona tensionada, hasta hace dos años. Ahora firma un nuevo contrato de vivienda por 5 años, sin haber hecho obras de rehabilitación ni mejoras. ¿Qué renta inicial puede fijar?",
+    "options": [
+      "Como máximo, la del último contrato, actualizada y sin gastos nuevos.",
+      "La que pacte libremente con el inquilino, por ser pequeña propietaria.",
+      "Como máximo, la del último contrato incrementada hasta en un 10 %."
+    ],
+    "correct": 0,
+    "clave": "En zona tensionada, el pequeño tenedor cuya vivienda estuvo alquilada en los últimos 5 años no puede superar la renta del último contrato, actualizada (art. 17.6 LAU). La libertad de pacto es para la vivienda no alquilada antes, y el 10 % adicional exige rehabilitación o mejoras en los 2 años anteriores o un contrato de 10 años o más.",
+    "pagina": 93,
+    "cita": "pequeño tenedor, vivienda alquilada en los últimos 5 años: la renta no puede superar la del último contrato, actualizada; sin repercutir gastos o cuotas nuevos."
+  },
+  {
+    "id": "c-k2-7.5-01",
+    "apdo": "7.5",
+    "stem": "Don Tomás transmite su piso a cambio de una renta vitalicia a su favor, constituida sobre su propia vida y la de su hermana Inés. Inés fallece al cabo de tres años. ¿Qué ocurre con la renta?",
+    "options": [
+      "Se extingue, porque ha muerto una de las vidas módulo.",
+      "Se mantiene íntegra hasta la muerte de Tomás.",
+      "Se reduce a la mitad hasta la muerte de Tomás."
+    ],
+    "correct": 1,
+    "clave": "La renta puede constituirse sobre varias vidas (art. 1803); en ese caso dura hasta la muerte de la última, sin reducirse.",
+    "pagina": 95,
+    "cita": "Con varias vidas, la renta dura hasta la muerte de la última, sin reducirse."
+  },
+  {
+    "id": "c-k2-7.5-02",
+    "apdo": "7.5",
+    "stem": "Doña Concha cobra una renta vitalicia constituida sobre su propia vida. Desaparece y se declara judicialmente su ausencia, pero no su fallecimiento. ¿Qué efecto tiene sobre la renta?",
+    "options": [
+      "Se extingue, igual que si hubiera muerto.",
+      "Debe seguir pagándose a sus herederos.",
+      "Solo se suspende el pago de la pensión."
+    ],
+    "correct": 2,
+    "clave": "No puede reclamarse la renta sin justificar la existencia de la persona sobre cuya vida se constituyó (art. 1808). La muerte y la declaración de fallecimiento la extinguen; la ausencia solo suspende el pago.",
+    "pagina": 96,
+    "cita": "la declaración de fallecimiento la extingue; la ausencia solo suspende el pago."
+  },
+  {
+    "id": "c-k2-7.6-01",
+    "apdo": "7.6",
+    "stem": "Se acerca la fecha de vencimiento de un arrendamiento de vivienda que ya ha cumplido el plazo mínimo legal. El arrendador no quiere que el contrato se prorrogue tácitamente. Conforme al art. 10 LAU, ¿con qué antelación debe notificar su voluntad de no renovar?",
+    "options": [
+      "Con 4 meses de antelación.",
+      "Con 2 meses de antelación.",
+      "Con 30 días de antelación."
+    ],
+    "correct": 0,
+    "clave": "Para evitar la prórroga tácita (anual, hasta 3 años más), el arrendador debe notificar con 4 meses de antelación y el arrendatario con 2 meses (art. 10 LAU). Los 30 días son el preaviso del arrendatario para no seguir en la prórroga obligatoria (art. 9) o para desistir (art. 11).",
+    "pagina": 97,
+    "cita": "(el arrendador con 4 meses y el arrendatario con 2 meses de antelación)"
+  },
+  {
+    "id": "c-k2-7.6-02",
+    "apdo": "7.6",
+    "stem": "Amparo alquila su piso como vivienda por un plazo de 3 años. El contrato incluye una cláusula por la que el inquilino renuncia a los derechos de tanteo y retracto en caso de venta. ¿Es válida esa renuncia?",
+    "options": [
+      "Sí: los derechos de tanteo y retracto son siempre renunciables.",
+      "No: solo cabe pactarla en contratos de duración superior a 5 años.",
+      "No: la renuncia nunca puede pactarse en arrendamientos de vivienda."
+    ],
+    "correct": 1,
+    "clave": "En la venta de la vivienda arrendada, el arrendatario tiene tanteo y retracto en 30 días naturales, y solo cabe pactar su renuncia en contratos de duración superior a 5 años (art. 25 LAU).",
+    "pagina": 97,
+    "cita": "solo cabe pactar su renuncia en contratos de duración superior a 5 años."
+  },
+  {
+    "id": "c-k2-8.1-01",
+    "apdo": "8.1",
+    "stem": "Elena, de vecindad civil común, está separada de hecho de su marido, de vecindad navarra, desde hace un año, aunque no se han separado legalmente. Quiere optar por la vecindad civil navarra de él. ¿Puede hacerlo?",
+    "options": [
+      "Sí: el cónyuge puede optar en todo momento por la vecindad del otro.",
+      "Sí: solo la separación legal, no la de hecho, impide la opción.",
+      "No: solo pueden optar los cónyuges no separados, legalmente o de hecho."
+    ],
+    "correct": 2,
+    "clave": "El matrimonio no altera la vecindad, pero cualquiera de los cónyuges no separados, legalmente o de hecho, puede optar en todo momento por la del otro (art. 14.4 CC). La separación de hecho también excluye la opción.",
+    "pagina": 100,
+    "cita": "Cualquiera de los cónyuges no separados, legalmente o de hecho, puede, en todo momento, optar por la vecindad civil del otro."
+  },
+  {
+    "id": "c-k2-8.1-02",
+    "apdo": "8.1",
+    "stem": "Lola, de vecindad civil común, residió 7 años en Barcelona; después trasladó su domicilio a Zaragoza durante 8 meses y volvió a Barcelona, donde vive desde hace 4 años. Nunca ha hecho declaración alguna ante el Registro Civil. ¿Ha adquirido la vecindad catalana por residencia decenal?",
+    "options": [
+      "No: el domicilio en Aragón interrumpió la residencia; no se suman periodos.",
+      "Sí: su ausencia no llegó a un año y un día, por lo que no hubo interrupción.",
+      "Sí: suma más de diez años en Barcelona, computados de fecha a fecha."
+    ],
+    "correct": 0,
+    "clave": "La residencia debe ser continuada e inmediatamente anterior a la adquisición; no se suman periodos aislados. Está superada la antigua exigencia del «año y día»: basta fijar el domicilio en otro territorio con Derecho propio para interrumpirla.",
+    "pagina": 101,
+    "cita": "superada la antigua exigencia del «año y día»: basta fijar el domicilio en otro territorio con Derecho propio o en el extranjero."
+  },
+  {
+    "id": "c-k2-8.1-03",
+    "apdo": "8.1",
+    "stem": "Gorka, nacido en Madrid, sostiene que adquirió la vecindad navarra por residencia decenal, que no consta en el Registro Civil. Para probarlo aporta un acta de notoriedad notarial que la declara. ¿Qué valor probatorio tiene esa acta?",
+    "options": [
+      "Prueba plena, igual que la certificación del Registro Civil.",
+      "Presunción iuris tantum, que admite prueba en contrario.",
+      "Ninguno: solo la inscripción en el Registro prueba la vecindad."
+    ],
+    "correct": 1,
+    "clave": "La certificación del RC es prueba plena cuando la vecindad consta inscrita; si no consta, cabe cualquier medio de prueba, y el acta de notoriedad notarial y el expediente gubernativo del RC tienen valor de presunción iuris tantum (art. 96 LRC).",
+    "pagina": 101,
+    "cita": "Tienen valor de presunción iuris tantum el acta de notoriedad notarial y el expediente gubernativo del RC (art. 96 LRC)."
+  },
+  {
+    "id": "c-k2-8.1-04",
+    "apdo": "8.1",
+    "stem": "Samuel, de vecindad aragonesa, se trasladó con sus padres a Barcelona a los 10 años y allí sigue viviendo; hoy tiene 19. Según la STS de 16-12-2015, ¿se computa para la residencia decenal del art. 14.5 el tiempo que vivió en Barcelona siendo menor de edad?",
+    "options": [
+      "Sí: esa sentencia declaró que el art. 14.5 no distingue y la incluye.",
+      "Solo desde los 14 años, edad a partir de la cual puede optar.",
+      "No: se excluye el tiempo en que no podía regir legalmente su persona."
+    ],
+    "correct": 2,
+    "clave": "El art. 225 RRC excluye el tiempo en que el interesado no pueda legalmente regir su persona. Tras oscilar, la STS 16-12-2015 (con interés casacional) volvió a excluir la minoría; el argumento de que el art. 14.5 no distingue es la crítica del autor, no lo que dijo esa sentencia.",
+    "pagina": 101,
+    "cita": "excluirla de nuevo (STS 16-12-2015, con interés casacional)"
+  },
+  {
+    "id": "c-k2-8.2-01",
+    "apdo": "8.2",
+    "stem": "La STS de 5-4-1994 anuló los testamentos de unos cónyuges por apreciar fraude de ley en su adquisición de la vecindad vizcaína. Según la doctrina que criticó esa sentencia, si el fraude de ley queda acreditado, ¿qué consecuencia procede?",
+    "options": [
+      "Aplicar la norma eludida, reduciendo las disposiciones para pagar la legítima.",
+      "Anular por completo los testamentos otorgados tras el cambio de vecindad.",
+      "Excluir el Derecho foral aplicando la excepción de orden público."
+    ],
+    "correct": 0,
+    "clave": "La consecuencia del fraude es aplicar la norma que se trató de eludir (art. 6.4 CC): reducir las disposiciones para pagar la legítima, no anular. Además, en los conflictos internos no opera el orden público (art. 16.1).",
+    "pagina": 103,
+    "cita": "la consecuencia del fraude es aplicar la norma eludida (art. 6.4): reducir las disposiciones para pagar la legítima, no anular"
+  },
+  {
+    "id": "c-k2-8.2-02",
+    "apdo": "8.2",
+    "stem": "En el caso de la STS de 14-9-2009, doña Emilia declaró en 1996 ante el Registro Civil su voluntad de conservar la vecindad navarra. Según el Tribunal Supremo, ¿por qué esa declaración no le sirvió?",
+    "options": [
+      "Porque el TS la consideró un fraude para eludir la legítima catalana.",
+      "Porque ya era catalana por residencia decenal y resultó extemporánea.",
+      "Porque las declaraciones de conservación solo pueden hacerse ante notario."
+    ],
+    "correct": 1,
+    "clave": "Derogado el antiguo art. 14.4 desde la Constitución, Emilia pudo adquirir otra vecindad: adquirió la catalana por residencia decenal el 29-12-1988, así que su declaración de 1996 fue extemporánea. El TS no basa la solución en el fraude, que no se presume y tiene un ámbito residual.",
+    "pagina": 103,
+    "cita": "adquirió la catalana por residencia decenal (el 29-12-1988) y su declaración de conservación de 1996 fue extemporánea."
+  },
+  {
+    "id": "c-k2-8.3-01",
+    "apdo": "8.3",
+    "stem": "Xoán, de vecindad gallega, y Margalida, de vecindad balear, se casan en Madrid sin capitulaciones ni elección de ley, y desde el día siguiente fijan su residencia habitual común en Palma. ¿Qué régimen económico matrimonial rige?",
+    "options": [
+      "Los gananciales del Código Civil, por el lugar de celebración.",
+      "Los gananciales gallegos, por la vecindad del contrayente varón.",
+      "La separación de bienes balear, por la residencia común posterior."
+    ],
+    "correct": 2,
+    "clave": "Sin vecindad común ni elección, el art. 9.2 CC acude a la residencia habitual común inmediatamente posterior a la celebración (3ª conexión), que es Palma: separación balear. El lugar de celebración solo opera a falta de esa residencia.",
+    "pagina": 104,
+    "cita": "a falta de elección, la de la residencia habitual común inmediatamente posterior a la celebración"
+  },
+  {
+    "id": "c-k2-8.3-02",
+    "apdo": "8.3",
+    "stem": "Ella, catalana, y él, de vecindad común, se casan en Cabrils (Barcelona) en 2016 sin capitulaciones ni elección de ley. A los dos meses se trasladan a Pamplona por un destino laboral del marido que la empresa calificaba de temporal y accidental. Según la SAP Barcelona de 11-1-2023, ¿qué régimen rige?",
+    "options": [
+      "La separación de bienes catalana, por el lugar de celebración.",
+      "Las conquistas navarras, por la residencia común posterior.",
+      "Los gananciales del Código Civil, por la vecindad del marido."
+    ],
+    "correct": 0,
+    "clave": "No había ley personal común ni elección, y no pudo afirmarse una residencia habitual común inmediatamente posterior en Pamplona por faltar el animus manendi; se aplica la 4ª conexión del art. 9.2, el lugar de celebración: separación catalana.",
+    "pagina": 105,
+    "cita": "no puede afirmarse una residencia habitual común inmediatamente posterior por faltar el animus manendi (3ª) → lugar de celebración (4ª) → separación de bienes catalana."
+  },
+  {
+    "id": "c-k2-8.4-01",
+    "apdo": "8.4",
+    "stem": "Un abogado de familia explica que, tras la LO 8/2015 y conforme a la Observación General nº 14 del Comité de los Derechos del Niño, el interés superior del menor tiene una triple dimensión. ¿Cuál?",
+    "options": [
+      "Derecho fundamental, principio rector y norma de orden público.",
+      "Derecho sustantivo, principio interpretativo y norma de procedimiento.",
+      "Derecho subjetivo, cláusula general y criterio de competencia judicial."
+    ],
+    "correct": 1,
+    "clave": "El interés superior del menor es a la vez derecho sustantivo, principio interpretativo y norma de procedimiento (art. 2 LOPJM tras la LO 8/2015; Ley 26/2015; Observación General nº 14).",
+    "pagina": 105,
+    "cita": "El interés superior del menor tiene triple dimensión: derecho sustantivo, principio interpretativo y norma de procedimiento"
+  },
+  {
+    "id": "c-k2-8.4-02",
+    "apdo": "8.4",
+    "stem": "En un divorcio de alta conflictividad, el juez ha nombrado un coordinador parental y quiere además obligar a los progenitores a seguir una terapia familiar, a la que ambos se oponen. Según la STSJ de Cataluña de 28-7-2016:",
+    "options": [
+      "Puede imponerla: si puede imponer el coordinador, también la terapia.",
+      "Puede imponerla, siempre que el coordinador parental la recomiende.",
+      "No puede: las terapias familiares no se imponen sin consentimiento."
+    ],
+    "correct": 2,
+    "clave": "El coordinador parental puede ser impuesto por el juez como figura excepcional (STSJ Cataluña 26-2-2015), pero no pueden imponerse terapias familiares sin consentimiento (STSJ Cataluña 28-7-2016).",
+    "pagina": 106,
+    "cita": "Pero no pueden imponerse terapias familiares sin consentimiento (STSJ Cataluña 28-7-2016)."
+  },
+  {
+    "id": "c-k2-8.5-01",
+    "apdo": "8.5",
+    "stem": "Pilar y Andrés, de vecindad aragonesa, se casaron sometidos al régimen económico aragonés. Años después ambos adquirieron la vecindad civil común, que conservaban cuando murió Andrés. ¿Tiene Pilar derecho de viudedad aragonesa?",
+    "options": [
+      "Sí: corresponde aunque después hayan cambiado de vecindad.",
+      "No: solo si el premuerto era aragonés al tiempo de morir.",
+      "No: se rige por la vecindad común que tenían al morir."
+    ],
+    "correct": 0,
+    "clave": "Según el art. 16.2 CC, la viudedad aragonesa corresponde a los cónyuges sometidos al régimen económico aragonés aunque después cambien de vecindad (con exclusión de la legítima de la ley sucesoria). Que el premuerto fuera aragonés al morir es otro supuesto en que también corresponde el usufructo, no el único.",
+    "pagina": 108,
+    "cita": "corresponde a los cónyuges sometidos al régimen económico aragonés aunque después cambien de vecindad"
+  },
+  {
+    "id": "c-k2-8.5-02",
+    "apdo": "8.5",
+    "stem": "La STC 82/2016 negó a la Comunitat Valenciana competencia para regular su propio régimen económico matrimonial. ¿Por qué razón?",
+    "options": [
+      "Porque el régimen económico matrimonial está reservado en todo caso al Estado.",
+      "Porque allí no existía Derecho civil vigente en esa materia en 1978.",
+      "Porque el art. 13 CC impone en toda España el régimen del Código Civil."
+    ],
+    "correct": 1,
+    "clave": "El art. 149.1.8ª CE permite conservar, modificar y desarrollar los Derechos forales «allí donde existan»; el TC negó la competencia valenciana por no existir allí Derecho civil vigente en 1978 en esa materia. El Estado se reserva las formas del matrimonio, no su régimen económico, y el art. 13 CC excluye precisamente esas normas de su aplicación general.",
+    "pagina": 107,
+    "cita": "negó competencia a Valencia para regular el régimen económico (STC 82/2016) por no existir allí Derecho civil vigente en 1978 en esa materia."
+  }
+]

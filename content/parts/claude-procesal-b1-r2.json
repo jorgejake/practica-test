@@ -1,0 +1,482 @@
+[
+  {
+    "id": "p-k2-1.1-01",
+    "apdo": "1.1",
+    "stem": "En su recurso de apelación, el abogado de Ramiro alega como único motivo que el tribunal de instancia se apartó de un uso del foro tradicionalmente seguido en ese partido judicial, sin que se haya infringido ninguna norma legal. ¿Puede prosperar el recurso?",
+    "options": [
+      "Sí, porque los usos forenses son fuente supletoria del Derecho procesal.",
+      "Sí, siempre que el uso se haya seguido de forma constante y acreditada.",
+      "No, porque los usos forenses no vinculan y su simple infracción no basta.",
+      "No, salvo que el uso esté recogido en un acuerdo de la Junta de Jueces."
+    ],
+    "correct": 2,
+    "clave": "Los usos forenses no vinculan: un recurso basado en la infracción de un simple uso del foro no puede prosperar. Las únicas fuentes son la ley y los principios generales; solo los usos contra legem (corruptelas) pueden dar lugar a nulidad o anulabilidad.",
+    "pagina": 5,
+    "cita": "Los usos forenses no vinculan: un recurso basado en la infracción de un simple uso del foro no puede prosperar."
+  },
+  {
+    "id": "p-k2-1.1-02",
+    "apdo": "1.1",
+    "stem": "El tribunal acuerda, a petición de Marisa, una medida cautelar inaudita parte frente a Telmo, sin oírle antes de dictar la resolución. Telmo sostiene que se ha vulnerado el principio de audiencia. Señale la respuesta correcta:",
+    "options": [
+      "No hay vulneración: la audiencia no exige oír a la parte necesariamente antes de resolver.",
+      "Hay vulneración, porque la audiencia exige oír siempre a la parte antes de cualquier resolución.",
+      "No hay vulneración, porque el principio de audiencia no rige en las medidas cautelares.",
+      "Hay vulneración, salvo que el Ministerio Fiscal haya informado antes a favor de la medida."
+    ],
+    "correct": 0,
+    "clave": "El principio de audiencia exige que nadie se vea afectado por un pronunciamiento sin haber tenido oportunidad de ser oído, pero no que se le oiga necesariamente antes de la resolución, como ocurre en las medidas cautelares inaudita parte. El principio sí rige en ellas: la audiencia se difiere.",
+    "pagina": 6,
+    "cita": "No exige que se le oiga necesariamente antes de la resolución (p. ej., medidas cautelares inaudita parte)."
+  },
+  {
+    "id": "p-k2-1.1-03",
+    "apdo": "1.1",
+    "stem": "En un proceso de impugnación de la filiación, demandante y demandado manifiestan su conformidad con los hechos en que se funda la demanda. ¿Qué efecto tiene esa conformidad?",
+    "options": [
+      "Vincula al tribunal, que debe tener esos hechos por ciertos sin necesidad de prueba.",
+      "Vincula al tribunal, salvo que el Ministerio Fiscal se oponga expresamente en la vista.",
+      "Equivale a un allanamiento, que pone fin al proceso mediante auto.",
+      "No vincula al tribunal, que puede acordar de oficio las pruebas que estime pertinentes."
+    ],
+    "correct": 3,
+    "clave": "En los procesos de filiación, matrimonio, menores y medidas de apoyo rige la investigación de oficio (art. 752): la conformidad de las partes no vincula y el tribunal puede acordar de oficio cuantas pruebas estime pertinentes. Tampoco cabe allanamiento (art. 751).",
+    "pagina": 7,
+    "cita": "En los procesos de filiación, matrimonio, menores y medidas de apoyo los tres se invierten: oficialidad, investigación de oficio y la conformidad no vincula."
+  },
+  {
+    "id": "p-k2-1.2-01",
+    "apdo": "1.2",
+    "stem": "La Agencia Tributaria y una plaza de la Sección de lo Mercantil del Tribunal de Instancia de Sevilla mantienen un conflicto sobre a quién corresponde conocer de un asunto. ¿Quién lo resuelve y de qué forma?",
+    "options": [
+      "La Sala Especial de Conflictos del Tribunal Supremo, por auto sin recurso.",
+      "El Tribunal de Conflictos de Jurisdicción, por sentencia contra la que solo cabe amparo.",
+      "La Audiencia Provincial de Sevilla, como inmediato superior común, por auto sin recurso.",
+      "La Sala Tercera del Tribunal Supremo, por sentencia recurrible en casación."
+    ],
+    "correct": 1,
+    "clave": "Entre tribunales ordinarios y Administración se plantea un conflicto de jurisdicción (arts. 38-41 LOPJ), que resuelve el Tribunal de Conflictos de Jurisdicción por sentencia, contra la que solo cabe amparo. La Sala Especial de Conflictos del TS resuelve, por auto sin recurso, los conflictos de competencia entre tribunales de distintos órdenes.",
+    "pagina": 10,
+    "cita": "Dicta sentencia, contra la que solo cabe amparo."
+  },
+  {
+    "id": "p-k2-1.2-02",
+    "apdo": "1.2",
+    "stem": "Leandro recusa a la jueza de la Sección Civil del Tribunal de Instancia de Burgos que conoce de su pleito, y la recusada no acepta la causa. ¿Qué órgano decide sobre la recusación?",
+    "options": [
+      "El magistrado de la Audiencia Provincial que la haya instruido por turno de antigüedad.",
+      "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de Castilla y León.",
+      "El presidente del Tribunal de Instancia de Burgos, resolviendo en vía gubernativa.",
+      "La Sección de la Audiencia Provincial que conoce de los recursos contra sus resoluciones."
+    ],
+    "correct": 3,
+    "clave": "Si el recusado es juez de un Tribunal de Instancia, instruye un magistrado de la AP, pero decide la Sección de la AP que conoce de sus recursos (art. 110). La Sala de lo Civil y Penal del TSJ decide cuando el recusado es magistrado del TSJ.",
+    "pagina": 14,
+    "cita": "si el recusado es juez de un TI, la Sección de la AP que conoce de sus recursos"
+  },
+  {
+    "id": "p-k2-1.2-03",
+    "apdo": "1.2",
+    "stem": "El juez de la Sección Civil que conoce de la demanda de Ángela contra Rufino advierte que el procurador de Rufino es su hermano (pariente en segundo grado). Ángela no ha planteado recusación alguna. ¿Qué debe hacer el juez?",
+    "options": [
+      "Abstenerse de inmediato, sin esperar a que se le recuse.",
+      "Seguir conociendo, salvo que Ángela lo recuse en plazo.",
+      "Seguir conociendo, porque el parentesco solo es causa respecto de las partes.",
+      "Abstenerse solo si se acredita su ánimo de favorecer a Rufino."
+    ],
+    "correct": 0,
+    "clave": "Es causa de abstención el parentesco hasta el 2.º grado con el abogado o procurador de una parte (art. 219 LOPJ). Las causas son objetivas, sin necesidad de probar ánimo de favorecer, y el juez debe abstenerse de inmediato, sin esperar a la recusación (art. 217).",
+    "pagina": 13,
+    "cita": "lo mismo hasta el 2.º grado con el abogado o procurador de una parte, o con el juez que dictó la resolución que ahora se revisa"
+  },
+  {
+    "id": "p-k2-1.2-04",
+    "apdo": "1.2",
+    "stem": "Tras dictarse un laudo en un arbitraje entre dos sociedades con sede en Valladolid, una de ellas quiere ejercitar la acción de anulación del laudo. ¿Qué órgano es competente para conocer de ella?",
+    "options": [
+      "La Sección Civil del Tribunal de Instancia de Valladolid.",
+      "La Audiencia Provincial de Valladolid.",
+      "La Sala de lo Civil y Penal del Tribunal Superior de Justicia.",
+      "La Sala Primera del Tribunal Supremo."
+    ],
+    "correct": 2,
+    "clave": "A la Sala de lo Civil y Penal del TSJ, actuando como Sala de lo Civil, le corresponden las funciones de apoyo y control del arbitraje, incluida la acción de anulación del laudo, y el exequatur de laudos extranjeros.",
+    "pagina": 12,
+    "cita": "Funciones de apoyo y control del arbitraje (incluida la acción de anulación del laudo) y exequatur de laudos extranjeros."
+  },
+  {
+    "id": "p-k2-1.3-01",
+    "apdo": "1.3",
+    "stem": "Demandada ante la Sección Civil, la sociedad NORTEMAR, S.L. propone declinatoria por considerar que el asunto corresponde a la Sección de lo Mercantil. El tribunal la rechaza por auto y manda seguir el proceso. ¿Qué recurso cabe contra ese auto?",
+    "options": [
+      "Recurso de apelación, que procede siempre en materia de competencia objetiva.",
+      "Solo reposición, sin perjuicio de alegar la cuestión en la apelación contra la sentencia.",
+      "Ninguno, aunque la cuestión puede reproducirse en el recurso contra la resolución final.",
+      "Recurso de queja ante la Audiencia Provincial, en el plazo de cinco días."
+    ],
+    "correct": 1,
+    "clave": "Contra el auto que rechaza la falta de competencia objetiva (o de jurisdicción) y manda continuar solo cabe reposición, sin perjuicio de alegarlo en la apelación contra la sentencia. La apelación procede contra el auto que se abstiene, y el régimen de «ninguno, pero reproducible» es el de los autos sobre competencia territorial.",
+    "pagina": 20,
+    "cita": "Solo reposición, sin perjuicio de alegarlo en la apelación contra la sentencia"
+  },
+  {
+    "id": "p-k2-1.3-02",
+    "apdo": "1.3",
+    "stem": "Fermín, consumidor domiciliado en Huesca, quiere demandar individualmente a una empresa con domicilio social en Madrid por el incumplimiento de un contrato. No resulta aplicable ninguno de los fueros de los apartados 1 y 2 del artículo 52 LEC. ¿Ante qué tribunal puede presentar la demanda?",
+    "options": [
+      "Ante el de su domicilio o el que corresponda según los artículos 50 y 51, a su elección.",
+      "Solo ante el de su domicilio en Huesca, por tratarse de un fuero imperativo de consumo.",
+      "Solo ante el del domicilio social de la empresa demandada, situado en Madrid.",
+      "Ante el del lugar de celebración del contrato, por tratarse de una acción de consumo."
+    ],
+    "correct": 0,
+    "clave": "Según el art. 52.3 LEC, en las acciones individuales de consumidores, a falta de las reglas anteriores, es competente el tribunal del domicilio del consumidor o el de los arts. 50 y 51, a su elección. No se impone solo el domicilio del consumidor ni solo el del demandado.",
+    "pagina": 17,
+    "cita": "Art. 52.3: acciones individuales de consumidores, a falta de las reglas anteriores: el tribunal de su domicilio o el de los arts. 50 y 51, a su elección."
+  },
+  {
+    "id": "p-k2-1.3-03",
+    "apdo": "1.3",
+    "stem": "Lucas quiere demandar en juicio ordinario a Elvira, domiciliada en Soria, y a Hugo, domiciliado en Cuenca, como deudores derivados de una misma operación. No hay sumisión ni fuero especial aplicable. ¿Qué tribunal es territorialmente competente?",
+    "options": [
+      "El del domicilio del demandado que deba la mayor parte de la cantidad reclamada.",
+      "El del domicilio de Lucas, por haber varios demandados con fueros distintos.",
+      "El del domicilio del demandado que figure en primer lugar en la demanda.",
+      "El de Soria o el de Cuenca, indistintamente, a elección de Lucas como demandante."
+    ],
+    "correct": 3,
+    "clave": "Cuando hay varios demandados con fueros distintos, es competente el tribunal de cualquiera de ellos, a elección del demandante (art. 53). No se atiende a la cuantía que debe cada uno ni al orden en la demanda, y el domicilio del actor no es fuero general.",
+    "pagina": 18,
+    "cita": "Varios demandados con fueros distintos: cualquiera de ellos, a elección del demandante."
+  },
+  {
+    "id": "p-k2-1.3-04",
+    "apdo": "1.3",
+    "stem": "La Sección Civil del Tribunal de Instancia de Zamora apreció en el trámite de admisión su falta de competencia territorial y, sin audiencia de todas las partes, remitió las actuaciones a la de Palencia. ¿Puede la de Palencia declararse a su vez incompetente?",
+    "options": [
+      "No, porque el tribunal que recibe las actuaciones queda siempre vinculado por la inhibición.",
+      "Sí, aunque únicamente en el caso de que el fuero territorial aplicable sea imperativo.",
+      "Sí, sea cual sea el fuero, porque la inhibición se acordó sin oír a todas las partes.",
+      "No, y solo cabe plantear cuestión de competencia ante el inmediato superior común."
+    ],
+    "correct": 1,
+    "clave": "Si la inhibición se acordó con audiencia de todas las partes, el tribunal receptor queda vinculado (art. 60.1). Si fue sin audiencia, puede declararse incompetente, pero solo si el fuero es imperativo (art. 60.2).",
+    "pagina": 18,
+    "cita": "Si fue sin audiencia, puede hacerlo, pero solo si el fuero es imperativo (art. 60.2)."
+  },
+  {
+    "id": "p-k2-1.3-05",
+    "apdo": "1.3",
+    "stem": "Demandada por Gabriel ante el tribunal de Teruel, Lidia propone declinatoria por falta de competencia territorial con base en el fuero general, e indica como competente el tribunal de Toledo. Sin embargo, su domicilio está en Ávila. Según el artículo 65.4 LEC, ¿qué ocurrirá?",
+    "options": [
+      "Se estima, y el tribunal remite los autos al de Ávila por ser el del domicilio de la demandada.",
+      "Se estima, y el tribunal remite los autos al de Toledo por ser el designado en la declinatoria.",
+      "Se desestima, porque con un fuero dispositivo debía designar correctamente el tribunal competente.",
+      "Se estima y se sobresee el proceso, para que Gabriel vuelva a demandar ante el tribunal de Ávila."
+    ],
+    "correct": 2,
+    "clave": "Con fueros dispositivos, la declinatoria territorial solo se estima si el demandado designó correctamente el tribunal competente (art. 65.4); aquí el fuero general apunta a Ávila y Lidia indicó Toledo. Además, la estimación de una declinatoria territorial nunca lleva al sobreseimiento, sino a la remisión de los autos.",
+    "pagina": 18,
+    "cita": "Con fueros dispositivos, solo se estima si el demandado designó correctamente el tribunal competente (art. 65.4)."
+  },
+  {
+    "id": "p-k2-1.3-06",
+    "apdo": "1.3",
+    "stem": "Basilio interpone un recurso devolutivo dirigido a un tribunal que carece de competencia funcional para conocer de él, y el recurso llega a admitirse. Según el artículo 62 LEC, ¿qué sucede?",
+    "options": [
+      "Se sigue tramitando, porque la falta de competencia funcional queda subsanada con la admisión.",
+      "El tribunal remite de oficio el recurso al competente, sin oír a las partes ni abrir nuevo plazo.",
+      "Auto de abstención tras audiencia, y 5 días más, sumados al plazo legal, para recurrir bien.",
+      "Auto de abstención, y el recurso se declara desierto sin posibilidad de volver a interponerlo."
+    ],
+    "correct": 2,
+    "clave": "No se admiten recursos dirigidos a un tribunal sin competencia funcional. Si ya se admitió, se dicta auto de abstención, previa audiencia de 10 días, y las partes tienen 5 días más, que se suman al plazo legal, para interponerlo correctamente (art. 62).",
+    "pagina": 19,
+    "cita": "las partes tienen 5 días más, que se suman al plazo legal, para interponerlo correctamente."
+  },
+  {
+    "id": "p-k2-1.3-07",
+    "apdo": "1.3",
+    "stem": "El abogado de Paulina, demandada en un juicio ordinario, advierte que el asunto se ha asignado a una plaza de la Sección Civil distinta de la que correspondía según las normas de reparto. ¿Cómo puede hacerlo valer?",
+    "options": [
+      "Impugnando la infracción del reparto en el trámite inmediatamente posterior, por anulabilidad.",
+      "Mediante declinatoria, en los diez primeros días del plazo para contestar a la demanda.",
+      "Instando la nulidad radical de todo lo actuado, que puede pedir en cualquier momento.",
+      "Mediante cuestión de competencia ante el presidente de la Audiencia Provincial."
+    ],
+    "correct": 0,
+    "clave": "No cabe declinatoria por cuestiones de reparto, pero sí impugnar su infracción (art. 68.3). Las resoluciones de un tribunal distinto del que correspondía según el reparto son anulables a instancia del perjudicado si lo alega en el trámite inmediatamente posterior; no hay nulidad radical.",
+    "pagina": 20,
+    "cita": "No cabe declinatoria por cuestiones de reparto, pero sí impugnar su infracción (art. 68.3)."
+  },
+  {
+    "id": "p-k2-1.4-01",
+    "apdo": "1.4",
+    "stem": "Un vertido ha causado daños a 60 consumidores perfectamente identificados. Veinte de ellos se organizan como grupo de afectados para demandar a la empresa responsable. ¿Tiene ese grupo capacidad para ser parte como demandante?",
+    "options": [
+      "Sí, porque basta con que sus miembros estén determinados o sean fácilmente determinables.",
+      "Sí, siempre que el grupo esté formado por un mínimo de veinte afectados.",
+      "No, porque los grupos de consumidores solo pueden ser parte como demandados.",
+      "No, porque para demandar el grupo debe estar formado por la mayoría de los afectados."
+    ],
+    "correct": 3,
+    "clave": "Los grupos de consumidores afectados por un hecho dañoso tienen capacidad para ser parte si sus miembros están determinados o son fácilmente determinables, pero para demandar el grupo debe estar formado por la mayoría de los afectados (art. 6). Veinte de sesenta no son mayoría.",
+    "pagina": 21,
+    "cita": "Para demandar, el grupo debe estar formado por la mayoría de los afectados."
+  },
+  {
+    "id": "p-k2-1.4-02",
+    "apdo": "1.4",
+    "stem": "Una agrupación de hecho, sin personalidad jurídica, reúne a varias personas y un patrimonio común afectos a un fin. Conforme al artículo 6.2 LEC, ¿en qué posición procesal se le reconoce capacidad para ser parte?",
+    "options": [
+      "Como demandante y como demandada, en los mismos términos que una persona jurídica.",
+      "Solo como demandada, de modo que puede dirigirse contra ella una demanda.",
+      "Solo como demandante, para defender el fin al que está afecto su patrimonio.",
+      "En ninguna, porque la capacidad para ser parte exige personalidad jurídica."
+    ],
+    "correct": 1,
+    "clave": "El art. 6.2 LEC reconoce capacidad para ser parte, como demandadas, a las entidades sin personalidad que reúnan elementos personales y patrimoniales afectos a un fin. Comparecen por medio de quienes de hecho actúen en su nombre.",
+    "pagina": 21,
+    "cita": "Además (art. 6.2): las entidades sin personalidad que reúnan elementos personales y patrimoniales afectos a un fin, como demandadas."
+  },
+  {
+    "id": "p-k2-1.4-03",
+    "apdo": "1.4",
+    "stem": "Los servicios jurídicos de una Comunidad Autónoma preparan una demanda civil contra una empresa constructora y, a la vez, deben contestar a otra demanda dirigida contra la propia Comunidad. ¿Qué autorización necesitan?",
+    "options": [
+      "Autorización del Parlamento autonómico, tanto para demandar como para contestar.",
+      "Autorización de la Presidencia o del Consejo de Gobierno, solo para demandar.",
+      "Autorización de la Presidencia o del Consejo de Gobierno, para demandar y para contestar.",
+      "Ninguna, porque la Comunidad comparece siempre por medio de la Abogacía del Estado."
+    ],
+    "correct": 1,
+    "clave": "Por las CCAA comparecen sus servicios jurídicos; para demandar necesitan autorización de la Presidencia o del Consejo de Gobierno, pero no para ser demandadas (art. 7.4). La Abogacía del Estado actúa por el Estado, no por las CCAA.",
+    "pagina": 21,
+    "cita": "por las CCAA, sus servicios jurídicos (para demandar necesitan autorización de la Presidencia o del Consejo de Gobierno, no para ser demandadas)"
+  },
+  {
+    "id": "p-k2-1.5-01",
+    "apdo": "1.5",
+    "stem": "Doña Encarna ha otorgado poder a la procuradora Celia en un juicio ordinario, pero todavía no ha designado abogado. ¿Qué puede hacer Celia en su nombre sin firma de abogado?",
+    "options": [
+      "Presentar la contestación a la demanda, siempre que esté firmada también por la propia Encarna.",
+      "Formular cualquier solicitud de mero trámite, porque el poder general para pleitos la autoriza.",
+      "Nada en absoluto, porque en un proceso con abogado preceptivo el procurador no puede actuar solo.",
+      "Oír y recibir actos de comunicación y efectuar comparecencias no personales, sin formular solicitudes."
+    ],
+    "correct": 3,
+    "clave": "El procurador puede comparecer en cualquier proceso, sin abogado, a efectos de representación pasiva: oír y recibir actos de comunicación y efectuar comparecencias no personales, pero sin formular solicitudes. Fuera de las excepciones legales, no se provee ninguna solicitud sin firma de abogado (art. 31.1).",
+    "pagina": 23,
+    "cita": "El procurador puede comparecer en cualquier proceso, sin abogado, a efectos de representación pasiva: oír y recibir actos de comunicación y efectuar comparecencias no personales, sin formular solicitudes."
+  },
+  {
+    "id": "p-k2-1.5-02",
+    "apdo": "1.5",
+    "stem": "En un concurso de acreedores, la empresa SURCO, S.L. quiere presentar su título de crédito y asistir a la junta de acreedores sin valerse de procurador. ¿Es posible?",
+    "options": [
+      "Sí, porque en los juicios universales no es preceptivo procurador para esas actuaciones.",
+      "No, porque solo se prescinde de procurador en los verbales de cuantía no superior a 2.000 euros.",
+      "Solo si el crédito que presenta no supera los 2.000 euros, como sucede en el juicio verbal.",
+      "Solo si SURCO, S.L. tiene reconocido el derecho a la asistencia jurídica gratuita."
+    ],
+    "correct": 0,
+    "clave": "No es preceptivo procurador (art. 23.2) en los juicios universales para presentar títulos de crédito o concurrir a juntas, cualquiera que sea la cuantía. Los verbales de hasta 2.000 € son otro supuesto de exención, no el único.",
+    "pagina": 23,
+    "cita": "Juicios universales, para presentar títulos de crédito o concurrir a juntas"
+  },
+  {
+    "id": "p-k2-1.5-03",
+    "apdo": "1.5",
+    "stem": "La sentencia que condena a Bernardo se notifica a su procurador, cuyo poder sigue vigente. Bernardo alega que él no ha sido notificado personalmente y que, por tanto, no le corre el plazo para recurrir. Señale la respuesta correcta:",
+    "options": [
+      "Tiene razón: las sentencias deben notificarse siempre personalmente al poderdante.",
+      "Tiene razón, salvo que el poder fuera especial y mencionara expresamente las sentencias.",
+      "No tiene razón: la notificación al procurador tiene la misma fuerza que si se le hiciera a él.",
+      "No tiene razón, pero el plazo solo corre desde que el abogado acusa recibo de la sentencia."
+    ],
+    "correct": 2,
+    "clave": "Mientras el poder esté vigente, el procurador oye y firma todas las notificaciones, incluidas las de sentencias, hasta la ejecución, con la misma fuerza que si se hicieran al poderdante (art. 28).",
+    "pagina": 22,
+    "cita": "Mientras el poder esté vigente, el procurador oye y firma todos los emplazamientos, citaciones, requerimientos y notificaciones, incluidas las de sentencias, hasta la ejecución, con la misma fuerza que si se hicieran al poderdante (art. 28)."
+  },
+  {
+    "id": "p-k2-1.5-04",
+    "apdo": "1.5",
+    "stem": "En la audiencia previa se advierte que el demandante, Saúl, actúa con un poder de procurador insuficiente. Se le concede plazo para subsanar el defecto y no lo hace. ¿Qué consecuencia tiene?",
+    "options": [
+      "Se declara a Saúl en rebeldía y lo actuado por él no consta en autos.",
+      "Se le nombra procurador de oficio y el proceso continúa por sus trámites.",
+      "Se dicta sentencia desestimatoria, con efectos de cosa juzgada material.",
+      "Se dicta auto que pone fin al proceso, sin efecto de cosa juzgada material."
+    ],
+    "correct": 3,
+    "clave": "Si el defecto de postulación no se subsana y lo tiene el actor, se dicta auto que pone fin al proceso, sin cosa juzgada material (art. 418.2). La rebeldía con exclusión de lo actuado es la consecuencia cuando el defecto es del demandado (art. 418.3).",
+    "pagina": 24,
+    "cita": "el actor: auto que pone fin al proceso, sin cosa juzgada material (art. 418.2)."
+  },
+  {
+    "id": "p-k2-1.6-01",
+    "apdo": "1.6",
+    "stem": "Demandada por Isidro, la sociedad BRISA, S.A. opone en su contestación la falta de legitimación pasiva, alegando que no es ella la obligada a cumplir lo que se le reclama. Por regla general, ¿cuándo se resolverá esta cuestión?",
+    "options": [
+      "En la audiencia previa, como presupuesto procesal que impide continuar el proceso.",
+      "En la sentencia, como cuestión previa al examen del fondo del asunto.",
+      "Al resolver la declinatoria, que suspende el plazo para contestar a la demanda.",
+      "Como cuestión incidental de previo pronunciamiento, que suspende el proceso."
+    ],
+    "correct": 1,
+    "clave": "El demandado niega la legitimación mediante la excepción de falta de legitimación en la contestación (art. 405) y, por regla general, se resuelve en la sentencia como cuestión previa al fondo. La declinatoria se reserva a la jurisdicción y la competencia.",
+    "pagina": 24,
+    "cita": "Por regla general se resuelve en la sentencia, como cuestión previa al fondo."
+  },
+  {
+    "id": "p-k2-1.6-02",
+    "apdo": "1.6",
+    "stem": "Una cláusula abusiva ha perjudicado a 300 clientes de una entidad bancaria, todos ellos perfectamente identificados (intereses colectivos). Según el artículo 11 LEC, ¿quién está legitimado para demandar en defensa de esos intereses?",
+    "options": [
+      "Las asociaciones de consumidores, las entidades constituidas para su defensa y los grupos de afectados.",
+      "Solo las asociaciones de consumidores y usuarios que sean más representativas.",
+      "Únicamente el Ministerio Fiscal y los organismos públicos con competencias en materia de consumo.",
+      "Únicamente cada uno de los afectados, de forma individual y en defensa de su propio interés."
+    ],
+    "correct": 0,
+    "clave": "Para los intereses colectivos (afectados determinados o fácilmente determinables) están legitimados las asociaciones de consumidores, las entidades legalmente constituidas para su defensa y los propios grupos de afectados, además del MF y los organismos públicos de consumo. La exclusividad de las asociaciones más representativas rige solo para los intereses difusos.",
+    "pagina": 24,
+    "cita": "para intereses colectivos (afectados determinados o fácilmente determinables), las asociaciones de consumidores, las entidades legalmente constituidas para su defensa y los propios grupos de afectados"
+  },
+  {
+    "id": "p-k2-1.7-01",
+    "apdo": "1.7",
+    "stem": "Iniciado un juicio ordinario entre Ernesto y Fabiola, el subarrendatario Gil presenta un escrito en el que solicita intervenir por tener un interés directo y legítimo en el resultado. ¿Cómo se tramita su solicitud?",
+    "options": [
+      "Suspende el proceso; se da traslado a las partes por 5 días y resuelve el LAJ por decreto.",
+      "Suspende el proceso; se da traslado a las partes por 10 días y el tribunal resuelve por auto.",
+      "No suspende el proceso; se da traslado a las partes por 10 días y el tribunal resuelve por auto.",
+      "No suspende el proceso; se da traslado a las partes por 5 días y resuelve el LAJ por decreto."
+    ],
+    "correct": 2,
+    "clave": "En la intervención voluntaria (art. 13), la solicitud escrita no tiene efecto suspensivo; se da traslado a las partes por 10 días y se resuelve por auto. El traslado de 5 días es el de las alegaciones que el interviniente, ya admitido, no pudo hacer antes.",
+    "pagina": 25,
+    "cita": "Tramitación: solicitud escrita sin efecto suspensivo, traslado a las partes por 10 días y auto."
+  },
+  {
+    "id": "p-k2-1.7-02",
+    "apdo": "1.7",
+    "stem": "Durante un juicio ordinario fallece el demandado, don Leoncio. Nadie comunica el fallecimiento en los cinco días siguientes a que conste al tribunal, y no se conoce a sus sucesores. Conforme al artículo 16 LEC, ¿qué procede?",
+    "options": [
+      "Declarar la rebeldía de la parte demandada.",
+      "Tener por desistido al demandante y archivar.",
+      "Tener por renunciada la acción ejercitada.",
+      "Suspender hasta que el Fiscal halle a los sucesores."
+    ],
+    "correct": 0,
+    "clave": "Si fallece el demandado y no se conoce a sus sucesores, se le declara en rebeldía (art. 16). El desistimiento con archivo y la renuncia a la acción son consecuencias previstas cuando el fallecido es el demandante.",
+    "pagina": 25,
+    "cita": "si no se conocen y el fallecido era el demandado, rebeldía"
+  },
+  {
+    "id": "p-k2-1.7-03",
+    "apdo": "1.7",
+    "stem": "Emplazado para contestar, Rogelio solicita dentro de plazo que se llame al proceso a un tercero, en uno de los supuestos en que la ley lo permite. ¿Qué ocurre con su plazo para contestar a la demanda?",
+    "options": [
+      "Sigue corriendo, porque la petición de intervención provocada carece de efecto suspensivo.",
+      "Se amplía en diez días, que se suman a los que le quedaban cuando formuló la petición.",
+      "El LAJ lo interrumpe hasta que se desestime la petición o se traslade la contestación del tercero.",
+      "Se reinicia íntegramente desde el día en que el tribunal admite la intervención por auto."
+    ],
+    "correct": 2,
+    "clave": "En la intervención provocada a instancia del demandado (art. 14), el LAJ interrumpe el plazo para contestar, oye al actor 10 días y el tribunal resuelve por auto. El plazo se reanuda (no se reinicia) al notificarse la desestimación o al trasladarse la contestación del tercero.",
+    "pagina": 25,
+    "cita": "El LAJ interrumpe ese plazo, oye al actor 10 días y el tribunal resuelve por auto."
+  },
+  {
+    "id": "p-k2-1.8-01",
+    "apdo": "1.8",
+    "stem": "En un pleito civil entre Aurora y Benigno se suscita una cuestión prejudicial de carácter administrativo. Ambas partes piden la suspensión del proceso hasta que se pronuncie el órgano competente. Según el artículo 42 LEC, ¿qué consecuencia tiene?",
+    "options": [
+      "El tribunal civil resuelve igualmente la cuestión a los solos efectos prejudiciales, sin suspender.",
+      "El LAJ suspende el proceso y el tribunal civil queda vinculado a lo que allí se decida.",
+      "El tribunal suspende por auto, pero solo cuando el proceso esté pendiente únicamente de sentencia.",
+      "El tribunal suspende el proceso, pero conserva libertad para apartarse de lo que allí se decida."
+    ],
+    "correct": 1,
+    "clave": "En la prejudicialidad administrativa o laboral, el tribunal civil la resuelve a los solos efectos prejudiciales, pero el LAJ suspende si lo establece la ley o lo piden ambas partes (o una con el consentimiento de la otra), y entonces queda vinculado a lo que se decida. La suspensión cuando el proceso está pendiente solo de sentencia es propia de la prejudicialidad penal.",
+    "pagina": 27,
+    "cita": "El LAJ suspende si lo establece la ley o lo piden ambas partes (o una con el consentimiento de la otra), y entonces el tribunal civil queda vinculado a lo que se decida."
+  },
+  {
+    "id": "p-k2-1.8-02",
+    "apdo": "1.8",
+    "stem": "Raquel reclama a Ciro 10.000 euros por un préstamo impagado. La sentencia condena a Ciro a pagarle 12.000 euros. ¿Qué tipo de incongruencia comete la sentencia?",
+    "options": [
+      "Incongruencia infra petita.",
+      "Incongruencia extra petita.",
+      "Incongruencia omisiva.",
+      "Incongruencia ultra petita."
+    ],
+    "correct": 3,
+    "clave": "Hay incongruencia ultra petita cuando se concede más de lo pedido. La extra petita concede cosa distinta de la pedida; la infra petita, menos de lo admitido o resistido por el demandado; y la omisiva no se pronuncia sobre alguna pretensión.",
+    "pagina": 26,
+    "cita": "ultra petita: más de lo pedido"
+  },
+  {
+    "id": "p-k2-1.9-01",
+    "apdo": "1.9",
+    "stem": "Demandada por Hortensio en reclamación del precio de una obra, Inés no reconviene, aunque podía reclamarle en ese mismo proceso los daños por los defectos de la obra. Después presenta una demanda independiente por esos daños y pide la acumulación de ambos procesos. ¿Procede?",
+    "options": [
+      "Sí, porque existe conexión entre los objetos y riesgo de sentencias contradictorias.",
+      "Sí, siempre que ambos procesos sigan en primera instancia y no haya concluido el juicio.",
+      "Sí, pero solo si la pide ante el tribunal que conoce del proceso más moderno.",
+      "No, porque esa pretensión pudo deducirse mediante reconvención en el primer proceso."
+    ],
+    "correct": 3,
+    "clave": "No procede la acumulación de procesos (art. 78) si el riesgo puede evitarse con la excepción de litispendencia o si las pretensiones pudieron deducirse en la demanda, su ampliación o la reconvención. Aunque haya conexión, Inés debió reconvenir.",
+    "pagina": 28,
+    "cita": "No procede (art. 78) si el riesgo puede evitarse con la excepción de litispendencia, o si las pretensiones pudieron deducirse en la demanda, su ampliación o la reconvención."
+  },
+  {
+    "id": "p-k2-1.9-02",
+    "apdo": "1.9",
+    "stem": "Antes de que Jacinta conteste a la demanda, el demandante Mauro la amplía acumulando una nueva acción contra ella. ¿Qué efecto tiene la ampliación sobre el plazo para contestar?",
+    "options": [
+      "Se reinicia el plazo para contestar a la demanda.",
+      "El plazo para contestar sigue corriendo sin alteración.",
+      "El plazo para contestar se prorroga por cinco días más.",
+      "El plazo se suspende hasta que se admita la ampliación."
+    ],
+    "correct": 0,
+    "clave": "La acumulación de acciones solo cabe antes de la contestación (art. 401), y la ampliación de la demanda antes de la contestación reinicia el plazo para contestar.",
+    "pagina": 28,
+    "cita": "La ampliación de la demanda antes de la contestación reinicia el plazo para contestar."
+  },
+  {
+    "id": "p-k2-1.9-03",
+    "apdo": "1.9",
+    "stem": "Ante la misma plaza de la Sección Civil se siguen dos juicios ordinarios conexos entre Ana y Bruno. A instancia de Ana, el tribunal acuerda por auto acumularlos. ¿Qué recurso cabe contra ese auto?",
+    "options": [
+      "Recurso de apelación ante la Audiencia Provincial, con efecto suspensivo.",
+      "Ningún recurso, aunque puede reproducirse la cuestión al apelar la sentencia.",
+      "Solo recurso de reposición, ante el mismo tribunal que dictó el auto.",
+      "Recurso de queja ante la Audiencia Provincial, en el plazo de diez días."
+    ],
+    "correct": 2,
+    "clave": "Cuando los procesos se siguen ante el mismo tribunal, la acumulación se acuerda de oficio o a instancia de parte, sin efecto suspensivo, por auto contra el que solo cabe reposición. El auto sin recurso es el del inmediato superior común cuando discrepan tribunales distintos.",
+    "pagina": 29,
+    "cita": "Auto, contra el que solo cabe reposición."
+  },
+  {
+    "id": "p-k2-1.9-04",
+    "apdo": "1.9",
+    "stem": "Varios socios impugnan por separado acuerdos adoptados en una misma junta general de una sociedad. La primera demanda se presentó el 1 de marzo. Para que opere el supuesto especial de acumulación de estos procesos, ¿en qué plazo deben haberse presentado las demás demandas?",
+    "options": [
+      "En los 20 días siguientes a la presentación de la primera demanda.",
+      "En los 40 días siguientes a la presentación de la primera demanda.",
+      "En los 10 días siguientes a la presentación de la primera demanda.",
+      "En cualquier momento, mientras en ningún proceso haya concluido el juicio."
+    ],
+    "correct": 1,
+    "clave": "Entre los supuestos especiales de acumulación de procesos figura la impugnación de acuerdos de una misma junta, con demandas presentadas en 40 días desde la primera. Fuera de esos supuestos especiales rigen los requisitos generales de los arts. 76 y 77.",
+    "pagina": 28,
+    "cita": "impugnación de acuerdos de una misma junta, con demandas presentadas en 40 días desde la primera"
+  }
+]

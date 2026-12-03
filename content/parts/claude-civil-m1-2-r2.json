@@ -1,0 +1,394 @@
+[
+ {
+  "id": "c-k2-1.1-01",
+  "apdo": "1.1",
+  "stem": "Lucía y Marcos se divorcian. Su hija Inés, de 17 años, tiene una discapacidad que hará necesarias medidas de apoyo al llegar a la mayoría de edad, pero ni los cónyuges ni el Ministerio Fiscal las solicitan. ¿Puede el juez establecerlas de oficio en la sentencia de divorcio?",
+  "options": [
+   "Sí, porque el art. 91.2 CC le obliga a resolver sobre ellas de oficio.",
+   "No: han de pedirlas los cónyuges o el Ministerio Fiscal.",
+   "Sí, siempre que haya oído previamente a la menor."
+  ],
+  "correct": 1,
+  "clave": "Las medidas del art. 91.2 CC no se acuerdan de oficio: la legitimación se rige por la LEC y, en el proceso de crisis, solo pueden pedirlas los cónyuges o el MF (basta que lo haga uno). La audiencia del menor es obligatoria, pero no suple la falta de petición.",
+  "pagina": 9,
+  "cita": "En el proceso de crisis, solo pueden pedirlas los cónyuges o el MF."
+ },
+ {
+  "id": "c-k2-1.1-02",
+  "apdo": "1.1",
+  "stem": "Desde 2015, Amparo ejercía la patria potestad prorrogada sobre su hijo Raúl. En 2024 solicita la revisión de la medida conforme al régimen transitorio de la Ley 8/2021. ¿En qué plazo máximo debe resolverse esa revisión?",
+  "options": [
+   "En 3 años desde la solicitud.",
+   "En 2 años desde la solicitud.",
+   "En 1 año desde la solicitud."
+  ],
+  "correct": 2,
+  "clave": "Según las DT 2ª y 5ª de la Ley 8/2021, la revisión puede pedirse en cualquier momento y debe resolverse en el plazo máximo de 1 año desde la solicitud. Los 3 años son el plazo máximo para que el juez la haga de oficio o a instancia del MF si nadie la pide.",
+  "pagina": 10,
+  "cita": "La revisión puede pedirse en cualquier momento y debe resolverse en el plazo máximo de 1 año desde la solicitud"
+ },
+ {
+  "id": "c-k2-1.1-03",
+  "apdo": "1.1",
+  "stem": "Germán es curador representativo de su tío Felipe. Fallece una hermana de Felipe y le deja una herencia cargada de deudas, por lo que Germán quiere repudiarla en nombre de Felipe. ¿Puede hacerlo?",
+  "options": [
+   "Solo si obtiene autorización judicial.",
+   "Sí, porque la curatela le atribuye facultades representativas.",
+   "Sí, si lo comunica antes al Ministerio Fiscal."
+  ],
+  "correct": 0,
+  "clave": "El curador representativo necesita autorización judicial para los actos del art. 287 CC, entre ellos aceptar sin beneficio de inventario o repudiar herencias. Tener facultades representativas no le dispensa de esa autorización.",
+  "pagina": 8,
+  "cita": "El curador representativo necesita autorización judicial para los actos del art. 287"
+ },
+ {
+  "id": "c-k2-1.2-01",
+  "apdo": "1.2",
+  "stem": "Rosario otorgó en escritura pública un poder preventivo a favor de su sobrino Iván, sin excluir ninguna de las prohibiciones legales. Ya en funcionamiento el apoyo, Iván quiere avalar, en nombre de Rosario, un préstamo que va a pedir su propio hermano. ¿Puede hacerlo?",
+  "options": [
+   "Sí, si el poder le faculta para actos de riguroso dominio.",
+   "Sí, siempre que obtenga autorización judicial previa.",
+   "No: tiene prohibido prestar garantías en nombre de Rosario."
+  ],
+  "correct": 2,
+  "clave": "Quien presta el apoyo no puede prestar garantías ni cauciones personales en nombre de la persona apoyada (art. 251.2º CC). En las medidas voluntarias la prohibición solo decae si el otorgante la excluyó expresamente, y Rosario no lo hizo; la autorización judicial es la salvedad prevista para adquirir bienes, no para avalar.",
+  "pagina": 13,
+  "cita": "no puede prestar garantías ni cauciones personales en nombre de la persona con discapacidad"
+ },
+ {
+  "id": "c-k2-1.2-02",
+  "apdo": "1.2",
+  "stem": "Benito otorgó un poder con cláusula de subsistencia que comprende todos sus negocios, sin añadir ninguna otra previsión. Años después sobreviene su necesidad de apoyo. ¿A qué reglas queda sujeto el apoderado en lo no previsto en el poder?",
+  "options": [
+   "A las reglas de la guarda de hecho.",
+   "A las reglas de la curatela.",
+   "A las reglas del defensor judicial."
+  ],
+  "correct": 1,
+  "clave": "Si el poder con cláusula de subsistencia comprende todos los negocios del otorgante, el apoderado queda sujeto a las reglas de la curatela en lo no previsto, salvo que el poderdante haya dispuesto otra cosa (art. 259 CC). Por eso conviene excluir expresamente ese régimen si se quiere evitar.",
+  "pagina": 12,
+  "cita": "si el poder con cláusula de subsistencia comprende todos los negocios del otorgante, el apoderado, sobrevenida la necesidad de apoyo, queda sujeto a las reglas de la curatela"
+ },
+ {
+  "id": "c-k2-1.2-03",
+  "apdo": "1.2",
+  "stem": "El notario autoriza la escritura en la que Pilar otorga un poder preventivo a favor de su hija. ¿Qué debe hacer el notario después con ese poder?",
+  "options": [
+   "Remitirlo al juzgado para que lo ratifique.",
+   "Esperar a que Pilar pida su constancia en el Registro Civil.",
+   "Comunicarlo de oficio y sin dilación al Registro Civil."
+  ],
+  "correct": 2,
+  "clave": "El notario comunica de oficio y sin dilación el poder preventivo al Registro Civil para su constancia en el registro individual del poderdante (art. 260 CC). No hace falta que lo pida el otorgante, y estos poderes no requieren ratificación judicial.",
+  "pagina": 12,
+  "cita": "El notario los comunica de oficio y sin dilación al Registro Civil para su constancia en el registro individual del poderdante."
+ },
+ {
+  "id": "c-k2-1.3-01",
+  "apdo": "1.3",
+  "stem": "Elena confiere a Joaquín mandato expreso para transigir en la reclamación que mantiene con un proveedor. Joaquín cree que sería más rápido someter la controversia a árbitros. ¿Puede hacerlo con ese mandato?",
+  "options": [
+   "Sí, porque quien puede transigir puede también comprometer.",
+   "No: la facultad de transigir no autoriza a comprometer en árbitros.",
+   "Sí, siempre que se trate de un arbitraje de equidad."
+  ],
+  "correct": 1,
+  "clave": "Según el art. 1713 CC, la facultad de transigir no autoriza a comprometer en árbitros o amigables componedores, tampoco en un arbitraje de equidad.",
+  "pagina": 15,
+  "cita": "La facultad de transigir no autoriza a comprometer en árbitros o amigables componedores."
+ },
+ {
+  "id": "c-k2-1.3-02",
+  "apdo": "1.3",
+  "stem": "Tres hermanos encargan a Diego la gestión de la venta de un negocio común. Diego adelanta 3.000 € en gastos necesarios y uno de los hermanos se niega a reembolsarle. ¿Puede Diego reclamar el total a cualquiera de ellos?",
+  "options": [
+   "Sí, porque los varios mandantes de un negocio común son solidarios.",
+   "No, salvo que se hubiera pactado expresamente la solidaridad.",
+   "No, solo puede reclamar a cada uno su parte proporcional."
+  ],
+  "correct": 0,
+  "clave": "Si varios mandantes encargan un negocio común, quedan obligados solidariamente frente al mandatario (art. 1731 CC). La solidaridad solo por pacto es la regla de los varios mandatarios (art. 1723), no la de los mandantes.",
+  "pagina": 15,
+  "cita": "varios mandantes para un negocio común sí lo son (art. 1731)"
+ },
+ {
+  "id": "c-k2-1.4-01",
+  "apdo": "1.4",
+  "stem": "Ramón encargó a Teresa vender su furgoneta. Un mes después encarga la misma venta a Alberto, pero no se lo comunica a Teresa. ¿Desde cuándo queda revocado el mandato de Teresa?",
+  "options": [
+   "Desde que Ramón encargó la venta a Alberto.",
+   "Solo cuando Alberto venda la furgoneta.",
+   "Desde el día en que se le haga saber a Teresa."
+  ],
+  "correct": 2,
+  "clave": "Nombrar un nuevo mandatario para el mismo negocio es una revocación tácita que produce efecto desde el día en que se hizo saber al anterior mandatario (art. 1735 CC), no desde el nuevo nombramiento.",
+  "pagina": 17,
+  "cita": "nombra un nuevo mandatario para el mismo negocio, que produce la revocación «desde el día en que se hizo saber al que lo había recibido»"
+ },
+ {
+  "id": "c-k2-1.4-02",
+  "apdo": "1.4",
+  "stem": "Sergio, mandatario de Lidia, renuncia al mandato porque continuar le causaría un grave detrimento, y se lo comunica a ella. Lidia todavía no ha podido encontrar a nadie que le sustituya. ¿Qué debe hacer Sergio?",
+  "options": [
+   "Puede cesar de inmediato, porque su renuncia tiene justa causa.",
+   "Seguir su gestión hasta que Lidia pueda tomar las disposiciones necesarias.",
+   "Seguir su gestión e indemnizar a Lidia los perjuicios de la renuncia."
+  ],
+  "correct": 1,
+  "clave": "Aunque renuncie con justa causa, el mandatario debe continuar su gestión hasta que el mandante haya podido tomar las disposiciones necesarias (art. 1737 CC). No tiene que indemnizar, porque funda su renuncia en la imposibilidad de continuar sin grave detrimento suyo (art. 1736).",
+  "pagina": 18,
+  "cita": "aunque renuncie con justa causa, debe continuar su gestión hasta que el mandante haya podido tomar las disposiciones necesarias."
+ },
+ {
+  "id": "c-k2-1.5-01",
+  "apdo": "1.5",
+  "stem": "La procuradora Marta tiene un poder general para pleitos de su cliente Agustín. De acuerdo con el abogado, quiere presentar un escrito allanándose a la demanda. ¿Puede hacerlo con ese poder?",
+  "options": [
+   "No: para allanarse necesita un poder especial.",
+   "Sí, porque el poder general comprende todos los actos del proceso.",
+   "Sí, si el abogado firma también el escrito."
+  ],
+  "correct": 0,
+  "clave": "El art. 25.2 LEC exige poder especial para la renuncia, la transacción, el desistimiento, el allanamiento y el sometimiento a arbitraje. El poder general solo cubre los actos ordinarios de tramitación, y la firma del abogado no suple el poder.",
+  "pagina": 19,
+  "cita": "Poder especial necesario (art. 25.2 LEC): (1) para la renuncia, la transacción, el desistimiento, el allanamiento, el sometimiento a arbitraje"
+ },
+ {
+  "id": "c-k2-1.5-02",
+  "apdo": "1.5",
+  "stem": "En un pleito, el procurador Luis recibe la factura del perito propuesto por su cliente, que no le ha hecho provisión de fondos. ¿Está obligado Luis a pagar esos honorarios?",
+  "options": [
+   "Sí, como todos los gastos causados a su instancia.",
+   "No, salvo que el cliente le hubiera hecho provisión de fondos para ello.",
+   "Sí, aunque después pueda repetir lo pagado contra el cliente."
+  ],
+  "correct": 1,
+  "clave": "El procurador debe pagar los gastos causados a su instancia, excepto los honorarios de abogados y peritos, las tasas y los depósitos para recurrir, salvo que el poderdante le haya hecho provisión de fondos para ello (arts. 26 y 29 LEC).",
+  "pagina": 20,
+  "cita": "Pagar los gastos causados a su instancia, excepto los honorarios de abogados y peritos, las tasas y los depósitos para recurrir, salvo que el poderdante le haya hecho provisión de fondos para ello"
+ },
+ {
+  "id": "c-k2-1.5-03",
+  "apdo": "1.5",
+  "stem": "La procuradora Begoña y su cliente quieren fijar la retribución de ella por un pleito. ¿Qué pueden pactar?",
+  "options": [
+   "Nada: el arancel no admite ningún pacto entre las partes.",
+   "Cualquier cantidad, ya que rige el libre pacto, como en la abogacía.",
+   "Una retribución inferior a la que fija el arancel."
+  ],
+  "correct": 2,
+  "clave": "La retribución del procurador se rige por arancel (hoy RD 434/2024), pero procurador y cliente pueden pactar una retribución inferior (art. 1.3). El libre pacto es el régimen de los honorarios del abogado.",
+  "pagina": 21,
+  "cita": "procurador y cliente pueden pactar una retribución inferior al arancel (art. 1.3)"
+ },
+ {
+  "id": "c-k2-2.1-01",
+  "apdo": "2.1",
+  "stem": "Andrés, Beatriz, Carlos y Diana son copropietarios por cuartas partes de una finca. Andrés vende su cuota a su hermana Beatriz. ¿Pueden Carlos y Diana ejercitar el retracto de comuneros?",
+  "options": [
+   "Sí, a prorrata de sus respectivas cuotas.",
+   "No, porque la cuota no se ha vendido a un extraño.",
+   "Sí, dentro de los 9 días siguientes a la inscripción."
+  ],
+  "correct": 1,
+  "clave": "El retracto de comuneros presupone la enajenación de una cuota a un extraño (art. 1522 CC). Si la cuota se vende a otro comunero no hay retracto, por lo que no entran en juego ni el prorrateo ni el plazo de 9 días.",
+  "pagina": 26,
+  "cita": "Si se vende a otro comunero, no hay retracto."
+ },
+ {
+  "id": "c-k2-2.1-02",
+  "apdo": "2.1",
+  "stem": "No hay acuerdo entre los copropietarios de un chalé, y Leticia decide pedir judicialmente la división de la cosa común. ¿Por qué procedimiento debe tramitarse?",
+  "options": [
+   "Por el juicio de testamentaría, por la remisión del art. 406 CC.",
+   "Por el juicio verbal, cualquiera que sea la cuantía.",
+   "Por el juicio declarativo que corresponda por la cuantía."
+  ],
+  "correct": 2,
+  "clave": "La división judicial se sigue por el juicio declarativo que corresponda por la cuantía. La remisión de los arts. 406 y 1059 a la partición hereditaria es material, no procesal, así que no procede la testamentaría; el verbal sin importar la cuantía es propio de las acciones posesorias.",
+  "pagina": 24,
+  "cita": "Procedimiento: el juicio declarativo que corresponda por la cuantía, ante el tribunal del lugar donde radique el bien o del domicilio del demandado."
+ },
+ {
+  "id": "c-k2-2.2-01",
+  "apdo": "2.2",
+  "stem": "Fermín reivindica una finca rústica. En la demanda la identifica solo por la superficie que consta en el Registro, sin precisar sus linderos, que son confusos. ¿Qué ocurrirá con la acción?",
+  "options": [
+   "Prosperará, porque basta la descripción registral de la finca.",
+   "Fracasará por falta de identificación; procede antes el deslinde.",
+   "Prosperará, porque la cabida es el dato decisivo del inmueble."
+  ],
+  "correct": 1,
+  "clave": "La identificación de la cosa es requisito de la reivindicatoria y la prueba el actor. En inmuebles importan sobre todo los linderos; la medida superficial es secundaria y no basta la descripción registral, por lo que con frecuencia hace falta un deslinde previo.",
+  "pagina": 28,
+  "cita": "sobre todo, linderos (la medida superficial es secundaria), con coincidencia entre la documentación y la realidad; no basta la descripción registral"
+ },
+ {
+  "id": "c-k2-2.2-02",
+  "apdo": "2.2",
+  "stem": "Clara quiere reivindicar un cuadro concreto e identificado del que fue desposeída. Según el art. 1962 CC, ¿en qué plazo prescribe la acción reivindicatoria de bienes muebles?",
+  "options": [
+   "A los 6 años.",
+   "A los 30 años.",
+   "A los 3 años."
+  ],
+  "correct": 0,
+  "clave": "La reivindicatoria de muebles prescribe a los 6 años (art. 1962) y la de inmuebles a los 30 (art. 1963). Los 3 años son el plazo de la usucapión ordinaria de muebles, que puede consumarse antes, pero no son el plazo de prescripción de la acción.",
+  "pagina": 28,
+  "cita": "la reivindicatoria de inmuebles prescribe a los 30 años (art. 1963) y la de muebles a los 6 (art. 1962)"
+ },
+ {
+  "id": "c-k2-2.2-03",
+  "apdo": "2.2",
+  "stem": "Terminado el comodato, Inés reclama a su primo Álvaro la devolución del coche que le prestó, fundándose en el propio contrato. ¿Qué naturaleza tiene esa mera acción de restitución?",
+  "options": [
+   "Es una acción real, eficaz frente a cualquier poseedor.",
+   "Es una acción posesoria que caduca al año.",
+   "Es una acción personal, basada en un crédito."
+  ],
+  "correct": 2,
+  "clave": "La mera acción de restitución es personal y se basa en un crédito nacido del contrato (p. ej., contra el arrendatario o el comodatario al terminar este). La reivindicatoria, en cambio, es real.",
+  "pagina": 28,
+  "cita": "Personal, basada en un crédito (p. ej., contra el arrendatario o comodatario al terminar el contrato); la reivindicatoria es real."
+ },
+ {
+  "id": "c-k2-2.3-01",
+  "apdo": "2.3",
+  "stem": "Mientras Jorge está de viaje, su arrendador cambia la cerradura de la vivienda arrendada y le impide entrar. ¿Puede Jorge acudir a la tutela sumaria de la posesión?",
+  "options": [
+   "No, porque el arrendador es el propietario de la vivienda.",
+   "Sí, incluso frente al arrendador, por ser poseedor efectivo.",
+   "No, solo puede reclamar el incumplimiento en un declarativo."
+  ],
+  "correct": 1,
+  "clave": "La tutela sumaria protege el hecho de la posesión, no el derecho a poseer. Está legitimado quien posee efectivamente al tiempo del despojo, y el arrendatario lo está también frente al arrendador.",
+  "pagina": 29,
+  "cita": "propietario, usufructuario, arrendatario (también frente al arrendador), comodatario"
+ },
+ {
+  "id": "c-k2-2.3-02",
+  "apdo": "2.3",
+  "stem": "Se estima la demanda de tutela sumaria de la posesión de una finca que interpuso Mercedes frente a Tomás. Tomás sostiene que es él el verdadero dueño. ¿Puede discutir ahora su derecho?",
+  "options": [
+   "Sí, en un declarativo posterior, porque esa sentencia no produce cosa juzgada.",
+   "No, porque la sentencia produce cosa juzgada sobre la posesión y el dominio.",
+   "Solo mediante un recurso extraordinario contra la sentencia del verbal."
+  ],
+  "correct": 0,
+  "clave": "La tutela sumaria es un juicio sumario que no prejuzga la titularidad: su sentencia no produce cosa juzgada (art. 447.2 LEC), por lo que cabe después un declarativo sobre el derecho.",
+  "pagina": 29,
+  "cita": "La sentencia no produce cosa juzgada (art. 447.2 LEC): cabe después un declarativo sobre el derecho."
+ },
+ {
+  "id": "c-k2-2.3-03",
+  "apdo": "2.3",
+  "stem": "Al admitir una demanda de suspensión de obra nueva, el tribunal requiere a Hugo, dueño de la obra, para que la suspenda. ¿Puede Hugo continuarla?",
+  "options": [
+   "No, en ningún caso hasta que recaiga sentencia firme.",
+   "Sí, libremente, porque la suspensión solo la acuerda la sentencia.",
+   "Sí, si ofrece caución para responder de la demolición o modificación."
+  ],
+  "correct": 2,
+  "clave": "Admitida la demanda, el tribunal requiere inmediatamente al dueño o encargado para que suspenda la obra (art. 441.2 LEC). Puede continuarla si ofrece caución para responder de la demolición o modificación, y puede hacer las obras indispensables para conservar lo edificado.",
+  "pagina": 30,
+  "cita": "puede continuarla si ofrece caución para responder de la demolición o modificación"
+ },
+ {
+  "id": "c-k2-2.4-01",
+  "apdo": "2.4",
+  "stem": "Celia, de 58 años y con dependencia reconocida, constituyó una hipoteca inversa sobre su vivienda habitual. Tras un tratamiento deja de estar en situación de dependencia, antes de cumplir 65 años. ¿Qué ocurre con la hipoteca inversa?",
+  "options": [
+   "Vence anticipadamente y el banco puede exigir la deuda.",
+   "Sigue vigente, aunque Celia ya no sea dependiente.",
+   "Se resuelve por la pérdida sobrevenida del requisito."
+  ],
+  "correct": 1,
+  "clave": "Si el titular pierde la dependencia o la discapacidad antes de los 65 años, la hipoteca inversa sigue vigente. El vencimiento anticipado está previsto para la transmisión voluntaria de la vivienda sin sustituir la garantía, no para este caso.",
+  "pagina": 31,
+  "cita": "Si el titular pierde la dependencia o la discapacidad antes de los 65 años, la hipoteca sigue vigente."
+ },
+ {
+  "id": "c-k2-2.4-02",
+  "apdo": "2.4",
+  "stem": "Ernesto, de 70 años, compara ofertas de hipoteca inversa típica sobre su vivienda habitual. ¿Cuál de estas entidades puede concedérsela conforme a la DA 1ª de la Ley 41/2007?",
+  "options": [
+   "Una entidad aseguradora.",
+   "Una agencia inmobiliaria.",
+   "Una sociedad de tasación."
+  ],
+  "correct": 0,
+  "clave": "Pueden ser prestamistas de la hipoteca inversa típica las entidades de crédito, los establecimientos financieros de crédito y las entidades aseguradoras. La tasación es un requisito de la vivienda, no convierte al tasador en prestamista.",
+  "pagina": 31,
+  "cita": "Entidades de crédito (bancos, cajas, cooperativas de crédito), establecimientos financieros de crédito y entidades aseguradoras."
+ },
+ {
+  "id": "c-k2-2.4-03",
+  "apdo": "2.4",
+  "stem": "Rosa, de 72 años, contrató una hipoteca inversa sobre su vivienda habitual, de la que es titular, con su marido Luis, de 75 años, como beneficiario. Se estipuló que la deuda vencería al fallecer el último de los beneficiarios. Rosa fallece antes que Luis. ¿Cuándo es exigible la deuda?",
+  "options": [
+   "Al fallecer Rosa, por ser la prestataria y titular.",
+   "Cuando los herederos de Rosa acepten su herencia.",
+   "Cuando fallezca Luis, último de los beneficiarios."
+  ],
+  "correct": 2,
+  "clave": "La deuda de la hipoteca inversa solo es exigible, y la garantía ejecutable, cuando fallece el prestatario o, si así se estipula, cuando fallece el último de los beneficiarios (DA 1ª Ley 41/2007). Como se pactó esto último, hay que esperar al fallecimiento de Luis.",
+  "pagina": 31,
+  "cita": "cuya deuda solo es exigible por el acreedor, y la garantía ejecutable, cuando fallezca el prestatario o, si así se estipula, cuando fallezca el último de los beneficiarios."
+ },
+ {
+  "id": "c-k2-2.5-01",
+  "apdo": "2.5",
+  "stem": "El gestor Andrés presentó en el Registro de la Propiedad la escritura de compra de su cliente, que ha recibido una calificación negativa por defectos subsanables. ¿A través de quién se relaciona el Registro con el titular para subsanarlos y retirar la documentación?",
+  "options": [
+   "Siempre a través del presentante del documento.",
+   "Directamente con el titular a cuyo favor se inscribe.",
+   "A través del notario que autorizó la escritura."
+  ],
+  "correct": 0,
+  "clave": "La relación entre el Registro y el titular se hace siempre a través del presentante, que actúa como mandatario de su cliente: solicita la inscripción, facilita los datos, subsana los defectos de la calificación negativa, retira la documentación y paga.",
+  "pagina": 33,
+  "cita": "La relación entre el Registro y el titular se hace siempre a través del presentante: solicita la inscripción, facilita los datos, subsana los defectos de la calificación negativa, retira la documentación y paga."
+ },
+ {
+  "id": "c-k2-2.5-02",
+  "apdo": "2.5",
+  "stem": "Un cliente quiere saber qué norma fija los honorarios del Registrador de la Propiedad que va a inscribir su compra. ¿Cuál es?",
+  "options": [
+   "El arancel aprobado por el RD 1427/1989.",
+   "El arancel aprobado por el RD 434/2024.",
+   "El Estatuto aprobado por el RD 1281/2002."
+  ],
+  "correct": 0,
+  "clave": "Los honorarios del Registrador se regulan por el arancel del RD 1427/1989 y no son libres ni pactados. El RD 434/2024 es el arancel de los procuradores y el RD 1281/2002 su Estatuto General.",
+  "pagina": 33,
+  "cita": "Honorarios del Registrador: regulados por arancel (RD 1427/1989): no son libres ni pactados."
+ },
+ {
+  "id": "c-k2-2.6-01",
+  "apdo": "2.6",
+  "stem": "Patricia adquiere en subasta judicial una vivienda en la que residen ocupantes sin título. Según el art. 675 LEC, ¿en qué plazo puede pedir el lanzamiento de los ocupantes por esa vía?",
+  "options": [
+   "En el plazo de 1 año desde la adquisición.",
+   "En el plazo de 1 mes, prorrogable por otro más.",
+   "En cualquier momento, sin sujeción a plazo."
+  ],
+  "correct": 0,
+  "clave": "El adquirente en subasta puede pedir el lanzamiento de los ocupantes sin título en el plazo de 1 año desde la adquisición (art. 675 LEC); pasado el año, solo por el juicio correspondiente. El mes prorrogable es el plazo de desalojo de la vivienda habitual en ejecución (art. 704.1).",
+  "pagina": 35,
+  "cita": "puede pedir su lanzamiento en el plazo de 1 año desde la adquisición"
+ },
+ {
+  "id": "c-k2-2.6-02",
+  "apdo": "2.6",
+  "stem": "La comunidad de propietarios de un edificio quiere instalar un sistema común de energías renovables (placas solares). ¿Qué mayoría exige el art. 17 LPH para ese acuerdo?",
+  "options": [
+   "La unanimidad de los propietarios.",
+   "La de tres quintos de propietarios y cuotas.",
+   "La mayoría de un tercio."
+  ],
+  "correct": 2,
+  "clave": "El art. 17 LPH exige un tercio para las infraestructuras comunes de telecomunicaciones o los sistemas de energías renovables. La unanimidad es para modificar el título o los estatutos, y los 3/5 para alterar la estructura o las cosas comunes (art. 10.3).",
+  "pagina": 36,
+  "cita": "un tercio para infraestructuras comunes de telecomunicaciones o sistemas de energías renovables"
+ }
+]
