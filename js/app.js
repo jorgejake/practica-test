@@ -16,6 +16,7 @@ let booted = false; // la primera pintura no se anima
 let entering = false; // true mientras se pinta una pantalla nueva
 let examJust = false; // la opción del examen se acaba de marcar
 let skipNextTransition = false; // el navegador ya animó el gesto de volver
+let lastPress = null; // dónde se tocó por última vez una opción
 const ringMemo = new Map(); // último porcentaje mostrado en cada anillo
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -54,6 +55,35 @@ function ring(pct, size, width, label = false, key = null) {
     ${pct > 0 || from > 0 ? `<circle class="ring-val" cx="${mid}" cy="${mid}" r="${r}" stroke-width="${width}" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - from / 100)}" transform="rotate(-90 ${mid} ${mid})"/>` : ''}
     ${label ? `<text x="50%" y="50%" dy="0.35em" text-anchor="middle">${from}%</text>` : ''}
   </svg>`;
+}
+
+/**
+ * Curva de muelle como las de iOS (duración percibida y rebote) convertida a la función linear() de CSS.
+ * Amortiguamiento = 1 - rebote, rigidez = (2π / duración)². Devuelve la curva y lo que tarda en asentarse.
+ */
+function springEasing(bounce, duration) {
+  const w0 = (2 * Math.PI) / duration;
+  const zeta = 1 - bounce;
+  const wd = w0 * Math.sqrt(1 - zeta * zeta);
+  const settle = Math.min(1.2, Math.log(1000) / (zeta * w0));
+  const pts = [];
+  for (let i = 0; i < 48; i++) {
+    const t = (settle * i) / 47;
+    const x = 1 - Math.exp(-zeta * w0 * t) * (Math.cos(wd * t) + ((zeta * w0) / wd) * Math.sin(wd * t));
+    pts.push(i === 47 ? 1 : +x.toFixed(4));
+  }
+  return { fn: `linear(${pts.join(', ')})`, dur: `${settle.toFixed(3)}s` };
+}
+
+/** Publica los muelles como variables CSS. Sin soporte de linear(), se quedan las curvas de respaldo. */
+function installSprings() {
+  if (!window.CSS?.supports?.('transition-timing-function', 'linear(0, 1)')) return;
+  const root = document.documentElement.style;
+  for (const [name, bounce, duration] of [['soft', 0.2, 0.45], ['bouncy', 0.32, 0.4]]) {
+    const s = springEasing(bounce, duration);
+    root.setProperty(`--sp-${name}`, s.fn);
+    root.setProperty(`--sp-${name}-d`, s.dur);
+  }
 }
 
 /** Cuenta de un número a otro con frenada suave. */
@@ -414,13 +444,54 @@ function pickPractice(i) {
     }
     save();
   }
-  render(); // sin mover el scroll: la explicación sale en el panel inferior
+  render();
+  const opts = $view.querySelectorAll('.opt');
+  const mine = opts[i];
+  if (mine && lastPress && +lastPress.i === i) {
+    mine.style.setProperty('--fx', `${lastPress.x}px`);
+    mine.style.setProperty('--fy', `${lastPress.y}px`);
+  }
+  const right = opts[session.perm.indexOf(q.c)];
+  if (right && right !== mine) {
+    right.style.setProperty('--fx', '2.3rem');
+    right.style.setProperty('--fy', '50%');
+    right.style.setProperty('--fd', '0.16s');
+  }
+  revealAnswer();
+}
+
+/** Si el panel de la respuesta tapa la opción correcta, sube la página lo justo para verla entera. */
+function revealAnswer() {
+  requestAnimationFrame(() => {
+    const sheet = document.getElementById('sheet');
+    const correct = $view.querySelector('.opt.is-correct');
+    if (!sheet || !correct) return;
+    const room = innerHeight - sheet.offsetHeight - 12;
+    const box = correct.getBoundingClientRect();
+    if (box.bottom <= room) return;
+    const by = Math.min(box.bottom - room, box.top - 64); // nunca más allá de dejarla arriba del todo
+    if (by > 0) window.scrollBy({ top: by, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+  });
 }
 
 function nextPractice() {
-  if (session.i + 1 >= session.items.length) session.done = true;
-  else { session.i++; setPerm(); }
-  render(true);
+  if (session.leaving) return; // evita saltarse una pregunta con un doble toque
+  if (session.i + 1 >= session.items.length) { session.done = true; render(true); return; }
+  session.i++;
+  setPerm();
+  const sheet = document.getElementById('sheet');
+  const q = $view.querySelector('.q');
+  const show = () => {
+    session.leaving = false;
+    paint(route(), true);
+    if (!reduceMotion.matches) $view.querySelector('.q')?.classList.add('q-in');
+  };
+  if (reduceMotion.matches || !sheet || !q || !sheet.animate) { show(); return; }
+  session.leaving = true;
+  const curve = 'cubic-bezier(0.32, 0.72, 0, 1)';
+  q.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(-18px)' }], { duration: 170, easing: curve, fill: 'forwards' });
+  sheet.animate([{ transform: 'none' }, { transform: 'translateY(100%)' }], { duration: 220, easing: curve, fill: 'forwards' })
+    .finished.then(show, show);
 }
 
 function viewSummary() {
@@ -629,7 +700,7 @@ function tickExam() {
 function viewSettings() {
   const st = state.settings;
   const nFlag = Object.keys(state.flagged).length;
-  const seg = (name, value, opts) => `<div class="seg" role="radiogroup" aria-label="${name}">${opts.map(([v, label]) =>
+  const seg = (name, value, opts) => `<div class="seg" role="radiogroup" aria-label="${name}" style="--n:${opts.length}"><span class="seg-thumb" aria-hidden="true" style="--i:${Math.max(0, opts.findIndex(([v]) => v === value))}"></span>${opts.map(([v, label]) =>
     `<button role="radio" aria-checked="${v === value}" data-act="set" data-key="${name}" data-val="${v}">${label}</button>`).join('')}</div>`;
   return `${nav({ back: '#/', backLabel: 'Inicio' })}
     <h1>Ajustes</h1>
@@ -774,12 +845,26 @@ const actions = {
   unflag: () => { delete state.flagged[session.items[session.i].id]; save(); render(); },
   'unflag-all': () => { state.flagged = {}; save(); render(); toast('Vuelven a salir en la práctica.'); },
   'hint-off': () => { state.settings.hintOff = true; save(); render(); },
-  set: (d) => {
+  set: (d, ev) => {
     const v = d.val === 'true' ? true : d.val === 'false' ? false : +d.val;
     state.settings[d.key] = v;
     save();
     applyText();
-    render();
+    haptic();
+    const el = ev?.target.closest('[data-act="set"]');
+    const group = el?.closest('.seg');
+    if (el?.classList.contains('switch')) {
+      el.setAttribute('aria-checked', String(v));
+      el.dataset.val = String(!v);
+    } else if (group) {
+      const buttons = [...group.querySelectorAll('button')];
+      buttons.forEach((b) => b.setAttribute('aria-checked', String(b === el)));
+      const thumb = group.querySelector('.seg-thumb');
+      thumb.style.setProperty('--i', buttons.indexOf(el));
+      thumb.classList.remove('stretch');
+      void thumb.offsetWidth;
+      thumb.classList.add('stretch');
+    } else render();
   },
   export: doExport,
   import: () => document.getElementById('import-file').click(),
@@ -841,8 +926,11 @@ document.addEventListener('pointerdown', (ev) => {
   const el = ev.target.closest('.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner');
   if (!el) return;
   const box = el.getBoundingClientRect();
-  el.style.setProperty('--px', `${ev.clientX - box.left}px`);
-  el.style.setProperty('--py', `${ev.clientY - box.top}px`);
+  const x = ev.clientX - box.left;
+  const y = ev.clientY - box.top;
+  el.style.setProperty('--px', `${x}px`);
+  el.style.setProperty('--py', `${y}px`);
+  if (el.classList.contains('opt')) lastPress = { i: el.dataset.i, x, y };
 }, { passive: true });
 
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
@@ -909,6 +997,7 @@ function registerSW() {
 }
 
 async function init() {
+  installSprings();
   applyText();
   try {
     await loadData();
