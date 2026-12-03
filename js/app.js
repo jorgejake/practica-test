@@ -655,8 +655,9 @@ function viewSettings() {
       <li><button class="row" data-act="reset"><span class="row-title danger">Borrar todo el progreso</span></button></li>
     </ul>
 
-    <h3 class="group">Sin conexión</h3>
+    <h3 class="group">Sin conexión y actualizaciones</h3>
     <p class="foot">En el iPhone: abre esta página en Safari, pulsa Compartir y elige «Añadir a pantalla de inicio». Ábrela una vez con conexión; después funciona sin red.</p>
+    <p class="foot">La app se actualiza sola cuando hay una versión nueva y tienes conexión, sin tocar tu progreso. Si estás en una tanda o un examen, espera a que termines.</p>
     <p class="foot">Las preguntas marcadas «Examen» reproducen los exámenes de 2024 a 2026. Las marcadas «Claude» son nuevas, escritas a partir de los apuntes, y llevan su referencia.</p>`;
 }
 
