@@ -799,6 +799,7 @@ const actions = {
   'grid-open': () => { gridOpen = true; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); },
   'timer-toggle': () => { state.settings.hideTimer = !state.settings.hideTimer; save(); render(); },
   'review-toggle': () => { showAllReview = !showAllReview; render(); },
+  // Versiones antiguas de la app enseñaban un aviso con este botón; se mantiene por si queda alguno abierto.
   update: () => navigator.serviceWorker.getRegistration().then((reg) => reg?.waiting?.postMessage('skip')),
 };
 
@@ -846,17 +847,45 @@ document.addEventListener('pointerdown', (ev) => {
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 window.addEventListener('pagehide', save);
 
+/*
+ * Actualizaciones. La app busca versión nueva al abrirse, al volver a primer plano y cada
+ * 30 minutos. Cuando la tiene descargada, la aplica sola en cuanto es seguro: al momento si
+ * estás fuera de una tanda o un examen y, si no, al terminarlos. El progreso no se toca.
+ */
+let swReg = null;
+let updateReady = false;
+let lastUpdateCheck = 0;
+
+const busy = () => location.hash === '#/tanda' || location.hash === '#/examen';
+
+function checkForUpdate() {
+  if (!swReg || !navigator.onLine || Date.now() - lastUpdateCheck < 60_000) return;
+  lastUpdateCheck = Date.now();
+  swReg.update().catch(() => {});
+}
+
+/** Activa la versión descargada si no hay una tanda o un examen en marcha. */
+function applyUpdate() {
+  if (!updateReady || busy() || !swReg?.waiting) return;
+  updateReady = false;
+  try { sessionStorage.setItem('practica.updated', '1'); } catch { /* sin aviso tras recargar */ }
+  swReg.waiting.postMessage('skip'); // el controllerchange recarga la página
+}
+
 function registerSW() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
-  navigator.serviceWorker.register('sw.js').then((reg) => {
-    const offer = () => toast('Hay una versión nueva. <button class="link" data-act="update">Actualizar</button>', 0);
-    if (reg.waiting && navigator.serviceWorker.controller) offer();
+  // updateViaCache: 'none' obliga a pedir sw.js a la red, sin la caché HTTP de GitHub Pages.
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+    swReg = reg;
+    const ready = () => { updateReady = true; applyUpdate(); };
+    if (reg.waiting && navigator.serviceWorker.controller) ready();
     reg.addEventListener('updatefound', () => {
       const sw = reg.installing;
       sw?.addEventListener('statechange', () => {
-        if (sw.state === 'installed' && navigator.serviceWorker.controller) offer();
+        if (sw.state === 'installed' && navigator.serviceWorker.controller) ready();
       });
     });
+    checkForUpdate();
   }).catch(() => {});
   let reloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
@@ -864,6 +893,18 @@ function registerSW() {
     reloaded = true;
     location.reload();
   });
+  // En el iPhone la app instalada casi nunca se recarga: vuelve de segundo plano.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) checkForUpdate(); });
+  window.addEventListener('online', checkForUpdate);
+  setInterval(checkForUpdate, 30 * 60_000);
+  // Al salir de una tanda o de un examen se aplica la versión que estuviera esperando.
+  window.addEventListener('hashchange', applyUpdate);
+  try {
+    if (sessionStorage.getItem('practica.updated')) {
+      sessionStorage.removeItem('practica.updated');
+      toast('App actualizada a la última versión.');
+    }
+  } catch { /* sin almacenamiento de sesión */ }
 }
 
 async function init() {
