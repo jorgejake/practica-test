@@ -44,6 +44,7 @@
   --ease-spring: cubic-bezier(0.34, 1.25, 0.64, 1); /* rebote apenas perceptible */
   --glint: rgb(0 122 255 / 0.16);
   --rim: rgb(255 255 255 / 0.7);
+  --sheen: rgb(255 255 255 / 0.7);
   --rim-2: rgb(255 255 255 / 0.3);
   --sp-soft: var(--ease-out);
   --sp-soft-d: 0.45s;
@@ -89,6 +90,7 @@
     --danger: #ff6961;
     --glint: rgb(255 255 255 / 0.22);
     --rim: rgb(255 255 255 / 0.1);
+    --sheen: rgb(255 255 255 / 0.16);
     --rim-2: rgb(255 255 255 / 0.04);
   }
 }
@@ -138,10 +140,8 @@ ul { padding: 0; list-style: none; }
 .nav::before { content: ""; position: absolute; inset: 0 0 -0.875rem 0; z-index: -1; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); pointer-events: none; }
 .nav-back { display: inline-flex; align-items: center; gap: 0.125rem; min-height: 2.75rem; padding-right: 0.75rem; color: var(--tint-text); font-size: 1rem; }
 .nav-back .ic { width: 1.625rem; height: 1.625rem; stroke-width: 2.4; }
-.nav-back:active { opacity: 0.5; }
 .nav-btn { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; margin: 0.25rem 0.5rem; border: 0; border-radius: 50%; background: var(--fill); color: var(--label-2); }
 .nav-btn .ic { width: 1.25rem; height: 1.25rem; }
-.nav-btn:active { background: var(--fill-2); }
 
 h1 { margin-top: 0.25rem; font-size: 2rem; line-height: 1.12; font-weight: 700; letter-spacing: -0.025em; text-wrap: balance; }
 .sub { margin-top: 0.25rem; color: var(--label-2); font-size: 1rem; text-wrap: pretty; }
@@ -150,7 +150,6 @@ h1 { margin-top: 0.25rem; font-size: 2rem; line-height: 1.12; font-weight: 700; 
 .tint { color: var(--tint-text); }
 .danger { color: var(--danger); }
 .link { padding: 0; border: 0; background: none; color: var(--tint-text); font-size: inherit; }
-.link:active { opacity: 0.5; }
 
 /* ---------- tarjetas y filas ---------- */
 
@@ -159,7 +158,6 @@ h1 { margin-top: 0.25rem; font-size: 2rem; line-height: 1.12; font-weight: 700; 
 
 .rows > li + li > .row { box-shadow: inset 0 0.5px 0 var(--sep); }
 .row { display: flex; align-items: center; gap: 0.75rem; width: 100%; min-height: 2.875rem; padding: 0.6875rem 1rem; border: 0; background: none; text-align: left; }
-a.row:active, button.row:active:not(:disabled) { background: var(--fill); }
 .row:disabled { opacity: 0.45; cursor: default; }
 .row-tall { padding-block: 0.8125rem; }
 .row-main { flex: 1; min-width: 0; display: grid; gap: 0.125rem; }
@@ -196,10 +194,8 @@ a.row:active, button.row:active:not(:disabled) { background: var(--fill); }
 
 .stack { display: grid; gap: 0.625rem; margin-top: 1.5rem; }
 .btn { display: flex; align-items: center; justify-content: center; gap: 0.5rem; width: 100%; min-height: 3.125rem; padding: 0.75rem 1.25rem; border: 0; border-radius: 2rem; font-size: 1.0625rem; font-weight: 600; text-align: center; transition: transform 0.14s var(--ease), background-color 0.15s, opacity 0.15s; }
-.btn:active:not(:disabled) { transform: scale(0.97); }
 .btn:disabled { opacity: 0.4; cursor: default; }
 .btn-primary { background: var(--tint); color: #fff; }
-.btn-primary:active:not(:disabled) { filter: brightness(1.12) saturate(1.1); }
 .btn-tinted { background: var(--tint-soft); color: var(--tint-text); }
 .btn-plain { background: none; color: var(--tint-text); font-weight: 400; }
 
@@ -223,7 +219,6 @@ a.row:active, button.row:active:not(:disabled) { background: var(--fill); }
 
 .chip { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 2.25rem; padding: 0 0.75rem; border: 0; border-radius: 2rem; background: var(--fill); font-size: 0.9375rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--label); }
 .chip .ic { width: 1.0625rem; height: 1.0625rem; color: var(--label-2); }
-.chip:active { background: var(--fill-2); }
 
 .q-tags { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-bottom: 0.625rem; }
 .tag { font-size: 0.8125rem; font-weight: 600; color: var(--label-2); }
@@ -237,7 +232,6 @@ a.row:active, button.row:active:not(:disabled) { background: var(--fill); }
 
 .opts { display: grid; gap: 0.5rem; margin-top: 1.25rem; }
 .opt { display: flex; align-items: flex-start; gap: 0.75rem; width: 100%; min-height: 3.375rem; padding: 0.875rem 1rem; border: 0; border-radius: 1.125rem; background: var(--card); color: var(--label); text-align: left; box-shadow: inset 0 0 0 1.5px transparent; transition: transform 0.14s var(--ease), background-color 0.2s, box-shadow 0.2s, opacity 0.2s; }
-.opt:active:not(:disabled) { transform: scale(0.98); background: var(--fill); }
 .opt:disabled { cursor: default; }
 .opt-k { flex: none; display: grid; place-items: center; width: 1.625rem; height: 1.625rem; border-radius: 50%; background: var(--fill); color: var(--label-2); font-size: 0.875rem; font-weight: 600; line-height: 1; transition: background-color 0.2s, color 0.2s; }
 .opt-k .ic { width: 1rem; height: 1rem; stroke-width: 3; }
@@ -319,7 +313,6 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
   background: linear-gradient(180deg, color-mix(in srgb, var(--tint) 82%, white), var(--tint) 58%);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.5), inset 0 -1px 0 rgb(0 0 0 / 0.14), 0 10px 22px -10px color-mix(in srgb, var(--tint) 70%, transparent);
 }
-.btn-primary:active:not(:disabled) { filter: brightness(1.12) saturate(1.1); }
 
 .opt.is-selected { border-color: var(--tint); box-shadow: inset 0 1px 0 var(--glass-shine); }
 .opt.is-correct { border-color: var(--ok); box-shadow: inset 0 1px 0 var(--glass-shine); }
@@ -333,18 +326,36 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 @keyframes piece-in { from { opacity: 0; transform: translateX(26px) scale(0.97); } }
 @keyframes piece-in-back { from { opacity: 0; transform: translateX(-26px) scale(0.97); } }
 
-/* Al contestar: la correcta se confirma, la fallada da un pequeño golpe y el resto se aparta. */
+/* Al contestar, el mismo lenguaje para acertar y fallar, sin barridos ni sacudidas:
+   - el cristal que tocaste se hincha y se asienta con muelle (al fallar, se encoge apenas y vuelve);
+   - su color cambia con un fundido, y la letra se transforma en ✓ o ✕;
+   - si aciertas, un destello de luz atraviesa el cristal y deja un brillo verde que se apaga;
+   - si fallas, la correcta hace lo mismo una décima después, para que la mirada vaya a ella;
+   - el resto de opciones se apaga. */
 .opts.just .opt { transition: none; }
-.opts.just .opt.is-correct { animation: release var(--sp-bouncy-d) var(--sp-bouncy) var(--fd, 0s) both; }
-.opts.just .opt.is-wrong { animation: nudge 0.4s var(--ease-out) both; }
-.opts.just .opt.is-dim { animation: dim 0.3s ease both; }
-.opts.just :is(.is-correct, .is-wrong, .is-selected) .opt-k { animation: pop var(--sp-bouncy-d) var(--sp-bouncy) var(--fd, 0s) both; }
-.opts.just :is(.is-correct, .is-wrong) .opt-k .ic path { stroke-dasharray: 24; stroke-dashoffset: 24; animation: stroke 0.28s var(--ease-out) 0.12s forwards; }
-@keyframes release { from { transform: scale(1.03); } }
-@keyframes nudge { 0% { transform: translateX(0); background-color: var(--card); } 25% { transform: translateX(-5px); } 55% { transform: translateX(4px); } 80% { transform: translateX(-2px); } 100% { transform: translateX(0); } }
+.opts.just .opt.is-correct { animation: swell var(--sp-bouncy-d) var(--sp-bouncy) var(--fd, 0s) both, tint-ok 0.45s var(--ease-out) var(--fd, 0s) both; }
+.opts.just .opt.is-mine { animation: swell var(--sp-bouncy-d) var(--sp-bouncy) both, tint-ok 0.45s var(--ease-out) both, glow 1s var(--ease-out) 0.05s both; }
+.opts.just .opt.is-wrong { animation: dip var(--sp-bouncy-d) var(--sp-bouncy) both, tint-miss 0.45s var(--ease-out) both; }
+.opts.just.missed .opt.is-correct { --fd: 0.16s; }
+.opts.just .opt.is-dim { animation: dim 0.35s var(--ease-out) both; }
+.opts.just :is(.is-correct, .is-wrong) .opt-k { animation: morph var(--sp-bouncy-d) var(--sp-bouncy) var(--fd, 0s) both, k-tint 0.3s var(--ease-out) var(--fd, 0s) both; }
+.opts.just .is-selected .opt-k { animation: morph var(--sp-bouncy-d) var(--sp-bouncy) both; }
+.opts.just :is(.opt.is-correct, .opt.is-mine)::before {
+  content: ""; position: absolute; inset: 0; z-index: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(100deg, transparent 25%, var(--sheen) 50%, transparent 75%);
+  transform: translateX(-110%);
+  animation: sweep 0.8s var(--ease-out) calc(var(--fd, 0s) + 0.06s) both;
+}
+@keyframes swell { from { transform: scale(1.045); } }
+@keyframes dip { from { transform: scale(0.97); } }
+@keyframes tint-ok { from { background-color: var(--card); border-color: var(--glass-edge); } }
+@keyframes tint-miss { from { background-color: var(--card); border-color: var(--glass-edge); } }
+@keyframes glow { 30% { box-shadow: inset 0 1px 0 var(--glass-shine), 0 10px 30px -8px rgb(52 199 89 / 0.5); } }
+@keyframes sweep { to { transform: translateX(110%); } }
+@keyframes morph { from { transform: scale(0.5) rotate(-30deg); } }
+@keyframes k-tint { from { background-color: var(--fill); color: var(--label-2); } }
 @keyframes dim { from { opacity: 1; } }
 @keyframes pop { from { transform: scale(0.6); opacity: 0.4; } }
-@keyframes stroke { to { stroke-dashoffset: 0; } }
 
 /* El panel de la respuesta sube como una hoja de iOS y su contenido llega escalonado. */
 .sheet.enter { animation: sheet var(--sp-soft-d) var(--sp-soft) both; }
@@ -354,34 +365,6 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 .sheet.enter > :nth-child(4) { animation-delay: 0.12s; }
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
 
-/* Acierto propio: el borde brilla un instante, una onda sale de la marca y salpican unas gotas. */
-.opts.just .opt.is-mine { animation: release var(--sp-bouncy-d) var(--sp-bouncy) both, glow 0.9s var(--ease-out) 0.05s both; }
-@keyframes glow {
-  35% { box-shadow: inset 0 1px 0 var(--glass-shine), 0 0 0 4px rgb(52 199 89 / 0.22), 0 8px 28px -4px rgb(52 199 89 / 0.45); }
-}
-.opts.just .opt.is-mine .opt-k { overflow: visible; }
-.opts.just .opt.is-mine .opt-k::after {
-  content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--ok);
-  animation: ripple 0.7s var(--ease-out) 0.08s both;
-}
-@keyframes ripple { from { transform: scale(1); opacity: 0.8; } to { transform: scale(2.8); opacity: 0; } }
-.burst { position: absolute; inset: 0; pointer-events: none; }
-.burst i {
-  position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%;
-  background: var(--ok); opacity: 0;
-  animation: drop 0.62s var(--ease-out) 0.1s both;
-}
-.burst i:nth-child(1) { --a: 0deg; } .burst i:nth-child(2) { --a: 45deg; background: var(--tint); }
-.burst i:nth-child(3) { --a: 90deg; } .burst i:nth-child(4) { --a: 135deg; background: #5ac8fa; }
-.burst i:nth-child(5) { --a: 180deg; } .burst i:nth-child(6) { --a: 225deg; background: var(--tint); }
-.burst i:nth-child(7) { --a: 270deg; } .burst i:nth-child(8) { --a: 315deg; background: #5ac8fa; }
-.burst i:nth-child(even) { width: 4px; height: 4px; margin: -2px; }
-@keyframes drop {
-  0% { opacity: 1; transform: rotate(var(--a)) translateY(0) scale(1); }
-  100% { opacity: 0; transform: rotate(var(--a)) translateY(-30px) scale(0.4); }
-}
-.sheet.enter.is-ok .sheet-head { animation: rise 0.34s var(--ease-out) both, beam 0.9s var(--ease-out) 0.15s both; }
-@keyframes beam { 30% { text-shadow: 0 0 18px rgb(52 199 89 / 0.55); } }
 
 /* Fin de tanda o examen que ha ido bien: el anillo deja un halo. */
 .result.great .ring { animation: halo 1.6s var(--ease-out) 0.5s both; }
@@ -395,39 +378,41 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 @keyframes sheen { to { transform: translateX(110%); } }
 
 /* Brillo de cristal que nace donde toca el dedo. */
-.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner { position: relative; overflow: hidden; }
-:is(.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner)::after {
+.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner, .grid button { position: relative; overflow: hidden; }
+:is(.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner, .grid button)::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
   background: radial-gradient(11rem circle at var(--px, 50%) var(--py, 50%), var(--glint), transparent 70%);
   opacity: 0; transition: opacity 0.5s ease;
 }
-:is(.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner):active::after { opacity: 1; transition-duration: 0s; }
+:is(.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner, .grid button).pressing::after { opacity: 1; transition-duration: 0s; }
 .btn-primary { --glint: rgb(255 255 255 / 0.42); }
 .opt:disabled::after, .row:disabled::after { display: none; }
 /* ---------- líquido ---------- */
-/* Al pulsar, el cristal se hunde rápido; al soltar, vuelve con un muelle que rebota apenas. */
-.opt, .btn, .chip, .nav-btn, .banner { transition: transform var(--sp-bouncy-d) var(--sp-bouncy), background-color 0.2s, box-shadow 0.25s, opacity 0.2s; }
-.btn:active:not(:disabled), .banner:active { transform: scale(1.03); }
-.opt:active:not(:disabled) { transform: scale(1.015); background-color: var(--card); }
-.chip:active, .nav-btn:active { transform: scale(1.16); }
-.btn-primary:active:not(:disabled) { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.6), 0 14px 30px -10px color-mix(in srgb, var(--tint) 85%, transparent); }
+/* Una sola pulsación para todo lo que se toca (app.js pone .pressing): el cristal crece según su tamaño
+   (--lift), se ilumina por dentro y al soltar vuelve con un muelle que rebota apenas. */
+/* :where() no suma especificidad, así cada tipo puede fijar su propio --lift. */
+:where(.btn, .opt, a.row, button.row, .chip, .nav-btn, .nav-back, .banner, .grid button, .link, .seg button, .switch) { --lift: 1.04; }
+:is(.btn, .opt, a.row, button.row, .chip, .nav-btn, .nav-back, .banner, .grid button, .link, .seg button, .switch) {
+  transition: transform var(--sp-bouncy-d) var(--sp-bouncy), background-color 0.2s, box-shadow 0.25s, opacity 0.2s, filter 0.2s;
+}
+.btn, .banner { --lift: 1.03; }
+.opt { --lift: 1.02; }
+a.row, button.row { --lift: 1.012; }
+.chip, .nav-btn, .grid button { --lift: 1.14; }
+.nav-back, .link { --lift: 1.08; }
+.seg button, .switch { --lift: 1; }
+.pressing { transform: scale(var(--lift)); }
+:is(a.row, button.row).pressing { background-color: var(--fill); }
+.btn-primary.pressing { filter: brightness(1.1) saturate(1.08); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.6), 0 14px 30px -10px color-mix(in srgb, var(--tint) 85%, transparent); }
+.link, .nav-back { display: inline-flex; }
 
 /* Vidrio grueso: canto superior izquierdo encendido y reflejo tenue abajo a la derecha. */
 :is(.card, .opt, .fb, .chip, .nav-btn, .btn-tinted, .banner) {
   background-image: linear-gradient(150deg, var(--rim) 0%, transparent 34%, transparent 72%, var(--rim-2) 100%);
 }
 
-/* El color de la respuesta brota desde donde tocaste y se extiende como un líquido. */
+/* El texto de la opción va por encima del destello de luz. */
 .opt-k, .opt-t { position: relative; z-index: 1; }
-.opts.just .opt.is-correct, .opts.just .opt.is-wrong { background: var(--card); }
-.opts.just :is(.opt.is-correct, .opt.is-wrong)::before {
-  content: ""; position: absolute; inset: 0; z-index: 0; border-radius: inherit; pointer-events: none;
-  background: var(--ok-soft);
-  clip-path: circle(0 at var(--fx, 50%) var(--fy, 50%));
-  animation: fill 0.6s var(--ease-out) var(--fd, 0s) forwards;
-}
-.opts.just .opt.is-wrong::before { background: var(--miss-soft); }
-@keyframes fill { to { clip-path: circle(160% at var(--fx, 50%) var(--fy, 50%)); } }
 
 /* La hoja de la respuesta sube con muelle; su borde inferior se prolonga para que el rebote no deje hueco. */
 .sheet::after { content: ""; position: absolute; left: 0; right: 0; top: calc(100% - 1px); height: 5rem; background: var(--sheet-bg); pointer-events: none; }
@@ -443,15 +428,15 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
   transform: translateX(calc(var(--i) * 100%));
   transition: transform var(--sp-bouncy-d) var(--sp-bouncy), scale var(--sp-bouncy-d) var(--sp-bouncy);
 }
-.seg:active .seg-thumb { scale: 1.06 1.16; }
+.seg:has(.pressing) .seg-thumb { scale: 1.06 1.16; }
 .seg-thumb.stretch { animation: stretch 0.36s var(--ease-out); }
 @keyframes stretch { 40% { scale: 1.14 0.92; } }
 
 /* Interruptor: la bola se ensancha al pulsar y se desliza con muelle. */
 .switch { overflow: visible; }
 .switch::after { transition: transform var(--sp-bouncy-d) var(--sp-bouncy), width var(--sp-bouncy-d) var(--sp-bouncy), scale var(--sp-bouncy-d) var(--sp-bouncy), background-color 0.2s, box-shadow 0.2s; }
-.switch:active::after { width: 2.125rem; scale: 1.22; background-color: rgb(255 255 255 / 0.55); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.95), inset 0 0 0 1px rgb(255 255 255 / 0.6), 0 6px 16px rgb(0 0 0 / 0.25); -webkit-backdrop-filter: blur(2px) saturate(1.6); backdrop-filter: blur(2px) saturate(1.6); }
-.switch[aria-checked="true"]:active::after { transform: translateX(0.8125rem); }
+.switch.pressing::after { width: 2.125rem; scale: 1.22; background-color: rgb(255 255 255 / 0.55); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.95), inset 0 0 0 1px rgb(255 255 255 / 0.6), 0 6px 16px rgb(0 0 0 / 0.25); -webkit-backdrop-filter: blur(2px) saturate(1.6); backdrop-filter: blur(2px) saturate(1.6); }
+.switch[aria-checked="true"].pressing::after { transform: translateX(0.8125rem); }
 
 @media (hover: hover) {
   .btn-primary:hover:not(:disabled) { filter: brightness(1.06); }

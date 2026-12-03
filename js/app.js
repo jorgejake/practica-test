@@ -16,7 +16,6 @@ let booted = false; // la primera pintura no se anima
 let entering = false; // true mientras se pinta una pantalla nueva
 let examJust = false; // la opción del examen se acaba de marcar
 let skipNextTransition = false; // el navegador ya animó el gesto de volver
-let lastPress = null; // dónde se tocó por última vez una opción
 const ringMemo = new Map(); // último porcentaje mostrado en cada anillo
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -234,7 +233,8 @@ function explanation(d, q) {
  * mode: 'ask' (se puede contestar), 'reveal' (corregida), 'exam' (se marca sin corregir).
  */
 function options(q, perm, picked, mode, just = false) {
-  return `<div class="opts${just ? ' just' : ''}" role="group" aria-label="Opciones">${perm.map((orig, i) => {
+  const missed = mode === 'reveal' && picked !== null && perm[picked] !== q.c;
+  return `<div class="opts${just ? ' just' : ''}${just && missed ? ' missed' : ''}" role="group" aria-label="Opciones">${perm.map((orig, i) => {
     let cls = 'opt';
     let mark = LETTERS[i];
     let attrs = `data-act="pick" data-i="${i}"`;
@@ -243,8 +243,7 @@ function options(q, perm, picked, mode, just = false) {
       if (orig === q.c) {
         cls += ' is-correct';
         mark = icon('check');
-        // Solo cuando aciertas tú: una onda y unas gotas que salen de la marca.
-        if (just && i === picked) { cls += ' is-mine'; mark += '<span class="burst" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>'; }
+        if (i === picked) cls += ' is-mine'; // la acertaste tú
       }
       else if (i === picked) { cls += ' is-wrong'; mark = icon('close'); }
       else cls += ' is-dim';
@@ -450,18 +449,6 @@ function pickPractice(i) {
     save();
   }
   render();
-  const opts = $view.querySelectorAll('.opt');
-  const mine = opts[i];
-  if (mine && lastPress && +lastPress.i === i) {
-    mine.style.setProperty('--fx', `${lastPress.x}px`);
-    mine.style.setProperty('--fy', `${lastPress.y}px`);
-  }
-  const right = opts[session.perm.indexOf(q.c)];
-  if (right && right !== mine) {
-    right.style.setProperty('--fx', '2.3rem');
-    right.style.setProperty('--fy', '50%');
-    right.style.setProperty('--fd', '0.16s');
-  }
   revealAnswer();
 }
 
@@ -939,18 +926,34 @@ window.addEventListener('hashchange', () => {
   render(true);
 });
 
-// Brillo de cristal donde se toca. El listener de touchstart hace que Safari de iOS aplique :active.
-document.addEventListener('touchstart', () => {}, { passive: true });
+/*
+ * Pulsación líquida, igual para todo lo que se toca: al apoyar el dedo el elemento crece un poco y se
+ * ilumina por dentro desde ese punto; al soltar vuelve con muelle. Se hace con una clase y no con
+ * :active porque en Safari de iOS :active no es fiable. Un toque rápido se ve igualmente (110 ms mínimo).
+ */
+const PRESSABLE = '.btn, .opt, a.row, button.row, .chip, .nav-btn, .nav-back, .banner, .grid button, .link, .seg button, .switch';
+let pressed = null;
+let pressedAt = 0;
+
 document.addEventListener('pointerdown', (ev) => {
-  const el = ev.target.closest('.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner');
-  if (!el) return;
+  const el = ev.target.closest(PRESSABLE);
+  if (!el || el.disabled) return;
   const box = el.getBoundingClientRect();
-  const x = ev.clientX - box.left;
-  const y = ev.clientY - box.top;
-  el.style.setProperty('--px', `${x}px`);
-  el.style.setProperty('--py', `${y}px`);
-  if (el.classList.contains('opt')) lastPress = { i: el.dataset.i, x, y };
+  el.style.setProperty('--px', `${ev.clientX - box.left}px`);
+  el.style.setProperty('--py', `${ev.clientY - box.top}px`);
+  el.classList.add('pressing');
+  pressed = el;
+  pressedAt = performance.now();
 }, { passive: true });
+
+function releasePress() {
+  if (!pressed) return;
+  const el = pressed;
+  pressed = null;
+  setTimeout(() => el.classList.remove('pressing'), Math.max(0, 110 - (performance.now() - pressedAt)));
+}
+for (const type of ['pointerup', 'pointercancel']) document.addEventListener(type, releasePress, { passive: true });
+document.addEventListener('scroll', releasePress, { passive: true, capture: true });
 
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 window.addEventListener('pagehide', save);
