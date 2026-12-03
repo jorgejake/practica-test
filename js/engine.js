@@ -39,10 +39,12 @@ export function mastery(questions) {
  * Registra una respuesta.
  * Acierto: sube un nivel, como mucho una vez al día; con nivel 2 queda dominada y se aleja 14, 30 o 60 días.
  * Fallo: vuelve al principio y queda pendiente de repaso.
+ * Devuelve true si con este acierto la pregunta acaba de quedar dominada.
  */
 export function record(q, ok) {
   const t = today();
   const p = state.prog[q.id] || (state.prog[q.id] = { b: 0, d: 0, due: t, rv: false });
+  const before = p.b;
   if (ok) {
     p.rv = false;
     if (p.d !== t) {
@@ -56,6 +58,7 @@ export function record(q, ok) {
     p.due = t;
     p.rv = true;
   }
+  return ok && before < MASTERED && p.b >= MASTERED;
 }
 
 /** Elige `n` elementos sin repetir, con probabilidad proporcional a `weight(x)`. */

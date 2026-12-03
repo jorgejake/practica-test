@@ -12,6 +12,12 @@ let session = null; // tanda de práctica en curso (solo en memoria)
 let gridOpen = false;
 let showAllReview = false;
 let lastDepth = 0;
+let booted = false; // la primera pintura no se anima
+let entering = false; // true mientras se pinta una pantalla nueva
+let examJust = false; // la opción del examen se acaba de marcar
+let skipNextTransition = false; // el navegador ya animó el gesto de volver
+const ringMemo = new Map(); // último porcentaje mostrado en cada anillo
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 /* ---------- utilidades ---------- */
 
@@ -32,16 +38,77 @@ const ICON = {
 const icon = (name) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[name]}</svg>`;
 const CHEV = '<svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg>';
 
-/** Anillo de dominio. Con `label`, escribe el porcentaje dentro. */
-function ring(pct, size, width, label = false) {
+/**
+ * Anillo de dominio. Con `label`, escribe el porcentaje dentro.
+ * Con `key`, recuerda el último valor mostrado y, si ha cambiado, el anillo crece desde él.
+ */
+function ring(pct, size, width, label = false, key = null) {
   const r = (size - width) / 2;
   const c = 2 * Math.PI * r;
   const mid = size / 2;
-  return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img" aria-label="${pct} % dominado">
+  const from = key && ringMemo.has(key) ? ringMemo.get(key) : pct;
+  if (key) ringMemo.set(key, pct);
+  const moves = from !== pct;
+  return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img" aria-label="${pct} % dominado"${moves ? ` data-from="${from}" data-to="${pct}" data-c="${c}"` : ''}>
     <circle class="ring-track" cx="${mid}" cy="${mid}" r="${r}" stroke-width="${width}"/>
-    ${pct > 0 ? `<circle class="ring-val" cx="${mid}" cy="${mid}" r="${r}" stroke-width="${width}" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - pct / 100)}" transform="rotate(-90 ${mid} ${mid})"/>` : ''}
-    ${label ? `<text x="50%" y="50%" dy="0.35em" text-anchor="middle">${pct}%</text>` : ''}
+    ${pct > 0 || from > 0 ? `<circle class="ring-val" cx="${mid}" cy="${mid}" r="${r}" stroke-width="${width}" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - from / 100)}" transform="rotate(-90 ${mid} ${mid})"/>` : ''}
+    ${label ? `<text x="50%" y="50%" dy="0.35em" text-anchor="middle">${from}%</text>` : ''}
   </svg>`;
+}
+
+/** Cuenta de un número a otro con frenada suave. */
+function tween(el, from, to, ms, fmt) {
+  if (reduceMotion.matches || from === to) { el.textContent = fmt(to); return; }
+  const t0 = performance.now();
+  const step = (now) => {
+    const k = Math.min(1, (now - t0) / ms);
+    el.textContent = fmt(from + (to - from) * (1 - (1 - k) ** 3));
+    if (k < 1) requestAnimationFrame(step);
+  };
+  el.textContent = fmt(from);
+  requestAnimationFrame(step);
+}
+
+/** Tras pintar: anillos y barras crecen hasta su valor, y los números grandes cuentan. */
+function settle() {
+  const rings = $view.querySelectorAll('.ring[data-to]');
+  const bars = $view.querySelectorAll('[data-width]');
+  const counts = $view.querySelectorAll('[data-count]');
+  if (!rings.length && !bars.length && !counts.length) return;
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    for (const svg of rings) {
+      const to = +svg.dataset.to;
+      const val = svg.querySelector('.ring-val');
+      if (val) val.style.strokeDashoffset = +svg.dataset.c * (1 - to / 100);
+      const text = svg.querySelector('text');
+      if (text) tween(text, +svg.dataset.from, to, 900, (n) => `${Math.round(n)}%`);
+    }
+    for (const el of bars) el.style.width = el.dataset.width;
+    for (const el of counts) {
+      const dec = el.dataset.dec === '1';
+      tween(el, 0, +el.dataset.count, 900, (n) => (dec ? nota(Math.round(n * 4) / 4) : String(Math.round(n))));
+    }
+  }));
+}
+
+/**
+ * Vibración breve de confirmación. En iPhone (Safari 18 o posterior) se consigue activando
+ * un interruptor nativo oculto; en Android, con la API de vibración. Si no hay, no pasa nada.
+ */
+function haptic() {
+  try {
+    if (navigator.vibrate) { navigator.vibrate(10); return; }
+    const label = document.createElement('label');
+    label.ariaHidden = 'true';
+    label.style.display = 'none';
+    const input = document.createElement('input');
+    input.type = 'checkbox';
+    input.setAttribute('switch', '');
+    label.appendChild(input);
+    document.head.appendChild(label);
+    label.click();
+    label.remove();
+  } catch { /* sin vibración disponible */ }
 }
 
 function toast(html, ms = 2600) {
@@ -136,8 +203,8 @@ function explanation(d, q) {
  * Lista de opciones. `perm[i]` es el índice original de la opción que se muestra en la posición i.
  * mode: 'ask' (se puede contestar), 'reveal' (corregida), 'exam' (se marca sin corregir).
  */
-function options(q, perm, picked, mode) {
-  return `<div class="opts" role="group" aria-label="Opciones">${perm.map((orig, i) => {
+function options(q, perm, picked, mode, just = false) {
+  return `<div class="opts${just ? ' just' : ''}" role="group" aria-label="Opciones">${perm.map((orig, i) => {
     let cls = 'opt';
     let mark = LETTERS[i];
     let attrs = `data-act="pick" data-i="${i}"`;
@@ -166,7 +233,7 @@ function subjectCard(d) {
   const nTopics = topicsOf(d).length;
   return `<section class="card subject" data-subject="${d.id}">
     <div class="subject-head">
-      ${ring(m.pct, 60, 7, true)}
+      ${ring(m.pct, 60, 7, true, `s:${d.id}`)}
       <div>
         <h2>${esc(d.name)}</h2>
         <p class="meta">${started ? `${plural(m.done, 'dominada', 'dominadas')} · ${learning} en práctica, de ${m.n}` : `${m.n} preguntas`}</p>
@@ -213,7 +280,7 @@ function viewTopics(d) {
             <span class="row-title">${esc(t.title)}</span>
             <span class="row-sub">${plural(m.n, 'pregunta', 'preguntas')} · ${m.pct} % dominado${m.review ? ` · ${m.review} por repasar` : ''}</span>
           </span>
-          ${ring(m.pct, 24, 4)}${CHEV}
+          ${ring(m.pct, 24, 4, false, `t:${d.id}:${t.id}`)}${CHEV}
         </a></li>`;
       }).join('')}
     </ul>`;
@@ -229,7 +296,7 @@ function viewTopic(d, id) {
     <p class="sub">${esc(t.title)}</p>
     <section class="card hero">
       <div class="subject-head">
-        ${ring(m.pct, 60, 7, true)}
+        ${ring(m.pct, 60, 7, true, `t:${d.id}:${t.id}`)}
         <div><h2>${m.done} de ${m.n} dominadas</h2><p class="meta">${learningIn(qs)} en práctica${m.review ? ` · ${m.review} por repasar` : ''}</p></div>
       </div>
       <button class="btn btn-primary" data-act="start" data-s="${d.id}" data-kind="topic" data-id="${t.id}" ${m.n ? '' : 'disabled'}>Practicar ${id === 'x' ? 'estas preguntas' : `este ${d.unit.toLowerCase()}`}</button>
@@ -246,7 +313,7 @@ function viewTopic(d, id) {
         return `<li><button class="row row-tall" data-act="start" data-s="${d.id}" data-kind="apdo" data-id="${a.id}" ${aq.length ? '' : 'disabled'}>
           <span class="row-num">${a.id}</span>
           <span class="row-main"><span class="row-title">${esc(a.title)}</span><span class="row-sub">${meta}</span></span>
-          ${aq.length ? ring(am.pct, 24, 4) : ''}${CHEV}
+          ${aq.length ? ring(am.pct, 24, 4, false, `a:${d.id}:${a.id}`) : ''}${CHEV}
         </button></li>`;
       }).join('')}
     </ul>
@@ -264,6 +331,7 @@ function startSession(scope) {
     return;
   }
   const scoped = E.mastery(scope.kind === 'review' ? pool(d) : qs);
+  if (!ringMemo.has(`s:${d.id}`)) ringMemo.set(`s:${d.id}`, E.mastery(pool(d)).pct);
   session = {
     scope,
     items: ids.map((id, n) => ({ id, n: n + 1 })),
@@ -275,6 +343,8 @@ function startSession(scope) {
     startPct: scoped.pct,
     startDone: scoped.done,
     done: false,
+    bar: 0, // ancho mostrado de la barra de progreso
+    mastered: 0,
   };
   setPerm();
   if (location.hash === '#/tanda') render(true);
@@ -298,20 +368,23 @@ function viewSession() {
   const ok = answered && session.perm[session.picked] === q.c;
   const total = session.items.length;
   const flagged = !!state.flagged[q.id];
+  const barTo = ((session.i + (answered ? 1 : 0)) / total) * 100;
+  const barFrom = session.bar;
+  session.bar = barTo;
 
   return `<header class="run-top">
       <button class="nav-btn" data-act="quit" aria-label="Salir de la tanda">${icon('close')}</button>
       <span class="run-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${session.i + (answered ? 1 : 0)}">
-        <span style="width:${((session.i + (answered ? 1 : 0)) / total) * 100}%"></span></span>
+        <span style="width:${barFrom}%"${barFrom !== barTo ? ` data-width="${barTo}%"` : ''}></span></span>
       <span class="run-count">${item.retry ? 'Repaso' : `${item.n} / ${session.asked}`}</span>
     </header>
     <article class="q">
       <p class="q-tags">${sourceTag(q)}${item.retry ? '<span class="tag tag-again">Otra vez</span>' : ''}</p>
       <p class="q-stem${q.s.length > 260 ? ' q-long' : ''}">${esc(q.s)}</p>
-      ${options(q, session.perm, session.picked, answered ? 'reveal' : 'ask')}
+      ${options(q, session.perm, session.picked, answered ? 'reveal' : 'ask', session.just)}
     </article>
-    ${answered ? `<aside class="sheet ${ok ? 'is-ok' : 'is-miss'}" id="sheet">
-      <h2 class="sheet-head">${ok ? 'Correcta' : `La respuesta es la ${LETTERS[session.perm.indexOf(q.c)]}`}</h2>
+    ${answered ? `<aside class="sheet ${ok ? 'is-ok' : 'is-miss'}${session.just ? ' enter' : ''}" id="sheet">
+      <h2 class="sheet-head">${ok ? 'Correcta' : `La respuesta es la ${LETTERS[session.perm.indexOf(q.c)]}`}${item.mastered ? `<span class="mastered">${icon('check')}Dominada</span>` : ''}</h2>
       <div class="sheet-body${session.open ? ' is-open' : ''}" id="sheet-body">
         ${explanation(d, q)}
         <p class="fb-note">${flagged
@@ -329,8 +402,10 @@ function pickPractice(i) {
   const q = DATA[session.scope.s].byId.get(item.id);
   const ok = session.perm[i] === q.c;
   session.picked = i;
+  session.just = true;
+  if (ok) haptic();
   if (!item.retry) {
-    E.record(q, ok);
+    if (E.record(q, ok)) { item.mastered = true; session.mastered++; }
     if (ok) session.first++;
     else {
       // La fallada vuelve una vez, unas preguntas más adelante.
@@ -346,7 +421,6 @@ function nextPractice() {
   if (session.i + 1 >= session.items.length) session.done = true;
   else { session.i++; setPerm(); }
   render(true);
-  window.scrollTo(0, 0);
 }
 
 function viewSummary() {
@@ -358,8 +432,8 @@ function viewSummary() {
   const where = scope.kind === 'review' ? d.name : scopeName(scope);
   return `<header class="run-top"><span class="run-count">${esc(scopeName(scope))}</span></header>
     <section class="result">
-      ${ring(Math.round((session.first / session.asked) * 100), 132, 12)}
-      <h1>${session.first} de ${session.asked}</h1>
+      ${(entering && ringMemo.set('result', 0), ring(Math.round((session.first / session.asked) * 100), 132, 12, false, 'result'))}
+      <h1><span${entering ? ` data-count="${session.first}"` : ''}>${session.first}</span> de ${session.asked}</h1>
       <p class="sub">acertadas a la primera${gained > 0 ? ` · ${plural(gained, 'dominada nueva', 'dominadas nuevas')}` : ''}</p>
     </section>
     <ul class="card rows">
@@ -477,7 +551,7 @@ function viewExam() {
     <article class="q">
       ${tags.length ? `<p class="q-tags">${tags.map((t) => `<span class="tag">${t}</span>`).join('')}</p>` : ''}
       <p class="q-stem${q.s.length > 260 ? ' q-long' : ''}"><span class="q-n">${x.i + 1}.</span> ${esc(q.s)}</p>
-      ${options(q, perm, picked, 'exam')}
+      ${options(q, perm, picked, 'exam', examJust)}
     </article>
     <footer class="dock">
       <button class="btn btn-tinted" data-act="exam-go" data-i="${x.i - 1}" ${x.i ? '' : 'disabled'}>Anterior</button>
@@ -503,7 +577,6 @@ function submitExam() {
   gridOpen = false;
   showAllReview = false;
   render(true);
-  window.scrollTo(0, 0);
 }
 
 function viewExamResult(d, x) {
@@ -517,8 +590,8 @@ function viewExamResult(d, x) {
   const kv = (k, v) => `<li><span class="row"><span class="row-title">${k}</span><span class="row-detail">${v}</span></span></li>`;
   return `<header class="run-top"><span class="run-count">${esc(d.short)} · ${esc(x.title)}</span></header>
     <section class="result">
-      ${ring(Math.round((r.nota / 10) * 100), 132, 12)}
-      <h1>${nota(r.nota)}</h1>
+      ${(entering && ringMemo.set('result', 0), ring(Math.round((r.nota / 10) * 100), 132, 12, false, 'result'))}
+      <h1${entering ? ` data-count="${r.nota}" data-dec="1"` : ''}>${nota(r.nota)}</h1>
       <p class="sub">${r.nota >= 5 ? 'Aprobado' : 'El aprobado está en 5'}${x.record && r.nota > 0 ? ' · tu mejor nota' : ''}</p>
     </section>
     <ul class="card rows">
@@ -616,9 +689,38 @@ function route() {
   return { depth: 0, html: viewHome };
 }
 
+/**
+ * Pinta la pantalla actual. Con `enter`, es una pantalla nueva: se anima la entrada
+ * (con View Transitions si el navegador las tiene) y se vuelve arriba.
+ */
 function render(enter = false) {
   const r = route();
+  const dir = r.depth < lastDepth ? 'back' : 'fwd';
+  lastDepth = r.depth;
+  const animate = enter && booted && !reduceMotion.matches && !skipNextTransition && !document.hidden;
+  skipNextTransition = false;
+  if (animate && document.startViewTransition) {
+    const root = document.documentElement;
+    root.dataset.dir = dir;
+    root.classList.add('vt');
+    const vt = document.startViewTransition(() => paint(r, enter));
+    vt.finished.finally(() => root.classList.remove('vt'));
+    return;
+  }
+  paint(r, enter);
+  if (animate) {
+    $view.classList.remove('enter-fwd', 'enter-back');
+    void $view.offsetWidth;
+    $view.classList.add(dir === 'back' ? 'enter-back' : 'enter-fwd');
+  }
+}
+
+function paint(r, enter) {
+  entering = enter;
   $view.innerHTML = r.html();
+  entering = false;
+  if (session) session.just = false;
+  examJust = false;
   document.body.classList.toggle('is-run', !!r.run);
   if (r.subject) $view.dataset.subject = r.subject;
   else delete $view.dataset.subject;
@@ -632,12 +734,8 @@ function render(enter = false) {
     document.getElementById('sheet-more').hidden = !(clipped || session.open);
   }
   document.documentElement.style.setProperty('--sheet-h', sheet ? `${sheet.offsetHeight}px` : '0px');
-  if (enter) {
-    $view.classList.remove('enter-fwd', 'enter-back');
-    void $view.offsetWidth;
-    $view.classList.add(r.depth < lastDepth ? 'enter-back' : 'enter-fwd');
-  }
-  lastDepth = r.depth;
+  if (enter) window.scrollTo(0, 0);
+  settle();
 }
 
 const actions = {
@@ -649,12 +747,26 @@ const actions = {
       const it = x.items[x.i];
       const perm = it.perm || identity(DATA[x.subject].byId.get(it.id));
       x.ans[x.i] = x.ans[x.i] === perm[i] ? null : perm[i];
+      examJust = x.ans[x.i] !== null;
       save();
       render();
     } else pickPractice(i);
   },
   next: nextPractice,
-  more: () => { session.open = !session.open; render(); },
+  more: () => {
+    session.open = !session.open;
+    const body = document.getElementById('sheet-body');
+    const btn = document.getElementById('sheet-more');
+    if (!body || !btn) { render(); return; }
+    body.classList.toggle('is-open', session.open);
+    body.classList.toggle('is-clipped', !session.open);
+    if (!session.open) body.scrollTop = 0;
+    btn.textContent = session.open ? 'Ocultar la explicación' : 'Ver la explicación completa';
+    setTimeout(() => {
+      const sheet = document.getElementById('sheet');
+      document.documentElement.style.setProperty('--sheet-h', `${sheet ? sheet.offsetHeight : 0}px`);
+    }, 420);
+  },
   again: () => startSession(session.scope),
   quit: () => { session = null; if (history.length > 1) history.back(); else location.replace('#/'); },
   flag: () => { state.flagged[session.items[session.i].id] = 1; save(); render(); },
@@ -679,7 +791,7 @@ const actions = {
     }
   },
   'exam-start': (d) => startExam(DATA[d.s], d.id),
-  'exam-go': (d) => { const x = state.exam; x.i = Math.max(0, Math.min(x.items.length - 1, +d.i)); gridOpen = false; save(); render(true); window.scrollTo(0, 0); },
+  'exam-go': (d) => { const x = state.exam; x.i = Math.max(0, Math.min(x.items.length - 1, +d.i)); gridOpen = false; save(); render(true); },
   'exam-pause': () => { save(); const s = state.exam.subject; location.hash = `#/${s}/examenes`; toast('Examen guardado. Puedes seguirlo desde Inicio.'); },
   'exam-submit': submitExam,
   'exam-close': () => { state.exam = null; save(); },
@@ -712,12 +824,24 @@ document.addEventListener('change', (ev) => {
   });
 });
 
+// Si el navegador ya ha animado el gesto de volver (deslizar en Safari), no se anima otra vez.
+window.addEventListener('popstate', (ev) => { if (ev.hasUAVisualTransition) skipNextTransition = true; });
+
 window.addEventListener('hashchange', () => {
   if (location.hash !== '#/tanda') session = null;
   gridOpen = false;
   render(true);
-  window.scrollTo(0, 0);
 });
+
+// Brillo de cristal donde se toca. El listener de touchstart hace que Safari de iOS aplique :active.
+document.addEventListener('touchstart', () => {}, { passive: true });
+document.addEventListener('pointerdown', (ev) => {
+  const el = ev.target.closest('.opt, .btn, a.row, button.row, .chip, .nav-btn, .banner');
+  if (!el) return;
+  const box = el.getBoundingClientRect();
+  el.style.setProperty('--px', `${ev.clientX - box.left}px`);
+  el.style.setProperty('--py', `${ev.clientY - box.top}px`);
+}, { passive: true });
 
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 window.addEventListener('pagehide', save);
@@ -752,6 +876,7 @@ async function init() {
   }
   if (state.exam && state.exam.done && location.hash !== '#/examen') { state.exam = null; save(); }
   render(true);
+  booted = true;
   setInterval(tickExam, 1000);
   requestPersistence();
   registerSW();
