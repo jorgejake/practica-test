@@ -124,10 +124,6 @@ ul { padding: 0; list-style: none; }
   padding: env(safe-area-inset-top, 0px) var(--pad) calc(var(--safe-b) + 2.5rem);
 }
 .is-run #view { padding-bottom: calc(var(--safe-b) + var(--sheet-h) + 6rem); }
-#view.enter-fwd { animation: push 0.32s var(--ease); }
-#view.enter-back { animation: pop 0.32s var(--ease); }
-@keyframes push { from { opacity: 0; transform: translateX(22px); } }
-@keyframes pop { from { opacity: 0; transform: translateX(-22px); } }
 
 .ic { width: 1.5rem; height: 1.5rem; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .chev { width: 0.47rem; height: 0.82rem; flex: none; fill: none; stroke: var(--label-3); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -326,31 +322,12 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 .opt.is-wrong { border-color: var(--miss); box-shadow: inset 0 1px 0 var(--glass-shine); }
 
 /* ---------- movimiento ---------- */
-/* Pantallas: la nueva entra desde el lado y la anterior se desvanece hacia el contrario, como en iOS.
-   El fondo no se mueve; la cabecera de la tanda y la barra del examen se quedan quietas. */
-
-:root.vt #view { view-transition-name: page; }
-:root.vt .run-top { view-transition-name: run-top; }
-:root.vt .sheet { view-transition-name: sheet; }
-:root.vt .dock { view-transition-name: dock; }
-
-::view-transition-old(root), ::view-transition-new(root) { animation: none; }
-::view-transition-old(page) { animation: page-out-fwd 0.2s var(--ease-out) both; }
-::view-transition-new(page) { animation: page-in-fwd var(--sp-soft-d) var(--sp-soft) 0.03s both; }
-:root[data-dir="back"]::view-transition-old(page) { animation-name: page-out-back; }
-:root[data-dir="back"]::view-transition-new(page) { animation-name: page-in-back; }
-::view-transition-old(sheet) { animation: sheet-out 0.26s var(--ease-drawer) both; }
-::view-transition-group(run-top), ::view-transition-group(dock) { animation-duration: 0.3s; animation-timing-function: var(--ease-out); }
-
-@keyframes page-out-fwd { to { opacity: 0; transform: translateX(-28px); } }
-@keyframes page-in-fwd { from { opacity: 0; transform: translateX(40px); } }
-@keyframes page-out-back { to { opacity: 0; transform: translateX(28px); } }
-@keyframes page-in-back { from { opacity: 0; transform: translateX(-40px); } }
-@keyframes sheet-out { to { transform: translateY(100%); } }
-
-/* Pregunta siguiente: entra desde la derecha sobre la página real (sin capturas). */
-.q.q-in { animation: q-in var(--sp-soft-d) var(--sp-soft) both; }
-@keyframes q-in { from { opacity: 0; transform: translateX(24px); } }
+/* Pantallas: las piezas de la nueva entran escalonadas desde el lado, con muelle. La barra superior,
+   la cabecera de la tanda y la botonera del examen no se mueven. Ver staggerIn() en app.js. */
+.piece-in { animation: piece-in var(--sp-soft-d) var(--sp-soft) calc(var(--k, 0) * 30ms) both; }
+.piece-in-back { animation: piece-in-back var(--sp-soft-d) var(--sp-soft) calc(var(--k, 0) * 30ms) both; }
+@keyframes piece-in { from { opacity: 0; transform: translateX(26px); } }
+@keyframes piece-in-back { from { opacity: 0; transform: translateX(-26px); } }
 
 /* Al contestar: la correcta se confirma, la fallada da un pequeño golpe y el resto se aparta. */
 .opts.just .opt { transition: none; }
@@ -372,6 +349,39 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 .sheet.enter > :nth-child(3) { animation-delay: 0.09s; }
 .sheet.enter > :nth-child(4) { animation-delay: 0.12s; }
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+
+/* Acierto propio: el borde brilla un instante, una onda sale de la marca y salpican unas gotas. */
+.opts.just .opt.is-mine { animation: release var(--sp-bouncy-d) var(--sp-bouncy) both, glow 0.9s var(--ease-out) 0.05s both; }
+@keyframes glow {
+  35% { box-shadow: inset 0 1px 0 var(--glass-shine), 0 0 0 4px rgb(52 199 89 / 0.22), 0 8px 28px -4px rgb(52 199 89 / 0.45); }
+}
+.opts.just .opt.is-mine .opt-k { overflow: visible; }
+.opts.just .opt.is-mine .opt-k::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--ok);
+  animation: ripple 0.7s var(--ease-out) 0.08s both;
+}
+@keyframes ripple { from { transform: scale(1); opacity: 0.8; } to { transform: scale(2.8); opacity: 0; } }
+.burst { position: absolute; inset: 0; pointer-events: none; }
+.burst i {
+  position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%;
+  background: var(--ok); opacity: 0;
+  animation: drop 0.62s var(--ease-out) 0.1s both;
+}
+.burst i:nth-child(1) { --a: 0deg; } .burst i:nth-child(2) { --a: 45deg; background: var(--tint); }
+.burst i:nth-child(3) { --a: 90deg; } .burst i:nth-child(4) { --a: 135deg; background: #5ac8fa; }
+.burst i:nth-child(5) { --a: 180deg; } .burst i:nth-child(6) { --a: 225deg; background: var(--tint); }
+.burst i:nth-child(7) { --a: 270deg; } .burst i:nth-child(8) { --a: 315deg; background: #5ac8fa; }
+.burst i:nth-child(even) { width: 4px; height: 4px; margin: -2px; }
+@keyframes drop {
+  0% { opacity: 1; transform: rotate(var(--a)) translateY(0) scale(1); }
+  100% { opacity: 0; transform: rotate(var(--a)) translateY(-30px) scale(0.4); }
+}
+.sheet.enter.is-ok .sheet-head { animation: rise 0.34s var(--ease-out) both, beam 0.9s var(--ease-out) 0.15s both; }
+@keyframes beam { 30% { text-shadow: 0 0 18px rgb(52 199 89 / 0.55); } }
+
+/* Fin de tanda o examen que ha ido bien: el anillo deja un halo. */
+.result.great .ring { animation: halo 1.6s var(--ease-out) 0.5s both; }
+@keyframes halo { 40% { filter: drop-shadow(0 0 14px color-mix(in srgb, var(--tint) 70%, transparent)); } }
 
 /* «Dominada»: el único momento de celebración, y solo pasa cuando de verdad se domina una pregunta. */
 .mastered { position: relative; display: inline-flex; align-items: center; gap: 0.25rem; margin-left: 0.5rem; padding: 0.125rem 0.5rem 0.125rem 0.375rem; border-radius: 2rem; background: var(--ok-soft); color: var(--ok-text); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0; vertical-align: 0.15em; overflow: hidden; }
@@ -439,5 +449,4 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: 
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }

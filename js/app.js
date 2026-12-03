@@ -240,7 +240,12 @@ function options(q, perm, picked, mode, just = false) {
     let attrs = `data-act="pick" data-i="${i}"`;
     if (mode === 'reveal') {
       attrs = 'disabled';
-      if (orig === q.c) { cls += ' is-correct'; mark = icon('check'); }
+      if (orig === q.c) {
+        cls += ' is-correct';
+        mark = icon('check');
+        // Solo cuando aciertas tú: una onda y unas gotas que salen de la marca.
+        if (just && i === picked) { cls += ' is-mine'; mark += '<span class="burst" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>'; }
+      }
       else if (i === picked) { cls += ' is-wrong'; mark = icon('close'); }
       else cls += ' is-dim';
     } else if (mode === 'exam' && i === picked) {
@@ -476,22 +481,10 @@ function revealAnswer() {
 
 function nextPractice() {
   if (session.leaving) return; // evita saltarse una pregunta con un doble toque
-  if (session.i + 1 >= session.items.length) { session.done = true; render(true); return; }
-  session.i++;
-  setPerm();
-  const sheet = document.getElementById('sheet');
-  const q = $view.querySelector('.q');
-  const show = () => {
-    session.leaving = false;
-    paint(route(), true);
-    if (!reduceMotion.matches) $view.querySelector('.q')?.classList.add('q-in');
-  };
-  if (reduceMotion.matches || !sheet || !q || !sheet.animate) { show(); return; }
   session.leaving = true;
-  const curve = 'cubic-bezier(0.32, 0.72, 0, 1)';
-  q.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(-18px)' }], { duration: 170, easing: curve, fill: 'forwards' });
-  sheet.animate([{ transform: 'none' }, { transform: 'translateY(100%)' }], { duration: 220, easing: curve, fill: 'forwards' })
-    .finished.then(show, show);
+  if (session.i + 1 >= session.items.length) session.done = true;
+  else { session.i++; setPerm(); }
+  render(true);
 }
 
 function viewSummary() {
@@ -502,7 +495,7 @@ function viewSummary() {
   const pending = E.mastery(pool(d)).review;
   const where = scope.kind === 'review' ? d.name : scopeName(scope);
   return `<header class="run-top"><span class="run-count">${esc(scopeName(scope))}</span></header>
-    <section class="result">
+    <section class="result${session.first / session.asked >= 0.8 ? ' great' : ''}">
       ${(entering && ringMemo.set('result', 0), ring(Math.round((session.first / session.asked) * 100), 132, 12, false, 'result'))}
       <h1><span${entering ? ` data-count="${session.first}"` : ''}>${session.first}</span> de ${session.asked}</h1>
       <p class="sub">acertadas a la primera${gained > 0 ? ` · ${plural(gained, 'dominada nueva', 'dominadas nuevas')}` : ''}</p>
@@ -660,7 +653,7 @@ function viewExamResult(d, x) {
   const shown = showAllReview ? rows : rows.filter((row) => !row.ok);
   const kv = (k, v) => `<li><span class="row"><span class="row-title">${k}</span><span class="row-detail">${v}</span></span></li>`;
   return `<header class="run-top"><span class="run-count">${esc(d.short)} · ${esc(x.title)}</span></header>
-    <section class="result">
+    <section class="result${r.nota >= 8 ? ' great' : ''}">
       ${(entering && ringMemo.set('result', 0), ring(Math.round((r.nota / 10) * 100), 132, 12, false, 'result'))}
       <h1${entering ? ` data-count="${r.nota}" data-dec="1"` : ''}>${nota(r.nota)}</h1>
       <p class="sub">${r.nota >= 5 ? 'Aprobado' : 'El aprobado está en 5'}${x.record && r.nota > 0 ? ' · tu mejor nota' : ''}</p>
@@ -761,37 +754,63 @@ function route() {
   return { depth: 0, html: viewHome };
 }
 
+/*
+ * Transiciones entre pantallas, siempre sobre la página real. No se usan capturas (View Transitions)
+ * ni se anima la opacidad de contenedores: ambas cosas impiden al cristal desenfocar el fondo y,
+ * al terminar, el desenfoque «salta». Se animan las piezas una a una: cada tarjeta lleva su cristal.
+ */
+const PIECES = ':scope > h1, :scope > .sub, :scope > .group, :scope > .foot, :scope > .card, :scope > .result, :scope > .grid-panel, .stack > .btn, .q-tags, .q-stem, .opt, .fb';
+let transitionToken = 0;
+
+const onScreen = (el) => {
+  const box = el.getBoundingClientRect();
+  return box.bottom > 0 && box.top < innerHeight;
+};
+
+/** Las piezas visibles de la pantalla nueva entran escalonadas, con muelle, desde el lado. */
+function staggerIn(dir) {
+  let k = 0;
+  for (const el of $view.querySelectorAll(PIECES)) {
+    if (!onScreen(el)) continue;
+    el.style.setProperty('--k', Math.min(k++, 9));
+    el.classList.add(dir === 'back' ? 'piece-in-back' : 'piece-in');
+    el.addEventListener('animationend', () => el.classList.remove('piece-in', 'piece-in-back'), { once: true });
+  }
+}
+
 /**
- * Pinta la pantalla actual. Con `enter`, es una pantalla nueva: se anima la entrada
- * (con View Transitions si el navegador las tiene) y se vuelve arriba.
+ * Pinta la pantalla actual. Con `enter`, es una pantalla nueva: lo que hay sale rápido
+ * (la hoja de la respuesta baja), lo nuevo entra escalonado y se vuelve arriba.
  */
 function render(enter = false) {
   const r = route();
   const dir = r.depth < lastDepth ? 'back' : 'fwd';
   lastDepth = r.depth;
-  const animate = enter && booted && !reduceMotion.matches && !skipNextTransition && !document.hidden;
+  const animate = enter && booted && !reduceMotion.matches && !skipNextTransition && !document.hidden && !!$view.animate;
   skipNextTransition = false;
-  if (animate && document.startViewTransition) {
-    const root = document.documentElement;
-    root.dataset.dir = dir;
-    root.classList.add('vt');
-    const vt = document.startViewTransition(() => paint(r, enter));
-    vt.finished.finally(() => root.classList.remove('vt'));
-    return;
-  }
-  paint(r, enter);
-  if (animate) {
-    $view.classList.remove('enter-fwd', 'enter-back');
-    void $view.offsetWidth;
-    $view.classList.add(dir === 'back' ? 'enter-back' : 'enter-fwd');
-  }
+  const token = ++transitionToken;
+  if (!animate) { paint(r, enter); return; }
+  const done = () => {
+    if (token !== transitionToken) return; // ya hay otra pantalla en camino
+    paint(r, enter);
+    staggerIn(dir);
+  };
+  const shift = dir === 'back' ? 14 : -14;
+  const out = [...$view.querySelectorAll(PIECES)].filter(onScreen).map((el) =>
+    el.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: `translateX(${shift}px)` }],
+      { duration: 120, easing: 'cubic-bezier(0.23, 1, 0.32, 1)', fill: 'forwards' }));
+  const sheet = document.getElementById('sheet');
+  if (sheet) out.push(sheet.animate([{ transform: 'none' }, { transform: 'translateY(100%)' }],
+    { duration: 220, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', fill: 'forwards' }));
+  if (!out.length) { done(); return; }
+  Promise.all(out.map((a) => a.finished)).then(done, done);
 }
 
 function paint(r, enter) {
   entering = enter;
   $view.innerHTML = r.html();
   entering = false;
-  if (session) session.just = false;
+  if (session) { session.just = false; session.leaving = false; }
   examJust = false;
   document.body.classList.toggle('is-run', !!r.run);
   if (r.subject) $view.dataset.subject = r.subject;
