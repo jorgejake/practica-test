@@ -1,0 +1,352 @@
+[
+  {
+    "id": "c-k-5.1-01",
+    "apdo": "5.1",
+    "stem": "Doña Remedios, de vecindad civil común, deshereda justamente en su testamento a su hijo Tomás, que tiene una hija, Irene. Al fallecer Doña Remedios, ¿qué ocurre con la legítima que habría correspondido a Tomás?",
+    "options": [
+      "Acrece a los demás hijos de Doña Remedios, porque la estirpe del desheredado queda excluida.",
+      "Irene ocupa el lugar de su padre y conserva los derechos de heredera forzosa sobre la legítima.",
+      "Pasa al tercio de libre disposición, del que Doña Remedios pudo disponer sin limitación."
+    ],
+    "correct": 1,
+    "clave": "Los hijos o descendientes del desheredado ocupan su lugar y conservan los derechos de herederos forzosos respecto de la legítima (art. 857 CC).",
+    "pagina": 61,
+    "cita": "Los hijos o descendientes del desheredado ocupan su lugar y conservan los derechos de herederos forzosos respecto de la legítima (art. 857)."
+  },
+  {
+    "id": "c-k-5.1-02",
+    "apdo": "5.1",
+    "stem": "Don Leandro deshereda en su testamento a su hija Noelia sin expresar causa alguna, instituye heredero único a su otro hijo, Borja, y ordena un legado a favor de un amigo que cabe en el tercio libre. Noelia impugna la desheredación y esta se declara injusta. ¿Qué consecuencia tiene?",
+    "options": [
+      "El testamento es nulo en su totalidad y se abre la sucesión intestada de Don Leandro.",
+      "Se anulan el legado y las demás disposiciones, pero la institución de heredero subsiste íntegra.",
+      "Se anula la institución de heredero solo en cuanto perjudique a Noelia; el resto del testamento vale."
+    ],
+    "correct": 2,
+    "clave": "La desheredación injusta anula la institución de heredero en cuanto perjudique al desheredado; valen los legados, mejoras y demás disposiciones que no perjudiquen su legítima (art. 851 CC).",
+    "pagina": 64,
+    "cita": "Desheredación injusta de un hijo: se anula la institución de heredero solo en lo que perjudique su legítima; el resto del testamento vale."
+  },
+  {
+    "id": "c-k-5.1-03",
+    "apdo": "5.1",
+    "stem": "Don Ramiro, de vecindad civil común, deshereda a su hijo Óscar por maltrato de obra, alegando que este cortó todo trato con él hace diez años por su exclusiva voluntad. Los herederos no alegan ni prueban que esa falta de relación causara a Don Ramiro daño físico o psicológico alguno. Según la doctrina del Tribunal Supremo, ¿hay justa causa de desheredación?",
+    "options": [
+      "No: el daño al causante, de entidad suficiente, debe alegarse y probarse; no se presume.",
+      "Sí: la ausencia continuada de relación imputable al hijo es causa autónoma en el Código Civil.",
+      "Sí: tras diez años sin trato, el daño psicológico del padre se presume salvo prueba en contrario."
+    ],
+    "correct": 0,
+    "clave": "En Derecho común la falta de relación solo es maltrato de obra si, además de absoluta, continuada e imputable en exclusiva al legitimario, causa un daño que debe alegarse y probarse (STS 24-5-2022). La causa autónoma sin prueba del daño es propia de Cataluña (art. 451-17.2.e CCCat).",
+    "pagina": 63,
+    "cita": "Que cause un daño físico o psicológico al causante de entidad suficiente, que debe alegarse y probarse (no se presume)."
+  },
+  {
+    "id": "c-k-5.2-01",
+    "apdo": "5.2",
+    "stem": "Don Germán, de vecindad civil común, fallece sin descendientes. Le sobreviven sus padres y su esposa, Doña Elvira, de la que no estaba separado. ¿Qué legítimas corresponden a unos y a otra?",
+    "options": [
+      "A los padres, la mitad del haber; a la viuda, el usufructo de un tercio.",
+      "A los padres, un tercio del haber; a la viuda, el usufructo de dos tercios.",
+      "A los padres, un tercio del haber; a la viuda, el usufructo de la mitad."
+    ],
+    "correct": 2,
+    "clave": "La legítima de los padres es de 1/2, pero de 1/3 si concurren con el viudo (art. 809 CC); el viudo que concurre con ascendientes tiene el usufructo de la mitad (art. 837 CC).",
+    "pagina": 67,
+    "cita": "Causante de vecindad común, sin hijos, con padres y esposa: los padres tienen 1/3 y la viuda el usufructo de la mitad."
+  },
+  {
+    "id": "c-k-5.2-02",
+    "apdo": "5.2",
+    "stem": "Doña Montserrat, de vecindad civil catalana, fallece dejando tres hijos y habiendo instituido heredera universal a una amiga. ¿Qué pueden reclamar los hijos en concepto de legítima?",
+    "options": [
+      "Una cuarta parte en conjunto, configurada como un derecho de crédito.",
+      "Un tercio en conjunto, como cuota de la herencia a partes iguales.",
+      "La mitad como legítima colectiva, que la causante pudo dejar a uno solo."
+    ],
+    "correct": 0,
+    "clave": "En Cataluña la legítima de hijos y descendientes es de 1/4 y se configura como un derecho de crédito que se extingue si no se reclama. La legítima colectiva de 1/2 es la aragonesa.",
+    "pagina": 67,
+    "cita": "Catalana con tres hijos: la legítima global es 1/4 (1/12 cada uno) y es un derecho de crédito."
+  },
+  {
+    "id": "c-k-5.2-03",
+    "apdo": "5.2",
+    "stem": "Doña Amparo, viuda de vecindad civil común, concurre a la herencia de su marido con los dos hijos de ambos, instituidos herederos. Se plantea sustituir su usufructo legitimario por un capital en efectivo. ¿A quién corresponde decidir la conmutación?",
+    "options": [
+      "A la viuda, que elige libremente entre la renta, los productos o el capital.",
+      "A los herederos, si bien la forma se acuerda con la viuda o la fija el juez.",
+      "Al juez en todo caso, a petición de la viuda o de cualquiera de los herederos."
+    ],
+    "correct": 1,
+    "clave": "El usufructo del viudo es conmutable por una renta vitalicia, los productos de determinados bienes o un capital en efectivo: deciden los herederos, aunque la forma se acuerda con el viudo o, en su defecto, la fija el juez (arts. 839-840 CC).",
+    "pagina": 66,
+    "cita": "deciden los herederos, aunque la forma se acuerda con el viudo o, en su defecto, la fija el juez (arts. 839-840)"
+  },
+  {
+    "id": "c-k-5.3-01",
+    "apdo": "5.3",
+    "stem": "Doña Herminia, al amparo del art. 808 CC, dispone a favor de su hijo Raúl, que tiene una discapacidad, de la legítima estricta de sus otros dos hijos, sin añadir ninguna otra previsión. Fallecida la madre, Raúl quiere donar a un amigo un inmueble recibido de esa porción. ¿Puede hacerlo?",
+    "options": [
+      "No: de esa porción solo puede disponer a título oneroso entre vivos para sus necesidades.",
+      "Sí: lo recibido por la vía del art. 808 lo adquiere en pleno dominio y libre de gravamen.",
+      "No por donación, aunque sí puede dejarlo en su testamento a la persona que él elija."
+    ],
+    "correct": 0,
+    "clave": "Lo recibido de la legítima estricta de los demás queda gravado, salvo disposición contraria del testador, con sustitución fideicomisaria de residuo: el beneficiario puede disponer a título oneroso inter vivos, pero no a título gratuito ni por testamento (art. 808 CC).",
+    "pagina": 68,
+    "cita": "el beneficiario puede disponer a título oneroso inter vivos para atender sus necesidades, pero no a título gratuito ni por testamento"
+  },
+  {
+    "id": "c-k-5.3-02",
+    "apdo": "5.3",
+    "stem": "Doña Fuensanta, de vecindad civil común, tiene dos hijos, Marcos y Sara, y un nieto con discapacidad, Hugo, hijo de Marcos. Viviendo Marcos, quiere disponer a favor de Hugo de la legítima estricta de sus dos hijos, invocando el art. 808 CC. ¿Es posible?",
+    "options": [
+      "Sí: el art. 808 permite favorecer a cualquier descendiente que tenga discapacidad.",
+      "No: Hugo no es legitimario de su abuela mientras viva su padre, y el art. 808 lo exige.",
+      "Sí, siempre que se grave con sustitución fideicomisaria de residuo a favor de los hijos."
+    ],
+    "correct": 1,
+    "clave": "La facultad del art. 808 CC solo opera a favor de un legitimario con discapacidad; el nieto cuyo padre vive no es legitimario del abuelo (con la Ley 41/2003 sí era posible).",
+    "pagina": 68,
+    "cita": "Solo a favor de un legitimario con discapacidad: no del nieto con discapacidad cuyo padre vive (no es legitimario del abuelo; con la Ley 41/2003 sí podía)."
+  },
+  {
+    "id": "c-k-5.4-01",
+    "apdo": "5.4",
+    "stem": "Don Fermín, de vecindad civil común, fallece dejando dos hijos. Sus bienes valen 420.000 €, sus deudas ascienden a 60.000 € y en vida donó 90.000 € a un amigo. ¿Cuál es la base de cálculo de la legítima y a cuánto asciende la legítima global de los hijos?",
+    "options": [
+      "Base de 360.000 €; legítima de los hijos de 240.000 €.",
+      "Base de 510.000 €; legítima de los hijos de 340.000 €.",
+      "Base de 450.000 €; legítima de los hijos de 300.000 €."
+    ],
+    "correct": 2,
+    "clave": "Computación (art. 818 CC): relictum líquido (420.000 − 60.000 = 360.000) más el valor de todas las donaciones, también a extraños (90.000) = 450.000; la legítima de los hijos es de 2/3 (art. 808 CC) = 300.000.",
+    "pagina": 70,
+    "cita": "Relictum de 300, deudas de 60 y donación a un amigo de 60: base de cálculo 300 (240 + 60); legítima de los hijos 200."
+  },
+  {
+    "id": "c-k-5.4-02",
+    "apdo": "5.4",
+    "stem": "Para cubrir la legítima de Lucas es preciso reducir disposiciones inoficiosas. Su padre ordenó dos legados en el testamento, sin declarar preferente ninguno, y había hecho dos donaciones a extraños, una en 2015 y otra en 2021. ¿En qué orden se practica la reducción?",
+    "options": [
+      "Primero los legados, a prorrata; si no basta, la donación de 2021 y después la de 2015.",
+      "Primero los legados, a prorrata; si no basta, la donación de 2015 y después la de 2021.",
+      "Primero las dos donaciones, a prorrata; si no basta, los legados por su orden en el testamento."
+    ],
+    "correct": 0,
+    "clave": "Art. 820 CC: se respetan las donaciones mientras pueda cubrirse la legítima reduciendo los legados, a prorrata; si no basta, se reducen las donaciones empezando por las de fecha más reciente (art. 656 CC).",
+    "pagina": 70,
+    "cita": "Hay que reducir para pagar la legítima: primero los legados (a prorrata), después las donaciones, de la más reciente a la más antigua."
+  },
+  {
+    "id": "c-k-5.5-01",
+    "apdo": "5.5",
+    "stem": "Don Iker, de vecindad civil vasca, designa a su hija Ane sucesora en el caserío familiar mediante pacto sucesorio. Años después otorga un testamento en el que deja ese mismo caserío a su hijo Unai. Conforme a la Ley 5/2015, de Derecho Civil Vasco, ¿qué disposición prevalece?",
+    "options": [
+      "El testamento, porque es posterior y toda disposición mortis causa es esencialmente revocable.",
+      "El pacto sucesorio, porque el testamento no lo revoca y queda sin efecto en lo que lo contradiga.",
+      "Ninguna, porque los contratos sobre la herencia futura son nulos y se abre la sucesión legal."
+    ],
+    "correct": 1,
+    "clave": "En el Derecho civil vasco el testamento no revoca el pacto sucesorio, y el pacto deja sin efecto el testamento que lo contradiga (Ley 5/2015).",
+    "pagina": 70,
+    "cita": "El testamento no revoca el pacto, pero el pacto deja sin efecto el testamento que lo contradiga."
+  },
+  {
+    "id": "c-k-5.5-02",
+    "apdo": "5.5",
+    "stem": "Sergio, de vecindad civil común, firma con su madre una escritura pública en la que renuncia a la legítima que le corresponda en su futura herencia, a cambio de 50.000 € que recibe en ese acto. Fallecida la madre, ¿qué valor tiene esa renuncia?",
+    "options": [
+      "Es válida, porque se otorgó en escritura pública y medió una contraprestación.",
+      "Es válida como «definición», al haber recibido Sergio una atribución en vida.",
+      "Es nula: el Código Civil no admite renunciar a la legítima futura ni transigir sobre ella."
+    ],
+    "correct": 2,
+    "clave": "Es nula la renuncia o transacción sobre la legítima futura entre el que la debe y sus herederos forzosos (art. 816 CC). La «definición» es una figura del Derecho balear, no del Derecho común.",
+    "pagina": 71,
+    "cita": "Hijo que renuncia en vida a la legítima futura de su madre (Derecho común): renuncia nula (art. 816)."
+  },
+  {
+    "id": "c-k-5.6-01",
+    "apdo": "5.6",
+    "stem": "Don Eusebio, de vecindad civil común, fallece sin testamento, sin descendientes ni ascendientes. Le sobreviven su esposa, Doña Carmina, con la que convivía, y dos hermanos. ¿Quién hereda abintestato?",
+    "options": [
+      "Doña Carmina hereda todos los bienes, con preferencia a los hermanos.",
+      "Los hermanos heredan, y Doña Carmina tiene el usufructo de dos tercios.",
+      "Doña Carmina y los hermanos heredan por mitad, ella en pleno dominio."
+    ],
+    "correct": 0,
+    "clave": "En la sucesión intestada del CC, a falta de descendientes y ascendientes hereda todo el cónyuge viudo, antes que los colaterales, salvo que estuviera separado legalmente o de hecho (arts. 943-945 CC).",
+    "pagina": 72,
+    "cita": "A falta de descendientes y ascendientes, hereda todo, antes que los colaterales, salvo que estuviera separado legalmente o de hecho."
+  },
+  {
+    "id": "c-k-5.6-02",
+    "apdo": "5.6",
+    "stem": "Nerea, de 16 años, escribe íntegramente de su puño y letra un testamento, lo firma y expresa en él el año, mes y día. ¿Es válido como testamento ológrafo?",
+    "options": [
+      "Sí: puede testar desde los 14 años y el documento cumple los requisitos de forma.",
+      "No: los menores de edad no pueden otorgar testamento en ninguna de sus formas.",
+      "No: puede testar a su edad, pero el ológrafo se reserva a los mayores de edad."
+    ],
+    "correct": 2,
+    "clave": "No pueden testar los menores de 14 años (art. 663 CC), pero el testamento ológrafo solo pueden otorgarlo los mayores de edad (art. 688 CC).",
+    "pagina": 72,
+    "cita": "Ológrafo (arts. 678, 688-693): escrito todo él y firmado por el testador, con expresión del año, mes y día; solo mayores de edad."
+  },
+  {
+    "id": "c-k-6.1-01",
+    "apdo": "6.1",
+    "stem": "Marta Soler Pujol, mayor de edad, quiere pasar a llamarse Marta Pujol Soler. Conforme a la Ley 20/2011, del Registro Civil, ¿cómo puede conseguirlo?",
+    "options": [
+      "Mediante expediente ante el Encargado, acreditando el uso habitual del nuevo orden.",
+      "Mediante declaración de voluntad ante el Encargado, sin necesidad de expediente.",
+      "Mediante Orden del Ministerio de Justicia, previa solicitud motivada de la interesada."
+    ],
+    "correct": 1,
+    "clave": "Invertir el orden de los apellidos es uno de los cambios que el art. 53 LRC permite por simple declaración de voluntad ante el Encargado, sin expediente.",
+    "pagina": 76,
+    "cita": "Invertir el orden de los propios apellidos: basta declaración de voluntad ante el Encargado (art. 53), sin expediente."
+  },
+  {
+    "id": "c-k-6.1-02",
+    "apdo": "6.1",
+    "stem": "Doña Aurora promueve expediente para cambiar un apellido que le ocasiona graves inconvenientes. Reconoce que nunca ha usado el apellido que propone en su lugar. ¿Impide esa falta de uso habitual el cambio?",
+    "options": [
+      "No: en ese caso bastan la pertenencia legítima del apellido y que no resulten de la misma línea.",
+      "Sí: la situación de hecho es un requisito del art. 54.2 LRC que no admite excepción alguna.",
+      "No: en ese caso el cambio se autoriza sin exigir ninguno de los requisitos del art. 54.2 LRC."
+    ],
+    "correct": 0,
+    "clave": "Art. 54.4 LRC: para cambiar un apellido contrario a la dignidad o que ocasione graves inconvenientes no hace falta el uso habitual; bastan la pertenencia legítima y que los apellidos resultantes no provengan de la misma línea.",
+    "pagina": 75,
+    "cita": "art. 54.4: no hace falta el uso habitual (bastan b y c) para cambiar un apellido contrario a la dignidad o que ocasione graves inconvenientes"
+  },
+  {
+    "id": "c-k-6.1-03",
+    "apdo": "6.1",
+    "stem": "Rubén y Celia quieren inscribir a su hijo recién nacido con tres nombres simples: «Juan Pedro Luis». Conforme al art. 51 LRC, ¿es admisible?",
+    "options": [
+      "Sí: la libertad de elección del nombre no está sujeta a ningún límite numérico.",
+      "Sí: el límite legal es de tres nombres simples o de dos nombres compuestos.",
+      "No: no pueden imponerse más de dos nombres simples o uno compuesto."
+    ],
+    "correct": 2,
+    "clave": "El art. 51 LRC consagra la libertad de elección del nombre, pero con límites: no más de dos nombres simples o uno compuesto.",
+    "pagina": 76,
+    "cita": "no más de dos nombres simples o uno compuesto; no el mismo que un hermano vivo (salvo que haya fallecido)"
+  },
+  {
+    "id": "c-k-6.2-01",
+    "apdo": "6.2",
+    "stem": "¿Qué declaró la STC 99/2019, de 18 de julio, sobre el art. 1.1 de la Ley 3/2007, que reservaba la rectificación registral del sexo a los mayores de edad?",
+    "options": [
+      "Que es constitucional, porque exigir la mayoría de edad es una medida proporcionada y justificada.",
+      "Que es inconstitucional en cuanto excluye a los menores maduros y en situación estable de transexualidad.",
+      "Que es inconstitucional y nulo, de modo que cualquier menor puede rectificar su sexo sin más requisitos."
+    ],
+    "correct": 1,
+    "clave": "La STC 99/2019 declaró inconstitucional el art. 1.1 de la Ley 3/2007 en la medida en que se aplica a todos los menores sin un cauce para los que tienen suficiente madurez y una situación estable de transexualidad (arts. 18.1 y 10.1 CE).",
+    "pagina": 77,
+    "cita": "sin habilitar un cauce de individualización de aquellos menores de edad con suficiente madurez y en una situación estable de transexualidad"
+  },
+  {
+    "id": "c-k-6.2-02",
+    "apdo": "6.2",
+    "stem": "Bajo la Ley 3/2007, de 15 de marzo (hoy derogada por la Ley 4/2023), ¿qué se exigía al español mayor de edad para rectificar la mención registral de su sexo?",
+    "options": [
+      "Informe de disforia de género y dos años de tratamiento médico, sin cirugía de reasignación.",
+      "Informe de disforia de género y cirugía de reasignación sexual completa, sin plazo alguno.",
+      "Dos comparecencias ante el Encargado en un máximo de tres meses, sin informe médico alguno."
+    ],
+    "correct": 0,
+    "clave": "La Ley 3/2007 exigía informe médico o psicológico de disforia de género y 2 años de tratamiento médico (salvo razones de salud o edad), sin exigir cirugía de reasignación. La doble comparecencia sin informes es el sistema de la Ley 4/2023.",
+    "pagina": 77,
+    "cita": "exigía informe médico o psicológico de disforia de género y 2 años de tratamiento médico (salvo razones de salud o edad), sin exigir cirugía de reasignación"
+  },
+  {
+    "id": "c-k-6.3-01",
+    "apdo": "6.3",
+    "stem": "Irati, de 13 años y nacionalidad española, quiere rectificar la mención registral de su sexo. Conforme al art. 43 de la Ley 4/2023, ¿cómo puede hacerlo?",
+    "options": [
+      "Por sí misma ante el Registro Civil, asistida por sus representantes legales.",
+      "No puede rectificar el sexo; a su edad solo cabe el cambio de nombre.",
+      "Solo con autorización judicial, en expediente de jurisdicción voluntaria."
+    ],
+    "correct": 2,
+    "clave": "Art. 43 Ley 4/2023: de 12 a 14 años, solo con autorización judicial (arts. 26 bis a 26 sexies LJV); de 14 a 16, por sí mismos asistidos por sus representantes; los menores de 12 solo pueden cambiar el nombre.",
+    "pagina": 80,
+    "cita": "Menor de 13 años: necesita autorización judicial; menor de 11: solo puede cambiar de nombre."
+  },
+  {
+    "id": "c-k-6.3-02",
+    "apdo": "6.3",
+    "stem": "Noa obtuvo la rectificación registral de la mención de su sexo conforme a la Ley 4/2023 y ahora desea recuperar la mención anterior. ¿Cuándo y cómo puede hacerlo?",
+    "options": [
+      "Pasados tres meses desde la inscripción, mediante una única comparecencia.",
+      "Pasados seis meses desde la inscripción, por el mismo procedimiento.",
+      "En cualquier momento, pero siempre con aprobación judicial previa."
+    ],
+    "correct": 1,
+    "clave": "Art. 47 Ley 4/2023: la reversión cabe pasados 6 meses desde la inscripción, por el mismo procedimiento; solo una nueva rectificación posterior requiere aprobación judicial.",
+    "pagina": 79,
+    "cita": "Pasados 6 meses desde la inscripción, por el mismo procedimiento; se recupera la mención anterior."
+  },
+  {
+    "id": "c-k-6.4-01",
+    "apdo": "6.4",
+    "stem": "En los asuntos Mennesson y Labassee c. Francia (2014), sobre menores nacidos en EE. UU. por gestación por sustitución con material genético del padre comitente, ¿qué vulneración del art. 8 CEDH apreció el TEDH al negarse todo reconocimiento de la filiación?",
+    "options": [
+      "La del derecho a la vida privada de los menores, por afectar a su identidad.",
+      "La del derecho a la vida familiar de los padres comitentes con los menores.",
+      "La del derecho de los comitentes a fundar una familia, que ese precepto garantiza."
+    ],
+    "correct": 0,
+    "clave": "El TEDH entendió que no se vulneraba la vida familiar de los padres (ya convivían), pero sí la vida privada del menor (identidad, nacionalidad, derechos sucesorios) al negar todo reconocimiento de la filiación habiendo vínculo biológico con el padre. El art. 8 no garantiza un derecho a fundar una familia.",
+    "pagina": 83,
+    "cita": "¿Qué derecho del menor vulnera, según el TEDH, negar toda filiación con el padre biológico? Su vida privada (identidad), no la vida familiar de los padres."
+  },
+  {
+    "id": "c-k-6.4-02",
+    "apdo": "6.4",
+    "stem": "Doña Inés y Don Álvaro celebran un contrato de gestación por sustitución; el embrión se formó con óvulos de Doña Inés. Según el art. 10.2 de la Ley 14/2006 (LTRHA), ¿cómo se determina la filiación materna del nacido?",
+    "options": [
+      "Por el vínculo genético: es madre quien aportó el óvulo.",
+      "Por el contrato: es madre la comitente designada en él.",
+      "Por el parto: es madre la mujer que ha gestado al niño."
+    ],
+    "correct": 2,
+    "clave": "Art. 10.2 LTRHA: la filiación de los nacidos por gestación de sustitución se determina por el parto; para la madre comitente, aun genética, la vía ordinaria es la adopción.",
+    "pagina": 81,
+    "cita": "la filiación de los nacidos por gestación de sustitución será determinada por el parto"
+  },
+  {
+    "id": "c-k-6.5-01",
+    "apdo": "6.5",
+    "stem": "Conforme al modelo de la Ley 20/2011, ya plenamente en vigor, ¿quién desempeña la función de Encargado del Registro Civil?",
+    "options": [
+      "Un juez de primera instancia o de paz, con dependencia funcional de la DGSJFP.",
+      "Un letrado de la Administración de Justicia, con dependencia funcional de la DGSJFP.",
+      "Un notario o un registrador de la propiedad, con dependencia funcional de la DGSJFP."
+    ],
+    "correct": 1,
+    "clave": "El Registro Civil de la Ley 20/2011 está desjudicializado: los encargados ya no son jueces de primera instancia y de paz, sino letrados de la Administración de Justicia, bajo la dependencia funcional de la DGSJFP.",
+    "pagina": 85,
+    "cita": "los encargados ya no son jueces de primera instancia y de paz, sino letrados de la Administración de Justicia"
+  },
+  {
+    "id": "c-k-6.5-02",
+    "apdo": "6.5",
+    "stem": "Pablo y Rut contraen matrimonio civil el 3 de mayo y su inscripción en el Registro Civil se practica el 20 de junio. ¿Desde cuándo se produce el cambio de estado civil?",
+    "options": [
+      "Desde la celebración, el 3 de mayo: la inscripción del matrimonio no es constitutiva.",
+      "Desde la inscripción, el 20 de junio: es constitutiva, como la del cambio de apellidos.",
+      "Desde la aprobación del expediente previo: celebración e inscripción solo lo publican."
+    ],
+    "correct": 0,
+    "clave": "La inscripción del matrimonio hace fe de este y produce el pleno reconocimiento de sus efectos civiles frente a terceros de buena fe (art. 59.4 LRC; art. 61 CC), pero no es constitutiva: el cambio de estado se produce desde la celebración.",
+    "pagina": 85,
+    "cita": "pero no es constitutiva: el cambio de estado se produce desde la celebración"
+  }
+]

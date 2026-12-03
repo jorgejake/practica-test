@@ -1,0 +1,58 @@
+// Prepara los materiales para escribir y revisar las preguntas nuevas:
+// apuntes troceados por páginas y lista de preguntas reales ya existentes por bloque de trabajo.
+import { readFileSync, writeFileSync } from 'node:fs';
+import { SUBJECTS } from './topics.mjs';
+
+const HY = '‐';
+const clean = (t) => t.replace(new RegExp(HY + '\s*\n\s*', 'g'), '').replace(new RegExp(HY + ' ', 'g'), '').replaceAll(HY, '-');
+
+const CHUNKS = {
+  civil: [['m1-2', ['1', '2']], ['m3-4', ['3', '4']], ['m5-6', ['5', '6']], ['m7-8', ['7', '8']]],
+  procesal: [['b1', ['1']], ['b3a', ['3'], ['3.1', '3.2', '3.3', '3.4', '3.5', '3.6', '3.7']], ['b3b', ['3'], ['3.8', '3.9', '3.10', '3.11', '3.12', '3.13']], ['b2-5', ['2', '5']]],
+};
+const FILES = { civil: 'raw/ap-civil.txt', procesal: 'raw/ap-proc.txt' };
+const TARGET = { civil: 100, procesal: 100 };
+
+const summary = [];
+for (const subj of Object.values(SUBJECTS)) {
+  const pages = readFileSync(FILES[subj.id], 'utf8').split('\f').map(clean);
+  const data = JSON.parse(readFileSync(`data/${subj.id}.json`, 'utf8'));
+  const allApdos = subj.topics.flatMap((t) => t.apdos.map(([id, title, page]) => ({ id, title, page, topic: t.id })));
+  const freq = Object.fromEntries(allApdos.map((a) => [a.id, 0]));
+  for (const q of data.questions) if (q.k === 'r' && q.a) freq[q.a] += q.src.length;
+  // Reparto: mínimo 2 por apartado y el resto en proporción a lo que cae.
+  const totalFreq = Object.values(freq).reduce((a, b) => a + b, 0);
+  const spare = TARGET[subj.id] - allApdos.length * 2;
+  const quota = Object.fromEntries(allApdos.map((a) => [a.id, 2 + Math.round((freq[a.id] / totalFreq) * spare)]));
+
+  for (const [name, topics, only] of CHUNKS[subj.id]) {
+    const apdos = allApdos.filter((a) => topics.includes(a.topic) && (!only || only.includes(a.id)));
+    // Páginas de cada apartado: desde la suya hasta donde empieza el siguiente (incluida, por si la comparten).
+    const annex = pages.findIndex((p, i) => i > 4 && /^Anexo · Las preguntas de examen/m.test(p.slice(0, 200)));
+    const wanted = new Set();
+    for (const ap of apdos) {
+      const after = allApdos[allApdos.indexOf(ap) + 1];
+      const end = after ? after.page : annex > 0 ? annex : pages.length;
+      for (let n = ap.page; n <= end; n++) wanted.add(n);
+    }
+    const nums = [...wanted].sort((x, y) => x - y);
+    const first = nums[0];
+    const last = nums.at(-1);
+    const body = nums.map((n) => `
+
+=== PÁGINA ${n} ===
+${pages[n - 1].trim()}`);
+    writeFileSync(`work/${subj.id}-${name}-apuntes.txt`, body.join(''));
+
+    const ids = new Set(apdos.map((a) => a.id));
+    const existing = data.questions.filter((q) => q.k === 'r' && ids.has(q.a));
+    const lines = existing.map((q) => `[${q.a}] ${q.s}\n${q.o.map((o, i) => `   ${'abcd'[i]}) ${o}${i === q.c ? '   ← CORRECTA' : ''}`).join('\n')}`);
+    writeFileSync(`work/${subj.id}-${name}-reales.txt`, lines.join('\n\n'));
+
+    const plan = apdos.map((a) => `- ${a.id} ${a.title} (desde pág. ${a.page}; ha caído ${freq[a.id]} veces): ${quota[a.id]} preguntas`);
+    const total = apdos.reduce((s, a) => s + quota[a.id], 0);
+    writeFileSync(`work/${subj.id}-${name}-plan.txt`, plan.join('\n') + `\n\nTotal: ${total} preguntas`);
+    summary.push(`${subj.id}-${name}: págs ${first}-${last}, ${existing.length} reales, ${total} nuevas`);
+  }
+}
+console.log(summary.join('\n'));

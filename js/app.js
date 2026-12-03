@@ -1,0 +1,760 @@
+// Pantallas y navegación.
+// La navegación es jerárquica, como en Ajustes de iOS: Inicio → asignatura → tema o examen.
+// La asignatura va siempre en la dirección (#/civil/temas), nunca en un estado oculto.
+import { state, save, exportData, importData, resetProgress, requestPersistence } from './store.js';
+import * as E from './engine.js';
+
+const $view = document.getElementById('view');
+const $toast = document.getElementById('toast');
+
+const DATA = {}; // id de asignatura → datos con índices
+let session = null; // tanda de práctica en curso (solo en memoria)
+let gridOpen = false;
+let showAllReview = false;
+let lastDepth = 0;
+
+/* ---------- utilidades ---------- */
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const nota = (n) => n.toLocaleString('es-ES', { minimumFractionDigits: Number.isInteger(n) ? 0 : 1, maximumFractionDigits: 2 });
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+const LETTERS = 'abcd';
+
+const ICON = {
+  settings: '<path d="M4.5 7.5h9M18.5 7.5h1M4.5 16.5h1M10.5 16.5h9"/><circle cx="16" cy="7.5" r="2.25"/><circle cx="8" cy="16.5" r="2.25"/>',
+  close: '<path d="M7 7l10 10M17 7 7 17"/>',
+  check: '<path d="M6 12.5l4 4L18 8"/>',
+  back: '<path d="M14.5 5 8 12l6.5 7"/>',
+  clock: '<circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/>',
+  grid: '<path d="M5 5h5v5H5zM14 5h5v5h-5zM5 14h5v5H5zM14 14h5v5h-5z"/>',
+  book: '<path d="M5 5.5A1.5 1.5 0 0 1 6.5 4H19v13H6.5A1.5 1.5 0 0 0 5 18.5zM5 18.5A1.5 1.5 0 0 0 6.5 20H19"/>',
+};
+const icon = (name) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[name]}</svg>`;
+const CHEV = '<svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg>';
+
+/** Anillo de dominio. Con `label`, escribe el porcentaje dentro. */
+function ring(pct, size, width, label = false) {
+  const r = (size - width) / 2;
+  const c = 2 * Math.PI * r;
+  const mid = size / 2;
+  return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img" aria-label="${pct} % dominado">
+    <circle class="ring-track" cx="${mid}" cy="${mid}" r="${r}" stroke-width="${width}"/>
+    ${pct > 0 ? `<circle class="ring-val" cx="${mid}" cy="${mid}" r="${r}" stroke-width="${width}" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - pct / 100)}" transform="rotate(-90 ${mid} ${mid})"/>` : ''}
+    ${label ? `<text x="50%" y="50%" dy="0.35em" text-anchor="middle">${pct}%</text>` : ''}
+  </svg>`;
+}
+
+function toast(html, ms = 2600) {
+  $toast.innerHTML = html;
+  $toast.hidden = false;
+  clearTimeout(toast.t);
+  if (ms) toast.t = setTimeout(() => { $toast.hidden = true; }, ms);
+}
+
+/* ---------- datos ---------- */
+
+async function loadData() {
+  const ids = ['civil', 'procesal'];
+  const all = await Promise.all(ids.map((id) => fetch(`data/${id}.json`).then((r) => {
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  })));
+  for (const d of all) {
+    d.byId = new Map(d.questions.map((q) => [q.id, q]));
+    d.apdo = new Map();
+    for (const t of d.topics) for (const a of t.apdos) d.apdo.set(a.id, { ...a, topic: t });
+    d.examWeight = {};
+    for (const q of d.questions) if (q.k === 'r' && q.a) d.examWeight[q.a] = (d.examWeight[q.a] || 0) + q.src.length;
+    d.units = `${d.unit.toLowerCase()}s`;
+    DATA[d.id] = d;
+  }
+}
+
+const OUT = { id: 'x', title: 'Bloques que ya no entran en examen', apdos: [] };
+
+/** Temas visibles: los del programa y, si el ajuste lo pide, el cajón de lo que ya no entra. */
+function topicsOf(d) {
+  return state.settings.ne && d.questions.some((q) => !q.t) ? [...d.topics, OUT] : d.topics;
+}
+const pool = (d) => E.inScope(d.questions);
+const topicQs = (d, topicId) => pool(d).filter((q) => (topicId === 'x' ? !q.t : q.t === topicId));
+const topicLabel = (d, t) => (t.id === 'x' ? 'Fuera de programa' : `${d.unit} ${t.id}`);
+const learningIn = (qs) => qs.filter((q) => state.prog[q.id] && state.prog[q.id].b < E.MASTERED).length;
+
+function scopePool(scope) {
+  const d = DATA[scope.s];
+  if (scope.kind === 'topic') return topicQs(d, scope.id);
+  if (scope.kind === 'apdo') return pool(d).filter((q) => q.a === scope.id);
+  return pool(d);
+}
+function scopeName(scope) {
+  const d = DATA[scope.s];
+  if (scope.kind === 'topic') return scope.id === 'x' ? 'Fuera de programa' : `${d.unit} ${scope.id}`;
+  if (scope.kind === 'apdo') return `Apartado ${scope.id}`;
+  if (scope.kind === 'review') return `Repaso · ${d.short}`;
+  return d.name;
+}
+
+/* ---------- piezas comunes ---------- */
+
+function nav({ back, backLabel, action = '' } = {}) {
+  return `<header class="nav">
+    ${back ? `<a class="nav-back" href="${back}">${icon('back')}<span>${esc(backLabel)}</span></a>` : '<span></span>'}
+    ${action}
+  </header>`;
+}
+
+function sourceTag(q) {
+  if (q.k === 'c') return '<span class="tag tag-claude">Pregunta nueva · Claude</span>';
+  const [code, n] = q.src[0];
+  const times = q.src.length > 1 ? ` · ha caído ${q.src.length} veces` : '';
+  return `<span class="tag">Examen ${esc(code)}, n.º ${n}${times}</span>`;
+}
+
+function refLine(d, q) {
+  if (!q.a) return '<p class="fb-ref">Bloque que ya no entra en examen. Los apuntes no lo tratan.</p>';
+  const a = d.apdo.get(q.a);
+  const extra = q.a2 ? ` (también ${q.a2.join(', ')})` : '';
+  return `<p class="fb-ref">${icon('book')}<span>Apuntes ${esc(q.a)}${extra} · ${esc(a.title)} · ${q.p ? 'pág.' : 'desde la pág.'} ${q.p || a.page}</span></p>`;
+}
+
+/** Explicación de una pregunta: la misma al acertar y al fallar. */
+function explanation(d, q) {
+  const notes = [];
+  if (q.m?.includes('M')) notes.push('Fuera de doctrina: la respuesta sale de la ley, no de los documentos del curso.');
+  if (q.m?.includes('R')) notes.push('Respuesta razonada: no hay solucionario oficial y la ley no la resuelve de forma literal.');
+  if (q.k === 'c') notes.push('Escrita por Claude a partir de los apuntes. Si dudas, compruébala en la página citada.');
+  return `<p class="fb-clave">${esc(q.e)}</p>
+    ${q.n ? `<p class="fb-more">${esc(q.n)}</p>` : ''}
+    ${q.cita ? `<blockquote class="fb-cita">${esc(q.cita)}</blockquote>` : ''}
+    ${q.x ? `<p class="fb-more">${esc(q.x)}</p>` : ''}
+    ${refLine(d, q)}
+    ${notes.map((t) => `<p class="fb-note">${t}</p>`).join('')}`;
+}
+
+/**
+ * Lista de opciones. `perm[i]` es el índice original de la opción que se muestra en la posición i.
+ * mode: 'ask' (se puede contestar), 'reveal' (corregida), 'exam' (se marca sin corregir).
+ */
+function options(q, perm, picked, mode) {
+  return `<div class="opts" role="group" aria-label="Opciones">${perm.map((orig, i) => {
+    let cls = 'opt';
+    let mark = LETTERS[i];
+    let attrs = `data-act="pick" data-i="${i}"`;
+    if (mode === 'reveal') {
+      attrs = 'disabled';
+      if (orig === q.c) { cls += ' is-correct'; mark = icon('check'); }
+      else if (i === picked) { cls += ' is-wrong'; mark = icon('close'); }
+      else cls += ' is-dim';
+    } else if (mode === 'exam' && i === picked) {
+      cls += ' is-selected';
+      attrs += ' aria-pressed="true"';
+    }
+    return `<button class="${cls}" ${attrs}><span class="opt-k">${mark}</span><span class="opt-t">${esc(q.o[orig])}</span></button>`;
+  }).join('')}</div>`;
+}
+
+const identity = (q) => q.o.map((_, i) => i);
+
+/* ---------- inicio ---------- */
+
+function subjectCard(d) {
+  const qs = pool(d);
+  const m = E.mastery(qs);
+  const learning = learningIn(qs);
+  const started = m.done + learning > 0;
+  const nTopics = topicsOf(d).length;
+  return `<section class="card subject" data-subject="${d.id}">
+    <div class="subject-head">
+      ${ring(m.pct, 60, 7, true)}
+      <div>
+        <h2>${esc(d.name)}</h2>
+        <p class="meta">${started ? `${plural(m.done, 'dominada', 'dominadas')} · ${learning} en práctica, de ${m.n}` : `${m.n} preguntas`}</p>
+      </div>
+    </div>
+    <button class="btn btn-primary" data-act="start" data-s="${d.id}" data-kind="all">Practicar</button>
+    <ul class="rows">
+      ${m.review ? `<li><button class="row" data-act="start" data-s="${d.id}" data-kind="review">
+        <span class="row-title">Repasar</span><span class="row-detail"><span class="badge">${m.review}</span></span>${CHEV}</button></li>` : ''}
+      <li><a class="row" href="#/${d.id}/temas"><span class="row-title">Temas</span><span class="row-detail">${nTopics} ${d.units}</span>${CHEV}</a></li>
+      <li><a class="row" href="#/${d.id}/examenes"><span class="row-title">Exámenes</span><span class="row-detail">${d.exams.length} convocatorias</span>${CHEV}</a></li>
+    </ul>
+  </section>`;
+}
+
+function viewHome() {
+  const exam = state.exam && !state.exam.done ? state.exam : null;
+  const anyProgress = Object.keys(state.prog).length > 0;
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) && !navigator.standalone && !state.settings.hintOff;
+  return `${nav({ action: `<a class="nav-btn" href="#/ajustes" aria-label="Ajustes">${icon('settings')}</a>` })}
+    <h1>Práctica</h1>
+    <p class="sub">Elige asignatura y practica. Cada tanda son ${state.settings.size} preguntas.</p>
+    ${exam ? `<a class="card banner" href="#/examen" data-subject="${exam.subject}">
+      <span><strong>Examen a medias</strong><small>${esc(DATA[exam.subject].short)} · ${esc(exam.title)}</small></span>
+      <span class="banner-go">Seguir</span></a>` : ''}
+    ${Object.values(DATA).map(subjectCard).join('')}
+    ${anyProgress ? '' : '<p class="foot">Una pregunta queda dominada cuando la aciertas dos días distintos. Las falladas vuelven solas hasta que salen bien.</p>'}
+    ${ios ? `<p class="foot">Para usarla sin conexión, pulsa Compartir en Safari y elige «Añadir a pantalla de inicio».
+      <button class="link" data-act="hint-off">Entendido</button></p>` : ''}`;
+}
+
+/* ---------- temas ---------- */
+
+function viewTopics(d) {
+  return `${nav({ back: '#/', backLabel: 'Inicio' })}
+    <h1>Temas</h1>
+    <p class="sub">${esc(d.name)}</p>
+    <ul class="card rows">
+      ${topicsOf(d).map((t) => {
+        const m = E.mastery(topicQs(d, t.id));
+        return `<li><a class="row row-tall" href="#/${d.id}/tema/${t.id}">
+          <span class="row-icon">${t.id === 'x' ? '·' : t.id}</span>
+          <span class="row-main">
+            <span class="row-title">${esc(t.title)}</span>
+            <span class="row-sub">${plural(m.n, 'pregunta', 'preguntas')} · ${m.pct} % dominado${m.review ? ` · ${m.review} por repasar` : ''}</span>
+          </span>
+          ${ring(m.pct, 24, 4)}${CHEV}
+        </a></li>`;
+      }).join('')}
+    </ul>`;
+}
+
+function viewTopic(d, id) {
+  const t = topicsOf(d).find((x) => x.id === id);
+  if (!t) return viewTopics(d);
+  const qs = topicQs(d, id);
+  const m = E.mastery(qs);
+  return `${nav({ back: `#/${d.id}/temas`, backLabel: 'Temas' })}
+    <h1>${esc(topicLabel(d, t))}</h1>
+    <p class="sub">${esc(t.title)}</p>
+    <section class="card hero">
+      <div class="subject-head">
+        ${ring(m.pct, 60, 7, true)}
+        <div><h2>${m.done} de ${m.n} dominadas</h2><p class="meta">${learningIn(qs)} en práctica${m.review ? ` · ${m.review} por repasar` : ''}</p></div>
+      </div>
+      <button class="btn btn-primary" data-act="start" data-s="${d.id}" data-kind="topic" data-id="${t.id}" ${m.n ? '' : 'disabled'}>Practicar ${id === 'x' ? 'estas preguntas' : `este ${d.unit.toLowerCase()}`}</button>
+    </section>
+    ${t.apdos.length ? `<h3 class="group">Apartados</h3>
+    <ul class="card rows">
+      ${t.apdos.map((a) => {
+        const aq = qs.filter((q) => q.a === a.id);
+        const am = E.mastery(aq);
+        const fell = d.examWeight[a.id] || 0;
+        const meta = aq.length
+          ? `${plural(aq.length, 'pregunta', 'preguntas')} · ${fell ? `ha caído ${plural(fell, 'vez', 'veces')}` : 'aún no ha caído'}`
+          : 'Sin preguntas todavía';
+        return `<li><button class="row row-tall" data-act="start" data-s="${d.id}" data-kind="apdo" data-id="${a.id}" ${aq.length ? '' : 'disabled'}>
+          <span class="row-num">${a.id}</span>
+          <span class="row-main"><span class="row-title">${esc(a.title)}</span><span class="row-sub">${meta}</span></span>
+          ${aq.length ? ring(am.pct, 24, 4) : ''}${CHEV}
+        </button></li>`;
+      }).join('')}
+    </ul>
+    <p class="foot">Toca un apartado para practicar solo sus preguntas.</p>` : ''}`;
+}
+
+/* ---------- tanda de práctica ---------- */
+
+function startSession(scope) {
+  const d = DATA[scope.s];
+  const qs = scopePool(scope);
+  const ids = scope.kind === 'review' ? E.buildReview(qs, state.settings.size) : E.buildSession(qs, state.settings.size, d.examWeight);
+  if (!ids.length) {
+    toast(scope.kind === 'review' ? 'No queda nada por repasar.' : 'No hay preguntas en este apartado.');
+    return;
+  }
+  const scoped = E.mastery(scope.kind === 'review' ? pool(d) : qs);
+  session = {
+    scope,
+    items: ids.map((id, n) => ({ id, n: n + 1 })),
+    i: 0,
+    picked: null,
+    perm: null,
+    first: 0, // aciertos a la primera
+    asked: ids.length,
+    startPct: scoped.pct,
+    startDone: scoped.done,
+    done: false,
+  };
+  setPerm();
+  if (location.hash === '#/tanda') render(true);
+  else location.hash = '#/tanda';
+}
+
+function setPerm() {
+  const q = DATA[session.scope.s].byId.get(session.items[session.i].id);
+  session.perm = q.fix ? identity(q) : E.shuffle(identity(q));
+  session.picked = null;
+  session.open = false;
+}
+
+function viewSession() {
+  if (!session) { location.replace('#/'); return ''; }
+  if (session.done) return viewSummary();
+  const d = DATA[session.scope.s];
+  const item = session.items[session.i];
+  const q = d.byId.get(item.id);
+  const answered = session.picked !== null;
+  const ok = answered && session.perm[session.picked] === q.c;
+  const total = session.items.length;
+  const flagged = !!state.flagged[q.id];
+
+  return `<header class="run-top">
+      <button class="nav-btn" data-act="quit" aria-label="Salir de la tanda">${icon('close')}</button>
+      <span class="run-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${session.i + (answered ? 1 : 0)}">
+        <span style="width:${((session.i + (answered ? 1 : 0)) / total) * 100}%"></span></span>
+      <span class="run-count">${item.retry ? 'Repaso' : `${item.n} / ${session.asked}`}</span>
+    </header>
+    <article class="q">
+      <p class="q-tags">${sourceTag(q)}${item.retry ? '<span class="tag tag-again">Otra vez</span>' : ''}</p>
+      <p class="q-stem${q.s.length > 260 ? ' q-long' : ''}">${esc(q.s)}</p>
+      ${options(q, session.perm, session.picked, answered ? 'reveal' : 'ask')}
+    </article>
+    ${answered ? `<aside class="sheet ${ok ? 'is-ok' : 'is-miss'}" id="sheet">
+      <h2 class="sheet-head">${ok ? 'Correcta' : `La respuesta es la ${LETTERS[session.perm.indexOf(q.c)]}`}</h2>
+      <div class="sheet-body${session.open ? ' is-open' : ''}" id="sheet-body">
+        ${explanation(d, q)}
+        <p class="fb-note">${flagged
+          ? 'Apartada: no volverá a salir. <button class="link" data-act="unflag">Deshacer</button>'
+          : '<button class="link" data-act="flag">¿Te parece dudosa? Apartarla</button>'}</p>
+      </div>
+      <button class="link sheet-more" id="sheet-more" data-act="more" hidden>${session.open ? 'Ocultar la explicación' : 'Ver la explicación completa'}</button>
+      <button class="btn btn-primary" data-act="next">${session.i + 1 < total ? 'Siguiente' : 'Terminar'}</button>
+    </aside>` : ''}`;
+}
+
+function pickPractice(i) {
+  if (session.picked !== null) return;
+  const item = session.items[session.i];
+  const q = DATA[session.scope.s].byId.get(item.id);
+  const ok = session.perm[i] === q.c;
+  session.picked = i;
+  if (!item.retry) {
+    E.record(q, ok);
+    if (ok) session.first++;
+    else {
+      // La fallada vuelve una vez, unas preguntas más adelante.
+      const at = Math.min(session.i + 4, session.items.length);
+      session.items.splice(at, 0, { id: q.id, retry: true });
+    }
+    save();
+  }
+  render(); // sin mover el scroll: la explicación sale en el panel inferior
+}
+
+function nextPractice() {
+  if (session.i + 1 >= session.items.length) session.done = true;
+  else { session.i++; setPerm(); }
+  render(true);
+  window.scrollTo(0, 0);
+}
+
+function viewSummary() {
+  const scope = session.scope;
+  const d = DATA[scope.s];
+  const m = E.mastery(scope.kind === 'review' ? pool(d) : scopePool(scope));
+  const gained = m.done - session.startDone;
+  const pending = E.mastery(pool(d)).review;
+  const where = scope.kind === 'review' ? d.name : scopeName(scope);
+  return `<header class="run-top"><span class="run-count">${esc(scopeName(scope))}</span></header>
+    <section class="result">
+      ${ring(Math.round((session.first / session.asked) * 100), 132, 12)}
+      <h1>${session.first} de ${session.asked}</h1>
+      <p class="sub">acertadas a la primera${gained > 0 ? ` · ${plural(gained, 'dominada nueva', 'dominadas nuevas')}` : ''}</p>
+    </section>
+    <ul class="card rows">
+      <li><span class="row"><span class="row-title">Dominio de ${esc(where)}</span><span class="row-detail">${session.startPct === m.pct ? `${m.pct} %` : `${session.startPct} % → ${m.pct} %`}</span></span></li>
+      ${pending ? `<li><span class="row"><span class="row-title">Por repasar</span><span class="row-detail">${pending}</span></span></li>` : ''}
+    </ul>
+    <div class="stack">
+      <button class="btn btn-primary" data-act="again">Otra tanda</button>
+      ${pending ? `<button class="btn btn-tinted" data-act="start" data-s="${d.id}" data-kind="review">Repasar ${pending === 1 ? 'la pendiente' : `las ${pending} pendientes`}</button>` : ''}
+      <button class="btn btn-plain" data-act="quit">Hecho</button>
+    </div>`;
+}
+
+/* ---------- exámenes ---------- */
+
+const ruleText = (e) => (e.penalty ? `+0,50 por acierto, −${nota(e.penalty)} por fallo` : '+0,50 por acierto, los fallos no restan');
+
+function viewExams(d) {
+  const best = (id) => state.best[`${d.id}:${id}`];
+  const mark = (id) => (best(id) !== undefined ? `<span class="row-detail">${nota(best(id))}</span>` : '');
+  return `${nav({ back: '#/', backLabel: 'Inicio' })}
+    <h1>Exámenes</h1>
+    <p class="sub">${esc(d.name)}</p>
+    <ul class="card rows">
+      <li><a class="row row-tall" href="#/${d.id}/examen/sim">
+        <span class="row-main"><span class="row-title">Simulacro</span><span class="row-sub">20 preguntas mezcladas, con el reparto por ${d.units} del examen real</span></span>
+        ${mark('sim')}${CHEV}
+      </a></li>
+    </ul>
+    <h3 class="group">Convocatorias</h3>
+    <ul class="card rows">
+      ${d.exams.slice().reverse().map((e) => `<li><a class="row row-tall" href="#/${d.id}/examen/${e.id}">
+        <span class="row-main"><span class="row-title">${esc(e.title)}</span><span class="row-sub">${esc(e.sub)}</span></span>
+        ${mark(e.id)}${CHEV}
+      </a></li>`).join('')}
+    </ul>
+    <p class="foot">La cifra a la derecha es tu mejor nota.</p>`;
+}
+
+function examInfo(d, id) {
+  if (id === 'sim') return { id: 'sim', title: 'Simulacro', sub: 'Preguntas reales y nuevas', penalty: 0, main: 20, n: 20 };
+  const e = d.exams.find((x) => x.id === id);
+  return e ? { ...e, n: e.q.length } : null;
+}
+
+function viewExamIntro(d, id) {
+  const e = examInfo(d, id);
+  if (!e) return viewExams(d);
+  const b = state.best[`${d.id}:${id}`];
+  const other = state.exam && !state.exam.done ? state.exam : null;
+  const reserve = e.n - e.main;
+  const kv = (k, v) => `<li><span class="row"><span class="row-title">${k}</span><span class="row-detail">${v}</span></span></li>`;
+  return `${nav({ back: `#/${d.id}/examenes`, backLabel: 'Exámenes' })}
+    <h1>${esc(e.title)}</h1>
+    <p class="sub">${esc(d.name)} · ${esc(e.sub)}</p>
+    <ul class="card rows">
+      ${kv('Preguntas', `${e.main}${reserve ? ` + ${reserve} de reserva` : ''}`)}
+      ${kv('Tiempo', '60 minutos')}
+      ${kv('Corrección', 'Al entregar')}
+      ${b !== undefined ? kv('Tu mejor nota', nota(b)) : ''}
+    </ul>
+    <p class="foot">${ruleText(e)}.${reserve ? ' Las de reserva no puntúan.' : ''}</p>
+    <div class="stack">
+      <button class="btn btn-primary" data-act="exam-start" data-s="${d.id}" data-id="${e.id}">Empezar</button>
+    </div>
+    ${other ? `<p class="foot">Tienes a medias «${esc(other.title)}». Si empiezas este, aquel se descarta.</p>` : ''}`;
+}
+
+function startExam(d, id) {
+  const e = examInfo(d, id);
+  let items;
+  if (id === 'sim') items = E.buildSimulacro(d).map((qid) => ({ id: qid }));
+  else items = e.q.map((entry) => (Array.isArray(entry) ? { id: entry[0], perm: entry[1] } : { id: entry }));
+  state.exam = {
+    subject: d.id, id, title: id === 'sim' ? 'Simulacro' : `${e.title} · ${e.sub}`,
+    penalty: e.penalty, main: e.main, items, ans: items.map(() => null), i: 0, elapsed: 0, done: false,
+  };
+  save();
+  gridOpen = false;
+  location.hash = '#/examen';
+}
+
+const clock = (sec) => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
+
+function timerLabel(x) {
+  const left = Math.max(0, 3600 - x.elapsed);
+  if (state.settings.hideTimer) return 'Tiempo';
+  return left ? clock(left) : 'Tiempo cumplido';
+}
+
+function viewExam() {
+  const x = state.exam;
+  if (!x) { location.replace('#/'); return ''; }
+  const d = DATA[x.subject];
+  if (x.done) return viewExamResult(d, x);
+  const item = x.items[x.i];
+  const q = d.byId.get(item.id);
+  const perm = item.perm || identity(q);
+  const picked = x.ans[x.i] === null ? null : perm.indexOf(x.ans[x.i]);
+  const total = x.items.length;
+  const blanks = x.ans.filter((a) => a === null).length;
+  const last = x.i === total - 1;
+  const tags = [x.i >= x.main ? 'Reserva: no puntúa' : '', q.t ? '' : 'Bloque que ya no entra'].filter(Boolean);
+
+  return `<header class="run-top">
+      <button class="nav-btn" data-act="exam-pause" aria-label="Salir y seguir luego">${icon('close')}</button>
+      <button class="chip" data-act="timer-toggle" aria-label="Mostrar u ocultar el tiempo">${icon('clock')}<span id="timer">${timerLabel(x)}</span></button>
+      <button class="chip" data-act="grid-toggle" aria-expanded="${gridOpen}">${icon('grid')}<span>${x.i + 1} / ${total}</span></button>
+    </header>
+    ${gridOpen ? `<section class="card grid-panel">
+      <div class="grid">${x.items.map((_, i) => `<button class="${x.ans[i] !== null ? 'is-done' : ''}${i === x.i ? ' is-here' : ''}" data-act="exam-go" data-i="${i}">${i + 1}</button>`).join('')}</div>
+      <p class="foot">${blanks ? `Te ${blanks === 1 ? 'queda 1 pregunta' : `quedan ${blanks} preguntas`} sin contestar.` : 'Has contestado todas.'}</p>
+      <button class="btn btn-primary" data-act="exam-submit">Entregar el examen</button>
+    </section>` : ''}
+    <article class="q">
+      ${tags.length ? `<p class="q-tags">${tags.map((t) => `<span class="tag">${t}</span>`).join('')}</p>` : ''}
+      <p class="q-stem${q.s.length > 260 ? ' q-long' : ''}"><span class="q-n">${x.i + 1}.</span> ${esc(q.s)}</p>
+      ${options(q, perm, picked, 'exam')}
+    </article>
+    <footer class="dock">
+      <button class="btn btn-tinted" data-act="exam-go" data-i="${x.i - 1}" ${x.i ? '' : 'disabled'}>Anterior</button>
+      ${last
+        ? '<button class="btn btn-primary" data-act="grid-open">Revisar y entregar</button>'
+        : `<button class="btn btn-primary" data-act="exam-go" data-i="${x.i + 1}">Siguiente</button>`}
+    </footer>`;
+}
+
+function submitExam() {
+  const x = state.exam;
+  const d = DATA[x.subject];
+  x.items.forEach((it, i) => {
+    if (x.ans[i] !== null) E.record(d.byId.get(it.id), x.ans[i] === d.byId.get(it.id).c);
+  });
+  const r = E.scoreExam(x, d.byId);
+  x.done = true;
+  x.result = r;
+  const key = `${x.subject}:${x.id}`;
+  x.record = state.best[key] === undefined || r.nota > state.best[key];
+  if (x.record) state.best[key] = r.nota;
+  save();
+  gridOpen = false;
+  showAllReview = false;
+  render(true);
+  window.scrollTo(0, 0);
+}
+
+function viewExamResult(d, x) {
+  const r = x.result;
+  const rows = x.items.map((it, i) => {
+    const q = d.byId.get(it.id);
+    const a = x.ans[i];
+    return { q, i, a, ok: a === q.c, perm: it.perm || identity(q) };
+  });
+  const shown = showAllReview ? rows : rows.filter((row) => !row.ok);
+  const kv = (k, v) => `<li><span class="row"><span class="row-title">${k}</span><span class="row-detail">${v}</span></span></li>`;
+  return `<header class="run-top"><span class="run-count">${esc(d.short)} · ${esc(x.title)}</span></header>
+    <section class="result">
+      ${ring(Math.round((r.nota / 10) * 100), 132, 12)}
+      <h1>${nota(r.nota)}</h1>
+      <p class="sub">${r.nota >= 5 ? 'Aprobado' : 'El aprobado está en 5'}${x.record && r.nota > 0 ? ' · tu mejor nota' : ''}</p>
+    </section>
+    <ul class="card rows">
+      ${kv('Aciertos', r.ok)}${kv('Fallos', r.bad)}${kv('En blanco', r.blank)}
+      ${x.penalty ? kv('Penalización', `−${nota(r.bad * x.penalty)}`) : ''}
+    </ul>
+    <div class="stack">
+      <a class="btn btn-primary" href="#/${d.id}/examenes" data-act="exam-close">Hecho</a>
+    </div>
+    <h3 class="group">${showAllReview ? 'Todas las preguntas' : shown.length ? 'Para repasar' : 'Todo correcto'}</h3>
+    ${shown.map((row) => `<article class="q q-review">
+      <p class="q-stem q-long"><span class="q-n">${row.i + 1}.</span> ${esc(row.q.s)}</p>
+      ${options(row.q, row.perm, row.a === null ? null : row.perm.indexOf(row.a), 'reveal')}
+      <section class="fb ${row.ok ? 'is-ok' : 'is-miss'}">
+        <h4 class="sheet-head">${row.ok ? 'Correcta' : `${row.a === null ? 'En blanco. ' : ''}La respuesta es la ${LETTERS[row.perm.indexOf(row.q.c)]}`}</h4>
+        ${explanation(d, row.q)}
+      </section>
+    </article>`).join('')}
+    <div class="stack">
+      <button class="btn btn-plain" data-act="review-toggle">${showAllReview ? 'Ver solo las que hay que repasar' : 'Ver también las acertadas'}</button>
+    </div>`;
+}
+
+function tickExam() {
+  const x = state.exam;
+  if (!x || x.done || document.hidden || location.hash !== '#/examen') return;
+  x.elapsed++;
+  if (x.elapsed % 10 === 0) save();
+  const el = document.getElementById('timer');
+  if (el) el.textContent = timerLabel(x);
+}
+
+/* ---------- ajustes ---------- */
+
+function viewSettings() {
+  const st = state.settings;
+  const nFlag = Object.keys(state.flagged).length;
+  const seg = (name, value, opts) => `<div class="seg" role="radiogroup" aria-label="${name}">${opts.map(([v, label]) =>
+    `<button role="radio" aria-checked="${v === value}" data-act="set" data-key="${name}" data-val="${v}">${label}</button>`).join('')}</div>`;
+  return `${nav({ back: '#/', backLabel: 'Inicio' })}
+    <h1>Ajustes</h1>
+    <h3 class="group">Práctica</h3>
+    <ul class="card rows">
+      <li><div class="row row-control"><span class="row-title">Preguntas por tanda</span>${seg('size', st.size, [[5, '5'], [10, '10'], [20, '20']])}</div></li>
+      <li><div class="row row-control"><span class="row-title">Tamaño del texto</span>${seg('text', st.text, [[0, 'A'], [1, 'A+'], [2, 'A++']])}</div></li>
+      <li><div class="row row-control"><span class="row-title">Bloques de Procesal que ya no entran</span>
+        <button class="switch" role="switch" aria-checked="${st.ne}" aria-label="Mostrar los bloques de Procesal que ya no entran" data-act="set" data-key="ne" data-val="${!st.ne}"></button></div></li>
+      ${nFlag ? `<li><button class="row" data-act="unflag-all"><span class="row-title tint">Recuperar ${plural(nFlag, 'pregunta apartada', 'preguntas apartadas')}</span></button></li>` : ''}
+    </ul>
+    <p class="foot">Los bloques que ya no entran son jurisdicción voluntaria, procesos especiales y ejecución: 19 preguntas de los exámenes de 2024.</p>
+
+    <h3 class="group">Copia del progreso</h3>
+    <ul class="card rows">
+      <li><button class="row" data-act="export"><span class="row-title tint">Exportar</span></button></li>
+      <li><button class="row" data-act="import"><span class="row-title tint">Importar</span></button></li>
+    </ul>
+    <p class="foot">El progreso se guarda solo en este dispositivo. Exporta una copia para llevarlo a otro o por seguridad.</p>
+    <input type="file" id="import-file" accept="application/json,.json" hidden>
+
+    <ul class="card rows">
+      <li><button class="row" data-act="reset"><span class="row-title danger">Borrar todo el progreso</span></button></li>
+    </ul>
+
+    <h3 class="group">Sin conexión</h3>
+    <p class="foot">En el iPhone: abre esta página en Safari, pulsa Compartir y elige «Añadir a pantalla de inicio». Ábrela una vez con conexión; después funciona sin red.</p>
+    <p class="foot">Las preguntas marcadas «Examen» reproducen los exámenes de 2024 a 2026. Las marcadas «Claude» son nuevas, escritas a partir de los apuntes, y llevan su referencia.</p>`;
+}
+
+async function doExport() {
+  const name = `practica-progreso-${new Date().toISOString().slice(0, 10)}.json`;
+  const file = new File([exportData()], name, { type: 'application/json' });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    try { await navigator.share({ files: [file] }); } catch { /* compartir cancelado */ }
+    return;
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(file);
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+/* ---------- navegación ---------- */
+
+function route() {
+  const [a, b, c] = location.hash.replace(/^#\/?/, '').split('/');
+  if (a === 'tanda') return { depth: 3, run: true, subject: session?.scope.s, html: viewSession };
+  if (a === 'examen') return { depth: 3, run: true, subject: state.exam?.subject, html: viewExam };
+  if (a === 'ajustes') return { depth: 1, html: viewSettings };
+  const d = DATA[a];
+  if (d && b === 'temas') return { depth: 1, subject: a, html: () => viewTopics(d) };
+  if (d && b === 'tema') return { depth: 2, subject: a, html: () => viewTopic(d, c) };
+  if (d && b === 'examenes') return { depth: 1, subject: a, html: () => viewExams(d) };
+  if (d && b === 'examen') return { depth: 2, subject: a, html: () => viewExamIntro(d, c) };
+  return { depth: 0, html: viewHome };
+}
+
+function render(enter = false) {
+  const r = route();
+  $view.innerHTML = r.html();
+  document.body.classList.toggle('is-run', !!r.run);
+  if (r.subject) $view.dataset.subject = r.subject;
+  else delete $view.dataset.subject;
+  // El panel de explicación es fijo: la página deja debajo el hueco justo para poder leerlo todo.
+  const sheet = document.getElementById('sheet');
+  const body = document.getElementById('sheet-body');
+  if (body) {
+    // Por defecto el panel enseña solo la clave; el resto se despliega si no cabe.
+    const clipped = !session.open && body.scrollHeight > body.clientHeight + 6;
+    body.classList.toggle('is-clipped', clipped);
+    document.getElementById('sheet-more').hidden = !(clipped || session.open);
+  }
+  document.documentElement.style.setProperty('--sheet-h', sheet ? `${sheet.offsetHeight}px` : '0px');
+  if (enter) {
+    $view.classList.remove('enter-fwd', 'enter-back');
+    void $view.offsetWidth;
+    $view.classList.add(r.depth < lastDepth ? 'enter-back' : 'enter-fwd');
+  }
+  lastDepth = r.depth;
+}
+
+const actions = {
+  start: (d) => startSession({ s: d.s, kind: d.kind, id: d.id }),
+  pick: (d) => {
+    const i = +d.i;
+    if (location.hash === '#/examen') {
+      const x = state.exam;
+      const it = x.items[x.i];
+      const perm = it.perm || identity(DATA[x.subject].byId.get(it.id));
+      x.ans[x.i] = x.ans[x.i] === perm[i] ? null : perm[i];
+      save();
+      render();
+    } else pickPractice(i);
+  },
+  next: nextPractice,
+  more: () => { session.open = !session.open; render(); },
+  again: () => startSession(session.scope),
+  quit: () => { session = null; if (history.length > 1) history.back(); else location.replace('#/'); },
+  flag: () => { state.flagged[session.items[session.i].id] = 1; save(); render(); },
+  unflag: () => { delete state.flagged[session.items[session.i].id]; save(); render(); },
+  'unflag-all': () => { state.flagged = {}; save(); render(); toast('Vuelven a salir en la práctica.'); },
+  'hint-off': () => { state.settings.hintOff = true; save(); render(); },
+  set: (d) => {
+    const v = d.val === 'true' ? true : d.val === 'false' ? false : +d.val;
+    state.settings[d.key] = v;
+    save();
+    applyText();
+    render();
+  },
+  export: doExport,
+  import: () => document.getElementById('import-file').click(),
+  reset: () => {
+    if (confirm('Se borran el progreso, las notas y las preguntas apartadas de las dos asignaturas. No se puede deshacer.')) {
+      resetProgress();
+      session = null;
+      render();
+      toast('Progreso borrado.');
+    }
+  },
+  'exam-start': (d) => startExam(DATA[d.s], d.id),
+  'exam-go': (d) => { const x = state.exam; x.i = Math.max(0, Math.min(x.items.length - 1, +d.i)); gridOpen = false; save(); render(true); window.scrollTo(0, 0); },
+  'exam-pause': () => { save(); const s = state.exam.subject; location.hash = `#/${s}/examenes`; toast('Examen guardado. Puedes seguirlo desde Inicio.'); },
+  'exam-submit': submitExam,
+  'exam-close': () => { state.exam = null; save(); },
+  'grid-toggle': () => { gridOpen = !gridOpen; render(); window.scrollTo(0, 0); },
+  'grid-open': () => { gridOpen = true; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); },
+  'timer-toggle': () => { state.settings.hideTimer = !state.settings.hideTimer; save(); render(); },
+  'review-toggle': () => { showAllReview = !showAllReview; render(); },
+  update: () => navigator.serviceWorker.getRegistration().then((reg) => reg?.waiting?.postMessage('skip')),
+};
+
+function applyText() {
+  document.documentElement.dataset.text = state.settings.text;
+}
+
+document.addEventListener('click', (ev) => {
+  const el = ev.target.closest('[data-act]');
+  if (!el || el.disabled) return;
+  const fn = actions[el.dataset.act];
+  if (fn) fn(el.dataset, ev);
+});
+
+document.addEventListener('change', (ev) => {
+  if (ev.target.id !== 'import-file' || !ev.target.files[0]) return;
+  ev.target.files[0].text().then((text) => {
+    const err = importData(text);
+    if (err) { toast(esc(err), 4000); return; }
+    applyText();
+    render();
+    toast('Progreso importado.');
+  });
+});
+
+window.addEventListener('hashchange', () => {
+  if (location.hash !== '#/tanda') session = null;
+  gridOpen = false;
+  render(true);
+  window.scrollTo(0, 0);
+});
+
+document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
+window.addEventListener('pagehide', save);
+
+function registerSW() {
+  if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+  navigator.serviceWorker.register('sw.js').then((reg) => {
+    const offer = () => toast('Hay una versión nueva. <button class="link" data-act="update">Actualizar</button>', 0);
+    if (reg.waiting && navigator.serviceWorker.controller) offer();
+    reg.addEventListener('updatefound', () => {
+      const sw = reg.installing;
+      sw?.addEventListener('statechange', () => {
+        if (sw.state === 'installed' && navigator.serviceWorker.controller) offer();
+      });
+    });
+  }).catch(() => {});
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (reloaded) return;
+    reloaded = true;
+    location.reload();
+  });
+}
+
+async function init() {
+  applyText();
+  try {
+    await loadData();
+  } catch {
+    $view.innerHTML = '<h1>No se han podido cargar las preguntas</h1><p class="sub">Abre la app una vez con conexión para que se guarden en el dispositivo y vuelve a intentarlo.</p><div class="stack"><button class="btn btn-primary" onclick="location.reload()">Reintentar</button></div>';
+    return;
+  }
+  if (state.exam && state.exam.done && location.hash !== '#/examen') { state.exam = null; save(); }
+  render(true);
+  setInterval(tickExam, 1000);
+  requestPersistence();
+  registerSW();
+}
+
+init();

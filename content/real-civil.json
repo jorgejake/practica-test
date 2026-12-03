@@ -1,0 +1,2612 @@
+[
+ {
+  "n": 1,
+  "code": "F24-A",
+  "date": "Febrero 2024",
+  "model": "Primera semana · Modelo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Pedro es Procurador y para representar a su cliente Juan ante el juzgado necesita",
+    "options": [
+     "Poder notarial.",
+     "Poder otorgado apud acta.",
+     "Cualquiera de los anteriores."
+    ],
+    "correct": 2,
+    "clave": "Cualquiera de los dos: poder notarial o apud acta.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Pedro y María son los padres de Juan, menor de edad y con un elevado grado de discapacidad. No saben qué pueden hacer cuando el hijo llegue a la mayoría de edad. Señale la pregunta correcta:",
+    "options": [
+     "Prorrogar automáticamente la patria potestad siempre que su hijo sea incapacitado o modificada judicialmente su capacidad.",
+     "Rehabilitar la patria potestad ante la incapacidad de su hijo.",
+     "Ser los guardadores de hecho o curadores de su hijo, pero siempre respetando su voluntad, deseos y preferencias."
+    ],
+    "correct": 2,
+    "clave": "Ser guardadores de hecho o curadores, respetando su voluntad, deseos y preferencias: ya no cabe prorrogar ni rehabilitar la patria potestad (Ley 8/2021).",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "A Pedro, mayor de edad con una discapacidad y ante la falta de medidas voluntarias, se le nombrará:",
+    "options": [
+     "Un defensor judicial pero solo si no hay conflicto de intereses.",
+     "Un curador asistencial o representativo.",
+     "Un tutor."
+    ],
+    "correct": 1,
+    "clave": "Un curador, asistencial o, excepcionalmente, representativo (la tutela ya no existe para mayores).",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "José, de 57 años y con una discapacidad del 60%, reside en una vivienda a título de usufructuario vitalicio de la misma, correspondiendo la nuda propiedad a su hermano Agustín. Ante su falta de recursos económicos, decide solicitar una hipoteca inversa sobre dicha vivienda que constituye su domicilio habitual. ¿Sería factible dicha operación?",
+    "options": [
+     "No, porque no es propietario de la vivienda.",
+     "Sí, porque también el usufructuario puede constituir una hipoteca inversa sobre la vivienda que constituya su domicilio habitual.",
+     "No, José no podría constituirla, tendría que hacerlo Agustín en su condición de nudo propietario."
+    ],
+    "correct": 2,
+    "clave": "No: el usufructuario no puede constituirla; tendría que hacerlo el nudo propietario.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Los honorarios del Registrador de la Propiedad D. Miguel deben abonarse por",
+    "options": [
+     "Aquel o aquellos a cuyo favor se inscriba o anote inmediatamente el derecho, siendo exigibles también a la persona que haya presentado el documento.",
+     "La parte condenada en costas.",
+     "El juzgado que haya expedido el mandamiento."
+    ],
+    "correct": 0,
+    "clave": "Aquel a cuyo favor se inscribe o anota el derecho, siendo exigibles también al presentante.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Fernando constituyó una hipoteca inversa sobre su domicilio habitual, una vez fallecido, sus cinco hijos aceptan pura y simplemente la herencia. ¿Hasta dónde alcanza su responsabilidad por la deuda existente frente a la entidad bancaria?",
+    "options": [
+     "Los hijos responderán de las deudas derivadas de la Hipoteca inversa, no solo con la vivienda, sino con sus bienes personales, si el valor de aquella resultara insuficiente.",
+     "Responderán de la deuda, pero solo hasta donde alcance el valor de los bienes de la herencia y no se verá afectado su patrimonio personal.",
+     "Si no desean tener responsabilidad, deben repudiar la herencia respecto a la vivienda sujeta a la Hipoteca inversa."
+    ],
+    "correct": 1,
+    "clave": "Responden solo hasta donde alcancen los bienes de la herencia, sin afectar a su patrimonio personal.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "El divorcio de Pedro y Maria, casado en sociedad de gananciales, conlleva",
+    "options": [
+     "La disolución de su matrimonio y la disolución y liquidación automática de su régimen económico de sociedad de gananciales.",
+     "La disolución del matrimonio, la disolución ipso iure del régimen de sociedad de gananciales pero no conlleva necesariamente la liquidación de la sociedad de gananciales que se suele prolongar en el tiempo.",
+     "Solo conlleva la disolución del matrimonio."
+    ],
+    "correct": 1,
+    "clave": "Disolución del matrimonio y disolución ipso iure de la sociedad, pero no necesariamente su liquidación.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Juan y Sara casados en sociedad de gananciales quieren modificar el régimen económico al de separación de bienes",
+    "options": [
+     "Deben hacerlo en capitulaciones matrimoniales y deben hacer publicidad de la modificación en el Registro Civil, en el Registro de la Propiedad si se trata de bienes inmuebles y en el Registro Mercantil en caso de que el cónyuge sea comerciante.",
+     "Solo deben hacerlo en capitulaciones matrimoniales y la modificación solo requiere publicidad registral en el Registro Civil con carácter constitutivo.",
+     "Se puede hacer la modificación del régimen económico en documento privado sin necesidad de publicidad registral."
+    ],
+    "correct": 0,
+    "clave": "En capitulaciones, con publicidad en el Registro Civil y, si procede, en el de la Propiedad y el Mercantil.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Juan y Ana casados en separación de bienes",
+    "options": [
+     "No deben contribuir conjuntamente al levantamiento de cargas del matrimonio porque el régimen de separación de bienes exime a los cónyuges del deber de contribuir.",
+     "Deben contribuir conjuntamente al levantamiento de cargas del matrimonio porque el régimen de separación de bienes no exime a los cónyuges del deber de contribuir.",
+     "Sólo deberán contribuir conjuntamente al levantamiento de cargas del matrimonio si estuvieran casados en régimen de sociedad de gananciales."
+    ],
+    "correct": 1,
+    "clave": "Deben contribuir: la separación de bienes no exime del levantamiento de las cargas.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "María está embarazada de 6 meses y se pregunta por cuál es la protección jurídica de su bebé. ¿Cuál es la respuesta correcta?",
+    "options": [
+     "El Derecho no protege al nasciturus porque no ha nacido y no tiene capacidad jurídica ni personalidad.",
+     "El Derecho protege al nasciturus aunque no haya nacido para todos los efectos favorables pero siempre que nazca con las condiciones establecidas por el Código Civil.",
+     "El Derecho le protege desde la concepción para todos los efectos y sin exigir condiciones."
+    ],
+    "correct": 1,
+    "clave": "Se le tiene por nacido para los efectos favorables, siempre que nazca con las condiciones del CC.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "María está embarazada y se pregunta desde cuándo su futuro hijo tendrá personalidad para el Derecho",
+    "options": [
+     "Desde el momento de la concepción pero siempre que nazca.",
+     "Desde el momento del nacimiento con vida, una vez que se produzca el entero desprendimiento del seno materno.",
+     "Desde el momento del nacimiento del feto que tuviere figura humana y viviere veinticuatro horas enteramente desprendido del seno materno."
+    ],
+    "correct": 1,
+    "clave": "Desde el nacimiento con vida, una vez producido el entero desprendimiento del seno materno (art. 30 CC).",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Juan ha ingresado en prisión, privándose su libertad, y se pregunta si ello conlleva la suspensión de su obligación de alimentos con su hijo Miguel",
+    "options": [
+     "Sí, siempre se suspende y con carácter automático desde su ingreso en prisión.",
+     "Solo se suspende con carácter temporal en el caso que se acredite la falta absoluta de medios y recursos para hacer efectivos los alimentos.",
+     "No se suspende nunca la obligación de alimentos porque es una cuestión de orden público en interés del menor."
+    ],
+    "correct": 1,
+    "clave": "Solo se suspende temporalmente si se acredita la falta absoluta de medios.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Doña Matilde acude a la Notaría acompañada de su hijo Don Miguel porque ha pensado en cambiar sus disposiciones testamentarias. Comenta al Notario que hace 2 años, su hija Doña María del Carmen que convivía con ella, aprovechó su situación de convalecencia (más de 6 meses) después de una operación para, además de apropiarse de sus joyas y del dinero que tenía en la vivienda, tirar sus recuerdos personales, insultarla e injuriarla gravemente y propinarle alguna bofetada, la dejó sola en la vivienda sin que pudiera valerse por sí misma hasta que Don Miguel, al volver el fin de semana encontró a su madre inconsciente. Todo lo anterior le condujo a un empeoramiento de su situación física y un estado de miedo, aflicción y depresión que todavía no ha superado. Desde el momento en que abandonó la vivienda Doña María del Carmen y Doña Matilde no han tenido contacto alguno. ¿Considera que la desheredación por maltrato psicológico sería correcta?",
+    "options": [
+     "No, si no hay maltrato físico continuado, no se entiende que pueda existir maltrato psicológico.",
+     "Sí, existe daño físico y psicológico a Doña Matilde y, además, la falta de relación familiar es imputable a Doña María del Carmen.",
+     "El Notario deberá contactar con Doña María del Carmen antes de acceder a firmar las nuevas disposiciones testamentarias para conocer su versión de los hechos."
+    ],
+    "correct": 1,
+    "clave": "Sí cabe: hay daño físico y psicológico y la falta de relación es imputable a la hija.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Si Don Fernando procede a desheredar en su testamento a su hijo Don Álvaro, dejando como únicos herederos a sus hijos Don Eugenio y Don Pablo, en el supuesto de que Don Álvaro impugnara dicha disposición testamentaria por estar disconforme con la causa de desheredación ¿Quién debe probar la certeza de dicha causa?",
+    "options": [
+     "El Notario ante el que se otorgó la disposición testamentaria.",
+     "Don Álvaro que es quien impugna dicha causa.",
+     "Don Eugenio y Don Pablo, conforme a lo que dispone el artículo 850 del Código Civil."
+    ],
+    "correct": 2,
+    "clave": "Los herederos, que deben probar la certeza de la causa (art. 850 CC).",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Los hijos de Doña Patricia, recientemente fallecida, acuden a su despacho porque Doña Marta y Doña Julia, hijas de su hermano fallecido Don Miguel, han presentado una demanda negando la causa en que Doña Patricia fundó su desheredación. Sus clientes consideran que la causa de desheredación por maltrato psicológico es cierta, porque Doña Marta y Doña Julia cortaron toda relación hacia su abuela y hacia su padre, desde el momento en que se produjo la separación matrimonial de sus padres. Admiten que Don Miguel y Doña Patricia tampoco intentaron retomar la relación y que Doña Patricia desahució judicialmente a Doña Marta y Doña Julia de la vivienda que ocupaban tras la separación de sus padres, que era de su propiedad. En su opinión ¿estaríamos ante una causa de desheredación por maltrato psicológico?",
+    "options": [
+     "Sí, existe daño psicológico a Doña Patricia y, además, la falta de relación familiar es imputable en exclusiva a Doña Marta y Doña Julia.",
+     "La falta de relación familiar continuada no es imputable en exclusiva a Doña Marta y Doña Julia por lo que será difícil que el Juez estime la certeza de la causa de desheredación.",
+     "Sí, es evidente dicha causa y serían extensibles sus efectos a la herencia de su padre, Don Miguel."
+    ],
+    "correct": 1,
+    "clave": "La falta de relación no es imputable en exclusiva a las nietas: será difícil que se estime la causa.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Un abogado se pregunta por cuáles son los principios que según el Preámbulo de la Ley 4/2023, se basa “El derecho al cambio registral de la mención al sexo”:",
+    "options": [
+     "En el principio de libre desarrollo de la personalidad (Art. 10.1 CE) y en el derecho fundamental a la intimidad personal consagrado en el artículo 18.1 CE.",
+     "Únicamente en el derecho fundamental a la intimidad personal consagrado en el artículo 18.1 CE.",
+     "En el principio de libre desarrollo de la personalidad (Art. 10.1 CE) y en el derecho fundamental a la libertad ideológica del artículo 16 CE."
+    ],
+    "correct": 0,
+    "clave": "Libre desarrollo de la personalidad (art. 10.1 CE) e intimidad personal (art. 18.1 CE).",
+    "apdo": "6.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Una madre se pregunta si un menor según la Ley 4/2023 puede solicitar la rectificación registral de la mención del sexo",
+    "options": [
+     "No, solo los mayores de edad están legitimados.",
+     "Sí, cualquier menor de edad puede solicitarla sin limitación alguna.",
+     "Sí, pero dependiendo de la franja edad del solicitante, estará sujeta a limitaciones."
+    ],
+    "correct": 2,
+    "clave": "Sí, con limitaciones según su franja de edad.",
+    "apdo": "6.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Juan quiere cambiar sus apellidos y se pregunta lo siguiente: ¿Qué requisitos son necesarios según la nueva Ley 20/2011, de 21 de julio, del Registro Civil, para la petición de cambio de apellidos?",
+    "options": [
+     "Que el apellido en la forma propuesta constituya una situación de hecho.",
+     "Que el apellido o apellidos que se tratan de unir o modificar pertenezcan legítimamente al peticionario y que los apellidos que resulten del cambio no provengan de la misma línea.",
+     "Todas las anteriores son correctas."
+    ],
+    "correct": 2,
+    "clave": "Todas: situación de hecho, pertenencia legítima y que no provengan de la misma línea.",
+    "apdo": "6.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Tiene Don Manuel, de 16 años, no emancipado, con una discapacidad del 33% la misma capacidad contractual que su mellizo Don Miguel, de 16 años, no emancipado, sin discapacidad?",
+    "options": [
+     "Sí, ambos tienen la capacidad para contratar.",
+     "No, Don Miguel tiene reconocida capacidad para contratar pero Don Manuel no.",
+     "Ninguno de los dos tiene capacidad alguna para contratar."
+    ],
+    "correct": 0,
+    "clave": "Ambos tienen la misma capacidad para contratar: la discapacidad no la quita.",
+    "apdo": "7.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Felipe, nacido y residente siempre en Barcelona, mayor de edad, hijo de padre y madre catalanes con vecindad civil catalana, se traslada a vivir a Madrid por dos años, por motivos de trabajo, y regresa a Barcelona, tras cumplirse exactamente este tiempo:",
+    "options": [
+     "Conserva su vecindad civil catalana de origen.",
+     "Su vecindad civil catalana de origen se pierde por el solo hecho de residir el tiempo de 2 años en un territorio de Derecho común (Madrid).",
+     "Ninguna es correcta."
+    ],
+    "correct": 0,
+    "clave": "Conserva la vecindad catalana: 2 años de residencia no bastan sin declaración.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 2,
+  "code": "F24-B",
+  "date": "Febrero 2024",
+  "model": "Segunda semana · Modelo B",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Pedro es el mandante y Juan es el mandatario. En relación con la obligación de retribución del mandato a Juan por parte de Pedro, señale la respuesta correcta:",
+    "options": [
+     "No existe esta obligación de retribución porque el contrato de mandato es gratuito.",
+     "Solo existe esta obligación de retribución si se pacta entre las partes porque el contrato es esencialmente gratuito salvo pacto en contrario.",
+     "Siempre existe esta obligación de retribución porque el contrato es oneroso."
+    ],
+    "correct": 1,
+    "clave": "Solo si se pacta: el mandato es gratuito salvo pacto en contrario (art. 1711 CC).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Ángel es el mandante y no sabe si puede revocar el contrato de mandato realizado con María.",
+    "options": [
+     "Sí, puede revocarlo porque es un contrato basado en la confianza pero la revocación debe ser anterior a la realización del cometido por el mandatario.",
+     "No puede revocarlo en ningún momento porque el contrato de mandato es esencialmente irrevocable.",
+     "Sí, puede revocarlo en cualquier momento porque el contrato está basado en la confianza."
+    ],
+    "correct": 0,
+    "clave": "Sí, porque es un contrato de confianza, pero la revocación ha de ser anterior a la realización del cometido.",
+    "apdo": "1.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "No es necesaria la actuación del procurador Juan respecto de su cliente Miguel:",
+    "options": [
+     "En los juicios verbales cuya cuantía no exceda de 2.000 euros.",
+     "En los juicios celebrados en juzgados que no sean capital de provincia.",
+     "Siempre es necesaria."
+    ],
+    "correct": 0,
+    "clave": "En los juicios verbales de cuantía no superior a 2.000 € (art. 23.2 LEC).",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Fernando constituyó una hipoteca inversa sobre su domicilio habitual, una vez fallecido, sus cinco hijos aceptan pura y simplemente la herencia. ¿Hasta dónde alcanza su responsabilidad por la deuda existente frente a la entidad bancaria?",
+    "options": [
+     "Los hijos responderán de las deudas derivadas de la Hipoteca inversa, no solo con la vivienda, sino con sus bienes personales, si el valor de aquella resultara insuficiente.",
+     "Responderán de la deuda, pero solo hasta donde alcance el valor de los bienes de la herencia y no se verá afectado su patrimonio personal.",
+     "Si no desean tener responsabilidad, deben repudiar la herencia respecto a la vivienda sujeta a la Hipoteca inversa."
+    ],
+    "correct": 1,
+    "clave": "Responden solo hasta donde alcancen los bienes de la herencia, sin afectar a su patrimonio personal.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Mariano es propietario de 4 viviendas en el municipio de Madrid, todas ellas arrendadas. Ante la falta de pago de uno de sus arrendatarios, plantea una demanda de desahucio por falta de pago de rentas. ¿Qué documentación deberá aportar con la demanda?",
+    "options": [
+     "La usual en este tipo de demandas y además la acreditación de que la vivienda arrendada es la habitual para el arrendatario y la acreditación de que no es gran tenedor.",
+     "La usual en este tipo de demandas, la acreditación de que la vivienda es la habitual del arrendatario, la acreditación de que no es gran tenedor y la acreditación de si el demandado se encuentra o no, en situación de vulnerabilidad económica.",
+     "La habitual para este tipo de demandas y la acreditación de que la vivienda es la habitual del arrendatario."
+    ],
+    "correct": 0,
+    "clave": "La documentación usual, más la acreditación de que es la vivienda habitual del arrendatario y de que el actor no es gran tenedor (la vulnerabilidad solo si lo es).",
+    "apdo": "2.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "El cliente nos pregunta sobre los honorarios del Registro de la Propiedad y no sabe si",
+    "options": [
+     "Son libres.",
+     "Se pactan con el interesado en cada actuación.",
+     "Están regulados por arancel."
+    ],
+    "correct": 2,
+    "clave": "Están regulados por arancel.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Juan y Ana casados en separación de bienes",
+    "options": [
+     "No deben contribuir conjuntamente al levantamiento de cargas del matrimonio porque el régimen de separación de bienes exime a los cónyuges del deber de contribuir.",
+     "Deben contribuir conjuntamente al levantamiento de cargas del matrimonio porque el régimen de separación de bienes no exime a los cónyuges del deber de contribuir.",
+     "Sólo deberán contribuir conjuntamente al levantamiento de cargas del matrimonio si estuvieran casados en régimen de sociedad de gananciales."
+    ],
+    "correct": 1,
+    "clave": "Deben contribuir: la separación de bienes no exime del levantamiento de las cargas.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Ana y José están casados en el régimen de participación en las ganancias que es:",
+    "options": [
+     "Un régimen legal supletorio que se rige por las normas del régimen de sociedad de gananciales.",
+     "Un régimen convencional que funciona como un régimen de separación de bienes y al liquidarse como uno de sociedad de gananciales.",
+     "Un régimen convencional y legal supletorio de 1.er grado que funciona como un régimen de separación de bienes y al liquidarse como uno de sociedad de gananciales."
+    ],
+    "correct": 1,
+    "clave": "Convencional: funciona como separación de bienes y al liquidarse como gananciales.",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Juan y María quieren separarse y tienen un hijo Pedro que es menor emancipado:",
+    "options": [
+     "Requieren del consentimiento del hijo menor emancipado ante el letrado de la Administración de Justicia o Notario respecto de las medidas que le afecte por carecer de recursos y convivir en el domicilio familiar.",
+     "No requieren del consentimiento del hijo menor emancipado ante el letrado de la Administración de Justicia o Notario respecto de las medidas que le afecte por carecer de recursos y convivir en el domicilio familiar.",
+     "Solo requieren del consentimiento si se trata de un hijo mayor de edad ante el letrado de la Administración de Justicia o Notario respecto de las medidas que le afecte por carecer de recursos y convivir en el domicilio familiar."
+    ],
+    "correct": 0,
+    "clave": "Requiere el consentimiento del hijo emancipado ante el LAJ o notario respecto de las medidas que le afecten.",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Juan ha ingresado en prisión, privándose su libertad, y se pregunta si ello conlleva la suspensión de su obligación de alimentos con su hijo Miguel.",
+    "options": [
+     "Sí, siempre se suspende y con carácter automático desde su ingreso en prisión.",
+     "Solo se suspende con carácter temporal en el caso que se acredite la falta absoluta de medios y recursos para hacer efectivos los alimentos.",
+     "No se suspende nunca la obligación de alimentos porque es una cuestión de orden público en interés del menor."
+    ],
+    "correct": 1,
+    "clave": "Solo se suspende temporalmente si se acredita la falta absoluta de medios.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Miguel es donante de material reproductivo en una clínica de reproducción asistida y se pregunta por las características y efectos de esta donación.",
+    "options": [
+     "La donación es anónima y no implica ninguna filiación.",
+     "La donación es abierta y los hijos tienen derecho a conocer sus orígenes biológicos.",
+     "La donación tendrá el carácter abierto o anónimo según la voluntad del donante."
+    ],
+    "correct": 0,
+    "clave": "Anónima y no implica filiación.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "José es mayor de edad y tiene síndrome de Diógenes (enfermedad fundamentalmente caracterizada por acumular basura) y ello incide en el ejercicio de su capacidad jurídica, en sus relaciones sociales y vecinales. José necesita de una medida de apoyo y no tiene guardador de hecho ni medidas voluntarias. ¿Cuál es la medida de apoyo más apropiada para que le ayude con la limpieza y el orden de su hogar?",
+    "options": [
+     "La tutela.",
+     "La curatela asistencial.",
+     "La curatela representativa."
+    ],
+    "correct": 1,
+    "clave": "Curatela asistencial: es la medida adecuada para que le ayuden con la limpieza y el orden del hogar.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Don Pedro, vecino de Zaragoza acaba de fallecer sin testamento y Doña Hermenegilda, su viuda, reclama a su hija María del Pilar el usufructo sobre todos los bienes de la herencia. ¿Tiene derecho a ello?",
+    "options": [
+     "No, tiene derecho al usufructo del tercio de la herencia.",
+     "Si no hay disposición testamentaria no tiene derecho a ningún tipo de usufructo.",
+     "El Código de Derecho Foral de Aragón reconoce el usufructo de viudedad sobre todos los bienes de la herencia."
+    ],
+    "correct": 2,
+    "clave": "El Derecho aragonés reconoce a la viuda el usufructo de viudedad sobre todos los bienes.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Don Conrado, viudo, con vecindad en Palma de Mallorca, tiene 5 hijos. Pensando en que los próximos que va a cumplir son 95 años, se plantea cambiar sus disposiciones testamentarias y hacer algún legado que no se contiene en su actual testamento. Le pregunta qué parte del haber hereditario corresponde a la legítima.",
+    "options": [
+     "La cuarta parte del haber hereditario.",
+     "La tercera parte del haber hereditario.",
+     "La mitad del haber hereditario."
+    ],
+    "correct": 2,
+    "clave": "La mitad del haber hereditario (Mallorca, con cinco o más hijos).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Doña Lidia ha decidido acudir a su Notaría a hacer testamento y le indica que, como sabe que tiene libertad de testar, no va a dejar nada a su hijo Don Manuel y va a dejar su extensa fortuna a sus gatos Napoleón y Josefina. Vd. le indica:",
+    "options": [
+     "La libertad de testar encuentra un límite fundamental que es la existencia de un sistema de legítimas establecido por la ley que debe respetar.",
+     "Siendo su derecho constitucional, podrá testar libremente, dejando su fortuna a sus gatos.",
+     "La libertad de testar supone, además, la libertad de desheredar sin justa causa."
+    ],
+    "correct": 0,
+    "clave": "La libertad de testar tiene un límite: el sistema de legítimas.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Juan quiere cambiar sus apellidos y se pregunta lo siguiente: ¿Qué requisitos son necesarios según la nueva Ley 20/2011, de 21 de julio, del Registro Civil, para la petición de cambio de apellidos?",
+    "options": [
+     "Que el apellido en la forma propuesta constituya una situación de hecho.",
+     "Que el apellido o apellidos que se tratan de unir o modificar pertenezcan legítimamente al peticionario y que los apellidos que resulten del cambio no provengan de la misma línea.",
+     "Todas las anteriores son correctas."
+    ],
+    "correct": 2,
+    "clave": "Todas: situación de hecho, pertenencia legítima y que no provengan de la misma línea.",
+    "apdo": "6.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Pedro no conoce por cuál es la nueva estructura organizativa del Registro Civil, según la Ley 20/2011 de 21 de julio. ¿Cuál es la respuesta correcta que usted le tendría que dar?",
+    "options": [
+     "Se organiza en tres clases de oficinas: Oficinas municipales, oficinas centrales y oficinas generales.",
+     "Se organiza en tres clases de oficinas: Oficina Central, Oficinas Generales y Oficinas Consulares.",
+     "No ha habido cambios respecto a la estructura organizativa recogida en la Ley anterior a la Ley 20/2011 de 21 de julio."
+    ],
+    "correct": 1,
+    "clave": "Oficina Central, Oficinas Generales y Oficinas Consulares.",
+    "apdo": "6.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Una pareja ha acudido a la gestación subrogada a otro país para tener su hijo y le hace la siguiente pregunta ¿Es posible inscribir en el Registro Civil español a los nacidos mediante gestación por sustitución en el extranjero?",
+    "options": [
+     "Sí, siempre que se presente junto a la solicitud de inscripción la resolución judicial dictada por el Tribunal competente en la que se determine la filiación del nacido a favor de uno de los solicitantes que sea a su vez el padre biológico.",
+     "Sí, siempre y cuando la resolución judicial extranjera sea objeto de exequátur o bien, si tiene su origen en un procedimiento análogo al español de jurisdicción voluntaria, el encargado del RC controle incidentalmente, como requisito previo a su inscripción, si tal resolución judicial puede ser reconocida en España.",
+     "Todas las respuestas anteriores (A y B) son correctas."
+    ],
+    "correct": 2,
+    "clave": "Las dos: resolución judicial que atribuya la filiación a un solicitante que sea padre biológico, y exequátur o control incidental.",
+    "apdo": "6.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Doña Alicia, de 17 años de edad, con una discapacidad, quiere administrar los bienes que ha obtenido con el trabajo que desempeña haciendo anuncios publicitarios ¿considera Vd. que tiene capacidad para contratar con una empresa de fontanería la reforma del baño de la vivienda que adquirió con las campañas publicitarias?",
+    "options": [
+     "No, en ningún caso.",
+     "No, porque, aunque podría por edad, no puede por la discapacidad que padece.",
+     "Sí, porque el Código Civil reconoce dicha capacidad."
+    ],
+    "correct": 2,
+    "clave": "Sí: con 16 años administra lo ganado con su trabajo (arts. 164.2.3.º y 1263 CC).",
+    "apdo": "7.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Mónica, navarra de nacimiento y residente en Pamplona desde siempre, con vecindad civil foral navarra, como sus padres, se fue a vivir a Madrid por motivos laborales y aquí se enamoró de un chico de Bilbao; y han pasado ya más de diez años de residir en Madrid.",
+    "options": [
+     "Conserva lógicamente su vecindad civil foral navarra, pues la simple residencia en un territorio de vecindad civil distinta por diez años o más, no afecta a su vecindad civil de origen.",
+     "La adquisición de la vecindad civil común se ha adquirido (automáticamente) por haber transcurrido diez años (o más), en un territorio de distinta vecindad civil como es Madrid.",
+     "Ninguna es correcta."
+    ],
+    "correct": 1,
+    "clave": "Ha adquirido automáticamente la vecindad común por residencia decenal sin declaración en contrario.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 3,
+  "code": "S24",
+  "date": "Septiembre 2024",
+  "model": "Modelo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "El procurador Manuel se entera de que su cliente ha fallecido, ¿Qué debe hacer?",
+    "options": [
+     "Nada.",
+     "Ponerlo en conocimiento del juzgado.",
+     "Ponerlo en conocimiento de la parte contraria."
+    ],
+    "correct": 1,
+    "clave": "Ponerlo en conocimiento del juzgado.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Nos pregunta un compañero si el poder para pleitos puede otorgarse",
+    "options": [
+     "Ante notario.",
+     "Apud acta.",
+     "De ambas formas."
+    ],
+    "correct": 2,
+    "clave": "De ambas formas: ante notario o apud acta.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Manuel otorgó poderes preventivos a favor de su amiga Encarna y luego se constituyen otras medidas de apoyo a favor de Manolo",
+    "options": [
+     "El poder a favor de Encarna sí se extingue.",
+     "El poder a favor de Encarna no se extingue.",
+     "El poder a favor de Encarna solo se extingue si las medidas han sido establecidas judicialmente."
+    ],
+    "correct": 1,
+    "clave": "El poder preventivo no se extingue porque luego se constituyan otras medidas de apoyo.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Jaime hereda de su abuelo una vivienda en el pueblo del que es originaria su familia, tras realizar los trámites legales oportunos y como trabaja fuera de España, encomienda su cuidado a un vecino, entregándole las llaves y enviando periódicamente dinero para que haga frente a los posibles gastos. Cuando tras diez años regresa al pueblo, descubre que el supuesto cuidador reside en la vivienda y la ha puesto a su nombre en el catastro abonando los impuestos, servicios y suministros como si fuera el dueño de la misma. ¿Qué acción debería ejercitar Jaime en defensa de su derecho de propiedad?",
+    "options": [
+     "Acción declarativa de dominio.",
+     "Acción reivindicatoria.",
+     "Ambas acumulativamente."
+    ],
+    "correct": 1,
+    "clave": "Acción reivindicatoria: ha perdido la posesión frente a quien la tiene sin título.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿Podría prosperar la acción reivindicatoria del propietario no poseedor de una vivienda, amparándose exclusivamente en un contrato privado de compraventa sin que medie traditio?",
+    "options": [
+     "Sí, porque al trasmitirse la propiedad al perfeccionarse el contrato privado de compraventa, ya se puede ejercitar directamente la acción reivindicatoria.",
+     "No, se trata de una acción real por lo que se requiere la perfección del contrato seguida de la traditio.",
+     "Sí, porque el contrato privado de compraventa permite reclamar la vivienda mediante una acción personal como es la reivindicatoria."
+    ],
+    "correct": 1,
+    "clave": "No prospera: hace falta título y modo; sin traditio no hay propiedad.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Doña X (como acreditada), suscribe en diciembre de 2009 una hipoteca con el Banco XX (como entidad acreditante), en cuya estipulación primera se establece que el Banco XX le concede un crédito de 500.000 € por plazo que vencerá el día que se cumpla un año desde su fallecimiento. También se pacta que el 1 de cada mes se abonarán en la cuenta corriente las cantidades que se recogen en el anexo, las cuales se extienden hasta el 1 de diciembre de 2014, sin indicar expresamente que dichos pagos tengan carácter temporal. Llegada esta fecha el banco cesa en los pagos a D.ª X, alegando que se trataba de una hipoteca de máximo en garantía de cuenta corriente. D.ª X demanda al banco aduciendo que se trataba de una hipoteca inversa. Según su opinión:",
+    "options": [
+     "El Banco tiene razón, puesto que el contrato suscrito entre las partes se tituló expresamente como: “hipoteca de máximo en garantía de cuenta corriente”.",
+     "El Banco tiene razón, aunque la denominación sea confusa, puesto que en el anexo se recogían los pagos que debía realizar.",
+     "D.ª X tiene razón puesto que se vincula la obligación de devolución del crédito al fallecimiento de la acreditada y no al término fijado de duración."
+    ],
+    "correct": 2,
+    "clave": "Tiene razón la acreditada: es una hipoteca inversa, porque la devolución se vincula a su fallecimiento.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Juan y María son vecinos de Madrid y no saben cuál es su régimen económico matrimonial",
+    "options": [
+     "Su régimen económico matrimonial si no han pactado nada en capitulaciones matrimoniales será el de separación de bienes por ser vecinos de Madrid.",
+     "Su régimen económico matrimonial si no han pactado nada en capitulaciones matrimoniales será el régimen de sociedad de gananciales por ser vecinos de Madrid.",
+     "Su régimen económico matrimonial será el de participación si no han pactado nada en capitulaciones matrimoniales por ser vecinos de Madrid."
+    ],
+    "correct": 1,
+    "clave": "Sociedad de gananciales.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Unos novios no saben si el régimen de participación en las ganancias es:",
+    "options": [
+     "Un régimen convencional y legal supletorio de 1.er grado.",
+     "Un régimen convencional y legal supletorio de 2.º grado.",
+     "Un régimen convencional porque debe ser pactado expresamente en capitulaciones matrimoniales pero no es legal supletorio."
+    ],
+    "correct": 2,
+    "clave": "Convencional (se pacta en capitulaciones); no es legal supletorio.",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "María está embarazada y no sabe qué derechos tiene su futuro hijo desde el mismo momento del embarazo:",
+    "options": [
+     "Es un nasciturus y por lo tanto, tiene personalidad desde el embarazo y se le tiene por nacido para todos los efectos.",
+     "Es un concepturus y tiene derecho solo a los efectos favorables desde el embarazo.",
+     "Es un nasciturus y como concebido se le tiene por nacido a todos los efectos favorables, siempre que nazca vivo y separado del seno materno."
+    ],
+    "correct": 2,
+    "clave": "Es nasciturus: se le tiene por nacido para los efectos favorables si nace vivo y separado del seno materno.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "La obligación de alimentos de Pedro y María respecto de sus hijos es",
+    "options": [
+     "Un deber relacionado con la patria potestad, fijado en interés del menor y una cuestión de orden público.",
+     "No es una cuestión de orden público.",
+     "Tiene el mismo fundamento que la obligación entre parientes."
+    ],
+    "correct": 0,
+    "clave": "Deber ligado a la patria potestad, en interés del menor y de orden público.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Si Don Manuel impone en su testamento a su hijo Don Alfonso la obligación de dejar de hablar con sus sobrinos para convertirse en heredero universal de sus bienes ¿puede considerarse una condición ilícita?",
+    "options": [
+     "No, tiene su fundamento en la libertad de testar.",
+     "Se considerará anulable pero no ilícita, por lo que habrá que impugnarla si no se va a cumplir.",
+     "Sí, es una condición ilícita y, por tanto, nula."
+    ],
+    "correct": 2,
+    "clave": "Es ilícita y, por tanto, nula.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Tras años de desavenencias, Don Cipriano, soltero y vecino de Málaga, decide desheredar a sus hijos y dejar la totalidad de sus bienes a la Cofradía a la que pertenece. El abogado al que acude le indica que sus hijos deberán intervenir en el otorgamiento de la escritura pública de aceptación y participación de herencia.",
+    "options": [
+     "No comparte la opinión indicada, bastará con que intervengan en la declaración de herederos.",
+     "No es correcto lo indicado por el abogado porque basta con que comparezca ante Notario y manifieste que conocen su desheredación.",
+     "No está de acuerdo, porque sus hijos no deberán intervenir en el otorgamiento de la escritura pública de aceptación y participación de herencia."
+    ],
+    "correct": 2,
+    "clave": "No: los desheredados no intervienen en la escritura de aceptación y partición.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Don Xabier, coruñés de nacimiento y con su residencia en la misma localidad le plantea como letrado si puede dejar 1/3 de legítima estricta a sus dos hijos y cuánto le correspondería de aquella a cada uno:",
+    "options": [
+     "Le señala que en Galicia es 1/4 y no un tercio de la herencia y que les correspondería la mitad de ese 1/4 a cada uno de sus hijos.",
+     "Le señala que él puede decidir qué porcentaje le corresponde a cada hijo de la legítima que, como bien señala Don Xabier es de 1/3.",
+     "Le indica que no hay legítima estricta y que tiene libertad para testar cómo quiera."
+    ],
+    "correct": 0,
+    "clave": "No: en Galicia la legítima es 1/4, y a cada hijo le corresponde la mitad de ese cuarto.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Dña. Sonsoles acaba de dar a luz en el hospital, renunciando en el momento del parto a su hijo. ¿Está obligada la progenitora a promover la inscripción del nacimiento de su hijo?",
+    "options": [
+     "Sí, los progenitores están obligados, en todos los casos, a promover la inscripción del nacimiento de sus hijos.",
+     "No, la acción de promover la inscripción del nacimiento está atribuida, exclusivamente, al personal sanitario que ha atendido el parto teniendo para ello un plazo de veinticuatro horas.",
+     "No, en caso de renuncia al hijo en el momento del parto, la madre no tendrá esta obligación, que será asumida por la Entidad Pública correspondiente."
+    ],
+    "correct": 2,
+    "clave": "No: la obligación la asume la Entidad Pública (art. 45 LRC).",
+    "apdo": "6.5",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "D. Luis y Dña. Paula acaban de tener un hijo en común, promoviendo la inscripción del nacimiento en el Registro Civil. Sin embargo, están en desacuerdo sobre el orden de transmisión de su respectivo primer apellido. ¿Cómo se resolvería este hecho?",
+    "options": [
+     "El encargado del Registro Civil acordará el orden del primer apellido en todo caso.",
+     "El Encargado del Registro Civil requerirá a los progenitores para que en el plazo máximo de tres días comuniquen el orden de apellidos.",
+     "El Encargado del Registro Civil requerirá a los progenitores para que en el plazo máximo de cinco días comuniquen el orden de apellidos."
+    ],
+    "correct": 1,
+    "clave": "El Encargado les requiere para que lo comuniquen en un máximo de 3 días.",
+    "apdo": "6.1",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Doña Selena mediante escritura pública dona a su amigo Don Andrés su colección de sellos raros de extraordinario valor, por asistirle tras una operación quirúrgica y realizar las labores de su casa durante su convalecencia ¿Estaríamos en presencia de una donación remuneratoria?",
+    "options": [
+     "No, estaríamos en presencia de un legado.",
+     "No, sería una donación “ad causam” condicionada.",
+     "Sí, sería una donación remuneratoria."
+    ],
+    "correct": 2,
+    "clave": "Donación remuneratoria.",
+    "apdo": "7.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Doña M.ª Cristina le consulta si la deuda que Don Francisco mantiene con ella respecto de unas facturas por asesoría fiscal puede liquidarse mediante una donación remuneratoria, a lo que le contesta que:",
+    "options": [
+     "Es la forma correcta de liquidar la deuda porque es el objeto de donación remuneratoria.",
+     "No podría realizarse tal liquidación mediante la donación remuneratoria.",
+     "Sólo podría realizarse por dicha donación si el donante fuera persona jurídica."
+    ],
+    "correct": 1,
+    "clave": "No: una deuda exigible no se paga con una donación remuneratoria.",
+    "apdo": "7.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Antes de considerar otras opciones, su suegra le pregunta si la renta vitalicia que quiere constituir tiene limitado el plazo:",
+    "options": [
+     "Dependerá de la edad de la persona que la constituye.",
+     "Sólo tiene límite si se constituye al cumplir 75 años o más, que quedará limitada a 15 años.",
+     "No está limitada."
+    ],
+    "correct": 2,
+    "clave": "No está limitada.",
+    "apdo": "7.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Jorge, nacido y residente en Madrid, menor de edad de 17 años tiene desde el principio “vecindad civil común”, y sus padres han cambiado de vecindad civil, teniendo ambos ahora “vecindad civil foral” de navarros:",
+    "options": [
+     "Jorge conserva su vecindad civil común de origen.",
+     "Siendo todavía menor de edad, el cambio de vecindad civil de los padres, le afecta a su vecindad civil común.",
+     "Ninguna es correcta."
+    ],
+    "correct": 0,
+    "clave": "Conserva la vecindad común: el cambio de los padres no afecta al hijo.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Teresa, madrileña de nacimiento y residente siempre en Madrid como sus padres, se fue a vivir a Barcelona por motivos laborales y cuando se han cumplido justo dos años de residencia en Barcelona, regresa a Madrid definitivamente:",
+    "options": [
+     "Habiendo transcurrido dos años en Barcelona, adquiere por ley automáticamente la vecindad civil catalana, sólo por el hecho de residir dos años en esta ciudad.",
+     "Teresa conserva su vecindad civil común, por no constar voluntad en contra.",
+     "Ninguna es correcta."
+    ],
+    "correct": 1,
+    "clave": "Conserva la vecindad común.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 4,
+  "code": "F25-A",
+  "date": "Febrero 2025",
+  "model": "Primera semana · Modelo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Pedro afirma que los poderes preventivos han de otorgarse",
+    "options": [
+     "Por escrito y de puño y letra por el otorgante.",
+     "Necesariamente en escritura pública.",
+     "Por escrito y ser presentados ante el Registro civil."
+    ],
+    "correct": 1,
+    "clave": "Necesariamente en escritura pública.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Eustaquio tiene 16 años y prevé que necesitará medidas de apoyo. ¿Puede prever o acordar dichas medidas para su persona y bienes voluntariamente?",
+    "options": [
+     "Sí.",
+     "Solo si está emancipado.",
+     "No, ha de esperar a los 18 años."
+    ],
+    "correct": 0,
+    "clave": "Sí: el mayor de 16 años puede prever medidas de apoyo voluntarias.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Manolo presta medidas de apoyo a Eustaquio y este vive en una residencia y le conviene vender su casa. ¿Puede comprársela Manolo?",
+    "options": [
+     "No, nunca.",
+     "Sí, siempre que pague un precio de mercado.",
+     "No, a menos que se trate de medidas voluntarias y dicha prohibición se hubiera excluido expresamente."
+    ],
+    "correct": 2,
+    "clave": "No, salvo que sean medidas voluntarias y el otorgante haya excluido expresamente la prohibición (art. 251 CC).",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Jesús adquiere la vivienda contigua a la suya. Desea unir ambas viviendas para lo que bastará demoler la pared medianera que separa los salones de ambas. ¿Cómo deberá actuar para ello?",
+    "options": [
+     "Puede unirlas sin más ya que es propietario de ambas.",
+     "Debe solicitar autorización de la Comunidad de Propietarios.",
+     "Basta con que comunique a la Comunidad su intención de realizar la obra en cuestión."
+    ],
+    "correct": 1,
+    "clave": "Debe solicitar autorización de la comunidad de propietarios (no basta comunicarlo).",
+    "apdo": "2.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "La Comunidad de propietarios de la calle Singapur 87 se plantea la posibilidad de construir trasteros en un espacio bajo cubierta de carácter comunitario, que no tenía hasta la fecha uso alguno. ¿Qué tipo de acuerdo deben adoptar para ello?",
+    "options": [
+     "Acuerdo por mayoría absoluta.",
+     "Acuerdo por unanimidad.",
+     "Acuerdo por mayoría de 3/5 de los propietarios que supongan 3/5 de las cuotas de participación."
+    ],
+    "correct": 2,
+    "clave": "Mayoría de 3/5 de los propietarios que representen 3/5 de las cuotas.",
+    "apdo": "2.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Cuando se están vendiendo los diferentes pisos y locales de un inmueble, el adquirente del local sito en planta baja realiza obras ocupando parte del portal del inmueble. Transcurridos 18 años, la Comunidad de Propietarios decide interponer acción reivindicatoria para reclamar dicho espacio. ¿Puede hacerlo, dado el tiempo transcurrido?",
+    "options": [
+     "Sí, se trata de una acción real por lo que el plazo es de 30 años.",
+     "No se trata de una acción personal, y el plazo es de 15 años.",
+     "No procede interponer acción reivindicatoria, sino declarativa del dominio."
+    ],
+    "correct": 0,
+    "clave": "Sí: la reivindicatoria es una acción real y prescribe a los 30 años (art. 1963 CC).",
+    "apdo": "2.2",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "María y Juan quieren casarse y",
+    "options": [
+     "Tienen libertad absoluta de estipular en capitulaciones matrimoniales el régimen económico matrimonial sin ningún tipo de limitaciones.",
+     "Tienen libertad absoluta de estipular y modificar el régimen económico matrimonial, antes y después del matrimonio, pero dichas estipulaciones no pueden ir en contra de la ley, buenas costumbres ni limitar la igualdad de derechos de cada cónyuge.",
+     "Tienen libertad absoluta de estipular y modificar el régimen económico matrimonial, después del matrimonio y nunca antes, pero dichas estipulaciones no pueden ir en contra de la ley como único límite."
+    ],
+    "correct": 1,
+    "clave": "Antes y después del matrimonio, sin ir contra las leyes, las buenas costumbres ni la igualdad de los cónyuges.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Sebastián y Mónica, casados en gananciales, discuten sobre la forma de liquidar las ganancias o beneficios obtenidos por cualquiera de ellos al disolverse la sociedad. Señale la respuesta correcta:",
+    "options": [
+     "Por mitad.",
+     "Calculando la diferencia entre el patrimonio inicial y el patrimonio final de cada uno de ellos.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Por mitad.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Pedro y Ana están divorciados y tienen dos hijos menores comunes, pero Pedro tiene un hijo mayor de edad con discapacidad del matrimonio anterior y Ana un hijo menor del anterior matrimonio. En relación al uso de la vivienda regulado en el nuevo artículo 96 CC, se discute por el matrimonio si la nueva redacción hace referencia a:",
+    "options": [
+     "Solo a los hijos comunes, menores o mayores en situación de discapacidad que hiciera conveniente la continuidad en el uso de la vivienda, como beneficiarios de este derecho de uso.",
+     "Tanto a los hijos comunes como no comunes, menores o mayores con discapacidad que hiciera conveniente la continuidad en el uso de la vivienda, que convivan en la vivienda.",
+     "Solo a los hijos menores comunes como beneficiarios de este derecho de uso."
+    ],
+    "correct": 0,
+    "clave": "Solo los hijos comunes, menores o mayores con discapacidad que haga conveniente seguir en la vivienda.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "El abogado nos recuerda que tienen derecho a nombre los bebés fallecidos intrauterinamente",
+    "options": [
+     "Si esos hijos fallecen a partir de los 7 meses de gestación.",
+     "Si esos hijos fallecen a partir de los 6 meses de gestación.",
+     "Si esos hijos fallecen a partir de los 5 meses de gestación."
+    ],
+    "correct": 1,
+    "clave": "A partir de los 6 meses de gestación.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "María ha acudido a las técnicas de reproducción asistida con donante y no sabe si el hijo tiene derecho a conocer su identidad. En la clínica le explican que",
+    "options": [
+     "La Ley de Técnicas de Reproducción Humana Asistida hace primar el derecho a conocer la identidad del donante porque la donación no es anónima.",
+     "La Ley de Técnicas de Reproducción Humana Asistida no reconoce ni el principio de intimidad del donante ni el derecho del hijo nacido por donante a conocer sus orígenes.",
+     "La Ley de Técnicas de Reproducción Humana Asistida hace primar el principio de intimidad o confidencialidad del donante al ser su donación anónima frente al derecho del hijo de conocer su identidad."
+    ],
+    "correct": 2,
+    "clave": "La LTRHA hace primar la intimidad del donante: la donación es anónima.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Un alumno de la Universidad ha entendido que la guarda de hecho",
+    "options": [
+     "Es una medida informal de apoyo de carácter prioritario al ser las medidas judiciales subsidiarias a ella.",
+     "Es una medida formal de apoyo porque siempre requiere de autorización judicial.",
+     "Es una medida de apoyo voluntaria y por ello, debe constar en escritura pública."
+    ],
+    "correct": 0,
+    "clave": "Medida informal de apoyo, prioritaria: las judiciales le son subsidiarias.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Los hijos de Doña Patricia, recientemente fallecida, acuden a su despacho porque Doña Marta y Doña Julia, hijas de su hermano fallecido Don Miguel, han presentado una demanda negando la causa en que Doña Patricia fundó su desheredación. Sus clientes consideran que la causa de desheredación por maltrato psicológico es cierta, porque Doña Marta y Doña Julia cortaron toda relación hacia su abuela y hacia su padre, desde el momento en que se produjo la separación matrimonial de sus padres. Admiten que Don Miguel y Doña Patricia tampoco intentaron retomar la relación y que Doña Patricia desahució judicialmente a Doña Marta y Doña Julia de la vivienda que ocupaban tras la separación de sus padres, que era de su propiedad. En su opinión ¿estaríamos ante una causa de desheredación por maltrato psicológico?",
+    "options": [
+     "Sí, existe daño psicológico a Doña Patricia y, además, la falta de relación familiar es imputable en exclusiva a Doña Marta y Doña Julia.",
+     "La falta de relación familiar continuada no es imputable en exclusiva a Doña Marta y Doña Julia por lo que será difícil que el Juez estime la certeza de la causa de desheredación.",
+     "Sí, es evidente dicha causa y serían extensibles sus efectos a la herencia de su padre, Don Miguel."
+    ],
+    "correct": 1,
+    "clave": "La falta de relación no es imputable en exclusiva a las nietas: será difícil que se estime la causa.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Doña María Consolación, viuda, vecina de Albacete, tiene 3 hijos, uno de ellos con una discapacidad del 45% va a hacer testamento, dejando a sus tres hijos el tercio de legítima por partes iguales y a su hijo con discapacidad los tercios de mejora y libre disposición por entero, amparada en la situación de desprotección del hijo discapacitado. El testamento es:",
+    "options": [
+     "Perfectamente válido.",
+     "No es válido, puesto que el tercio de mejora debería dividirse entre los tres hijos y herederos.",
+     "Nulo de pleno derecho puesto que siendo los herederos los hijos todo el caudal ha de repartirse entre aquellos."
+    ],
+    "correct": 0,
+    "clave": "Perfectamente válido: mejora y libre al hijo con discapacidad y legítima estricta por partes iguales.",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "El abogado nos recuerda que conforme al art. 57 de la Ley 20/2011 del Registro Civil los cambios de nombre y apellidos",
+    "options": [
+     "Podrán ser solicitados por el propio interesado si es mayor de dieciséis años.",
+     "Podrán ser solicitados por el propio interesado solo a partir de que cumpla los 18 años.",
+     "El cambio de nombre puede ser solicitado por el propio interesado a partir de los 16 años, pero el cambio de apellidos solamente a partir de que cumpla los 18 años."
+    ],
+    "correct": 0,
+    "clave": "El propio interesado si es mayor de 16 años (art. 57 LRC).",
+    "apdo": "6.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "La gestación subrogada, como nos indica el art. 10 de la Ley 14/2006 de Técnicas de Reproducción Humana Asistida",
+    "options": [
+     "Será nulo de pleno derecho el contrato por el que se convenga la gestación en cualquier caso.",
+     "Solamente será nulo de pleno derecho el contrato por el que se convenga la gestación si éste se ha formalizado fuera de España.",
+     "Será válido el contrato por el que se convenga la gestación, pero solamente si se tramita a través del cauce específicamente previsto en la Ley 20/2011 del Registro Civil."
+    ],
+    "correct": 0,
+    "clave": "Nulo de pleno derecho en cualquier caso (art. 10 LTRHA).",
+    "apdo": "6.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Don Jaime, de 14 años de edad, quiere abrir una cuenta corriente en el Banco para el depósito de las cantidades obtenidas con la venta de bienes en Wallapop ¿Necesita la intervención de sus padres para contratar la apertura de dicha cuenta?",
+    "options": [
+     "Sí, porque no tiene capacidad plena y, por tanto, es necesaria la intervención de sus padres.",
+     "Sí, porque no ha cumplido los 17 años y tiene la capacidad modificada judicialmente.",
+     "No, puesto que es contrato relacionado con la administración ordinaria de los bienes obtenidos con su trabajo o industria."
+    ],
+    "correct": 0,
+    "clave": "Sí necesita a sus padres: con 14 años no tiene capacidad plena (la administración de lo ganado exige 16).",
+    "apdo": "7.1",
+    "marks": "R",
+    "razonada": "La doctrina del módulo no resuelve este caso de forma literal (los apuntes la marcan como «algo dudosa»). La c) no vale: administrar por sí mismo lo ganado con el propio trabajo o industria exige haber cumplido 16 años (art. 164.2.3.º CC), y Jaime tiene 14. La b) es falsa por partida doble: la edad de referencia no son 17 años, y tras la Ley 8/2021 ya no existe la «capacidad modificada judicialmente». Queda la a): necesita la intervención de sus padres porque, como menor no emancipado de 14 años, la regla en la esfera patrimonial es la representación legal (arts. 162 y ss. CC). La justificación «no tiene capacidad plena» es imprecisa, pero es la única opción defendible. Grado de seguridad: alto."
+   },
+   {
+    "n": 18,
+    "stem": "Doña Manuela mediante escritura pública dona a Doña Marcela su vehículo por hacer cuidado de ella durante los meses de su convalecencia por una operación de cadera ¿Ante qué tipo de figura jurídica nos encontramos?",
+    "options": [
+     "Legado.",
+     "Donación condicionada.",
+     "Donación remuneratoria."
+    ],
+    "correct": 2,
+    "clave": "Donación remuneratoria.",
+    "apdo": "7.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Un estudiante considera que la vecindad civil:",
+    "options": [
+     "Es una circunstancia personal de los nacionales españoles, como cualidad o condición de los mismos, que forma parte del estado civil.",
+     "Desde el principio de igualdad ante la ley del art. 14 CE, los extranjeros no carecen de vecindad civil, regulada por nuestro Código Civil en los arts. 14 y ss.",
+     "Ninguna es correcta."
+    ],
+    "correct": 0,
+    "clave": "Circunstancia personal de los españoles, que forma parte de su estado civil.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Unos amigos discuten la relación entre el Derecho civil común y los Derechos forales/especiales. Señale la respuesta correcta:",
+    "options": [
+     "El Derecho Foral y el Derecho civil común se aplican siempre simultáneamente o indistintamente a todos los ciudadanos con vecindad civil foral.",
+     "Los efectos de la vecindad civil se corresponden con la aplicación del Derecho civil común o de uno de los Derechos forales/especiales.",
+     "Ninguna es correcta."
+    ],
+    "correct": 1,
+    "clave": "Los efectos de la vecindad civil son la aplicación del Derecho común o de uno de los forales.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 5,
+  "code": "F25-B",
+  "date": "Febrero 2025",
+  "model": "Segunda semana · Modelo B",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "La Comunidad de propietarios de la calle Singapur 87 se plantea la posibilidad de construir trasteros en un espacio bajo cubierta de carácter comunitario, que no tenía hasta la fecha uso alguno. ¿Qué tipo de acuerdo deben adoptar para ello?",
+    "options": [
+     "Acuerdo por mayoría absoluta.",
+     "Acuerdo por unanimidad.",
+     "Acuerdo por mayoría de 3/5 de los propietarios que supongan 3/5 de las cuotas de participación."
+    ],
+    "correct": 2,
+    "clave": "Mayoría de 3/5 de los propietarios que representen 3/5 de las cuotas.",
+    "apdo": "2.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Cuando se están vendiendo los diferentes pisos y locales de un inmueble, el adquirente del local sito en planta baja realiza obras ocupando parte del portal del inmueble. Transcurridos 18 años, la Comunidad de Propietarios decide interponer acción reivindicatoria para reclamar dicho espacio. ¿Puede hacerlo, dado el tiempo transcurrido?",
+    "options": [
+     "Sí, se trata de una acción real por lo que el plazo es de 30 años.",
+     "No se trata de una acción personal, y el plazo es de 15 años.",
+     "No procede interponer acción reivindicatoria, sino declarativa del dominio."
+    ],
+    "correct": 0,
+    "clave": "Sí: la reivindicatoria es una acción real y prescribe a los 30 años (art. 1963 CC).",
+    "apdo": "2.2",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "María y Juan quieren casarse y",
+    "options": [
+     "Tienen libertad absoluta de estipular en capitulaciones matrimoniales el régimen económico matrimonial sin ningún tipo de limitaciones.",
+     "Tienen libertad absoluta de estipular y modificar el régimen económico matrimonial, antes y después del matrimonio, pero dichas estipulaciones no pueden ir en contra de la ley, buenas costumbres ni limitar la igualdad de derechos de cada cónyuge.",
+     "Tienen libertad absoluta de estipular y modificar el régimen económico matrimonial, después del matrimonio y nunca antes, pero dichas estipulaciones no pueden ir en contra de la ley como único límite."
+    ],
+    "correct": 1,
+    "clave": "Antes y después del matrimonio, sin ir contra las leyes, las buenas costumbres ni la igualdad de los cónyuges.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Sebastián y Mónica, casados en gananciales, discuten sobre la forma de liquidar las ganancias o beneficios obtenidos por cualquiera de ellos al disolverse la sociedad. Señale la respuesta correcta:",
+    "options": [
+     "Por mitad.",
+     "Calculando la diferencia entre el patrimonio inicial y el patrimonio final de cada uno de ellos.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Por mitad.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Pedro afirma que los poderes preventivos han de otorgarse",
+    "options": [
+     "Por escrito y de puño y letra por el otorgante.",
+     "Necesariamente en escritura pública.",
+     "Por escrito y ser presentados ante el Registro civil."
+    ],
+    "correct": 1,
+    "clave": "Necesariamente en escritura pública.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Eustaquio tiene 16 años y prevé que necesitará medidas de apoyo. ¿Puede prever o acordar dichas medidas para su persona y bienes voluntariamente?",
+    "options": [
+     "Sí.",
+     "Solo si está emancipado.",
+     "No, ha de esperar a los 18 años."
+    ],
+    "correct": 0,
+    "clave": "Sí: el mayor de 16 años puede prever medidas de apoyo voluntarias.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Manolo presta medidas de apoyo a Eustaquio y este vive en una residencia y le conviene vender su casa. ¿Puede comprársela Manolo?",
+    "options": [
+     "No, nunca.",
+     "Sí, siempre que pague un precio de mercado.",
+     "No, a menos que se trate de medidas voluntarias y dicha prohibición se hubiera excluido expresamente."
+    ],
+    "correct": 2,
+    "clave": "No, salvo que sean medidas voluntarias y el otorgante haya excluido expresamente la prohibición (art. 251 CC).",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Jesús adquiere la vivienda contigua a la suya. Desea unir ambas viviendas para lo que bastará demoler la pared medianera que separa los salones de ambas. ¿Cómo deberá actuar para ello?",
+    "options": [
+     "Puede unirlas sin más ya que es propietario de ambas.",
+     "Debe solicitar autorización de la Comunidad de Propietarios.",
+     "Basta con que comunique a la Comunidad su intención de realizar la obra en cuestión."
+    ],
+    "correct": 1,
+    "clave": "Debe solicitar autorización de la comunidad de propietarios (no basta comunicarlo).",
+    "apdo": "2.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Los hijos de Doña Patricia, recientemente fallecida, acuden a su despacho porque Doña Marta y Doña Julia, hijas de su hermano fallecido Don Miguel, han presentado una demanda negando la causa en que Doña Patricia fundó su desheredación. Sus clientes consideran que la causa de desheredación por maltrato psicológico es cierta, porque Doña Marta y Doña Julia cortaron toda relación hacia su abuela y hacia su padre, desde el momento en que se produjo la separación matrimonial de sus padres. Admiten que Don Miguel y Doña Patricia tampoco intentaron retomar la relación y que Doña Patricia desahució judicialmente a Doña Marta y Doña Julia de la vivienda que ocupaban tras la separación de sus padres, que era de su propiedad. En su opinión ¿estaríamos ante una causa de desheredación por maltrato psicológico?",
+    "options": [
+     "Sí, existe daño psicológico a Doña Patricia y, además, la falta de relación familiar es imputable en exclusiva a Doña Marta y Doña Julia.",
+     "La falta de relación familiar continuada no es imputable en exclusiva a Doña Marta y Doña Julia por lo que será difícil que el Juez estime la certeza de la causa de desheredación.",
+     "Sí, es evidente dicha causa y serían extensibles sus efectos a la herencia de su padre, Don Miguel."
+    ],
+    "correct": 1,
+    "clave": "La falta de relación no es imputable en exclusiva a las nietas: será difícil que se estime la causa.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Doña María Consolación, viuda, vecina de Albacete, tiene 3 hijos, uno de ellos con una discapacidad del 45% va a hacer testamento, dejando a sus tres hijos el tercio de legítima por partes iguales y a su hijo con discapacidad los tercios de mejora y libre disposición por entero, amparada en la situación de desprotección del hijo discapacitado. El testamento es:",
+    "options": [
+     "Perfectamente válido.",
+     "No es válido, puesto que el tercio de mejora debería dividirse entre los tres hijos y herederos.",
+     "Nulo de pleno derecho puesto que siendo los herederos los hijos todo el caudal ha de repartirse entre aquellos."
+    ],
+    "correct": 0,
+    "clave": "Perfectamente válido: mejora y libre al hijo con discapacidad y legítima estricta por partes iguales.",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "El abogado nos recuerda que conforme al art. 57 de la Ley 20/2011 del Registro Civil los cambios de nombre y apellidos",
+    "options": [
+     "Podrán ser solicitados por el propio interesado si es mayor de dieciséis años.",
+     "Podrán ser solicitados por el propio interesado solo a partir de que cumpla los 18 años.",
+     "El cambio de nombre puede ser solicitado por el propio interesado a partir de los 16 años, pero el cambio de apellidos solamente a partir de que cumpla los 18 años."
+    ],
+    "correct": 0,
+    "clave": "El propio interesado si es mayor de 16 años (art. 57 LRC).",
+    "apdo": "6.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La gestación subrogada, como nos indica el art. 10 de la Ley 14/2006 de Técnicas de Reproducción Humana Asistida",
+    "options": [
+     "Será nulo de pleno derecho el contrato por el que se convenga la gestación en cualquier caso.",
+     "Solamente será nulo de pleno derecho el contrato por el que se convenga la gestación si éste se ha formalizado fuera de España.",
+     "Será válido el contrato por el que se convenga la gestación, pero solamente si se tramita a través del cauce específicamente previsto en la Ley 20/2011 del Registro Civil."
+    ],
+    "correct": 0,
+    "clave": "Nulo de pleno derecho en cualquier caso (art. 10 LTRHA).",
+    "apdo": "6.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Don Jaime, de 14 años de edad, quiere abrir una cuenta corriente en el Banco para el depósito de las cantidades obtenidas con la venta de bienes en Wallapop ¿Necesita la intervención de sus padres para contratar la apertura de dicha cuenta?",
+    "options": [
+     "Sí, porque no tiene capacidad plena y, por tanto, es necesaria la intervención de sus padres.",
+     "Sí, porque no ha cumplido los 17 años y tiene la capacidad modificada judicialmente.",
+     "No, puesto que es contrato relacionado con la administración ordinaria de los bienes obtenidos con su trabajo o industria."
+    ],
+    "correct": 0,
+    "clave": "Sí necesita a sus padres: con 14 años no tiene capacidad plena (la administración de lo ganado exige 16).",
+    "apdo": "7.1",
+    "marks": "R",
+    "razonada": "Misma pregunta que F25-A 17. La doctrina del módulo no resuelve este caso de forma literal (los apuntes la marcan como «algo dudosa»). La c) no vale: administrar por sí mismo lo ganado con el propio trabajo o industria exige haber cumplido 16 años (art. 164.2.3.º CC), y Jaime tiene 14. La b) es falsa por partida doble: la edad de referencia no son 17 años, y tras la Ley 8/2021 ya no existe la «capacidad modificada judicialmente». Queda la a): necesita la intervención de sus padres porque, como menor no emancipado de 14 años, la regla en la esfera patrimonial es la representación legal (arts. 162 y ss. CC). La justificación «no tiene capacidad plena» es imprecisa, pero es la única opción defendible. Grado de seguridad: alto."
+   },
+   {
+    "n": 14,
+    "stem": "Doña Manuela mediante escritura pública dona a Doña Marcela su vehículo por hacer cuidado de ella durante los meses de su convalecencia por una operación de cadera ¿Ante qué tipo de figura jurídica nos encontramos?",
+    "options": [
+     "Legado.",
+     "Donación condicionada.",
+     "Donación remuneratoria."
+    ],
+    "correct": 2,
+    "clave": "Donación remuneratoria.",
+    "apdo": "7.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Un estudiante considera que la vecindad civil:",
+    "options": [
+     "Es una circunstancia personal de los nacionales españoles, como cualidad o condición de los mismos, que forma parte del estado civil.",
+     "Desde el principio de igualdad ante la ley del art. 14 CE, los extranjeros no carecen de vecindad civil, regulada por nuestro Código Civil en los arts. 14 y ss.",
+     "Ninguna es correcta."
+    ],
+    "correct": 0,
+    "clave": "Circunstancia personal de los españoles, que forma parte de su estado civil.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Unos amigos discuten la relación entre el Derecho civil común y los Derechos forales/especiales. Señale la respuesta correcta:",
+    "options": [
+     "El Derecho Foral y el Derecho civil común se aplican siempre simultáneamente o indistintamente a todos los ciudadanos con vecindad civil foral.",
+     "Los efectos de la vecindad civil se corresponden con la aplicación del Derecho civil común o de uno de los Derechos forales/especiales.",
+     "Ninguna es correcta."
+    ],
+    "correct": 1,
+    "clave": "Los efectos de la vecindad civil son la aplicación del Derecho común o de uno de los forales.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Pedro y Ana están divorciados y tienen dos hijos menores comunes, pero Pedro tiene un hijo mayor de edad con discapacidad del matrimonio anterior y Ana un hijo menor del anterior matrimonio. En relación al uso de la vivienda regulado en el nuevo artículo 96 CC, se discute por el matrimonio si la nueva redacción hace referencia a:",
+    "options": [
+     "Solo a los hijos comunes, menores o mayores en situación de discapacidad que hiciera conveniente la continuidad en el uso de la vivienda, como beneficiarios de este derecho de uso.",
+     "Tanto a los hijos comunes como no comunes, menores o mayores con discapacidad que hiciera conveniente la continuidad en el uso de la vivienda, que convivan en la vivienda.",
+     "Solo a los hijos menores comunes como beneficiarios de este derecho de uso."
+    ],
+    "correct": 0,
+    "clave": "Solo los hijos comunes, menores o mayores con discapacidad que haga conveniente seguir en la vivienda.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "El abogado nos recuerda que tienen derecho a nombre los bebés fallecidos intrauterinamente",
+    "options": [
+     "Si esos hijos fallecen a partir de los 7 meses de gestación.",
+     "Si esos hijos fallecen a partir de los 6 meses de gestación.",
+     "Si esos hijos fallecen a partir de los 5 meses de gestación."
+    ],
+    "correct": 1,
+    "clave": "A partir de los 6 meses de gestación.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "María ha acudido a las técnicas de reproducción asistida con donante y no sabe si el hijo tiene derecho a conocer su identidad. En la clínica le explican que",
+    "options": [
+     "La Ley de Técnicas de Reproducción Humana Asistida hace primar el derecho a conocer la identidad del donante porque la donación no es anónima.",
+     "La Ley de Técnicas de Reproducción Humana Asistida no reconoce ni el principio de intimidad del donante ni el derecho del hijo nacido por donante a conocer sus orígenes.",
+     "La Ley de Técnicas de Reproducción Humana Asistida hace primar el principio de intimidad o confidencialidad del donante al ser su donación anónima frente al derecho del hijo de conocer su identidad."
+    ],
+    "correct": 2,
+    "clave": "La LTRHA hace primar la intimidad del donante: la donación es anónima.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Un alumno de la Universidad ha entendido que la guarda de hecho",
+    "options": [
+     "Es una medida informal de apoyo de carácter prioritario al ser las medidas judiciales subsidiarias a ella.",
+     "Es una medida formal de apoyo porque siempre requiere de autorización judicial.",
+     "Es una medida de apoyo voluntaria y por ello, debe constar en escritura pública."
+    ],
+    "correct": 0,
+    "clave": "Medida informal de apoyo, prioritaria: las judiciales le son subsidiarias.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 6,
+  "code": "S25",
+  "date": "Septiembre 2025",
+  "model": "Modelo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Juan es titular de los apoyos que se han establecido a favor de su hermano menor Antonio. Antonio quiere regalarle su bicicleta que ya no usa. ¿Puede Juan aceptar el regalo?",
+    "options": [
+     "No, mientras que no se haya realizado la aprobación definitiva de la gestión y liquidación de cuentas del apoyo que se está prestando.",
+     "Sí.",
+     "Sí, pero necesita aprobación judicial."
+    ],
+    "correct": 0,
+    "clave": "No, mientras no se aprueben definitivamente la gestión y la liquidación de cuentas del apoyo (art. 251 CC).",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Lola y Juanjo tienen un hijo de 17 años con síndrome de Down. Han iniciado un proceso de divorcio. ¿Puede la sentencia de divorcio establecer medidas de apoyo para el hijo?",
+    "options": [
+     "No, habrá de seguirse un proceso específico para ello.",
+     "Solo si lo piden ambos cónyuges.",
+     "Sí."
+    ],
+    "correct": 2,
+    "clave": "Sí: la sentencia de divorcio puede establecer medidas de apoyo para el hijo de 17 años (art. 91.2 CC).",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Juan es procurador de Eustaquio y su cliente le ha pedido que le asista también como abogado en un asunto concreto.",
+    "options": [
+     "No puede hacerlo.",
+     "Puede hacerlo perfectamente.",
+     "Puede hacerlo solicitando la habilitación en el colegio de abogados correspondiente al lugar del juicio."
+    ],
+    "correct": 0,
+    "clave": "No puede: el ejercicio simultáneo de procurador y abogado es incompatible.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Al realizar las obras de instalación de un local destinado a restaurante, sus propietarios colocan (con todas las autorizaciones y permisos administrativos) una chimenea para la extracción de humos, que se apoya y sujeta en la pared del edificio colindante. La comunidad de propietarios de dicho edificio no está conforme y decide iniciar acciones legales en su contra. ¿Qué tipo de acción sería la más adecuada?",
+    "options": [
+     "Acción reivindicatoria.",
+     "Acción declarativa de dominio.",
+     "Acción negatoria de servidumbre."
+    ],
+    "correct": 2,
+    "clave": "Acción negatoria de servidumbre: no se ha perdido la posesión, se rechaza un gravamen.",
+    "apdo": "2.2",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Federico presenta para su inscripción ante el Registro de la Propiedad 12 de Madrid, una escritura de compraventa a favor de su hermana y su cuñado, en condición de mandatario verbal de los mismos. Realizada la inscripción, el Registro le exige a Federico el pago de los correspondientes honorarios, a lo que se niega aduciendo que la inscripción no le concierne y que es a su hermana y cuñado a quién deberán reclamar el importe.",
+    "options": [
+     "El Registro solo puede reclamar el pago al presentador de los documentos.",
+     "El Registro solo puede reclamar el pago al interesado a cuyo favor se realice la inscripción.",
+     "El Registro puede reclamar indistintamente a cualquiera de los anteriormente citados o a uno solo de ellos."
+    ],
+    "correct": 2,
+    "clave": "Puede reclamar indistintamente al presentante o al interesado.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Marcelina de 85 años, contrató en su día una Hipoteca Inversa sobre su vivienda habitual, percibiendo desde entonces la renta acordada con la entidad bancaria. Tras sufrir un ictus se ve obligada por su deficiente estado de salud, a ingresar en una residencia. Ante esta situación:",
+    "options": [
+     "Puede arrendarse la vivienda a un tercero para que Marcelina vea incrementados sus ingresos mensuales, previo aviso a la entidad bancaria.",
+     "Debe resolverse la hipoteca inversa al no poder vivir Marcelina en el que hasta entonces había sido su domicilio habitual.",
+     "La hipoteca continúa, pero la vivienda deberá permanecer vacía hasta que fallezca Marcelina si se quiere seguir percibiendo la cantidad acordada."
+    ],
+    "correct": 0,
+    "clave": "Puede arrendar la vivienda, previo aviso a la entidad.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "María nos pregunta cuando entra en juego el régimen económico matrimonial supletorio",
+    "options": [
+     "Sólo a falta de capitulaciones matrimoniales.",
+     "Sólo cuando las capitulaciones matrimoniales son ineficaces.",
+     "Las dos respuestas anteriores son correctas."
+    ],
+    "correct": 2,
+    "clave": "A falta de capitulaciones o cuando sean ineficaces: las dos.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Juana y Miguel son cónyuges divorciados con un hijo común mayor con discapacidad en el momento del divorcio. A falta de acuerdo entre los cónyuges, el uso de la vivienda familiar corresponderá a",
+    "options": [
+     "Solo a su hijo común con discapacidad hasta su minoría de edad y al cónyuge que conviva con él.",
+     "Al hijo común con discapacidad mayor de edad, cuya situación de discapacidad hiciera conveniente la continuidad del uso de la vivienda y al cónyuge que conviva con él. Al hijo mayor con discapacidad se le aplicarán las mismas reglas que para los menores que se encuentren en esa situación, siendo la autoridad judicial la que determinará el plazo de duración de este derecho, en función de las circunstancias concurrentes.",
+     "Al hijo común con discapacidad mayor de edad, cuya situación de discapacidad hiciera conveniente la continuidad del uso de la vivienda y al cónyuge que conviva con él. Al hijo mayor con discapacidad se le aplicarán las mismas reglas que para los menores que se encuentren en esa situación, siendo la autoridad judicial la que determinará que la duración de este derecho es vitalicia."
+    ],
+    "correct": 1,
+    "clave": "Al hijo y al cónyuge que conviva con él; el juez fija el plazo de duración.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Un estudiante nos pregunta cuál de las siguientes sería una condición lícita que pudiera imponer el testador:",
+    "options": [
+     "La condición de contraer matrimonio con una persona concreta.",
+     "La condición que incite a separarse o divorciarse.",
+     "La condición impuesta al viudo de no contraer matrimonio durante un periodo de tiempo determinado."
+    ],
+    "correct": 2,
+    "clave": "La impuesta al viudo de no casarse durante un tiempo determinado.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Un estudiante de las Islas Baleares nos pregunta que de conformidad con el artículo 5 de la Ley 8/2022, de 11 de noviembre, de Normas reguladoras sucesión voluntaria paccionada o contractual de las Illes Balears, ¿cuál deberá ser la forma de los pactos sucesorios para que sean válidos?",
+    "options": [
+     "Necesariamente escritura pública.",
+     "Escritura pública o documento privado.",
+     "No se contiene exigencia al respecto."
+    ],
+    "correct": 0,
+    "clave": "Necesariamente en escritura pública (art. 5 Ley balear 8/2022).",
+    "apdo": "5.5",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Un estudiante de Aragón afirma que en relación con la legítima en el derecho foral aragonés no es cierto que:",
+    "options": [
+     "Se regula la legítima colectiva de los descendientes, de forma que el causante puede optar entre dejar los bienes a uno de los legitimarios o distribuirlos de forma igualitaria.",
+     "La legítima colectiva corresponde a la mitad del haber hereditario, con lo cual se ha aumentado la libertad de testar, ya que se amplía notablemente la libertad de disposición respecto a la normativa previa.",
+     "No se contempla un derecho de viudedad, de forma que, una vez fallecido uno de los cónyuges, el otro no tendrá derecho más que a una quinta parte de la legítima."
+    ],
+    "correct": 2,
+    "clave": "Es falso que no exista derecho de viudedad: el Derecho aragonés reconoce el usufructo universal.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Un estudiante afirma que de conformidad con la Ley 12/2023, por el derecho a la vivienda, es gran tenedor de vivienda:",
+    "options": [
+     "El titular de más de diez inmuebles urbanos de uso residencial o una superficie construida de más de 1.500 m2 de uso residencial, excluyendo en todo caso garajes y trasteros.",
+     "El titular de más de diez inmuebles urbanos de uso residencial o una superficie construida de más de 15.000 m2 de uso residencial, incluyendo garajes y trasteros.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Más de 10 inmuebles urbanos residenciales o más de 1.500 m² residenciales, excluidos garajes y trasteros.",
+    "apdo": "7.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Un estudiante nos pregunta ¿Es de obligatoria existencia el Registro de contratos de alquiler a nivel estatal?",
+    "options": [
+     "No, no es de obligada existencia.",
+     "Sí, concediéndose un plazo de 5 años para crear los registros autonómicos.",
+     "Es una sección del Registro de la Propiedad."
+    ],
+    "correct": 0,
+    "clave": "No es de obligada existencia.",
+    "apdo": "7.4",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "El abogado considera que la obligación de una persona de pagar a otra, determinada cantidad de dinero u otro bien o servicio, en forma periódica, durante la vida de una o más personas es la definición de:",
+    "options": [
+     "Donación remuneratoria.",
+     "Contrato vital.",
+     "Renta vitalicia."
+    ],
+    "correct": 2,
+    "clave": "Renta vitalicia.",
+    "apdo": "7.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "El abogado afirma que los asientos que se practican en el Registro civil son",
+    "options": [
+     "Inscripciones, anotaciones y cancelaciones.",
+     "Inscripciones y cancelaciones, porque ya no existen anotaciones.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Inscripciones, anotaciones y cancelaciones.",
+    "apdo": "6.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Un estudiante afirma que conforme al artículo 56 de la Ley del Registro Civil",
+    "options": [
+     "Los extranjeros que adquieren la nacionalidad española están obligados a cambiarse los apellidos.",
+     "Los extranjeros que adquieren la nacionalidad española no están obligados a cambiarse los apellidos.",
+     "Los extranjeros que adquieren la nacionalidad española no pueden cambiarse los apellidos."
+    ],
+    "correct": 1,
+    "clave": "No están obligados a cambiar sus apellidos (art. 56 LRC).",
+    "apdo": "6.1",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Juan considera que conforme al artículo 55 de la Ley del Registro Civil puede procederse al cambio de apellidos o de identidad en circunstancias excepcionales por motivos de urgencia o seguridad",
+    "options": [
+     "Siempre sin necesidad de ningún requisito formal.",
+     "Mediante Ley Orgánica.",
+     "Mediante Orden del Ministerio de Justicia."
+    ],
+    "correct": 2,
+    "clave": "Por Orden del Ministerio de Justicia (art. 55 LRC).",
+    "apdo": "6.1",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Partiendo del llamado “Derecho colaborativo” ante la protección de los menores, dos Abogados de Marbella (A y B) discuten arduamente:",
+    "options": [
+     "“B” sostiene que el abogado colaborativo o cooperativo no tiene actividad alguna relacionada con la mediación.",
+     "“A” sostiene que el abogado colaborativo o cooperativo, tiene tres grandes áreas de actividad en relación a la mediación, el evaluar la adecuación del procedimiento de mediación, asesorar a los progenitores, y determinar actividades para dotar de eficacia el acuerdo adoptado, sin olvidar la protección de menores afectados por la ruptura matrimonial.",
+     "Ninguna es correcta."
+    ],
+    "correct": 1,
+    "clave": "Tiene tres áreas: evaluar la adecuación de la mediación, asesorar a los progenitores y dotar de eficacia al acuerdo.",
+    "apdo": "8.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Un alumno afirma en materia de prueba de la vecindad civil, que los problemas se originan en relación con la vecindad civil que no consta en el Registro Civil:",
+    "options": [
+     "En especial la obtenida ipso iure por residencia decenal, porque la misma opera al margen del Registro Civil normalmente, salvo en el supuesto en que se haya inscrito declaración expresa de no perder la vecindad lograda por residencia decenal.",
+     "El transcurso de diez años de residencia establecidos en el Código Civil para adquirir una vecindad civil, es por sí sola suficiente.",
+     "Ninguna es correcta."
+    ],
+    "correct": 0,
+    "clave": "Sobre todo la adquirida ipso iure por residencia decenal, que opera al margen del Registro.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Habiéndose trasladado a Madrid para estudiar un máster durante un año y regresar, Jessica, navarra de nacimiento y con residencia siempre en Pamplona, en una cena con compañeros de máster en un restaurante en Madrid, comenta que ella tiene vecindad civil foral, pero que realmente no cree tener prueba de esta condición:",
+    "options": [
+     "Un grupo de compañeros piensa que la situación planteada no es fácil de probar, porque hay mucha gente que reside en Pamplona y no tienen por este hecho vecindad civil.",
+     "Otro grupo de compañeros, recién graduados en Derecho, sostienen que, si el lugar de nacimiento y residencia habitual coinciden, es frecuente considerar como prueba suficiente el nacimiento en el lugar correspondiente a la vecindad civil que se pretende.",
+     "Ninguna es correcta."
+    ],
+    "correct": 1,
+    "clave": "Si lugar de nacimiento y residencia coinciden, el nacimiento suele bastar como prueba.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 7,
+  "code": "F26-A",
+  "date": "Febrero 2026",
+  "model": "Primera semana · Modelo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Cayo otorga poderes al procurador Tasio. Los deberes de Tasio dan comienzo:",
+    "options": [
+     "Cuando acepta el poder.",
+     "Cuando el poder le es notificado.",
+     "Al presentar el primer escrito ante el juzgado o tribunal."
+    ],
+    "correct": 0,
+    "clave": "Cuando acepta el poder.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "El cliente Manolo otorgó poderes generales al procurador Pablo. Para que pueda celebrarse la Audiencia Previa del procedimiento ordinario:",
+    "options": [
+     "Basta con que comparezca Pablo, el procurador.",
+     "Han de comparecer ambos.",
+     "Basta con que comparezca Manolo, el cliente."
+    ],
+    "correct": 1,
+    "clave": "Han de comparecer cliente y procurador: con poder general el procurador no puede transigir ni allanarse (art. 414.2 LEC).",
+    "apdo": "1.5",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Si Pedro es mandante, ¿puede revocar el mandato?",
+    "options": [
+     "Por justa causa.",
+     "No puede.",
+     "A su voluntad."
+    ],
+    "correct": 2,
+    "clave": "A su voluntad (art. 1733 CC).",
+    "apdo": "1.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Manolo ha otorgado a favor de Encarna un poder para pleitos con cláusula especial para transigir, allanarse. A la Audiencia Previa (AP) estaba previsto que compareciera Isabel, habilitada de Encarna. La semana anterior a la fecha de la AP fallece Encarna. ¿Puede Isabel comparecer en la AP en nombre del cliente?",
+    "options": [
+     "Sí.",
+     "No.",
+     "Sólo si es heredera de Encarna nombrada en testamento."
+    ],
+    "correct": 1,
+    "clave": "No: la representación cesa por fallecimiento del procurador, y con ella la de su habilitada.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Jesús es nudo propietario y Pilar, su madre, la usufructuaria de la finca familiar integrada por parcela y vivienda. Su título de propiedad no presenta ningún problema. Al venderse la parcela colindante, el nuevo propietario procede a su vallado perimetral, ocupando parte de la finca de Jesús y Pilar, que deciden ejercitar la acción reivindicatoria en defensa de sus derechos. ¿Quién ostenta la legitimación activa para ello?",
+    "options": [
+     "Jesús como nudo propietario.",
+     "Pilar como usufructuaria vitalicia.",
+     "Jesús y Pilar conjuntamente por tratarse de un litisconsorcio activo necesario."
+    ],
+    "correct": 0,
+    "clave": "El nudo propietario está legitimado para la reivindicatoria.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Mediante escritura de adjudicación y aceptación de la herencia de su difunto padre, Federico pasa a ser propietario en pleno dominio de una finca rústica, separada de la colindante mediante unos mojones. Cuando Federico toma posesión material de aquella, comprueba que se han alterado varios mojones para situarlos dentro de su finca y así agrandar la colindante. ¿Qué acción debería ejercitar Federico?",
+    "options": [
+     "La acción declarativa de dominio.",
+     "La acción de deslinde y amojonamiento previamente a la reivindicatoria.",
+     "El denominado interdicto de recobrar la posesión."
+    ],
+    "correct": 1,
+    "clave": "Deslinde y amojonamiento, previo a la reivindicatoria.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Mariano es usufructuario vitalicio de la vivienda que constituye su domicilio habitual, mientras que su hija Elena es la nuda propietaria. ¿Puede Mariano constituir una hipoteca inversa típica sobre la misma?",
+    "options": [
+     "No, deberán solicitarla conjuntamente.",
+     "Sí, a él le corresponde el uso y disfrute.",
+     "No, sólo puede el propietario."
+    ],
+    "correct": 2,
+    "clave": "No, solo puede el propietario.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Cuatro hermanos son propietarios de un solar cuyas características permiten su división material en cuatro lotes equivalentes, siempre y cuando se demuela una edificación ruinosa existente en el mismo. Uno de los hermanos se niega a asumir el coste de la demolición y los tres restantes ejercen en su contra la acción de división de la cosa común. ¿Cuál sería la opción correcta según la jurisprudencia?",
+    "options": [
+     "Al ser posible la división material, puede ser impuesta en sentencia.",
+     "El solar se adjudicará a los tres hermanos demandantes, que deberán indemnizar al disconforme por el valor de su lote.",
+     "Es un caso de indivisibilidad jurídica. Si no hay acuerdo deberá venderse el solar y repartir el precio entre los cuatro."
+    ],
+    "correct": 2,
+    "clave": "Indivisibilidad jurídica: sin acuerdo, se vende el solar y se reparte el precio.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "En el caso de un matrimonio que son de las Islas Baleares y que no establecen capitulaciones matrimoniales o las establecidas son ineficaces, el régimen legal supletorio aplicable de primer grado en relación con el régimen económico matrimonial es:",
+    "options": [
+     "El régimen de participación en las ganancias.",
+     "El régimen de sociedad de gananciales.",
+     "El régimen de separación de bienes."
+    ],
+    "correct": 2,
+    "clave": "Separación de bienes.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Un abogado explica a sus clientes que, para determinar el régimen supletorio aplicable en relación al régimen económico matrimonial, a falta de capitulaciones de un matrimonio de dos ciudadanos españoles, hay que atender:",
+    "options": [
+     "A la nacionalidad de los contrayentes a la hora de contraer matrimonio.",
+     "A la vecindad civil de los contrayentes a la hora de contraer matrimonio.",
+     "A la voluntad de los contrayentes a la hora de contraer matrimonio."
+    ],
+    "correct": 1,
+    "clave": "La vecindad civil de los contrayentes al contraer matrimonio.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Juan, alimentante, está en prisión. Indique la opción correcta:",
+    "options": [
+     "Durante la estancia en prisión, se suspende temporalmente su obligación de prestar alimentos.",
+     "La estancia en prisión no priva del abono de la pensión de alimentos porque puede realizar trabajos remunerados dentro de la prisión.",
+     "La suspensión de la obligación de alimentos es definitiva porque durante su ingreso en prisión no tiene ingresos."
+    ],
+    "correct": 1,
+    "clave": "No priva del abono: puede hacer trabajos remunerados en prisión.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "El bebé que esperaban Pedro y Ana ha muerto durante la gestación. Señale la respuesta correcta:",
+    "options": [
+     "Pueden inscribirle en el Registro Civil si ha fallecido intrauterinamente a partir de los 6 meses de gestación.",
+     "No pueden inscribirle en el Registro Civil al haber fallecido porque el nacimiento con vida determina el inicio de su personalidad.",
+     "Podrán inscribirle en el Registro Civil, cualquiera que haya sido el tiempo de la gestación."
+    ],
+    "correct": 0,
+    "clave": "Pueden inscribirlo (archivo del Registro Civil) si fallece a partir de los 6 meses de gestación.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Nuestro sistema jurídico actual limita la libertad testamentaria del causante a través de la legítima, definida en el art. 806 CC como la porción de bienes de que el testador no puede disponer por haberla reservado la ley a determinados herederos, llamados:",
+    "options": [
+     "Testadores.",
+     "Legitimarios.",
+     "Herederos forzosos."
+    ],
+    "correct": 2,
+    "clave": "Herederos forzosos (art. 806 CC).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "D. Bernardo acude a Vd. para preguntarle cuál de los siguientes es un requisito para que la desheredación sea válida y eficaz en el régimen civil general:",
+    "options": [
+     "La desheredación debe hacerse en testamento.",
+     "Basta con mencionar la intención de desheredación, no la causa específica.",
+     "Las dos son correctas."
+    ],
+    "correct": 0,
+    "clave": "Debe hacerse en testamento.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "¿Cuál de los siguientes es un requisito necesario de la petición de cambio de apellidos, según el artículo 54.2 de la Ley del Registro Civil?",
+    "options": [
+     "Que los apellidos que resulten del cambio provengan de la misma línea.",
+     "Que el apellido en la forma propuesta constituya una situación de hecho, siendo utilizado habitualmente por el interesado.",
+     "Que el interesado pruebe la necesidad histórica de mantener dicho apellido."
+    ],
+    "correct": 1,
+    "clave": "Que el apellido propuesto constituya una situación de hecho, utilizado habitualmente (art. 54.2 LRC).",
+    "apdo": "6.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Una pareja acude a un país extranjero para celebrar un contrato de gestación por sustitución. A su regreso a España, solicitan la inscripción del menor como hijo de ambos. El Registro Civil les advierte de que el contrato es nulo de pleno derecho conforme al art. 10.1 de la LTRHA. No obstante, se les informa de que todavía queda a salvo una acción jurídica para determinar la filiación respecto del menor. ¿Qué acción queda a salvo, pese a la nulidad del contrato de gestación por sustitución?",
+    "options": [
+     "La posible acción de reclamación de la maternidad respecto de la madre genética.",
+     "La adopción por parte de la pareja comitente.",
+     "La posible acción de reclamación de paternidad respecto del padre biológico."
+    ],
+    "correct": 2,
+    "clave": "La reclamación de la paternidad del padre biológico.",
+    "apdo": "6.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Una tía entrega a su sobrino 50.000 € “en atención a los cuidados prestados durante dos años”. A su fallecimiento, los herederos forzosos alegan lesión de la legítima. ¿Cómo procede computar la liberalidad?",
+    "options": [
+     "No se computa: toda donación remuneratoria es ajena a la legítima.",
+     "Se computa la parte que exceda el valor razonable de los servicios; esa porción es reducible por inoficiosidad.",
+     "Se reduce siempre íntegramente."
+    ],
+    "correct": 1,
+    "clave": "Se computa la parte que exceda el valor razonable de los servicios; esa parte es reducible.",
+    "apdo": "7.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Marcos dona “remuneratoriamente” a su sobrino un coche, modelo Opel Corsa, como agradecimiento por los servicios de cuidado prestados durante su enfermedad, que le inmovilizó temporalmente para desenvolverse independientemente en la vida. El Opel Corsa de segunda mano ha sido valorado más o menos igual que el servicio de cuidado prestado. Después, el sobrino le causa a Marcos lesiones leves dolosas. ¿Cabe revocación por ingratitud?",
+    "options": [
+     "No, las donaciones remuneratorias no son revocables por ingratitud como regla general, porque su objetivo es remunerar el servicio prestado.",
+     "Sí, si concurren las causas legales de ingratitud (p. ej., delitos contra el donante).",
+     "Solo mediante acción penal."
+    ],
+    "correct": 0,
+    "clave": "No, como regla general: la remuneratoria no se revoca por ingratitud.",
+    "apdo": "7.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En el caso de un recién nacido en el que los padres tengan distinta vecindad civil, al mismo le corresponderá, en primer lugar, la vecindad:",
+    "options": [
+     "Del lugar de nacimiento.",
+     "De derecho común.",
+     "Que corresponde a aquél de los dos respecto del cual la filiación se haya determinado antes."
+    ],
+    "correct": 2,
+    "clave": "La del progenitor cuya filiación se determinó antes.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Qué vecindad civil le corresponde a Marta, hija de padres argentinos nacida en Santiago de Compostela, según el artículo 17.1 c) del Código Civil?",
+    "options": [
+     "Vecindad civil vasca.",
+     "Vecindad civil gallega.",
+     "Vecindad civil catalana."
+    ],
+    "correct": 1,
+    "clave": "Vecindad civil gallega (lugar de nacimiento).",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 8,
+  "code": "F26-B",
+  "date": "Febrero 2026",
+  "model": "Segunda semana · Modelo B",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Bernardo ha sido citado para asistir a un juicio verbal al que no es necesario comparecer asistido de procurador ante un juzgado de otra provincia distinta a la que reside. Bernardo asiste con procurador y la sentencia es estimatoria de sus pretensiones y condena en costas a la parte contraria.",
+    "options": [
+     "En la tasación se incluirán los honorarios de abogado y del procurador.",
+     "No se incluirán porque su asistencia no es preceptiva.",
+     "Solo se incluyen si el abogado y el procurador residen en el lugar del pleito."
+    ],
+    "correct": 0,
+    "clave": "Sí se incluyen los honorarios de abogado y procurador: el juicio se celebró en lugar distinto del domicilio del litigante (art. 32.5 LEC).",
+    "apdo": "1.5",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Pedro es el titular de los apoyos y tiene prohibido adquirir bienes y derechos de la persona con discapacidad que precisa de apoyo.",
+    "options": [
+     "Nunca.",
+     "Siempre.",
+     "Salvo que cuente con la debida autorización judicial."
+    ],
+    "correct": 2,
+    "clave": "Salvo autorización judicial (art. 251 CC).",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "D. Jesús y D.ª Josefina, donan en vida a sus cuatro hijos por cuartas e iguales partes indivisas la nuda propiedad de la vivienda familiar, reservándose el usufructo vitalicio de la misma. Al cabo del tiempo y fallecido D. Jesús, dos de los hijos venden sus respectivas cuotas a un vecino. ¿D.ª Josefina puede ejercer el retracto de comuneros?",
+    "options": [
+     "Sí, porque tiene el uso y disfrute vitalicio del inmueble.",
+     "No, porque solo puede ejercitarse por quien es propietario y ella no lo es.",
+     "Tiene que ejercitarlo forzosamente junto con alguno de sus otros dos hijos."
+    ],
+    "correct": 1,
+    "clave": "No: el retracto de comuneros solo lo ejercita quien es propietario, y la usufructuaria no lo es.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Pilar de 66 años, propietaria de la vivienda que constituye su domicilio habitual, quiere pedir sobre la misma, una hipoteca inversa, figurando como beneficiaria de la misma su hermana Lucía de 58 años y con un grado I de dependencia. ¿Es posible?",
+    "options": [
+     "Sí, porque el solicitante no tiene por qué ser también el beneficiario.",
+     "No, porque el beneficiario de la hipoteca no es propietario de la vivienda.",
+     "No, la solicitud debe ser conjunta al no coincidir solicitante y beneficiario."
+    ],
+    "correct": 0,
+    "clave": "Sí: solicitante y beneficiario no tienen por qué coincidir.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Pedro y Ana quieren modificar sus capitulaciones matrimoniales para defraudar a los acreedores. Estas capitulaciones por su causa ilícita son",
+    "options": [
+     "Nulas.",
+     "Anulables.",
+     "Rescindibles."
+    ],
+    "correct": 0,
+    "clave": "Nulas, por causa ilícita.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Los novios quieren hacer capitulaciones matrimoniales, pero no saben cuándo pueden realizarlas. Señale cuál es la respuesta correcta",
+    "options": [
+     "Solo pueden hacerlas antes de la celebración del matrimonio.",
+     "Es obligatorio realizar las capitulaciones tras la celebración del matrimonio, y nunca pueden hacerse antes.",
+     "Pueden realizarse antes o después de la celebración del matrimonio."
+    ],
+    "correct": 2,
+    "clave": "Antes o después del matrimonio.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Un compañero nos pregunta por las características del régimen económico matrimonial de participación en las ganancias. Señale la respuesta correcta:",
+    "options": [
+     "Es un régimen convencional. No es un régimen legal supletorio.",
+     "Es un régimen legal supletorio de primer grado.",
+     "Es un régimen convencional y legal supletorio de primer grado."
+    ],
+    "correct": 0,
+    "clave": "Convencional (se pacta en capitulaciones); no es legal supletorio.",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Al disolverse el régimen de participación que han acordado los cónyuges.",
+    "options": [
+     "No tiene lugar la comunicación de las ganancias, sino que se liquida la comunidad de bienes igual que en la sociedad de gananciales.",
+     "Tiene lugar una comunicación de las ganancias, que se opera mediante la comparación entre las ganancias obtenidas por uno y otro cónyuge en virtud de las diferencias de sus respectivos patrimonios inicial y final.",
+     "Tiene lugar una comunicación de las ganancias, que se opera mediante la comparación entre las ganancias y pérdidas obtenidas por uno y otro cónyuge en virtud de las diferencias de sus respectivos patrimonios finales."
+    ],
+    "correct": 1,
+    "clave": "Comunicación de ganancias, comparando las de cada cónyuge (diferencia entre patrimonio inicial y final).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Se ha suspendido la obligación de alimentos de José, padre de Miguel, ante el estado de absoluta pobreza en que se encuentra. El abogado de José le recuerda que esta suspensión es:",
+    "options": [
+     "De carácter indefinido y absoluta.",
+     "De carácter temporal y restrictiva.",
+     "No se podrá revisar."
+    ],
+    "correct": 1,
+    "clave": "Temporal y restrictiva.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Rosa y Pedro han tenido un hijo gracias a las técnicas de reproducción asistida heterólogas, esto es, con donante. No saben si su hijo tiene derecho a conocer sus orígenes.",
+    "options": [
+     "El niño tiene derecho a conocer sus orígenes, y este derecho está suficientemente protegido porque la Ley de Técnicas de Reproducción Humana Asistida ya que no establece el anonimato del donante, lo que conlleva que puede conocer la identidad y todos los datos del donante.",
+     "El niño tiene derecho a conocer sus orígenes, pero este derecho no está suficientemente protegido porque la Ley de Técnicas de Reproducción Humana Asistida garantiza el anonimato del donante, lo que conlleva que solo se puede conocer una información general.",
+     "El niño no tiene derecho a conocer sus orígenes, ya que la Ley de Técnicas de Reproducción Humana Asistida lo prohíbe expresamente."
+    ],
+    "correct": 1,
+    "clave": "Tiene derecho, pero no está suficientemente protegido: anonimato, solo información general.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Pedro quiere establecer medidas de apoyo voluntarias y no sabe cómo hacerlo. Señale la respuesta correcta",
+    "options": [
+     "Deberá acudir a la notaría porque estas medidas de apoyo deben constar en escritura pública.",
+     "Podrá realizar los poderes o mandatos preventivos en documentos privados porque reflejan su voluntad, deseos y preferencias.",
+     "Deberá acudir a la autoridad judicial para que se adopten dichas medidas voluntarias."
+    ],
+    "correct": 0,
+    "clave": "Ante notario: las medidas de apoyo voluntarias constan en escritura pública.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Juan, notario, debe realizar un juicio notarial o de aptitud o discernimiento respecto de Pedro, persona con discapacidad que acude a su notaria. Este juicio tiene las siguientes características.",
+    "options": [
+     "Es subjetivo, proactivo y no es una mera presunción.",
+     "Es objetivo y constituye una verdadera presunción.",
+     "Es relativo, y en este caso, siempre negativo al deber negar su intervención por tener la persona con discapacidad limitada su capacidad de obrar."
+    ],
+    "correct": 0,
+    "clave": "Subjetivo, proactivo y no una mera presunción.",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "La nuera de Doña Manolita la expulsa de la casa en la que vivía con su hijo Don Santiago y con ella, sin que Don Santiago haga nada para remediarlo. Doña Manolita tiene que ocupar una vivienda cercana en estado ruinoso y con la única atención de su sobrina, razón por la que decidió desheredar a su hijo. ¿considera que es causa de desheredación?",
+    "options": [
+     "No, necesariamente debería ser propietaria de la vivienda de la que la expulsan para que se considerase como tal.",
+     "Sí, evidentemente puede desheredar a la nuera.",
+     "La situación a la que el hijo sometió a su madre a través de su conducta es una forma de maltrato de obra."
+    ],
+    "correct": 2,
+    "clave": "La conducta del hijo es una forma de maltrato de obra (causa de desheredación).",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Según el artículo 820 del Código Civil, «Fijada la Legítima con arreglo a los artículos anteriores se hará la reducción como sigue:",
+    "options": [
+     "Se respetarán las donaciones mientras pueda cubrirse la legítima, reduciendo o anulando, si fuere necesario, las mandas hechas en testamento.",
+     "La reducción de éstas se hará por partes iguales, sin distinción alguna.",
+     "Si la manda consiste en un usufructo o renta vitalicia, cuyo valor se tenga por superior a la parte disponible, los herederos deberán obligatoriamente entregar al legatario la parte de la herencia de que el testador podía disponer libremente."
+    ],
+    "correct": 0,
+    "clave": "Se respetan las donaciones mientras pueda cubrirse la legítima, reduciendo antes las mandas (art. 820 CC).",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Una pareja tiene un hijo mediante técnicas de reproducción asistida. Al inscribir la filiación, el Registro Civil asigna las expresiones “madre o progenitor gestante” y “padre o progenitor no gestante”. La pareja pregunta: ¿cuál es el sentido de estos términos en la nueva legislación?",
+    "options": [
+     "Es una nueva terminología legal para designar las posiciones personales de la maternidad y la paternidad en reconocimiento de la aptitud de gestación de las personas transexuales.",
+     "Es una referencia a la nueva legislación de matrimonio.",
+     "Una referencia a las personas que no tienen filiación biológica."
+    ],
+    "correct": 0,
+    "clave": "Nueva terminología que reconoce la aptitud de gestar de las personas trans.",
+    "apdo": "6.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Ana y Luis contraen matrimonio civil. Meses después, Luis afirma que desconocía que Ana había rectificado su mención registral de sexo antes del matrimonio. Alega que, de haberlo sabido, no habría prestado consentimiento matrimonial y se plantea si puede solicitar la nulidad.",
+    "options": [
+     "El matrimonio es automáticamente nulo.",
+     "Podría pedir la nulidad del matrimonio al amparo del art. 73.4 CC (por error en cualidad personal).",
+     "No tiene derecho a la nulidad si no existe fraude."
+    ],
+    "correct": 1,
+    "clave": "Puede pedir la nulidad por error en cualidad personal (art. 73.4 CC).",
+    "apdo": "6.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Felipe y Lucrecia firmaron un contrato en zona tensionada que está a punto de vencer. Los inquilinos presentan informe de servicios sociales por vulnerabilidad y piden la prórroga extraordinaria de 1 año; el arrendador es gran tenedor.",
+    "options": [
+     "El arrendador puede negarse sin más.",
+     "La prórroga extraordinaria de 1 año es obligatoria cuando hay vulnerabilidad acreditada y el arrendador es gran tenedor.",
+     "Cabe la prórroga que ha de ir acompañada además de una obligatoria rebaja de renta."
+    ],
+    "correct": 1,
+    "clave": "La prórroga extraordinaria de 1 año es obligatoria.",
+    "apdo": "7.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "¿Cuántos años máximum podrá vivir en el mismo piso Jorge, que lo alquila a una empresa dedicada a alquiler de viviendas, catalogada como gran tenedor, de acuerdo con la nueva Ley 12/2023, por el derecho a la vivienda?",
+    "options": [
+     "Máximum 10 años (7+3)",
+     "Máximum 11 años, si acredita una situación de vulnerabilidad social y económica con un informe de los servicios sociales.",
+     "Máximum 8 años (5+3)."
+    ],
+    "correct": 1,
+    "clave": "11 años (7 + 3 + 1) si acredita vulnerabilidad.",
+    "apdo": "7.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Juan, nacido en Madrid, es hijo de Josep, de vecindad civil catalana, y de Pilar, de vecindad civil aragonesa. Ni Josep ni Pilar le han atribuido sus respectivas vecindades civiles, por lo que tienen dudas sobre cuál será la que le corresponda a Juan. Acuden a Elena, Abogada. ¿Qué deberá responder Elena?",
+    "options": [
+     "Ante la duda, Juan no tendrá vecindad civil.",
+     "Juan tendrá la vecindad del padre, al ser la preferente, por lo que tendrá vecindad civil catalana.",
+     "Juan tendrá la vecindad común, ya que, en caso de duda, prevalecerá la vecindad civil que corresponda al lugar de nacimiento."
+    ],
+    "correct": 2,
+    "clave": "Vecindad común: en la duda prevalece la del lugar de nacimiento.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "María, nacida en Huesca, residente en Vitoria-Gasteiz, y de vecindad civil catalana, ha adoptado a Qiang, menor de edad. ¿Qué vecindad civil adquirirá Qiang como consecuencia de la adopción?",
+    "options": [
+     "Vecindad civil del País Vasco.",
+     "Vecindad civil aragonesa.",
+     "Vecindad civil catalana."
+    ],
+    "correct": 2,
+    "clave": "Vecindad civil catalana: la del adoptante.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 9,
+  "code": "S26",
+  "date": "Septiembre 2026",
+  "model": "Modelo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material ni Código Civil Acierto +0,50 Los fallos no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Las obligaciones del apoderado empiezan",
+    "options": [
+     "Cuando acepta el poder.",
+     "Cuando el poder le es notificado.",
+     "Al presentar el primer escrito ante el juzgado o tribunal."
+    ],
+    "correct": 0,
+    "clave": "Cuando acepta el poder.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "El procurador Cesar tiene que comparecer en una Audiencia Previa de un procedimiento ordinario, pero solo tiene poderes generales de su cliente.",
+    "options": [
+     "Puede asistir él solo representando a su cliente.",
+     "No puede comparecer solo, ha de asistir también el cliente.",
+     "A la Audiencia Previa solo asisten los abogados."
+    ],
+    "correct": 1,
+    "clave": "Han de comparecer cliente y procurador: con poder general el procurador no puede transigir ni allanarse (art. 414.2 LEC).",
+    "apdo": "1.5",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Pepe, Juan y Manuel son copropietarios en proindiviso de una finca rústica, Pepe tiene dos terceras partes y Juan y Manuel una sexta parte cada uno. Cuando Manuel vende su cuota parte a un tercero, Pepe y Juan deciden ejercitar el derecho de retracto previsto en el art. 1522 CC. ¿Cómo deben de ejercitarlo?",
+    "options": [
+     "Tendrá prioridad quien primero lo solicite.",
+     "Deben ejercitarlo a prorrata de su porcentaje en la finca.",
+     "Deben ejercitarlo por mitad e iguales partes."
+    ],
+    "correct": 1,
+    "clave": "A prorrata de su porción en la cosa común (art. 1522 CC).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Cuatro hermanos son copropietarios en proindiviso por iguales partes de una gasolinera. Uno de ellos interpone demanda ejercitando la acción de división y solicitando que se le adjudique la gasolinera con obligación de indemnizar a los demás. El segundo hermano se allana a la división, pero solicita lo mismo (que se le adjudique a él con indemnización al resto). El tercer hermano se allana sin más. El cuarto se allana y solicita la venta de la gasolinera en pública subasta. La sentencia declarará la indivisibilidad y:",
+    "options": [
+     "Adjudicará la gasolinera al demandante con obligación de indemnizar al resto.",
+     "Adjudicará la gasolinera en proindiviso a los dos hermanos que solicitaron su adjudicación, los cuales deberán indemnizar a los otros dos.",
+     "Ordenará su venta en pública subasta."
+    ],
+    "correct": 2,
+    "clave": "Venta en pública subasta: no hay acuerdo unánime sobre la adjudicación.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Los cónyuges tienen libertad de estipular el régimen económico matrimonial",
+    "options": [
+     "Pero solo lo pueden estipular una vez que están casados.",
+     "Pueden hacerlo antes o después del matrimonio.",
+     "Deben estipularlo antes del matrimonio."
+    ],
+    "correct": 1,
+    "clave": "Antes o después del matrimonio.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Las limitaciones a la libertad de estipular un régimen económico matrimonial son",
+    "options": [
+     "La ley, la moral y el orden público.",
+     "La ley, la costumbre y los principios generales del Derecho.",
+     "La igualdad entre los cónyuges, la ley imperativa y las buenas costumbres."
+    ],
+    "correct": 2,
+    "clave": "La igualdad de los cónyuges, la ley imperativa y las buenas costumbres.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Una mujer embarazada nos pregunta desde cuándo el Derecho reconocerá que su hijo tiene personalidad. Señale la respuesta correcta:",
+    "options": [
+     "La personalidad se adquiere en el momento del nacimiento con vida, una vez producido el entero desprendimiento del seno materno.",
+     "La personalidad se adquiere desde el momento de la concepción.",
+     "La personalidad se adquiere desde el momento del nacimiento con vida, siempre que tenga forma humana y transcurridas 24 h separado del seno materno."
+    ],
+    "correct": 0,
+    "clave": "Desde el nacimiento con vida, una vez producido el entero desprendimiento del seno materno (art. 30 CC).",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Un bebé ha fallecido intrauterinamente y los padres quieren ponerle un nombre. Señale la respuesta correcta:",
+    "options": [
+     "Los padres podrán poner nombre a los hijos que fallecen intrauterinamente a partir de los 3 meses de gestación.",
+     "Los padres podrán poner nombre a los hijos que fallecen intrauterinamente a partir de los 6 meses de gestación.",
+     "Los padres podrán poner nombre a los hijos que fallecen intrauterinamente a partir de los 9 meses de gestación."
+    ],
+    "correct": 1,
+    "clave": "A partir de los 6 meses de gestación.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Según el artículo 806 del Código Civil, ¿cómo se define la legítima?",
+    "options": [
+     "La parte de la herencia que el testador puede repartir libremente entre sus amigos.",
+     "La porción de bienes de la que el testador puede disponer solo si no tiene deudas.",
+     "La porción de bienes de que el testador no puede disponer por haberla reservado la ley a determinados herederos."
+    ],
+    "correct": 2,
+    "clave": "Porción de bienes de que el testador no puede disponer por haberla reservado la ley a determinados herederos.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "¿A quiénes se denomina \"herederos forzosos\" según el sistema jurídico español?",
+    "options": [
+     "Únicamente a los hijos y descendientes.",
+     "Exclusivamente al cónyuge viudo.",
+     "A los hijos y descendientes, a los ascendientes (en defecto de los anteriores) y al viudo o viuda."
+    ],
+    "correct": 2,
+    "clave": "Hijos y descendientes; en su defecto, ascendientes; y el viudo.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Qué hechos, actos y situaciones acceden al Registro Civil?",
+    "options": [
+     "Al Registro Civil sólo acceden los estados civiles clásicos y quedan fuera las demás circunstancias personales.",
+     "El Registro Civil se limita a inscribir nacimiento, matrimonio y defunción, sin otras situaciones conectadas.",
+     "En cualquier caso, lo cierto es que al Registro Civil acceden hechos y actos relativos al estado civil (v. gr., filiación, matrimonio, vecindad, nacionalidad), y determinadas situaciones -relativas a la identidad y demás circunstancias de las personas que si bien no constituyen estados civiles stricto sensu tienen acceso al Registro Civil por su conexión con los estados civiles."
+    ],
+    "correct": 2,
+    "clave": "Hechos y actos del estado civil y situaciones de identidad y circunstancias conectadas con él.",
+    "apdo": "6.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "¿Qué modelo de Registro Civil adopta la Ley 20/2011 del Registro Civil?",
+    "options": [
+     "La Ley 20/2011 del Registro Civil opta por un modelo de Registro Civil como Registro de servicios que debe ofrecer a los ciudadanos un servicio público, eficaz y gratuito.",
+     "La Ley 20/2011 del Registro Civil configura un registro de control interno dirigido prioritariamente a los operadores jurídicos.",
+     "La Ley 20/2011 del Registro Civil apuesta por un sistema arancelario y selectivo para racionalizar el acceso ciudadano."
+    ],
+    "correct": 0,
+    "clave": "Registro de servicios: servicio público, eficaz y gratuito.",
+    "apdo": "6.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Tras la reforma operada por la Ley 8/2021, el artículo 1263 del Código Civil:",
+    "options": [
+     "Sigue negando capacidad contractual a todos los menores no emancipados.",
+     "Reconoce capacidad para contratar a los menores no emancipados con las limitaciones legales correspondientes.",
+     "Equipara plenamente la capacidad contractual de todos los menores a la de los mayores de edad."
+    ],
+    "correct": 1,
+    "clave": "Reconoce capacidad contractual a los menores no emancipados, con las limitaciones legales.",
+    "apdo": "7.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "La Ley 8/2021 se inspira principalmente en:",
+    "options": [
+     "La Carta Social Europea.",
+     "La Convención de Nueva York sobre los Derechos de las Personas con Discapacidad de 2006.",
+     "El Convenio Europeo de Derechos Humanos."
+    ],
+    "correct": 1,
+    "clave": "La Convención de Nueva York de 2006 sobre los derechos de las personas con discapacidad.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Según el nuevo modelo introducido por la Convención de Nueva York, las personas con discapacidad:",
+    "options": [
+     "Deben ser sustituidas en la toma de decisiones relevantes.",
+     "Carecen de capacidad jurídica plena.",
+     "Deben recibir apoyos para el ejercicio de su capacidad jurídica respetando su voluntad, deseos y preferencias."
+    ],
+    "correct": 2,
+    "clave": "Deben recibir apoyos para ejercer su capacidad jurídica respetando su voluntad, deseos y preferencias.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Según la doctrina consolidada del Tribunal Supremo desde 2007, la donación de un inmueble disimulada bajo una compraventa:",
+    "options": [
+     "Es válida si existe ánimo de donar.",
+     "Es válida si no perjudica a legitimarios o acreedores.",
+     "Como regla general, es nula por incumplimiento del requisito formal del artículo 633 CC."
+    ],
+    "correct": 2,
+    "clave": "Nula como regla general, por incumplir la forma del art. 633 CC.",
+    "apdo": "7.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "María nació en Zaragoza. Sus padres tienen vecindades civiles distintas y no puede determinarse cuál de las dos filiaciones se estableció primero. En estas circunstancias, ¿qué criterio aplica inicialmente el Código Civil para determinar su vecindad civil?",
+    "options": [
+     "La vecindad del lugar de nacimiento.",
+     "La vecindad del padre.",
+     "La vecindad de la madre."
+    ],
+    "correct": 0,
+    "clave": "La del lugar de nacimiento.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Jesús y Clara poseen vecindades civiles distintas. Al tener un hijo deciden de común acuerdo atribuirle la vecindad civil de Clara. ¿Durante qué plazo pueden ejercer esta facultad?",
+    "options": [
+     "Durante el primer año de vida.",
+     "Durante los seis meses siguientes al nacimiento o adopción.",
+     "Hasta que el menor cumpla catorce años."
+    ],
+    "correct": 1,
+    "clave": "Durante los seis meses siguientes al nacimiento o la adopción.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Ana cumple catorce años y desea adquirir la vecindad civil de su madre. ¿Puede hacerlo?",
+    "options": [
+     "No, porque la vecindad solo puede cambiarse al alcanzar la mayoría de edad.",
+     "Sí, puede optar por la vecindad de cualquiera de sus padres.",
+     "Solo con autorización judicial."
+    ],
+    "correct": 1,
+    "clave": "Puede optar por la de cualquiera de sus padres.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Pedro y Laura están casados. Pedro posee vecindad civil navarra y Laura vecindad civil común. Según el Código Civil, Laura:",
+    "options": [
+     "Adquiere automáticamente la vecindad de Pedro al casarse.",
+     "Puede optar por la vecindad civil de Pedro.",
+     "Tiene prohibido cambiar su vecindad."
+    ],
+    "correct": 1,
+    "clave": "Puede optar por la vecindad civil del marido.",
+    "apdo": "8.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ }
+]

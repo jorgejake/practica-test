@@ -1,0 +1,352 @@
+[
+  {
+    "id": "c-k-7.1-01",
+    "apdo": "7.1",
+    "stem": "Bruno compró a los 15 años una motocicleta sin el consentimiento de sus padres, que nunca impugnaron el contrato. Acaba de cumplir 18 años y quiere anularlo él mismo. ¿De qué plazo dispone?",
+    "options": [
+      "Cuatro años desde que salió de la patria potestad.",
+      "Cuatro años desde la celebración del contrato.",
+      "De ninguno: la acción es imprescriptible."
+    ],
+    "correct": 0,
+    "clave": "El contrato celebrado por el menor sin el consentimiento de sus padres es anulable (art. 1302.2 CC) y puede impugnarlo el propio menor en el plazo de 4 años desde que salga de la patria potestad (art. 1301 CC).",
+    "pagina": 88,
+    "cita": "pueden impugnarlos los representantes legales o el propio menor al llegar a la mayoría, en el plazo de 4 años desde que salga de la patria potestad (art. 1301)."
+  },
+  {
+    "id": "c-k-7.1-02",
+    "apdo": "7.1",
+    "stem": "Nerea, de 17 años y no emancipada, heredó un piso de su abuela. Sus padres quieren venderlo. ¿Necesitan autorización judicial para la venta?",
+    "options": [
+      "Sí, siempre que se enajene un inmueble de un hijo menor de edad.",
+      "No, si Nerea consiente la venta en documento público.",
+      "No, basta el consentimiento verbal de Nerea por tener ya 16 años."
+    ],
+    "correct": 1,
+    "clave": "Art. 166 CC: si el hijo ha cumplido 16 años y consiente en documento público, los padres pueden enajenar sus inmuebles sin autorización judicial.",
+    "pagina": 88,
+    "cita": "con 16 años y su consentimiento en documento público, los padres pueden enajenar o gravar sus inmuebles, establecimientos u objetos de extraordinario valor sin autorización judicial (art. 166)"
+  },
+  {
+    "id": "c-k-7.2-01",
+    "apdo": "7.2",
+    "stem": "Elvira dona un piso a su sobrino en escritura pública. El sobrino acepta en otra escritura posterior, pero Elvira fallece sin que se le haya notificado la aceptación. ¿Qué eficacia tiene la donación?",
+    "options": [
+      "Es válida: la aceptación consta en escritura pública.",
+      "Es válida, aunque los herederos de Elvira pueden revocarla.",
+      "No surte efecto: faltó notificar la aceptación a la donante."
+    ],
+    "correct": 2,
+    "clave": "Art. 633 CC: la aceptación en escritura separada debe notificarse en forma auténtica al donante y no surte efecto si no se hace en vida de este.",
+    "pagina": 90,
+    "cita": "Donación de un piso aceptada en escritura posterior no notificada al donante, que muere antes: la donación no surte efecto."
+  },
+  {
+    "id": "c-k-7.2-02",
+    "apdo": "7.2",
+    "stem": "Don Anselmo regala de palabra a su ahijada un reloj de pulsera y se lo entrega en ese mismo acto. ¿Es válida la donación?",
+    "options": [
+      "Sí: la de muebles puede ser verbal si hay entrega simultánea.",
+      "No: la de muebles exige documento escrito y aceptación escrita.",
+      "No: toda donación exige escritura pública como forma sustancial."
+    ],
+    "correct": 0,
+    "clave": "Art. 632 CC: la donación de cosa mueble puede hacerse verbalmente, con entrega simultánea, o por escrito, con aceptación también por escrito. La escritura pública es forma sustancial solo para los inmuebles (art. 633).",
+    "pagina": 89,
+    "cita": "Muebles (art. 632): verbal, con entrega simultánea, o por escrito, con aceptación también por escrito."
+  },
+  {
+    "id": "c-k-7.3-01",
+    "apdo": "7.3",
+    "stem": "Un padre regala un coche a su hija por haber terminado la carrera con matrícula de honor. Según la autora de la doctrina del curso, ¿cómo se califica esta donación?",
+    "options": [
+      "Donación simple: no remunera ningún servicio ni beneficio.",
+      "Donación remuneratoria: premia los méritos de la donataria.",
+      "Donación modal u onerosa: impone un gravamen a la donataria."
+    ],
+    "correct": 0,
+    "clave": "Para la autora, la donación por méritos es una donación simple motivada por la admiración, no remuneratoria, porque no remunera ningún servicio ni beneficio (arts. 619 y 1274 CC).",
+    "pagina": 91,
+    "cita": "La donación por méritos (regalo por buenas notas) es, para la autora, una donación simple motivada por la admiración, no remuneratoria: no remunera ningún servicio ni beneficio."
+  },
+  {
+    "id": "c-k-7.3-02",
+    "apdo": "7.3",
+    "stem": "Doña Remedios donó a su hijo Gonzalo un local en agradecimiento por haberla cuidado durante años, sin dispensarle de colación. A su muerte, Gonzalo concurre a la herencia con sus dos hermanos. Según la STS (Pleno) de 20-7-2018, ¿qué debe colacionar?",
+    "options": [
+      "Solo el exceso sobre el valor de los cuidados prestados.",
+      "La donación entera, porque el Código Civil no distingue.",
+      "Nada: la donación remuneratoria no es colacionable."
+    ],
+    "correct": 1,
+    "clave": "La STS (Pleno) 20-7-2018 declaró colacionable en su totalidad la donación remuneratoria; la doctrina mayoritaria, en cambio, limita la colación al exceso sobre el valor del servicio.",
+    "pagina": 92,
+    "cita": "Donación remuneratoria a un hijo que concurre con sus hermanos: según la STS 2018, se colaciona entera; la doctrina mayoritaria, solo el exceso."
+  },
+  {
+    "id": "c-k-7.3-03",
+    "apdo": "7.3",
+    "stem": "Don Fausto donó una finca a su hija y, en la propia escritura de donación, la dispensó expresamente de colación. Años después quiere dejar sin efecto esa dispensa en su testamento. Según la STS de 20-7-2018:",
+    "options": [
+      "No puede: la dispensa hecha en la donación es irrevocable.",
+      "Solo puede hacerlo si la hija donataria lo consiente.",
+      "Puede revocarla en testamento, incluso de forma tácita."
+    ],
+    "correct": 2,
+    "clave": "Frente a la doctrina clásica (dispensa irrevocable si se hizo en la donación), la STS 20-7-2018 admitió revocar en testamento, incluso tácitamente, la dispensa de colación hecha en la donación (art. 1036 CC).",
+    "pagina": 91,
+    "cita": "Sin embargo, la STS 20-7-2018 admitió revocar en testamento una dispensa hecha en la donación, e incluso de forma tácita"
+  },
+  {
+    "id": "c-k-7.4-01",
+    "apdo": "7.4",
+    "stem": "Irene, propietaria de un único piso, lo alquila como vivienda a través de una agencia inmobiliaria. Tras la Ley 12/2023, ¿quién debe pagar los gastos de gestión inmobiliaria y de formalización del contrato?",
+    "options": [
+      "Irene, como arrendadora, aunque sea persona física.",
+      "El arrendatario, porque Irene no es persona jurídica.",
+      "Ambas partes por mitad, salvo pacto en contrario."
+    ],
+    "correct": 0,
+    "clave": "Art. 20.1 LAU, redactado por la Ley 12/2023: los gastos de gestión inmobiliaria y de formalización del contrato son a cargo del arrendador, sea persona física o jurídica.",
+    "pagina": 93,
+    "cita": "Gastos de gestión inmobiliaria y formalización del contrato: a cargo del arrendador, sea persona física o jurídica (art. 20.1 LAU)"
+  },
+  {
+    "id": "c-k-7.4-02",
+    "apdo": "7.4",
+    "stem": "Conforme al art. 18 de la Ley 12/2023, ¿quién declara una zona de mercado residencial tensionado y cuántos de los dos criterios legales (carga superior al 30 % de los ingresos; subida de 3 puntos sobre el IPC en 5 años) deben cumplirse?",
+    "options": [
+      "La comunidad autónoma, y deben concurrir a la vez los dos criterios.",
+      "La comunidad autónoma, y basta que se cumpla uno de los dos criterios.",
+      "El Ministerio de Vivienda, y basta que se cumpla uno de los dos criterios."
+    ],
+    "correct": 1,
+    "clave": "Art. 18 Ley 12/2023: la declaración corresponde a la comunidad autónoma y basta que se cumpla uno de los dos criterios (antes se exigían ambos).",
+    "pagina": 94,
+    "cita": "¿Quién declara una zona tensionada? La comunidad autónoma, con un criterio de los dos (30 % de ingresos o 3 puntos sobre el IPC en 5 años)."
+  },
+  {
+    "id": "c-k-7.5-01",
+    "apdo": "7.5",
+    "stem": "Doña Aurora transmite su vivienda a cambio de una renta vitalicia constituida sobre su propia vida. Fallece quince días después de la firma a causa de un cáncer que ya padecía al otorgar el contrato. ¿Qué ocurre con la renta?",
+    "options": [
+      "Es válida: la duración incierta de la vida es el alea propio del contrato.",
+      "Es rescindible por lesión, a instancia de los herederos de doña Aurora.",
+      "Es nula: murió dentro de los 20 días por una enfermedad que ya padecía."
+    ],
+    "correct": 2,
+    "clave": "Art. 1804 CC: es nula la renta constituida sobre la vida de quien, al otorgarse, padece una enfermedad que le causa la muerte dentro de los 20 días siguientes (falta el alea).",
+    "pagina": 96,
+    "cita": "es nula la renta constituida sobre la vida de una persona muerta a la fecha del otorgamiento o que en el mismo tiempo padezca una enfermedad que llegue a causar su muerte dentro de los 20 días siguientes"
+  },
+  {
+    "id": "c-k-7.5-02",
+    "apdo": "7.5",
+    "stem": "Don Julián cedió su piso a una sociedad a cambio de una renta vitalicia, sin pacto expreso de resolución. La sociedad lleva seis meses sin pagarle. ¿Qué puede exigir don Julián?",
+    "options": [
+      "La resolución del contrato y la devolución del piso (art. 1124 CC).",
+      "El pago de las rentas atrasadas y el aseguramiento de las futuras.",
+      "El reembolso del capital, es decir, el valor del piso que entregó."
+    ],
+    "correct": 1,
+    "clave": "Art. 1805 CC: el impago de las pensiones no autoriza a exigir el reembolso del capital ni a recuperar el bien; solo a reclamar judicialmente las rentas atrasadas y el aseguramiento de las futuras, salvo pacto expreso de resolución.",
+    "pagina": 96,
+    "cita": "la falta de pago de las pensiones vencidas no autoriza al perceptor a exigir el reembolso del capital ni a volver a entrar en la posesión del bien enajenado"
+  },
+  {
+    "id": "c-k-7.6-01",
+    "apdo": "7.6",
+    "stem": "Olga firmó hace ocho meses un contrato de arrendamiento de vivienda por cinco años y quiere marcharse por un cambio de trabajo. Conforme a la LAU, ¿puede desistir del contrato?",
+    "options": [
+      "Sí: han pasado al menos seis meses; debe preavisar con 30 días.",
+      "No: el desistimiento solo cabe una vez cumplido el primer año.",
+      "Sí, en cualquier momento, preavisando con dos meses de antelación."
+    ],
+    "correct": 0,
+    "clave": "Art. 11 LAU: el arrendatario puede desistir transcurridos al menos 6 meses, con un preaviso de 30 días; puede pactarse una indemnización de una mensualidad por cada año que reste.",
+    "pagina": 97,
+    "cita": "Desistimiento del arrendatario (art. 11): transcurridos al menos 6 meses, con preaviso de 30 días; puede pactarse una indemnización de una mensualidad por cada año que reste."
+  },
+  {
+    "id": "c-k-7.6-02",
+    "apdo": "7.6",
+    "stem": "En el pleito por la venta de un negocio, el tribunal aprecia que el vendedor incurrió en un dolo meramente incidental. Conforme al art. 1270 CC, ¿qué consecuencia tiene?",
+    "options": [
+      "El contrato es anulable durante cuatro años.",
+      "El contrato es nulo de pleno derecho.",
+      "Solo obliga al vendedor a indemnizar."
+    ],
+    "correct": 2,
+    "clave": "Art. 1270 CC: para anular el contrato el dolo debe ser grave y no haber sido empleado por ambas partes; el dolo incidental solo obliga a indemnizar.",
+    "pagina": 97,
+    "cita": "dolo (art. 1269; debe ser grave y no empleado por ambas partes; el dolo incidental solo obliga a indemnizar, art. 1270)"
+  },
+  {
+    "id": "c-k-8.1-01",
+    "apdo": "8.1",
+    "stem": "Unai fue emancipado por concesión de sus padres al cumplir 17 años. Con 18 años y medio quiere optar por la vecindad civil de su lugar de nacimiento. ¿Puede hacerlo?",
+    "options": [
+      "Sí: el plazo termina un año después de alcanzar la mayoría de edad.",
+      "No: el plazo terminó un año después de su emancipación.",
+      "Sí: la opción puede ejercitarse en cualquier momento desde los 14 años."
+    ],
+    "correct": 1,
+    "clave": "Art. 14.3 CC: la opción puede ejercitarse desde los 14 años y hasta que transcurra un año después de la emancipación; emancipado a los 17, el plazo acabó a los 18.",
+    "pagina": 100,
+    "cita": "desde que cumpla 14 años y hasta que transcurra un año después de su emancipación, puede optar por la vecindad del lugar de nacimiento o por la última vecindad de cualquiera de sus padres."
+  },
+  {
+    "id": "c-k-8.1-02",
+    "apdo": "8.1",
+    "stem": "Pilar, de vecindad civil aragonesa, reside de forma continuada en Barcelona desde hace once años sin haber hecho declaración alguna. Ahora comparece ante el Encargado del Registro Civil y declara que quiere conservar su vecindad aragonesa. Esa declaración:",
+    "options": [
+      "Es válida: puede hacerse en cualquier momento mientras dure la residencia.",
+      "Es innecesaria: la residencia sin declaración expresa no altera la vecindad.",
+      "Es extemporánea e inválida: debió hacerla antes de cumplirse los diez años."
+    ],
+    "correct": 2,
+    "clave": "Art. 14.5.2º CC: la declaración de conservación debe hacerse antes de cumplirse los 10 años de residencia; después es extemporánea, porque la nueva vecindad ya se adquirió automáticamente.",
+    "pagina": 101,
+    "cita": "el residente debe declarar ante el Encargado, antes de cumplirse los 10 años, su voluntad de conservar la vecindad que tiene; después es extemporánea e inválida."
+  },
+  {
+    "id": "c-k-8.1-03",
+    "apdo": "8.1",
+    "stem": "Andrés, de vecindad civil común, lleva tres años residiendo en Bilbao y quiere adquirir la vecindad civil vasca. En lugar de acudir al Registro Civil, formaliza la declaración ante notario por medio de un apoderado con poder especial. Esa declaración:",
+    "options": [
+      "No vale: ha de ser personal, ante el Encargado del Registro Civil.",
+      "Vale: para esta declaración basta un poder notarial especial.",
+      "Sobra: adquirió la vecindad vasca al cumplir dos años de residencia."
+    ],
+    "correct": 0,
+    "clave": "Art. 14.5.1º CC: la adquisición por residencia de dos años exige una declaración expresa y personal ante el Encargado del Registro Civil del domicilio; no vale ante notario mediante poder especial.",
+    "pagina": 101,
+    "cita": "Declaración bienal (de adquisición): expresa y personal ante el Encargado del RC del domicilio (no vale ante notario mediante poder especial)"
+  },
+  {
+    "id": "c-k-8.1-04",
+    "apdo": "8.1",
+    "stem": "Youssef, de origen marroquí, adquiere la nacionalidad española. Vive en Pamplona desde hace solo ocho meses. Al inscribir la adquisición de la nacionalidad, ¿puede optar por la vecindad civil navarra?",
+    "options": [
+      "No: necesita dos años de residencia en Navarra y declaración expresa.",
+      "Sí: puede optar por la del lugar de residencia, sin plazo mínimo.",
+      "No: al nacionalizado se le atribuye siempre la vecindad común."
+    ],
+    "correct": 1,
+    "clave": "Art. 15.1 CC: el extranjero que adquiere la nacionalidad debe optar, entre otras, por la vecindad del lugar de residencia; es una adquisición originaria que no exige plazo mínimo de residencia.",
+    "pagina": 100,
+    "cita": "Aquí la residencia es una adquisición originaria y no exige plazo mínimo (basta una breve estancia)"
+  },
+  {
+    "id": "c-k-8.2-01",
+    "apdo": "8.2",
+    "stem": "Ignacio, madrileño, se instala realmente en Navarra; a los dos años declara ante el Registro Civil su voluntad de adquirir la vecindad navarra y después testa dejándolo todo a un amigo. Sus hijos alegan fraude de ley. Según la STS de 14-9-2009:",
+    "options": [
+      "Hay fraude: el cambio buscaba una ley sucesoria más favorable.",
+      "El fraude se presume, salvo prueba de otro interés en el cambio.",
+      "No hay fraude por el mero cambio cumpliendo los requisitos legales."
+    ],
+    "correct": 2,
+    "clave": "STS 14-9-2009: el fraude de ley (art. 12.4 CC) no se presume por adquirir otra vecindad cumpliendo los requisitos legales, debe probarse; buscar una ley más favorable no es fraude, pues todos los ordenamientos civiles españoles son iguales y legítimos.",
+    "pagina": 103,
+    "cita": "no se presume del simple hecho de adquirir otra vecindad cumpliendo los requisitos legales: debe probarse"
+  },
+  {
+    "id": "c-k-8.2-02",
+    "apdo": "8.2",
+    "stem": "Según la STS de 14-9-2009, la regla del antiguo art. 14.4 CC por la que la mujer casada seguía la vecindad civil de su marido quedó derogada:",
+    "options": [
+      "Desde la entrada en vigor de la Constitución, por inconstitucionalidad sobrevenida.",
+      "Desde la Ley 11/1990, que dispuso que el matrimonio no altera la vecindad civil.",
+      "Desde la Ley 14/1975, que suprimió la unidad familiar también en la vecindad."
+    ],
+    "correct": 0,
+    "clave": "STS 14-9-2009: el antiguo art. 14.4 CC quedó derogado por inconstitucionalidad sobrevenida desde la entrada en vigor de la Constitución, por discriminar por razón de sexo (arts. 14 y 32 CE); la Ley 14/1975 solo suprimió la unidad familiar en la nacionalidad.",
+    "pagina": 103,
+    "cita": "El antiguo art. 14.4 quedó derogado por inconstitucionalidad sobrevenida desde la entrada en vigor de la Constitución, por discriminar por razón de sexo (arts. 14 y 32 CE)."
+  },
+  {
+    "id": "c-k-8.3-01",
+    "apdo": "8.3",
+    "stem": "Jordi, de vecindad civil catalana, y Marisa, de vecindad civil aragonesa, eligen en escritura pública, antes de casarse, la ley catalana para regir los efectos de su matrimonio. Se casan en Zaragoza y fijan allí su residencia, sin pactar régimen económico. ¿Cuál rige?",
+    "options": [
+      "El consorcio conyugal aragonés, por la residencia común tras la boda.",
+      "La separación de bienes catalana, por la ley elegida antes de casarse.",
+      "Los gananciales del Código Civil, por no tener vecindad civil común."
+    ],
+    "correct": 1,
+    "clave": "Art. 9.2 CC: a falta de ley personal común, rige la ley personal o de la residencia habitual de cualquiera de los cónyuges elegida por ambos en documento auténtico antes de la celebración (2ª conexión), que prevalece sobre la residencia común posterior.",
+    "pagina": 105,
+    "cita": "Catalán y aragonesa que eligen antes de casarse, en escritura, la ley catalana: rige la separación catalana (2ª conexión)."
+  },
+  {
+    "id": "c-k-8.3-02",
+    "apdo": "8.3",
+    "stem": "El art. 16.1 CC resuelve los conflictos entre el Derecho común y los Derechos forales con las normas de Derecho internacional privado, pero con particularidades. ¿Cuál de estas figuras del art. 12 CC sí se aplica a los conflictos internos?",
+    "options": [
+      "El reenvío.",
+      "El orden público.",
+      "El fraude de ley."
+    ],
+    "correct": 2,
+    "clave": "Art. 16.1 CC: en los conflictos internos no se aplican la calificación, el reenvío ni el orden público (art. 12.1, 2 y 3), pero sí el fraude de ley (art. 12.4).",
+    "pagina": 104,
+    "cita": "no se aplican la calificación, el reenvío ni el orden público (art. 12, apartados 1, 2 y 3). Sí el fraude (art. 12.4)."
+  },
+  {
+    "id": "c-k-8.4-01",
+    "apdo": "8.4",
+    "stem": "En un divorcio con una conflictividad grave y continuada que pone en riesgo a los hijos, uno de los progenitores se niega a aceptar un coordinador parental. Según la doctrina del TSJ de Cataluña:",
+    "options": [
+      "El juez puede imponerlo, a diferencia de la mediación, que es voluntaria.",
+      "No cabe nombrarlo sin acuerdo de ambos, igual que ocurre con la mediación.",
+      "El juez puede imponerlo, y también terapias familiares sin consentimiento."
+    ],
+    "correct": 0,
+    "clave": "STSJ Cataluña 26-2-2015: el coordinador parental es una figura excepcional que puede ser impuesta por el juez, a diferencia de la mediación (Ley 5/2012), que es voluntaria; no pueden imponerse terapias familiares sin consentimiento (STSJ Cataluña 28-7-2016).",
+    "pagina": 106,
+    "cita": "puede ser impuesto por el juez, a diferencia de la mediación (Ley 5/2012), que es voluntaria. Pero no pueden imponerse terapias familiares sin consentimiento (STSJ Cataluña 28-7-2016)."
+  },
+  {
+    "id": "c-k-8.4-02",
+    "apdo": "8.4",
+    "stem": "Una abogada explica a sus clientes dónde está regulado en España el plan de parentalidad. ¿Qué afirmación es correcta?",
+    "options": [
+      "Lo regula el art. 90 CC como contenido mínimo del convenio regulador.",
+      "Lo regula la Ley 5/2012, de mediación en asuntos civiles y mercantiles.",
+      "El Código Civil no lo regula; sí lo hace el Código Civil de Cataluña."
+    ],
+    "correct": 2,
+    "clave": "El Código Civil no regula el plan de parentalidad (el Anteproyecto de 2014 que lo llevaba al art. 90 no se aprobó); sí lo regula Cataluña en los arts. 233-8 y 233-9 CCCat.",
+    "pagina": 107,
+    "cita": "¿Regula el CC el plan de parentalidad? No; sí Cataluña (arts. 233-8 y 233-9 CCCat)."
+  },
+  {
+    "id": "c-k-8.5-01",
+    "apdo": "8.5",
+    "stem": "Fermín, de vecindad civil navarra, otorgó testamento conforme al Derecho navarro. Años después adquirió la vecindad civil común y falleció con ella. ¿Qué ocurre con su testamento?",
+    "options": [
+      "Queda sin efecto, al regirse la sucesión por la ley de la vecindad al morir.",
+      "Conserva su validez, pero las legítimas se ajustan a la ley de la sucesión.",
+      "Conserva su validez y las legítimas siguen rigiéndose por la ley navarra."
+    ],
+    "correct": 1,
+    "clave": "Art. 9.8 CC: el testamento otorgado conforme a la ley de la vecindad del causante al tiempo del otorgamiento conserva su validez aunque la sucesión se rija por otra ley, pero las legítimas se ajustan a esta última (aquí, el Código Civil).",
+    "pagina": 107,
+    "cita": "otorgados conforme a la ley de la vecindad del causante al tiempo del otorgamiento conservan su validez aunque la sucesión se rija por otra ley, pero las legítimas se ajustan a esta última."
+  },
+  {
+    "id": "c-k-8.5-02",
+    "apdo": "8.5",
+    "stem": "Una comunidad autónoma con Derecho civil propio quiere aprobar sus propias normas para resolver los conflictos de leyes con los demás Derechos civiles españoles. Conforme al art. 149.1.8ª CE:",
+    "options": [
+      "Puede hacerlo, como desarrollo de su Derecho civil foral o especial.",
+      "Puede hacerlo, siempre que respete su propio sistema de fuentes.",
+      "No puede: es materia que corresponde en todo caso al Estado."
+    ],
+    "correct": 2,
+    "clave": "Art. 149.1.8ª CE: las normas para resolver los conflictos de leyes corresponden en todo caso al Estado, aunque las comunidades autónomas puedan conservar, modificar y desarrollar sus Derechos civiles.",
+    "pagina": 107,
+    "cita": "las bases de las obligaciones contractuales, las normas para resolver los conflictos de leyes y la determinación de las fuentes del Derecho"
+  }
+]

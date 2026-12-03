@@ -1,0 +1,377 @@
+[
+  {
+    "id": "p-k-2.1-01",
+    "apdo": "2.1",
+    "stem": "A Nerea, procuradora de la parte demandada, le vence hoy martes el plazo para presentar un escrito de alegaciones. Conforme al artículo 135 LEC, ¿hasta qué momento, como máximo, podrá presentarlo válidamente?",
+    "options": [
+      "Hasta las 20:00 del día del vencimiento, última hora hábil.",
+      "Hasta las 15:00 del día hábil siguiente al del vencimiento.",
+      "Hasta las 24:00 del día hábil siguiente al del vencimiento.",
+      "Hasta las 15:00 del propio día del vencimiento del plazo."
+    ],
+    "correct": 1,
+    "clave": "Art. 135 LEC: cuando vence un plazo, el escrito puede presentarse hasta las 15:00 del día hábil siguiente al del vencimiento.",
+    "pagina": 32,
+    "cita": "Cuando vence un plazo, el escrito puede presentarse hasta las 15:00 del día hábil siguiente al vencimiento."
+  },
+  {
+    "id": "p-k-2.1-02",
+    "apdo": "2.1",
+    "stem": "Íker, abogado, quiere saber si el miércoles 3 de enero, que no es festivo en su localidad, cuenta como día hábil para el cómputo de un plazo procesal civil ordinario. Según el artículo 130 LEC:",
+    "options": [
+      "Sí, porque solo son inhábiles los sábados, los domingos, los festivos y los días de agosto.",
+      "Sí, porque la inhabilidad navideña solo alcanza del 24 de diciembre al 1 de enero.",
+      "No, porque son inhábiles los días del 24 de diciembre al 6 de enero, ambos inclusive.",
+      "No, porque todo el mes de enero es inhábil, igual que sucede con el mes de agosto."
+    ],
+    "correct": 2,
+    "clave": "Art. 130 LEC: son inhábiles los sábados, domingos, festivos, todo agosto y los días del 24 de diciembre al 6 de enero, ambos inclusive.",
+    "pagina": 31,
+    "cita": "Días inhábiles: sábados, domingos, del 24 de diciembre al 6 de enero (ambos inclusive), festivos nacionales, autonómicos y locales, y todo agosto."
+  },
+  {
+    "id": "p-k-2.1-03",
+    "apdo": "2.1",
+    "stem": "Tomás, abogado de la parte actora, sufre un accidente que exige su hospitalización cuando tiene un plazo procesal en curso. De acuerdo con el artículo 134.3 LEC, introducido por el RDL 5/2023, ¿qué efecto tiene esa circunstancia sobre el plazo?",
+    "options": [
+      "El plazo se interrumpe durante tres días hábiles.",
+      "El plazo se interrumpe durante diez días naturales.",
+      "Ninguno: los plazos son improrrogables y no se interrumpen.",
+      "El plazo queda en suspenso hasta que reciba el alta médica."
+    ],
+    "correct": 0,
+    "clave": "Art. 134.3 LEC (RDL 5/2023): los plazos se interrumpen 3 días hábiles por causas que afecten al abogado o procurador, como el accidente con hospitalización.",
+    "pagina": 32,
+    "cita": "Interrupción de 3 días hábiles (art. 134.3, RDL 5/2023) por causas que afecten a los abogados o procuradores: nacimiento y cuidado de hijos, enfermedad grave o accidente con hospitalización"
+  },
+  {
+    "id": "p-k-2.2-01",
+    "apdo": "2.2",
+    "stem": "Al practicarse un acto de comunicación en su domicilio, Ramiro insiste en que quede constancia de lo que tiene que responder. Según el artículo 152.5 LEC, ¿cuál es el único acto de comunicación en el que se consigna la respuesta del destinatario?",
+    "options": [
+      "La notificación.",
+      "El emplazamiento.",
+      "La citación.",
+      "El requerimiento."
+    ],
+    "correct": 3,
+    "clave": "Art. 152.5 LEC: el requerimiento (ordenar una conducta o una abstención) es el único acto de comunicación en que se consigna la respuesta del destinatario.",
+    "pagina": 33,
+    "cita": "Ordenar una conducta o una abstención, normalmente con apercibimiento. Es el único en que se consigna la respuesta del destinatario (art. 152.5)"
+  },
+  {
+    "id": "p-k-2.2-02",
+    "apdo": "2.2",
+    "stem": "GAMMA, S.L., obligada a relacionarse electrónicamente con la Administración de Justicia y todavía sin procurador, es demandada en un juicio ordinario. El primer emplazamiento se pone a su disposición por vía electrónica y transcurren tres días sin que acceda a su contenido. Tras la LO 1/2025, ¿qué procede?",
+    "options": [
+      "Entender practicado el emplazamiento y computar el plazo para contestar desde el día siguiente a ese tercer día.",
+      "Acudir a la comunicación domiciliaria del artículo 161 LEC y, solo si esta fracasa, a los edictos.",
+      "Publicar directamente el emplazamiento por edictos en el Tablón Edictal Judicial Único.",
+      "Declarar a la demandada en rebeldía y continuar el proceso sin nuevas comunicaciones."
+    ],
+    "correct": 1,
+    "clave": "En el primer emplazamiento o citación el silencio de 3 días no basta (regla general del art. 162.2): se acude a la comunicación domiciliaria del art. 161 y, si fracasa, a edictos (novedad de la LO 1/2025).",
+    "pagina": 35,
+    "cita": "el silencio de 3 días no basta. Se acude a la comunicación domiciliaria del art. 161 (novedad de la LO 1/2025, conforme a la doctrina del TC) y, si fracasa, a edictos."
+  },
+  {
+    "id": "p-k-2.2-03",
+    "apdo": "2.2",
+    "stem": "Un funcionario del Cuerpo de Auxilio Judicial acude al domicilio de Olga para entregarle una cédula de emplazamiento. Olga no está, y abre la puerta su hijo Pol, de 15 años, que vive con ella. Según el artículo 161 LEC, ¿puede hacerse la entrega a Pol?",
+    "options": [
+      "No, porque la entrega a un conviviente exige que este sea mayor de edad.",
+      "No, porque la entrega a un familiar exige que tenga cumplidos los 16 años.",
+      "Sí, en sobre cerrado, porque basta que el conviviente sea mayor de 14 años.",
+      "No, porque en ausencia del destinatario solo cabe la entrega al conserje."
+    ],
+    "correct": 2,
+    "clave": "Art. 161 LEC: si el destinatario está ausente, la entrega se hace en sobre cerrado a un empleado, familiar o conviviente mayor de 14 años, o al conserje.",
+    "pagina": 36,
+    "cita": "si está ausente: entrega en sobre cerrado a un empleado, familiar o conviviente mayor de 14 años, o al conserje"
+  },
+  {
+    "id": "p-k-2.2-04",
+    "apdo": "2.2",
+    "stem": "Bruno fue emplazado mediante una cédula que no se ajustaba a los requisitos legales. Aun así, se dio por enterado, se personó y contestó a la demanda sin denunciar defecto alguno. Meses después pretende que se declare nulo aquel emplazamiento. Conforme al artículo 166 LEC:",
+    "options": [
+      "El emplazamiento surte efectos como si fuera válido, al no haberse denunciado la nulidad en la primera comparecencia.",
+      "El emplazamiento es nulo de pleno derecho y la nulidad puede denunciarse en cualquier momento del proceso.",
+      "El emplazamiento es nulo, pero la nulidad solo puede denunciarse hasta que se dicte la sentencia de primera instancia.",
+      "El emplazamiento debe repetirse de oficio, con retroacción de las actuaciones al momento en que se produjo el defecto."
+    ],
+    "correct": 0,
+    "clave": "Art. 166 LEC: si el destinatario se da por enterado y no denuncia la nulidad en su primera comparecencia, el acto de comunicación surte efectos como si fuera válido.",
+    "pagina": 36,
+    "cita": "si el destinatario se da por enterado y no denuncia la nulidad en su primera comparecencia, el acto surte efectos como si fuera válido"
+  },
+  {
+    "id": "p-k-5.1-01",
+    "apdo": "5.1",
+    "stem": "Noelia reclama a Darío 40.000 euros en un juicio ordinario. La sentencia estima parcialmente la demanda y condena a Darío a pagar 22.000 euros, sin apreciar temeridad en ninguno de los litigantes, que además habían acudido al MASC previo. Según el artículo 394.2 LEC, ¿cómo se resuelve sobre las costas?",
+    "options": [
+      "Se imponen a Darío, por aplicación del criterio del vencimiento objetivo.",
+      "Se imponen a Noelia, porque ha visto rechazada una parte de sus pretensiones.",
+      "Se reparten en proporción a la parte de la cuantía estimada y desestimada.",
+      "Cada parte abona las causadas a su instancia y las comunes por mitad."
+    ],
+    "correct": 3,
+    "clave": "Art. 394.2 LEC: en caso de estimación parcial, cada parte paga sus costas y las comunes por mitad, salvo temeridad.",
+    "pagina": 72,
+    "cita": "Cada parte paga las suyas y las comunes por mitad, salvo temeridad."
+  },
+  {
+    "id": "p-k-5.1-02",
+    "apdo": "5.1",
+    "stem": "Antes de demandar, Aitana envió a Sergi un burofax con un requerimiento fehaciente y justificado de pago, que este desatendió. Presentada la demanda de juicio ordinario, Sergi se allana a todas las pretensiones antes de contestar. De acuerdo con el artículo 395.1 LEC, ¿se le impondrán las costas?",
+    "options": [
+      "No, porque el allanamiento anterior a la contestación excluye en todo caso la condena en costas.",
+      "Sí, porque al haber desatendido ese requerimiento previo se entiende que ha actuado con mala fe.",
+      "No, salvo que Aitana acredite que el retraso en el pago le ha causado un perjuicio grave.",
+      "Sí, pero solo las costas comunes, pues en el allanamiento cada parte abona las de su instancia."
+    ],
+    "correct": 1,
+    "clave": "Art. 395.1 LEC: el allanamiento antes de contestar evita las costas salvo mala fe, y la hay en todo caso si antes de la demanda hubo requerimiento fehaciente y justificado de pago.",
+    "pagina": 73,
+    "cita": "Sin costas, salvo mala fe o abuso. Hay mala fe iuris et de iure si antes de la demanda hubo requerimiento fehaciente y justificado de pago"
+  },
+  {
+    "id": "p-k-5.1-03",
+    "apdo": "5.1",
+    "stem": "OMEGA, S.A., que no tiene reconocido el derecho a la asistencia jurídica gratuita, va a interponer una demanda de juicio ordinario en reclamación de 80.000 euros. Conforme a la Ley 10/2012, ¿qué cuota fija de la tasa judicial corresponde a este proceso?",
+    "options": [
+      "100 euros.",
+      "200 euros.",
+      "300 euros.",
+      "Ninguna, por estar exenta."
+    ],
+    "correct": 2,
+    "clave": "Ley 10/2012: las personas jurídicas sin AJG no están exentas, y la cuota fija del juicio ordinario es de 300 € (100 € el verbal; 200 € la ejecución extrajudicial).",
+    "pagina": 75,
+    "cita": "Cuota fija según el proceso: verbal y cambiario 100 €; ordinario 300 €; monitorio y demanda incidental concursal 100 €"
+  },
+  {
+    "id": "p-k-5.1-04",
+    "apdo": "5.1",
+    "stem": "Lucas interpone demanda de juicio verbal contra Vera. Tras la contestación, Lucas desiste del proceso y Vera, a quien se da traslado, consiente expresamente el desistimiento. Según el artículo 396 LEC, ¿qué pronunciamiento procede sobre las costas?",
+    "options": [
+      "No se condena en costas a ninguno de los litigantes.",
+      "Se imponen todas las costas a Lucas, por haber desistido.",
+      "Se imponen a Vera, por haber consentido el desistimiento.",
+      "Se imponen a Lucas solo las anteriores a la contestación."
+    ],
+    "correct": 0,
+    "clave": "Art. 396 LEC: el desistimiento consentido por el demandado no lleva condena en costas; solo el que no necesita su consentimiento supone todas las costas para el actor.",
+    "pagina": 73,
+    "cita": "Unilateral (sin necesidad de consentimiento): todas las costas al actor. Consentido por el demandado: sin costas"
+  },
+  {
+    "id": "p-k-5.1-05",
+    "apdo": "5.1",
+    "stem": "La Audiencia Provincial deniega la tramitación del recurso de casación interpuesto por Mireia, que decide recurrir en queja. Según la Disposición Adicional 15.ª de la LOPJ, ¿qué depósito debe constituir para interponer el recurso de queja?",
+    "options": [
+      "25 euros.",
+      "30 euros.",
+      "50 euros.",
+      "300 euros."
+    ],
+    "correct": 1,
+    "clave": "DA 15.ª LOPJ: el depósito para el recurso de queja es de 30 € (25 € la reposición; 50 € la apelación y la casación; 300 € la revisión de sentencia firme).",
+    "pagina": 82,
+    "cita": "cuando la sentencia carezca de efecto de cosa juzgada. • Depósito de 30 €."
+  },
+  {
+    "id": "p-k-5.2-01",
+    "apdo": "5.2",
+    "stem": "El 3 de marzo se notifica a Candela la sentencia que desestima su demanda de juicio ordinario. Su abogado le explica de qué plazo dispone para interponer el recurso de apelación conforme al artículo 458 LEC. Ese plazo es de:",
+    "options": [
+      "Cinco días desde la notificación.",
+      "Diez días desde la notificación.",
+      "Veinte días desde la notificación.",
+      "Treinta días desde la notificación."
+    ],
+    "correct": 2,
+    "clave": "Art. 458 LEC: la apelación se interpone ante la Audiencia Provincial en 20 días desde la notificación de la resolución.",
+    "pagina": 81,
+    "cita": "Interposición (art. 458): directamente ante el tribunal que ha de resolver (la AP), en 20 días desde la notificación, con copia de la resolución apelada."
+  },
+  {
+    "id": "p-k-5.2-02",
+    "apdo": "5.2",
+    "stem": "La Audiencia Provincial de Lugo, actuando como órgano colegiado, dicta sentencia en segunda instancia contraria a Fermín, que quiere recurrir en casación ante la Sala Primera del Tribunal Supremo. ¿Ante qué órgano debe presentar el escrito de interposición del recurso?",
+    "options": [
+      "Ante la propia Audiencia Provincial que dictó la sentencia.",
+      "Directamente ante la Sala Primera del Tribunal Supremo.",
+      "Ante el órgano que conoció del asunto en primera instancia.",
+      "Ante la Sala de lo Civil y Penal del Tribunal Superior de Justicia."
+    ],
+    "correct": 0,
+    "clave": "La casación se interpone ante la Audiencia Provincial que dictó la sentencia (en 20 días), aunque la resuelve el TS o, en su caso, el TSJ.",
+    "pagina": 83,
+    "cita": "la casación se presenta también ante la AP, pero la resuelve el TS (o el TSJ)"
+  },
+  {
+    "id": "p-k-5.2-03",
+    "apdo": "5.2",
+    "stem": "La Audiencia Provincial de Cádiz dicta auto denegando la tramitación del recurso de casación interpuesto por Rut, que decide recurrir en queja. Conforme a los artículos 494 y 495 LEC, ¿dónde y en qué plazo debe interponer la queja?",
+    "options": [
+      "Ante la propia Audiencia Provincial, en el plazo de cinco días.",
+      "Ante la propia Audiencia Provincial, en el plazo de diez días.",
+      "Directamente ante el tribunal de casación, en el plazo de veinte días.",
+      "Directamente ante el tribunal de casación, en el plazo de diez días."
+    ],
+    "correct": 3,
+    "clave": "Arts. 494 y 495 LEC: la queja se interpone directamente ante el tribunal de casación (Sala 1.ª del TS o Sala Civil y Penal del TSJ) en 10 días, con copia del auto.",
+    "pagina": 83,
+    "cita": "el plazo de reposición y revisión es 5 días, el de la queja 10 y el de apelación y casación 20"
+  },
+  {
+    "id": "p-k-5.2-04",
+    "apdo": "5.2",
+    "stem": "Joel reclama a Sonia 9.000 euros en un juicio verbal seguido por razón de la cuantía. Apelada la sentencia, la Audiencia Provincial resuelve el recurso con un solo magistrado y confirma la desestimación de la demanda. Joel sostiene que existe interés casacional. ¿Cabe recurso de casación?",
+    "options": [
+      "Sí, siempre que justifique el interés casacional que invoca.",
+      "Sí, pero únicamente por infracción de normas procesales.",
+      "No, porque la Audiencia no ha actuado como órgano colegiado.",
+      "No, porque la casación exige una cuantía superior a 600.000 euros."
+    ],
+    "correct": 2,
+    "clave": "Art. 477.1 LEC: son recurribles las sentencias de la AP en segunda instancia cuando actúa como órgano colegiado; en los verbales por cuantía actúa con un solo magistrado, así que nunca cabe casación.",
+    "pagina": 82,
+    "cita": "Como en los verbales por cuantía la AP actúa con un solo magistrado, en ellos nunca cabe casación"
+  },
+  {
+    "id": "p-k-5.2-05",
+    "apdo": "5.2",
+    "stem": "Tres meses después de notificada una sentencia, la abogada de Paula advierte que el fallo contiene un error aritmético manifiesto en la suma de las partidas de la condena. Conforme a los artículos 214 y 215 LEC, ¿puede rectificarse todavía ese error?",
+    "options": [
+      "Sí, porque los errores materiales manifiestos y los aritméticos pueden rectificarse en cualquier momento.",
+      "No, porque la rectificación debía pedirse en los dos días hábiles siguientes a la publicación de la sentencia.",
+      "No, porque la rectificación debía pedirse en los cinco días siguientes a la notificación de la sentencia.",
+      "Sí, pero solo promoviendo un incidente de nulidad de actuaciones ante el mismo tribunal que la dictó."
+    ],
+    "correct": 0,
+    "clave": "Art. 214 LEC: los errores materiales manifiestos y los aritméticos pueden rectificarse en cualquier momento, de oficio o a instancia de parte (los 2 días son para la aclaración; los 5, para el complemento).",
+    "pagina": 78,
+    "cita": "En cualquier momento, de oficio o a instancia de parte"
+  },
+  {
+    "id": "p-k-5.2-06",
+    "apdo": "5.2",
+    "stem": "En un juicio ordinario, Héctor interpone por escrito recurso de reposición contra una providencia. Tras el traslado a la parte contraria, el juez lo desestima mediante auto. ¿Qué puede hacer Héctor frente a ese auto?",
+    "options": [
+      "Interponer recurso de apelación ante la Audiencia Provincial en veinte días.",
+      "Interponer recurso de queja ante la Audiencia Provincial en diez días.",
+      "Interponer recurso de revisión ante el mismo tribunal en cinco días.",
+      "No cabe recurso; podrá reproducir la cuestión al recurrir la definitiva."
+    ],
+    "correct": 3,
+    "clave": "Contra el auto que resuelve la reposición no cabe recurso alguno, sin perjuicio de reproducir la cuestión al recurrir la resolución definitiva.",
+    "pagina": 80,
+    "cita": "Ese auto no tiene recurso, sin perjuicio de reproducir la cuestión al recurrir la resolución definitiva."
+  },
+  {
+    "id": "p-k-5.2-07",
+    "apdo": "5.2",
+    "stem": "En un juicio verbal, la letrada de la Administración de Justicia dicta una diligencia de ordenación por la que tiene por presentado un escrito de la demandante y da traslado a la demandada. Si esta última quiere impugnar la diligencia, ¿qué recurso procede?",
+    "options": [
+      "Recurso de revisión ante el juez, en el plazo de cinco días.",
+      "Recurso de apelación ante la Audiencia Provincial, en veinte días.",
+      "Recurso de reposición ante la propia letrada, en cinco días.",
+      "Recurso de reposición ante el juez, en el plazo de cinco días."
+    ],
+    "correct": 2,
+    "clave": "Contra las diligencias de ordenación y los decretos no definitivos cabe reposición ante el propio LAJ, en 5 días y sin efecto suspensivo (salvo los casos de revisión directa).",
+    "pagina": 83,
+    "cita": "Reposición ante el propio LAJ, contra diligencias de ordenación y decretos no definitivos (salvo revisión directa). En 5 días, sin efecto suspensivo."
+  },
+  {
+    "id": "p-k-5.2-08",
+    "apdo": "5.2",
+    "stem": "Tras la reforma de 2023, el recurso de casación exige como regla justificar la concurrencia de interés casacional. ¿En qué caso no es necesario ese requisito?",
+    "options": [
+      "En los procesos cuya cuantía supere los 600.000 euros.",
+      "En los recursos fundados solo en la infracción de normas procesales.",
+      "En los procesos en que se apliquen normas con menos de cinco años de vigencia.",
+      "En los procesos de tutela civil de derechos fundamentales."
+    ],
+    "correct": 3,
+    "clave": "Art. 477 LEC: el interés casacional es siempre necesario, salvo en la tutela civil de derechos fundamentales; la cuantía ya no abre la casación.",
+    "pagina": 82,
+    "cita": "Interés casacional: siempre necesario, salvo en la tutela civil de derechos fundamentales."
+  },
+  {
+    "id": "p-k-5.2-09",
+    "apdo": "5.2",
+    "stem": "Uxía quiere recurrir en casación una sentencia dictada en segunda instancia por la Audiencia Provincial de Pontevedra. Su recurso se funda, en parte, en la infracción de normas del Código Civil y, en parte, en la infracción de normas del Derecho civil propio de Galicia, y el Estatuto de Autonomía prevé esta competencia. ¿Qué órgano conocerá del recurso?",
+    "options": [
+      "La Sala Primera del Tribunal Supremo, al no fundarse el recurso de manera exclusiva en normas de Derecho civil propio.",
+      "La Sala de lo Civil y Penal del Tribunal Superior de Justicia, aunque solo se funde en parte en Derecho propio.",
+      "La Sala Primera y el Tribunal Superior de Justicia, cada uno respecto de las infracciones de su ámbito.",
+      "La propia Audiencia Provincial en pleno, por tratarse de una sentencia dictada por una de sus secciones."
+    ],
+    "correct": 1,
+    "clave": "Conoce de la casación la Sala Civil y Penal del TSJ si el recurso se funda, aunque sea en parte, en Derecho civil foral o especial propio y el Estatuto lo prevé; en otro caso, la Sala 1.ª del TS.",
+    "pagina": 83,
+    "cita": "la Sala Civil y Penal del TSJ si se funda, aunque sea en parte, en Derecho civil foral o especial propio y el Estatuto lo prevé"
+  },
+  {
+    "id": "p-k-5.3-01",
+    "apdo": "5.3",
+    "stem": "Dos años después de publicada una sentencia firme que le fue desfavorable, Elvira descubre que se obtuvo mediante una maquinación fraudulenta de la parte contraria. Según los artículos 509 y siguientes de la LEC, ¿de qué plazo dispone para solicitar la revisión?",
+    "options": [
+      "Veinte días desde el descubrimiento, con un máximo de cinco años desde la publicación.",
+      "Tres meses desde el descubrimiento, con un máximo de cinco años desde la publicación.",
+      "Cuatro meses desde el descubrimiento, con un máximo de dieciséis meses desde la publicación.",
+      "Un año desde el descubrimiento, con un máximo de cinco años desde la publicación."
+    ],
+    "correct": 1,
+    "clave": "La revisión se pide en 3 meses desde el descubrimiento de la causa, con un máximo de 5 años desde la publicación de la sentencia (1 año desde la firmeza si se basa en una sentencia del TEDH).",
+    "pagina": 84,
+    "cita": "3 meses desde el descubrimiento, con un máximo de 5 años desde la publicación de la sentencia. TEDH: 1 año desde la firmeza de su sentencia"
+  },
+  {
+    "id": "p-k-5.3-02",
+    "apdo": "5.3",
+    "stem": "Gael permaneció constantemente en rebeldía, sin culpa suya, en un juicio ordinario, porque se encontraba en el extranjero cuando fue emplazado por edictos. La sentencia firme tampoco se le notificó personalmente, sino mediante edicto. ¿En qué plazo puede pedir la rescisión de la sentencia (audiencia al rebelde)?",
+    "options": [
+      "Veinte días desde la publicación del edicto que notificó la sentencia.",
+      "Tres meses desde la publicación del edicto que notificó la sentencia.",
+      "Cuatro meses desde la publicación del edicto que notificó la sentencia.",
+      "Cinco años desde la publicación del edicto que notificó la sentencia."
+    ],
+    "correct": 2,
+    "clave": "Audiencia al rebelde (arts. 501 a 508 LEC): 20 días desde la notificación personal de la sentencia o 4 meses desde el edicto, prorrogables por fuerza mayor hasta un máximo de 16 meses.",
+    "pagina": 84,
+    "cita": "20 días desde la notificación personal; 4 meses desde el edicto. Prorrogable por fuerza mayor, con un máximo de 16 meses"
+  },
+  {
+    "id": "p-k-5.3-03",
+    "apdo": "5.3",
+    "stem": "Notificada una sentencia firme contra la que no cabe recurso alguno, Íngrid entiende que se ha vulnerado su derecho fundamental a la tutela judicial efectiva por un defecto procesal que no pudo denunciar antes. ¿Ante qué órgano debe promover el incidente de nulidad de actuaciones?",
+    "options": [
+      "Ante el mismo tribunal que dictó la resolución firme.",
+      "Ante el tribunal superior jerárquico del que la dictó.",
+      "Ante la Sala Primera del Tribunal Supremo, en todo caso.",
+      "Ante el Tribunal Constitucional, por la vía de amparo."
+    ],
+    "correct": 0,
+    "clave": "Arts. 241 LOPJ y 228 LEC: del incidente de nulidad de actuaciones conoce el mismo tribunal que dictó la resolución firme (plazo de 20 días, con un máximo de 5 años).",
+    "pagina": 84,
+    "cita": "El mismo tribunal que dictó la resolución firme"
+  },
+  {
+    "id": "p-k-5.3-04",
+    "apdo": "5.3",
+    "stem": "El Tribunal Europeo de Derechos Humanos declara que una sentencia civil firme española se dictó con vulneración del Convenio. ¿Quién puede pedir la revisión de esa sentencia firme por este motivo y en qué plazo?",
+    "options": [
+      "Cualquiera de las partes del proceso civil, en tres meses desde que conoció la sentencia del TEDH.",
+      "El Ministerio Fiscal, en cinco años desde la publicación de la sentencia civil firme.",
+      "La Abogacía del Estado, en un año desde la firmeza de la sentencia del TEDH.",
+      "Solo quien fue demandante ante el TEDH, en un año desde la firmeza de su sentencia."
+    ],
+    "correct": 3,
+    "clave": "Revisión por sentencia del TEDH: solo la pide quien fue demandante ante el TEDH, en 1 año desde la firmeza de esa sentencia; la Abogacía del Estado puede intervenir sin ser parte.",
+    "pagina": 85,
+    "cita": "Revisión por sentencia del TEDH: solo la pide quien fue demandante ante el TEDH, en 1 año"
+  }
+]

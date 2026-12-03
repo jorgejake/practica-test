@@ -1,0 +1,282 @@
+[
+  {
+    "id": "c-k-3.1-01",
+    "apdo": "3.1",
+    "stem": "Andrés y Elena están casados en separación de bienes. La vivienda habitual de la familia pertenece solo a Andrés, que quiere venderla sin contar con Elena. Señale la respuesta correcta:",
+    "options": [
+      "Puede venderla solo: en separación cada cónyuge dispone libremente de sus bienes.",
+      "Necesita el consentimiento de Elena o, en su defecto, autorización judicial.",
+      "Solo necesitaría el consentimiento de Elena si el régimen fuera el de gananciales."
+    ],
+    "correct": 1,
+    "clave": "Art. 1320 CC (régimen primario, aplicable a todo régimen): para disponer de la vivienda habitual, aunque pertenezca a uno solo, hace falta el consentimiento de ambos o autorización judicial.",
+    "pagina": 38,
+    "cita": "para disponer de los derechos sobre la vivienda habitual y los muebles de uso ordinario, aunque pertenezcan a uno solo, se requiere el consentimiento de ambos o autorización judicial"
+  },
+  {
+    "id": "c-k-3.1-02",
+    "apdo": "3.1",
+    "stem": "Marta y Julián, de vecindad civil común, otorgan capitulaciones en las que se limitan a pactar que entre ellos no regirá la sociedad de gananciales, sin expresar por qué reglas se regirán. ¿Qué régimen se les aplica?",
+    "options": [
+      "El de participación, como régimen supletorio de segundo grado.",
+      "El de gananciales, porque el pacto es ineficaz al no fijar otro.",
+      "El de separación de bienes, como supletorio de segundo grado."
+    ],
+    "correct": 2,
+    "clave": "Art. 1435.2º CC: si los cónyuges pactan que no rijan los gananciales sin expresar las reglas aplicables, rige la separación de bienes (supletorio de segundo grado). La participación nunca es supletoria.",
+    "pagina": 41,
+    "cita": "Cónyuges que pactan en capitulaciones «que no rijan los gananciales», sin decir más: separación de bienes (art. 1435.2º)."
+  },
+  {
+    "id": "c-k-3.1-03",
+    "apdo": "3.1",
+    "stem": "Jordi y Núria, ambos de vecindad civil catalana, se casaron sin otorgar capitulaciones. Años después se trasladan a Madrid y adquieren la vecindad civil común. ¿Cuál es ahora su régimen económico matrimonial?",
+    "options": [
+      "Siguen en separación de bienes: el cambio de vecindad no altera el régimen.",
+      "Pasan a gananciales desde que adquieren la vecindad civil común.",
+      "Pasan a gananciales solo para los bienes adquiridos tras el cambio."
+    ],
+    "correct": 0,
+    "clave": "El régimen supletorio lo fija la vecindad civil al casarse; el cambio posterior de vecindad no lo altera (STS 16-12-2015): solo las capitulaciones pueden modificarlo.",
+    "pagina": 40,
+    "cita": "El cambio posterior de vecindad no altera el régimen (STS 16-12-2015): solo las capitulaciones pueden hacerlo."
+  },
+  {
+    "id": "c-k-3.2-01",
+    "apdo": "3.2",
+    "stem": "Tras el divorcio se atribuyó a Carmen el uso de la vivienda familiar, propiedad de su exmarido, por quedar con ella los hijos menores. Carmen convive ahora en esa vivienda con su nueva pareja. Según el Tribunal Supremo:",
+    "options": [
+      "El uso se extingue, porque la vivienda deja de ser «familiar».",
+      "El uso se mantiene hasta la mayoría de edad de los hijos.",
+      "El uso solo se extingue si Carmen contrae nuevo matrimonio."
+    ],
+    "correct": 0,
+    "clave": "La convivencia con una nueva pareja en la vivienda extingue el uso, porque deja de ser vivienda «familiar» (STS 20-11-2018), sin perjuicio de que los padres cubran la necesidad de vivienda de los hijos.",
+    "pagina": 43,
+    "cita": "Convivencia con una nueva pareja en la vivienda: extingue el uso, porque deja de ser vivienda «familiar» (STS 20-11-2018)"
+  },
+  {
+    "id": "c-k-3.2-02",
+    "apdo": "3.2",
+    "stem": "Los padres de Álvaro cedieron gratuitamente un piso a su hijo y a su nuera Rocío como vivienda familiar. Tras el divorcio, el uso se atribuye a Rocío y a los hijos menores. Según la tesis que hoy prevalece, ¿pueden los padres de Álvaro recuperar el piso?",
+    "options": [
+      "No, mientras los nietos sean menores: el uso atribuido les es oponible.",
+      "Sí, por su mera voluntad, mediante el desahucio por precario.",
+      "Solo si acreditan una urgente necesidad, por tratarse de un comodato."
+    ],
+    "correct": 1,
+    "clave": "En la vivienda cedida gratuitamente por un tercero prevalece la tesis del precario: el propietario puede recuperarla por su mera voluntad mediante el desahucio por precario; la protección de la familia no se traslada a terceros ajenos.",
+    "pagina": 43,
+    "cita": "Prevalece hoy la segunda: el propietario puede recuperarla por su mera voluntad mediante el desahucio por precario"
+  },
+  {
+    "id": "c-k-3.3-01",
+    "apdo": "3.3",
+    "stem": "Clara y Hugo pactaron en capitulaciones el régimen de participación, sin fijar una proporción especial. Al extinguirse, Clara ha obtenido una ganancia de 200.000 € y Hugo de 80.000 €. ¿Qué crédito de participación surge?",
+    "options": [
+      "Hugo tiene un crédito de 100.000 €, la mitad de la ganancia de Clara.",
+      "Hugo tiene un crédito de 120.000 €, la diferencia entre ambas ganancias.",
+      "Hugo tiene un crédito de 60.000 €, la mitad de la diferencia de ganancias."
+    ],
+    "correct": 2,
+    "clave": "Arts. 1427 ss CC: si ambos han ganado, el que ganó menos tiene un crédito por la mitad de la diferencia: (200.000 − 80.000) / 2 = 60.000 €.",
+    "pagina": 45,
+    "cita": "Si ambos han ganado, el que haya ganado menos tiene un crédito por la mitad de la diferencia"
+  },
+  {
+    "id": "c-k-3.3-02",
+    "apdo": "3.3",
+    "stem": "Inés y Pablo están casados en régimen de participación. Durante su vigencia, Inés hereda de su padre una finca. Al liquidar el régimen, ¿cómo se trata esa herencia?",
+    "options": [
+      "Se suma al patrimonio inicial de Inés, por lo que no es ganancia.",
+      "Es ganancia de Inés, en la que Pablo participa por mitad.",
+      "Se integra en una masa común que se divide entre ambos por mitad."
+    ],
+    "correct": 0,
+    "clave": "El patrimonio inicial incluye los bienes adquiridos después a título gratuito (herencia, donación, legado), arts. 1418-1421 CC: la herencia no es ganancia. En la participación no hay masa común.",
+    "pagina": 46,
+    "cita": "La herencia recibida por un cónyuge durante el régimen: se suma a su patrimonio inicial (no es ganancia)."
+  },
+  {
+    "id": "c-k-3.4-01",
+    "apdo": "3.4",
+    "stem": "Irene y Tomás, sin hijos, se casaron hace dos meses y quieren divorciarse de mutuo acuerdo en escritura pública ante notario. ¿Pueden hacerlo ya?",
+    "options": [
+      "Sí: en el divorcio de mutuo acuerdo ante notario no rige plazo mínimo alguno.",
+      "No: deben haber transcurrido tres meses desde la celebración del matrimonio.",
+      "No: debe haber transcurrido un año desde la celebración del matrimonio."
+    ],
+    "correct": 1,
+    "clave": "La separación y el divorcio de mutuo acuerdo ante el LAJ o ante notario exigen que hayan transcurrido 3 meses desde la celebración del matrimonio (arts. 82 y 87 CC; art. 54 LN).",
+    "pagina": 46,
+    "cita": "en escritura pública ante notario (competencia alternativa), transcurridos 3 meses desde la celebración del matrimonio"
+  },
+  {
+    "id": "c-k-3.4-02",
+    "apdo": "3.4",
+    "stem": "Óscar y Raquel se divorcian de mutuo acuerdo en escritura pública ante notario. ¿Desde cuándo produce efectos el divorcio frente a terceros de buena fe?",
+    "options": [
+      "Desde la manifestación del consentimiento en la escritura.",
+      "Desde que el juez apruebe la escritura mediante resolución firme.",
+      "Desde la inscripción de la escritura en el Registro Civil."
+    ],
+    "correct": 2,
+    "clave": "Entre los cónyuges los efectos se producen desde la manifestación del consentimiento en la escritura (art. 83 CC), sin resolución judicial posterior; frente a terceros de buena fe, desde la inscripción en el Registro Civil.",
+    "pagina": 48,
+    "cita": "Frente a terceros de buena fe: desde la inscripción en el Registro Civil, al que el notario remite copia."
+  },
+  {
+    "id": "c-k-4.1-01",
+    "apdo": "4.1",
+    "stem": "El hijo de Beatriz nació con vida, enteramente desprendido del seno materno, y falleció a los veinte minutos. ¿Llegó a tener personalidad?",
+    "options": [
+      "Sí: basta nacer con vida y el entero desprendimiento; pudo heredar y transmitir.",
+      "No: para adquirirla debía vivir veinticuatro horas enteramente desprendido.",
+      "No: al morir tan pronto se le trata como nasciturus, sin personalidad."
+    ],
+    "correct": 0,
+    "clave": "Art. 30 CC (redacción de 2011): la personalidad se adquiere en el momento del nacimiento con vida, producido el entero desprendimiento; ya no se exigen las 24 horas. Tuvo personalidad y pudo heredar y transmitir.",
+    "pagina": 51,
+    "cita": "Niño que nace vivo y muere a los 10 minutos: ha tenido personalidad (basta el entero desprendimiento con vida); puede heredar y transmitir."
+  },
+  {
+    "id": "c-k-4.1-02",
+    "apdo": "4.1",
+    "stem": "Sonia y Raúl han puesto nombre a su hija, fallecida intrauterinamente a los siete meses de gestación. ¿Qué efectos jurídicos produce esa constancia en el Registro Civil?",
+    "options": [
+      "Le atribuye personalidad a los solos efectos que le sean favorables.",
+      "Equivale a una inscripción de nacimiento ordinaria en el Registro Civil.",
+      "Ninguno: consta en un archivo del Registro Civil sin efectos jurídicos."
+    ],
+    "correct": 2,
+    "clave": "DA 4ª LRC: los fallecimientos intrauterinos a partir de los seis meses constan, con el nombre asignado, en un archivo del Registro Civil sin efectos jurídicos y de publicidad restringida.",
+    "pagina": 50,
+    "cita": "Esos fallecimientos constan en un archivo del Registro Civil, sin efectos jurídicos y de publicidad restringida"
+  },
+  {
+    "id": "c-k-4.1-03",
+    "apdo": "4.1",
+    "stem": "El embarazo de Teresa se malogra a los cinco meses de gestación. Ella y su pareja desean enterrar los restos. Conforme a la STC 11/2016:",
+    "options": [
+      "No pueden hacerlo: solo cabe a partir de los seis meses de gestación.",
+      "Pueden enterrarlos o incinerarlos sin inscripción ni autorización judicial.",
+      "Pueden enterrarlos, pero necesitan autorización judicial previa."
+    ],
+    "correct": 1,
+    "clave": "Con menos de seis meses de gestación no cabe constar con nombre en el archivo del Registro Civil, pero la STC 11/2016 admitió que los restos puedan ser enterrados o incinerados sin inscripción ni autorización judicial.",
+    "pagina": 50,
+    "cita": "La STC 11/2016 admitió que, aunque no se alcancen los 6 meses, los restos puedan ser enterrados o incinerados sin inscripción ni autorización judicial."
+  },
+  {
+    "id": "c-k-4.2-01",
+    "apdo": "4.2",
+    "stem": "Gonzalo paga una pensión de alimentos a su hijo menor, que pasa todo el mes de agosto con él. Pide que se suspenda la pensión correspondiente a ese mes. ¿Procede?",
+    "options": [
+      "Sí, porque en agosto ya atiende directamente las necesidades del hijo.",
+      "No: no cabe suspenderla; se devengan doce mensualidades.",
+      "Sí, aunque solo se reduce a la mitad durante ese mes."
+    ],
+    "correct": 1,
+    "clave": "El contenido de los alimentos es amplio (art. 142 CC) e incluye gastos no mensuales; por eso no cabe suspender la pensión durante el mes de vacaciones con el otro progenitor: se devengan 12 mensualidades.",
+    "pagina": 52,
+    "cita": "Por eso no cabe suspender la pensión durante el mes de vacaciones con el otro progenitor: se devengan 12 mensualidades."
+  },
+  {
+    "id": "c-k-4.2-02",
+    "apdo": "4.2",
+    "stem": "Nerea no cobra la pensión de alimentos fijada judicialmente para su hija menor y acude al Fondo de Garantía del Pago de Alimentos. ¿Durante cuánto tiempo, como máximo, puede percibir los anticipos?",
+    "options": [
+      "Durante un máximo de 18 meses.",
+      "Durante un máximo de 12 meses.",
+      "Durante un máximo de 24 meses."
+    ],
+    "correct": 0,
+    "clave": "Fondo de Garantía del Pago de Alimentos (RD 1618/2007): anticipos de unos 100 € al mes durante un máximo de 18 meses; el Estado se subroga y repite contra el obligado.",
+    "pagina": 53,
+    "cita": "Unos 100 € al mes durante un máximo de 18 meses. El Estado se subroga y repite contra el obligado."
+  },
+  {
+    "id": "c-k-4.3-01",
+    "apdo": "4.3",
+    "stem": "Daniel, nacido mediante donación de gametos, padece una enfermedad genética grave y sus médicos necesitan conocer la identidad del donante. ¿Puede revelarse?",
+    "options": [
+      "No: el anonimato del donante es absoluto y no admite excepción alguna.",
+      "Sí, y la revelación permite además reclamar la filiación frente al donante.",
+      "Sí, excepcionalmente y de forma restringida, ante un peligro cierto para su vida o su salud."
+    ],
+    "correct": 2,
+    "clave": "Art. 5.5 LTRHA: la identidad del donante puede revelarse excepcionalmente en circunstancias extraordinarias que comporten un peligro cierto para la vida o la salud del hijo, siempre de forma restringida y sin afectar a la filiación.",
+    "pagina": 54,
+    "cita": "la identidad puede revelarse en circunstancias extraordinarias que comporten un peligro cierto para la vida o la salud del hijo o cuando proceda con arreglo a las leyes procesales penales"
+  },
+  {
+    "id": "c-k-4.3-02",
+    "apdo": "4.3",
+    "stem": "Alba fue adoptada y Marcos nació mediante donación anónima de gametos. Ambos quieren conocer sus orígenes biológicos. ¿Qué les dirá su abogado?",
+    "options": [
+      "Alba tiene reconocido ese derecho (art. 180.6 CC); Marcos solo puede obtener información general del donante.",
+      "Ambos tienen reconocido el derecho a conocer la identidad de sus progenitores biológicos.",
+      "Ninguno de los dos lo tiene reconocido, porque prima siempre la intimidad de los progenitores biológicos."
+    ],
+    "correct": 0,
+    "clave": "En la adopción el CC sí reconoce el derecho a conocer los orígenes (art. 180.6); en la reproducción asistida el hijo solo puede obtener información general del donante que no incluya su identidad (art. 5.5 LTRHA).",
+    "pagina": 54,
+    "cita": "Contraste: en la adopción sí se reconoce el derecho a conocer los orígenes (art. 180.6 CC)."
+  },
+  {
+    "id": "c-k-4.4-01",
+    "apdo": "4.4",
+    "stem": "Amparo, de 80 años y con una discapacidad intelectual, acude al notario para otorgar testamento. ¿Es necesario el dictamen de dos facultativos?",
+    "options": [
+      "Sí: sin el dictamen favorable de dos facultativos el testamento es nulo.",
+      "No: basta el juicio del notario, que puede pedir un dictamen si duda.",
+      "No, pero necesita autorización judicial previa para poder otorgarlo."
+    ],
+    "correct": 1,
+    "clave": "Arts. 665 y 696 CC: el notario declara que, a su juicio, el testador tiene la capacidad necesaria; ya no se exigen facultativos, aunque puede pedir un dictamen si duda.",
+    "pagina": 56,
+    "cita": "el notario declara que, a su juicio, el testador tiene la capacidad necesaria; ya no se exigen facultativos, aunque puede pedir un dictamen si duda"
+  },
+  {
+    "id": "c-k-4.4-02",
+    "apdo": "4.4",
+    "stem": "Tras fallecer Ramón, su sobrino y heredero impugna una escritura que este otorgó ante notario, alegando que Ramón tenía una discapacidad intelectual. ¿Qué debe probar para que prospere la impugnación?",
+    "options": [
+      "Le basta aportar un informe médico posterior que acredite la discapacidad.",
+      "Nada: el juicio del notario es una presunción que no admite prueba en contrario.",
+      "Que, aun con apoyos, Ramón no pudo conformar su voluntad al otorgar la escritura."
+    ],
+    "correct": 2,
+    "clave": "El juicio notarial de discernimiento genera una presunción iuris tantum muy cualificada: solo cae probando que, aun con apoyos, la persona no pudo conformar su voluntad en el momento del otorgamiento.",
+    "pagina": 57,
+    "cita": "Heredero que impugna una escritura alegando que el otorgante tenía discapacidad intelectual: debe probar que, aun con apoyos, no pudo consentir en ese momento."
+  },
+  {
+    "id": "c-k-4.5-01",
+    "apdo": "4.5",
+    "stem": "Pilar es guardadora de hecho de su madre, que padece Alzheimer avanzado, y necesita vender el piso de esta para pagar la residencia. La guarda funciona correctamente. ¿Qué debe hacer?",
+    "options": [
+      "Pedir autorización judicial para ese acto concreto; no hace falta constituir curatela.",
+      "Promover una curatela representativa, porque el guardador nunca puede representar.",
+      "Vender por sí sola, porque la guarda de hecho no requiere intervención judicial."
+    ],
+    "correct": 0,
+    "clave": "Art. 264 CC: para los actos representativos concretos el guardador necesita autorización judicial (siempre para los del art. 287, como enajenar inmuebles); para un acto aislado basta esa autorización, sin necesidad de curatela.",
+    "pagina": 60,
+    "cita": "Hija guardadora que quiere vender el piso de su madre con Alzheimer para pagar la residencia: basta autorización judicial para ese acto; no hace falta curatela."
+  },
+  {
+    "id": "c-k-4.5-02",
+    "apdo": "4.5",
+    "stem": "Lucas atiende desde hace años, como guardador de hecho, a su tío Emilio, y ha pagado de su bolsillo gastos necesarios para su cuidado. ¿Qué puede reclamar con cargo a los bienes de Emilio?",
+    "options": [
+      "Una retribución por su labor, igual que la que corresponde al curador.",
+      "El reembolso de los gastos justificados, pero no una retribución.",
+      "Nada: el carácter altruista de la guarda excluye también el reembolso."
+    ],
+    "correct": 1,
+    "clave": "Art. 266 CC: el guardador tiene derecho al reembolso de los gastos justificados y a la indemnización de los daños sufridos, a cargo de los bienes de la persona; no hay retribución, por su carácter altruista (a diferencia del curador, art. 281).",
+    "pagina": 60,
+    "cita": "¿Tiene derecho a retribución el guardador? No; sí al reembolso de gastos e indemnización de daños."
+  }
+]

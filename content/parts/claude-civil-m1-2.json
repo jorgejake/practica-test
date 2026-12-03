@@ -1,0 +1,380 @@
+[
+  {
+    "id": "c-k-1.1-01",
+    "apdo": "1.1",
+    "stem": "Carmen y Andrés inician su divorcio cuando su hijo Óscar, con una discapacidad intelectual, tiene ya 19 años y sigue conviviendo con su madre. ¿Puede la sentencia de divorcio establecer las medidas de apoyo de Óscar?",
+    "options": [
+      "Sí, porque Óscar convive con su madre y depende de ella.",
+      "No: hace falta un expediente independiente de provisión de apoyos.",
+      "Sí, si lo pide cualquiera de los cónyuges o el Ministerio Fiscal."
+    ],
+    "correct": 1,
+    "clave": "El art. 91.2 CC solo alcanza a los hijos comunes de 16 a 18 años. Si el hijo ya es mayor de edad al iniciarse la crisis, el juez de familia no puede pronunciarse, aunque conviva o dependa de un progenitor: expediente independiente de jurisdicción voluntaria o proceso de provisión de apoyos.",
+    "pagina": 9,
+    "cita": "Si el hijo ya es mayor de edad al iniciarse la crisis, el juez de familia no puede pronunciarse: hay que acudir a un expediente independiente de jurisdicción voluntaria"
+  },
+  {
+    "id": "c-k-1.1-02",
+    "apdo": "1.1",
+    "stem": "En 2023 se constituyó judicialmente una curatela a favor de Rosario. Según el art. 268 CC, ¿en qué plazo máximo debe revisarse periódicamente esa medida de apoyo?",
+    "options": [
+      "En 3 años o, excepcionalmente y de forma motivada, hasta 6.",
+      "En 1 año o, excepcionalmente y de forma motivada, hasta 3.",
+      "En 5 años o, excepcionalmente y de forma motivada, hasta 10."
+    ],
+    "correct": 0,
+    "clave": "Las medidas judiciales de apoyo se revisan periódicamente en un plazo máximo de 3 años o, excepcionalmente y de forma motivada, de hasta 6 (art. 268 CC), y en todo caso ante cualquier cambio de situación. El plazo de 1 año es el de resolución de la revisión transitoria de las antiguas tutelas.",
+    "pagina": 8,
+    "cita": "Revisión de las medidas judiciales: periódicamente, en un plazo máximo de 3 años o, excepcionalmente y de forma motivada, de hasta 6 años (art. 268)"
+  },
+  {
+    "id": "c-k-1.1-03",
+    "apdo": "1.1",
+    "stem": "Don Emilio, de 82 años, vive en una residencia privada en virtud de un contrato y necesita una curatela. Su familia propone que se nombre curadora a la directora de la residencia. ¿Es posible?",
+    "options": [
+      "Sí, pero solo como curadora asistencial, nunca representativa.",
+      "Sí, si el juez lo motiva por no haber familiares dispuestos.",
+      "No, porque le presta servicios residenciales por contrato."
+    ],
+    "correct": 2,
+    "clave": "No pueden ejercer ninguna medida de apoyo quienes, en virtud de una relación contractual, presten a la persona servicios asistenciales, residenciales o análogos (art. 250 in fine CC): ni la residencia ni el cuidador contratado.",
+    "pagina": 8,
+    "cita": "no pueden ejercer ninguna medida de apoyo quienes, en virtud de una relación contractual, presten a la persona servicios asistenciales, residenciales o análogos (art. 250 in fine)"
+  },
+  {
+    "id": "c-k-1.2-01",
+    "apdo": "1.2",
+    "stem": "Elvira otorgó en escritura pública un poder preventivo a favor de su marido, Tomás, sin incluir ninguna previsión para el caso de ruptura. Dos años después se divorcian. ¿Qué ocurre con el poder?",
+    "options": [
+      "Sigue vigente hasta que Elvira lo revoque ante notario.",
+      "Cesa por el divorcio, al no haber dispuesto Elvira otra cosa.",
+      "Sigue vigente hasta que se constituya una curatela a su favor."
+    ],
+    "correct": 1,
+    "clave": "Los poderes preventivos otorgados a favor del cónyuge o pareja de hecho cesan por la separación, el divorcio o la ruptura, salvo que el poderdante disponga otra cosa (art. 258 CC).",
+    "pagina": 12,
+    "cita": "Si se otorgaron a favor del cónyuge o pareja de hecho, cesan por la separación, el divorcio o la ruptura, salvo que el poderdante disponga otra cosa."
+  },
+  {
+    "id": "c-k-1.2-02",
+    "apdo": "1.2",
+    "stem": "Julián designó en escritura pública de autocuratela a su sobrina Marta como curadora. Años después se tramita la provisión judicial de apoyos para Julián. ¿Qué valor tiene esa propuesta para el juez?",
+    "options": [
+      "Le vincula, salvo circunstancias graves desconocidas o sobrevenidas.",
+      "Es orientativa: prevalece el orden legal de llamamientos del art. 276.",
+      "Le vincula siempre, sin que pueda apartarse de ella en ningún caso."
+    ],
+    "correct": 0,
+    "clave": "La propuesta de autocuratela vincula al juez (art. 272 CC), que solo puede apartarse de ella motivadamente si hay circunstancias graves desconocidas por quien la hizo o variación de las que tuvo en cuenta.",
+    "pagina": 13,
+    "cita": "La propuesta vincula al juez (art. 272), que solo puede apartarse de ella motivadamente si existen circunstancias graves desconocidas por quien la hizo o variación de las que tuvo en cuenta."
+  },
+  {
+    "id": "c-k-1.2-03",
+    "apdo": "1.2",
+    "stem": "Aurora otorga ante notario un poder a favor de su hijo Daniel «solo para el caso de que llegue a necesitar apoyo». Años después, Daniel quiere utilizarlo. ¿Cómo se acredita que ha surgido la necesidad de apoyo?",
+    "options": [
+      "Mediante resolución judicial que declare la necesidad de apoyo.",
+      "Mediante la previa inscripción de la discapacidad en el Registro Civil.",
+      "Como previera Aurora; para garantizarlo, acta notarial con informe pericial."
+    ],
+    "correct": 2,
+    "clave": "En el poder preventivo puro o de eficacia diferida (art. 257 CC) la necesidad de apoyo se acredita como haya previsto el poderdante; para garantizarlo, el notario autoriza, a solicitud del apoderado, un acta con su juicio y un informe pericial. No requiere ratificación judicial.",
+    "pagina": 12,
+    "cita": "La necesidad se acredita como haya previsto el poderdante; para garantizarlo, el notario autoriza, a solicitud del apoderado, un acta notarial con su juicio y un informe pericial."
+  },
+  {
+    "id": "c-k-1.3-01",
+    "apdo": "1.3",
+    "stem": "Ignacio se marcha a trabajar a Chile y confiere a su prima Sara un mandato «para administrar todos mis bienes», sin más precisión. Sara recibe una buena oferta y quiere vender un piso de Ignacio. ¿Puede hacerlo con ese mandato?",
+    "options": [
+      "Sí, porque el mandato comprende todos los bienes del mandante.",
+      "No, porque para enajenar se necesita mandato expreso.",
+      "Sí, siempre que la venta resulte ventajosa para el mandante."
+    ],
+    "correct": 1,
+    "clave": "El mandato concebido en términos generales solo comprende actos de administración; para transigir, enajenar, hipotecar o cualquier acto de riguroso dominio se necesita mandato expreso (art. 1713 CC).",
+    "pagina": 15,
+    "cita": "Para transigir, enajenar, hipotecar o cualquier acto de riguroso dominio se necesita mandato expreso."
+  },
+  {
+    "id": "c-k-1.3-02",
+    "apdo": "1.3",
+    "stem": "Nuria encarga a Pablo que compre un cuadro por su cuenta. Pablo lo compra al anticuario Ramiro actuando en nombre propio, sin revelar el encargo, y no paga el precio. ¿Contra quién tiene acción Ramiro?",
+    "options": [
+      "Contra Nuria, por ser la verdadera interesada en la compra.",
+      "Contra Nuria y Pablo, que responden solidariamente del precio.",
+      "Contra Pablo, que es quien queda obligado frente a él."
+    ],
+    "correct": 2,
+    "clave": "En el mandato sin representación el mandatario actúa en nombre propio y queda obligado él frente al tercero: el mandante no tiene acción contra el tercero ni este contra el mandante (art. 1717 CC).",
+    "pagina": 16,
+    "cita": "la relación jurídica directa se da entre el mandatario y el tercero; el mandante no tiene acción contra el tercero ni este contra el mandante"
+  },
+  {
+    "id": "c-k-1.4-01",
+    "apdo": "1.4",
+    "stem": "Benito, mandatario de doña Amparo para vender una finca, la vende a Lorenzo ignorando que doña Amparo había fallecido dos días antes. Lorenzo tampoco lo sabía. ¿Qué eficacia tiene la venta?",
+    "options": [
+      "Es válida y surte todos sus efectos, por la buena fe de ambos.",
+      "Es nula, porque el mandato se extinguió al morir la mandante.",
+      "Es ineficaz mientras no la ratifiquen los herederos de la mandante."
+    ],
+    "correct": 0,
+    "clave": "Lo hecho por el mandatario ignorando la muerte del mandante es válido y surte todos sus efectos respecto de los terceros que contrataron con él de buena fe (art. 1738 CC). Exige la doble buena fe, de mandatario y tercero.",
+    "pagina": 18,
+    "cita": "ignorando la muerte del mandante u otra cualquiera de las causas que hacen cesar el mandato, es válido y surtirá todos sus efectos respecto a los terceros que hayan contratado con él de buena fe"
+  },
+  {
+    "id": "c-k-1.4-02",
+    "apdo": "1.4",
+    "stem": "Leonor confiere a Hugo un mandato retribuido por un plazo de dos años. Al cabo de un año lo revoca sin que concurra motivo alguno. ¿Qué consecuencia tiene?",
+    "options": [
+      "La revocación es ineficaz hasta que venza el plazo pactado.",
+      "La revocación es válida y no genera indemnización alguna.",
+      "La revocación es válida, pero debe indemnizar los perjuicios."
+    ],
+    "correct": 2,
+    "clave": "El mandato es revocable aunque sea retribuido y un simple plazo no lo hace irrevocable; pero el mandato retribuido y sujeto a plazo revocado anticipadamente sin justa causa obliga a indemnizar los perjuicios al mandatario.",
+    "pagina": 17,
+    "cita": "el mandato retribuido y sujeto a plazo revocado anticipadamente sin justa causa obliga a indemnizar los perjuicios al mandatario"
+  },
+  {
+    "id": "c-k-1.5-01",
+    "apdo": "1.5",
+    "stem": "Gonzalo quiere reclamar a un cliente una deuda de 30.000 euros mediante un proceso monitorio. ¿Necesita procurador para presentar la petición inicial?",
+    "options": [
+      "Sí, porque la cantidad reclamada supera los 2.000 euros.",
+      "No, cualquiera que sea el importe de la petición inicial.",
+      "Sí, porque solo se dispensa hasta los 5.000 euros."
+    ],
+    "correct": 1,
+    "clave": "Los litigantes pueden comparecer por sí mismos en los verbales por cuantía que no exceda de 2.000 € y en la petición inicial del monitorio, cualquiera que sea su importe (art. 23.2 LEC).",
+    "pagina": 20,
+    "cita": "en los juicios verbales cuya determinación se haya hecho por razón de la cuantía y esta no exceda de 2.000 €, y en la petición inicial del monitorio (cualquiera que sea su importe)"
+  },
+  {
+    "id": "c-k-1.5-02",
+    "apdo": "1.5",
+    "stem": "La procuradora Adela decide renunciar voluntariamente a la representación de su cliente en un pleito en curso. ¿Cómo debe proceder?",
+    "options": [
+      "Comunicarlo al cliente y al tribunal y seguir hasta que se acredite.",
+      "Comunicarlo solo al cliente y cesar desde ese mismo momento.",
+      "Comunicarlo al tribunal, que designará de oficio a otro procurador."
+    ],
+    "correct": 0,
+    "clave": "La renuncia voluntaria del procurador debe comunicarse al poderdante y al tribunal, y el procurador está obligado a seguir con la representación hasta que se acredite la renuncia (art. 30 LEC).",
+    "pagina": 21,
+    "cita": "El procurador renuncia: debe comunicarlo al cliente y al tribunal y seguir hasta que se acredite."
+  },
+  {
+    "id": "c-k-1.5-03",
+    "apdo": "1.5",
+    "stem": "A Remedios se le ha reconocido el derecho a la asistencia jurídica gratuita y se le ha designado procurador de oficio. ¿Qué apoderamiento necesita ese procurador para representarla?",
+    "options": [
+      "Un poder apud acta otorgado ante el LAJ, que es gratuito.",
+      "Un poder notarial, cuyo coste cubre la justicia gratuita.",
+      "Ninguno: basta el documento de designación de oficio."
+    ],
+    "correct": 2,
+    "clave": "En la asistencia jurídica gratuita no hay apoderamiento: basta el documento de designación del procurador de oficio, que supone ya el apoderamiento para ese asunto.",
+    "pagina": 19,
+    "cita": "Asistencia jurídica gratuita: no hay apoderamiento; basta el documento de designación del procurador de oficio, que supone ya el apoderamiento para ese asunto."
+  },
+  {
+    "id": "c-k-2.1-01",
+    "apdo": "2.1",
+    "stem": "Tres hermanas son copropietarias de un local. Una vende su cuota a un extraño y la venta no se inscribe en el Registro. Irene, otra de las comuneras, se entera de la venta y, doce días después, quiere ejercitar el retracto. ¿Está en plazo?",
+    "options": [
+      "Sí: el plazo de 9 días no corre hasta que la venta se inscriba.",
+      "No: el plazo de 9 días desde que conoció la venta ha caducado.",
+      "Sí: dispone de 30 días desde que tuvo conocimiento de la venta."
+    ],
+    "correct": 1,
+    "clave": "El retracto de comuneros se ejercita en 9 días (art. 1524 CC) desde la inscripción en el Registro o, en su defecto, desde que el retrayente tuvo conocimiento de la venta; es un plazo de caducidad.",
+    "pagina": 26,
+    "cita": "Plazo: 9 días (art. 1524) contados desde la inscripción en el Registro o, en su defecto, desde que el retrayente tuvo conocimiento de la venta. Es de caducidad."
+  },
+  {
+    "id": "c-k-2.1-02",
+    "apdo": "2.1",
+    "stem": "Tres primos, copropietarios de una finca, pactaron no dividirla durante 15 años. Transcurridos 12 años sin ningún nuevo pacto, Clara pide la división y los otros dos se oponen invocando aquel acuerdo. ¿Puede pedirla?",
+    "options": [
+      "No, porque el pacto la vincula durante los 15 años convenidos.",
+      "No, salvo que al menos otro comunero se adhiera a su petición.",
+      "Sí, porque el pacto de indivisión no puede exceder de 10 años."
+    ],
+    "correct": 2,
+    "clave": "Ningún copropietario está obligado a permanecer en la comunidad; cabe pactar la indivisión solo por un tiempo que no exceda de 10 años, prorrogable por nueva convención (art. 400 CC). Para pedir la división basta la voluntad de uno solo.",
+    "pagina": 23,
+    "cita": "Cabe pactar la indivisión por un tiempo determinado que no exceda de 10 años, prorrogable por nueva convención."
+  },
+  {
+    "id": "c-k-2.2-01",
+    "apdo": "2.2",
+    "stem": "Rafael es copropietario, con sus dos hermanos, de una nave que un tercero ocupa sin título. Sus hermanos no quieren pleitear. ¿Puede Rafael ejercitar por sí solo la acción reivindicatoria?",
+    "options": [
+      "Sí, siempre que actúe en beneficio de la comunidad.",
+      "No, porque existe un litisconsorcio activo necesario.",
+      "Sí, pero solo por su cuota y en su propio beneficio."
+    ],
+    "correct": 0,
+    "clave": "Para reivindicar no hace falta un dominio pleno y exclusivo: están legitimados el nudo propietario, el comunero en beneficio de la comunidad o un cónyuge para la sociedad de gananciales.",
+    "pagina": 27,
+    "cita": "pueden reivindicar el nudo propietario, el comunero en beneficio de la comunidad o un cónyuge para la sociedad de gananciales"
+  },
+  {
+    "id": "c-k-2.2-02",
+    "apdo": "2.2",
+    "stem": "Marta vive en la casa que heredó de su madre. Un primo suyo sostiene ante todo el pueblo que la casa le pertenece a él, aunque no la ha ocupado ni ha perturbado materialmente la posesión de Marta. ¿Qué acción es la adecuada para Marta?",
+    "options": [
+      "La acción reivindicatoria.",
+      "La acción declarativa de dominio.",
+      "La tutela sumaria de la posesión."
+    ],
+    "correct": 1,
+    "clave": "La acción declarativa de dominio pretende solo que se declare la titularidad, sin recuperar la posesión (el actor puede estar poseyendo). No puede reivindicar quien ya posee.",
+    "pagina": 28,
+    "cita": "Solo que se declare la titularidad, sin recuperar la posesión (el actor puede estar poseyendo)."
+  },
+  {
+    "id": "c-k-2.2-03",
+    "apdo": "2.2",
+    "stem": "Esteban reivindica una finca frente a Paula, que la posee y opone una escritura de compraventa por la que dice ser dueña. Esteban considera nula esa escritura. ¿Qué debe hacer?",
+    "options": [
+      "Obtener antes, en un pleito previo, la nulidad de ese título.",
+      "Limitarse a probar su propio dominio, sin impugnar ese título.",
+      "Pedir a la vez, en el mismo juicio, la nulidad de ese título."
+    ],
+    "correct": 2,
+    "clave": "La posesión del demandado ha de ser indebida; si alega un título de dueño, el actor debe pedir a la vez su nulidad o ineficacia en el mismo juicio.",
+    "pagina": 27,
+    "cita": "Si el demandado alega un título de dueño, el actor debe pedir a la vez su nulidad o ineficacia en el mismo juicio."
+  },
+  {
+    "id": "c-k-2.3-01",
+    "apdo": "2.3",
+    "stem": "Matías fue despojado hace catorce meses de un huerto que poseía y ahora quiere acudir a la tutela sumaria de la posesión para recobrarlo. ¿Puede?",
+    "options": [
+      "No: la acción caducó al año; solo le queda el declarativo.",
+      "Sí: el plazo para recobrar la posesión es de dos años.",
+      "Sí: el plazo no corre mientras el despojo se mantenga."
+    ],
+    "correct": 0,
+    "clave": "La tutela sumaria de la posesión debe ejercitarse en el plazo de 1 año desde el acto de despojo o perturbación (art. 439.1 LEC); es de caducidad, apreciable de oficio, y pasado ese plazo solo queda el declarativo.",
+    "pagina": 29,
+    "cita": "Plazo de 1 año desde el acto (art. 439.1 LEC), de caducidad, apreciable de oficio. Si pasa, solo queda el declarativo."
+  },
+  {
+    "id": "c-k-2.3-02",
+    "apdo": "2.3",
+    "stem": "Un vecino ha levantado y terminado por completo un muro que priva de luces a la vivienda de Julia. Ella quiere interponer ahora una demanda de suspensión de obra nueva. ¿Procede?",
+    "options": [
+      "Sí, y la sentencia ordenará además la demolición del muro.",
+      "No: terminada la obra, debe acudir al juicio declarativo.",
+      "Sí, si demanda dentro del año siguiente al fin de la obra."
+    ],
+    "correct": 1,
+    "clave": "La suspensión de obra nueva sirve para paralizar una obra en construcción, no terminada; si ya está terminada no procede y hay que acudir al declarativo. Además es cautelar: no ordena la demolición.",
+    "pagina": 30,
+    "cita": "Si la obra ya está terminada, no procede: hay que acudir al declarativo."
+  },
+  {
+    "id": "c-k-2.4-01",
+    "apdo": "2.4",
+    "stem": "Teodoro, de 60 años, sin dependencia ni discapacidad, contrata con un banco un crédito con garantía hipotecaria sobre su vivienda habitual, exigible solo a su fallecimiento. ¿Qué calificación merece la operación?",
+    "options": [
+      "Es nula, por no alcanzar el solicitante los 65 años.",
+      "Es válida y disfruta de los beneficios de la Ley 41/2007.",
+      "Es válida, pero sin beneficios fiscales ni arancelarios."
+    ],
+    "correct": 2,
+    "clave": "La hipoteca inversa que no cumple los requisitos de la DA 1ª de la Ley 41/2007 (edad, dependencia o discapacidad; vivienda habitual; prestamista) es atípica: válida, pero sin los beneficios fiscales y arancelarios de esa ley.",
+    "pagina": 31,
+    "cita": "la que no cumple los requisitos (edad, dependencia o discapacidad; vivienda no habitual; prestamista distinto) es válida, pero sin los beneficios fiscales y arancelarios de la Ley 41/2007"
+  },
+  {
+    "id": "c-k-2.4-02",
+    "apdo": "2.4",
+    "stem": "Doña Herminia, titular de una hipoteca inversa, decide vender voluntariamente a un tercero la vivienda hipotecada. ¿Qué puede hacer la entidad acreedora?",
+    "options": [
+      "Declarar el vencimiento anticipado, salvo que se sustituya la garantía.",
+      "Nada, porque la deuda solo es exigible al fallecer doña Herminia.",
+      "Impugnar la venta, que es nula mientras subsista la hipoteca inversa."
+    ],
+    "correct": 0,
+    "clave": "Si el deudor transmite voluntariamente la vivienda hipotecada, el acreedor puede declarar el vencimiento anticipado, salvo que se sustituya la garantía de manera suficiente.",
+    "pagina": 32,
+    "cita": "Vencimiento anticipado: si el deudor transmite voluntariamente la vivienda hipotecada, el acreedor puede declararlo, salvo que se sustituya la garantía de manera suficiente."
+  },
+  {
+    "id": "c-k-2.4-03",
+    "apdo": "2.4",
+    "stem": "Al fallecer Anselmo, titular de una hipoteca inversa, sus hijas deciden cancelar el préstamo abonando al banco todo lo debido con sus intereses. El banco pretende cobrar además una compensación por la cancelación. ¿Puede hacerlo?",
+    "options": [
+      "Sí, si la compensación se pactó en la escritura.",
+      "No, el acreedor no puede exigir compensación.",
+      "Sí, pero limitada al 1 % del capital pendiente."
+    ],
+    "correct": 1,
+    "clave": "Al fallecer el deudor, sus herederos pueden cancelar el préstamo en el plazo estipulado abonando los débitos vencidos con sus intereses, sin que el acreedor pueda exigir compensación por la cancelación (DA 1ª Ley 41/2007).",
+    "pagina": 32,
+    "cita": "sus herederos pueden cancelar el préstamo en el plazo estipulado, abonando la totalidad de los débitos vencidos con sus intereses, sin que el acreedor pueda exigir compensación por la cancelación"
+  },
+  {
+    "id": "c-k-2.5-01",
+    "apdo": "2.5",
+    "stem": "Belén, gestora administrativa, presentó en el Registro de la Propiedad la escritura de compra de su cliente y, ante la reclamación del registrador, pagó los honorarios de su bolsillo. ¿Qué puede hacer ahora?",
+    "options": [
+      "Repetir contra su cliente lo pagado.",
+      "Reclamar al Registro su devolución.",
+      "Nada, pues pagó una deuda propia."
+    ],
+    "correct": 0,
+    "clave": "Los honorarios son exigibles también al presentante, pero, una vez paga, este tiene derecho de repetición contra su cliente; de ahí el consejo de pedir siempre provisión de fondos.",
+    "pagina": 33,
+    "cita": "Una vez paga, el presentante tiene derecho de repetición contra su cliente."
+  },
+  {
+    "id": "c-k-2.5-02",
+    "apdo": "2.5",
+    "stem": "El registrador demanda al gestor administrativo Fermín los honorarios de una inscripción. Fermín opone que carece de legitimación pasiva porque la factura se emitió a nombre de su cliente. Según el criterio seguido por los juzgados:",
+    "options": [
+      "Se estima: solo responde quien figura en la factura.",
+      "Se estima: el presentante solo responde si tenía poder notarial.",
+      "Se rechaza: basta su condición de presentante para responder."
+    ],
+    "correct": 2,
+    "clave": "Los juzgados rechazan la excepción de falta de legitimación pasiva del presentante: que la factura no esté a su nombre no elimina su responsabilidad, pues basta su condición de presentante (JPI nº 12 de Granada, S. 129/2014).",
+    "pagina": 33,
+    "cita": "que la factura no esté a su nombre no elimina su responsabilidad: basta su condición de presentante"
+  },
+  {
+    "id": "c-k-2.6-01",
+    "apdo": "2.6",
+    "stem": "Una sociedad mercantil demanda el desahucio de la vivienda habitual de Rocío. Tras el informe de los servicios sociales sobre su vulnerabilidad, el juzgado acuerda por auto suspender el lanzamiento. ¿Cuánto puede durar como máximo la suspensión?",
+    "options": [
+      "Hasta 2 meses.",
+      "Hasta 4 meses.",
+      "Hasta 6 meses."
+    ],
+    "correct": 1,
+    "clave": "Tras la Ley 12/2023, la suspensión de la vista o del lanzamiento se acuerda por auto por un máximo de 2 meses si el actor es persona física o de 4 meses si es persona jurídica; agotado el plazo, se alza automáticamente.",
+    "pagina": 35,
+    "cita": "Suspensión: por auto, de la vista o del lanzamiento, hasta 2 meses si el actor es persona física o 4 meses si es persona jurídica"
+  },
+  {
+    "id": "c-k-2.6-02",
+    "apdo": "2.6",
+    "stem": "Valeria quiere destinar su piso, situado en un edificio en régimen de propiedad horizontal, a vivienda de uso turístico. Tras la LO 1/2025, ¿qué necesita de la comunidad de propietarios?",
+    "options": [
+      "La aprobación previa y expresa por mayoría de tres quintos.",
+      "La aprobación previa y expresa por unanimidad de la junta.",
+      "Nada más que comunicarlo, salvo prohibición en los estatutos."
+    ],
+    "correct": 0,
+    "clave": "Desde la LO 1/2025, el propietario que quiera destinar su piso a vivienda de uso turístico necesita la aprobación previa y expresa de la comunidad por la mayoría de 3/5 de propietarios y cuotas (art. 7.3 LPH), la misma que se exige para limitar el alquiler turístico (art. 17.12 LPH).",
+    "pagina": 36,
+    "cita": "el propietario que quiera destinar su piso a vivienda de uso turístico necesita la aprobación previa y expresa de la comunidad por esa mayoría (art. 7.3 LPH)"
+  }
+]

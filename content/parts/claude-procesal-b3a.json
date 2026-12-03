@@ -1,0 +1,377 @@
+[
+  {
+    "id": "p-k-3.1-01",
+    "apdo": "3.1",
+    "stem": "La comunidad de propietarios del edificio Miramar quiere reclamar judicialmente a Olalla, dueña del 3.º B, 22.000 euros de cuotas impagadas, sin ejercitar ninguna otra acción. Si opta por un proceso declarativo y no por el monitorio, ¿cuál será el procedimiento adecuado?",
+    "options": [
+      "Juicio ordinario por razón de la cuantía, porque se superan los 15.000 euros.",
+      "Juicio ordinario por razón de la materia, como toda acción de propiedad horizontal.",
+      "Juicio verbal por razón de la materia, sea cual sea la cantidad reclamada.",
+      "Juicio verbal, pero solo si la comunidad reduce la reclamación a 15.000 euros."
+    ],
+    "correct": 2,
+    "clave": "En propiedad horizontal, las reclamaciones exclusivamente de cantidad van al juicio verbal por razón de la materia, cualquiera que sea su importe (art. 250.1.15.º LEC); el resto de acciones de la LPH van al ordinario (art. 249.1).",
+    "pagina": 38,
+    "cita": "Propiedad horizontal: si se reclama solo una cantidad, va al verbal, sea cual sea la cantidad (o al monitorio)."
+  },
+  {
+    "id": "p-k-3.1-02",
+    "apdo": "3.1",
+    "stem": "Leandro demanda a su antiguo socio para que se le reconozca el derecho a percibir una prestación periódica vitalicia de 1.200 euros al año. Según las reglas de los artículos 251 y 252 LEC, ¿cómo se calcula la cuantía de la demanda?",
+    "options": [
+      "Por el importe de una sola anualidad de la prestación.",
+      "Multiplicando por diez el importe de una anualidad.",
+      "Sumando las prestaciones ya vencidas al interponer la demanda.",
+      "Se considera indeterminada y procede el juicio ordinario."
+    ],
+    "correct": 1,
+    "clave": "En las prestaciones periódicas la cuantía es una anualidad multiplicada por diez (si duran menos de un año, el total). La regla de una sola anualidad es la de los arrendamientos (art. 251 LEC).",
+    "pagina": 39,
+    "cita": "Prestaciones periódicas: una anualidad multiplicada por diez (si duran menos de un año, el total)."
+  },
+  {
+    "id": "p-k-3.1-03",
+    "apdo": "3.1",
+    "stem": "Noelia reclama a Fermín el pago de varias facturas, pero su demanda se limita a indicar que se tramite por el juicio verbal, sin expresar ni justificar la cuantía. ¿Qué consecuencia tiene este defecto?",
+    "options": [
+      "Se inadmite de plano la demanda por inadecuación del procedimiento.",
+      "Se requiere al demandado para que sea él quien determine la cuantía.",
+      "Se tramita como juicio ordinario, al tenerse la cuantía por indeterminada.",
+      "No se da curso a los autos hasta que el defecto se subsane en diez días."
+    ],
+    "correct": 3,
+    "clave": "Nunca se inadmite la demanda por inadecuación del procedimiento por razón de la cuantía: si la demanda se limita a indicar la clase de juicio, no se da curso a los autos hasta que se subsane en 10 días (arts. 253 y 254 LEC). Tampoco puede cargarse al demandado la determinación de la cuantía.",
+    "pagina": 39,
+    "cita": "Si la demanda se limita a indicar la clase de juicio, si la cuantía es incorrecta o si faltan datos para calcularla, no se da curso a los autos hasta que se subsane en 10 días."
+  },
+  {
+    "id": "p-k-3.1-04",
+    "apdo": "3.1",
+    "stem": "GAMMA, S. L. ha sido demandada en un juicio ordinario seguido por razón de la cuantía. Su abogada considera que, bien calculado el valor de lo reclamado, el asunto debería tramitarse por juicio verbal. Según el artículo 255 LEC, ¿cómo y cuándo se ventila esta impugnación?",
+    "options": [
+      "Se alega en la contestación a la demanda y se resuelve en la audiencia previa.",
+      "Se plantea mediante declinatoria en los diez primeros días para contestar.",
+      "Se alega en la contestación y se resuelve por el auto del artículo 438 LEC.",
+      "Se interpone recurso de reposición contra el decreto que admitió la demanda."
+    ],
+    "correct": 0,
+    "clave": "La impugnación de la cuantía por el demandado (art. 255 LEC) se alega en la contestación; en el ordinario se resuelve en la audiencia previa, mientras que la resolución por el auto del art. 438 es la regla del verbal.",
+    "pagina": 39,
+    "cita": "En el ordinario se alega en la contestación y se resuelve en la audiencia previa."
+  },
+  {
+    "id": "p-k-3.2-01",
+    "apdo": "3.2",
+    "stem": "Íñigo va a demandar al taller que reparó su embarcación. Antes de presentar la demanda, teme que el taller desguace el motor averiado, que quiere utilizar como prueba en el futuro proceso. ¿Qué instrumento procesal sirve específicamente para conservar esa prueba material frente al riesgo de destrucción?",
+    "options": [
+      "La prueba anticipada.",
+      "Las diligencias preliminares.",
+      "El aseguramiento de la prueba.",
+      "El embargo preventivo."
+    ],
+    "correct": 2,
+    "clave": "El aseguramiento de la prueba (arts. 297 y 298 LEC) conserva pruebas materiales en riesgo de alteración o destrucción. La prueba anticipada practica ya una prueba personal que puede perderse, las diligencias preliminares obtienen información y las cautelares garantizan la ejecución.",
+    "pagina": 43,
+    "cita": "Prueba anticipada = practicar ya una prueba personal que se puede perder. Aseguramiento = conservar una prueba material."
+  },
+  {
+    "id": "p-k-3.2-02",
+    "apdo": "3.2",
+    "stem": "A petición de Candela, y antes de iniciarse el proceso, el tribunal ha practicado como prueba anticipada el interrogatorio de un testigo gravemente enfermo. Salvo fuerza mayor, ¿en qué plazo debe Candela presentar la demanda?",
+    "options": [
+      "En los veinte días siguientes.",
+      "En el mes siguiente.",
+      "En los diez días siguientes.",
+      "En los dos meses siguientes."
+    ],
+    "correct": 3,
+    "clave": "Practicada la prueba anticipada antes del proceso, la demanda debe presentarse en los 2 meses siguientes (art. 295 LEC). Los 20 días son el plazo de las medidas cautelares y del aseguramiento de la prueba; el mes, el de la caución de las diligencias preliminares.",
+    "pagina": 42,
+    "cita": "Si se practicó antes del proceso, la demanda debe presentarse en los 2 meses siguientes, salvo fuerza mayor."
+  },
+  {
+    "id": "p-k-3.2-03",
+    "apdo": "3.2",
+    "stem": "Aitana prepara una demanda contra Bruno y solicita, como diligencia preliminar, que este exhiba la cosa a la que se referirá el juicio. ¿A qué tribunal corresponde conocer de la solicitud de diligencias preliminares?",
+    "options": [
+      "Al del domicilio de la persona que deba declarar o exhibir.",
+      "Al del domicilio de quien solicita la diligencia preliminar.",
+      "Al que sea competente para conocer de la demanda principal.",
+      "Al del lugar donde deba ejecutarse la futura sentencia."
+    ],
+    "correct": 0,
+    "clave": "De las diligencias preliminares conoce el juez de primera instancia o de lo mercantil del domicilio de quien deba declarar o exhibir; no cabe declinatoria, aunque el tribunal revisa de oficio su competencia (arts. 256 a 263 LEC).",
+    "pagina": 42,
+    "cita": "Competencia: el juez de primera instancia o de lo mercantil del domicilio de quien deba declarar o exhibir."
+  },
+  {
+    "id": "p-k-3.3-01",
+    "apdo": "3.3",
+    "stem": "A solicitud de Rodrigo, el tribunal acuerda por auto, sin oír previamente a la demandada, el embargo preventivo de varios bienes de TAU, S. L. Notificado el auto, ¿cómo puede reaccionar TAU, S. L. frente a la medida?",
+    "options": [
+      "Formulando oposición en el plazo de veinte días desde la notificación.",
+      "Interponiendo directamente apelación, que tendrá tramitación preferente.",
+      "Interponiendo recurso de reposición en el plazo de cinco días.",
+      "De ningún modo, hasta que recaiga sentencia en el proceso principal."
+    ],
+    "correct": 0,
+    "clave": "Frente a la medida cautelar acordada inaudita parte (art. 733 LEC), el demandado puede formular oposición en 20 días desde la notificación; es el auto que resuelve esa oposición el que resulta apelable, sin efecto suspensivo.",
+    "pagina": 45,
+    "cita": "El demandado puede oponerse en 20 días desde la notificación."
+  },
+  {
+    "id": "p-k-3.3-02",
+    "apdo": "3.3",
+    "stem": "Acordada una anotación preventiva de demanda sobre una finca de Marcial, este ofrece una caución para que sustituya a la medida. Tras el traslado y la vista, el tribunal resuelve por auto sobre la caución sustitutoria. ¿Qué recurso cabe contra ese auto?",
+    "options": [
+      "Apelación, sin efectos suspensivos.",
+      "Apelación, con tramitación preferente.",
+      "Reposición ante el mismo tribunal.",
+      "Ninguno: el auto no es recurrible."
+    ],
+    "correct": 3,
+    "clave": "El auto que resuelve sobre la caución sustitutoria (art. 746 LEC) no admite recurso alguno. La apelación sin efectos suspensivos corresponde al auto que acuerda la medida, y la preferente al que la deniega.",
+    "pagina": 44,
+    "cita": "Traslado de 5 días, vista y auto en 5 días, sin recurso."
+  },
+  {
+    "id": "p-k-3.3-03",
+    "apdo": "3.3",
+    "stem": "En un juicio ordinario en el que se había acordado un embargo preventivo se dicta sentencia que absuelve a la demandada. La actora, Jimena, va a recurrirla en apelación. Según el artículo 744 LEC, ¿qué ocurre con el embargo mientras la sentencia no es firme?",
+    "options": [
+      "Se mantiene sin variación hasta que la sentencia absolutoria gane firmeza.",
+      "Se alza de inmediato, salvo que Jimena pida mantenerlo y el tribunal lo acuerde.",
+      "Se alza de inmediato y en todo caso, sin que pueda mantenerse durante el recurso.",
+      "Se integra en la ejecución provisional de la sentencia de primera instancia."
+    ],
+    "correct": 1,
+    "clave": "Con sentencia absolutoria no firme (art. 744 LEC) las medidas se alzan de inmediato, salvo que el recurrente pida mantenerlas y el tribunal, oída la contraria y aumentando la caución, lo acuerde. El alzamiento de oficio sin más es la regla de la absolutoria firme (art. 745).",
+    "pagina": 46,
+    "cita": "Sentencia absolutoria no firme (art. 744): las medidas se alzan de inmediato, salvo que el recurrente pida mantenerlas y el tribunal, oída la contraria y aumentando la caución, lo acuerde."
+  },
+  {
+    "id": "p-k-3.3-04",
+    "apdo": "3.3",
+    "stem": "KAPPA, S. A. y LAMBDA, S. L. mantienen un arbitraje pendiente. KAPPA quiere solicitar a un tribunal una medida cautelar en relación con ese arbitraje. Según el artículo 724 LEC, ¿qué tribunal es competente?",
+    "options": [
+      "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de la sede arbitral.",
+      "El del domicilio de la parte que solicita la medida cautelar.",
+      "Ninguno: pendiente el arbitraje, solo los árbitros pueden acordar la medida.",
+      "El del lugar de ejecución del laudo o, en su defecto, el de eficacia de la medida."
+    ],
+    "correct": 3,
+    "clave": "Pendiente un arbitraje, es competente el tribunal del lugar donde deba ejecutarse el laudo o, en su defecto, el del lugar donde las medidas deban surtir eficacia (art. 724 LEC). La Sala de lo Civil y Penal del TSJ conoce de la anulación del laudo, no de las cautelares.",
+    "pagina": 44,
+    "cita": "Si hay un arbitraje pendiente o un proceso extranjero: el tribunal del lugar donde deba ejecutarse el laudo o, en su defecto, el del lugar donde las medidas deban surtir eficacia (art. 724)."
+  },
+  {
+    "id": "p-k-3.3-05",
+    "apdo": "3.3",
+    "stem": "Acreditando razones de urgencia, Elvira obtiene un embargo preventivo antes de interponer la demanda contra su deudor. ¿En qué plazo debe presentar la demanda para que la medida cautelar no quede sin efecto?",
+    "options": [
+      "En diez días.",
+      "En un mes.",
+      "En veinte días.",
+      "En dos meses."
+    ],
+    "correct": 2,
+    "clave": "Las medidas cautelares solicitadas antes de la demanda quedan sin efecto si esta no se presenta en 20 días (art. 730 LEC). Los 2 meses son el plazo de la prueba anticipada, y el mes, el de la caución de las diligencias preliminares.",
+    "pagina": 45,
+    "cita": "Quedan sin efecto si la demanda no se presenta en 20 días."
+  },
+  {
+    "id": "p-k-3.4-01",
+    "apdo": "3.4",
+    "stem": "Tras la LO 1/2025, ¿en qué casos corresponde al juez de paz, y no al letrado de la Administración de Justicia, conocer del acto de conciliación regulado en la Ley de la Jurisdicción Voluntaria?",
+    "options": [
+      "Cuando la cuantía sea inferior a 6.000 euros y no se trate de materia mercantil.",
+      "Cuando la cuantía sea inferior a 10.000 euros y no se trate de materia mercantil.",
+      "Cuando la cuantía sea inferior a 15.000 euros, cualquiera que sea la materia.",
+      "Cuando la cuantía sea inferior a 2.000 euros, cualquiera que sea la materia."
+    ],
+    "correct": 1,
+    "clave": "La conciliación corresponde al juez de paz del domicilio del requerido si la cuantía es inferior a 10.000 euros y no es materia mercantil; el límite de 6.000 euros es el anterior a la LO 1/2025.",
+    "pagina": 47,
+    "cita": "Corresponde al juez de paz si la cuantía es inferior a 10.000 € (antes de la LO 1/2025, 6.000 €) y no es materia mercantil."
+  },
+  {
+    "id": "p-k-3.4-02",
+    "apdo": "3.4",
+    "stem": "Antes de demandar, Ulises remite a Paloma una oferta vinculante confidencial como medio adecuado de solución de controversias. ¿Qué régimen tiene esa oferta?",
+    "options": [
+      "Ulises puede retirarla libremente, incluso después de que Paloma la haya aceptado.",
+      "Paloma puede revocar su aceptación mientras no se haya presentado la demanda.",
+      "Ulises queda obligado si Paloma la acepta expresamente, y esa aceptación es irrevocable.",
+      "Se entiende aceptada por Paloma si esta guarda silencio durante el plazo de un mes."
+    ],
+    "correct": 2,
+    "clave": "En la oferta vinculante confidencial (LO 1/2025), quien la formula queda obligado si la otra parte la acepta expresamente, y la aceptación es irrevocable.",
+    "pagina": 46,
+    "cita": "la oferta vinculante confidencial: quien la formula queda obligado si la otra parte la acepta"
+  },
+  {
+    "id": "p-k-3.4-03",
+    "apdo": "3.4",
+    "stem": "Cuando faltan pocas semanas para que se agote el plazo de ejercicio de su acción, Regina presenta una solicitud de inicio de mediación conforme a la Ley 5/2012. ¿Qué efecto produce esa solicitud sobre los plazos?",
+    "options": [
+      "Suspende tanto la prescripción como la caducidad de las acciones.",
+      "Interrumpe la prescripción, pero no afecta a los plazos de caducidad.",
+      "No produce ningún efecto hasta que se celebre la sesión constitutiva.",
+      "Solo suspende los plazos si la otra parte acepta acudir a la mediación."
+    ],
+    "correct": 0,
+    "clave": "La solicitud de inicio de la mediación suspende la prescripción y la caducidad (Ley 5/2012). No debe confundirse con la conciliación, cuya admisión interrumpe la prescripción.",
+    "pagina": 48,
+    "cita": "La solicitud suspende la prescripción y la caducidad."
+  },
+  {
+    "id": "p-k-3.4-04",
+    "apdo": "3.4",
+    "stem": "Pese a que el contrato que los une contiene un convenio arbitral, SIGMA, S. L. demanda a Hugo ante los tribunales civiles. ¿Cómo debe Hugo hacer valer el convenio arbitral?",
+    "options": [
+      "Como excepción procesal en el escrito de contestación a la demanda.",
+      "Oralmente en la audiencia previa, al examinarse las cuestiones procesales.",
+      "No necesita alegarlo: el tribunal lo aprecia de oficio al admitir la demanda.",
+      "Mediante declinatoria, en los diez primeros días del plazo para contestar."
+    ],
+    "correct": 3,
+    "clave": "Si una parte acude a los tribunales existiendo convenio arbitral, la otra lo hace valer mediante declinatoria en los primeros 10 días del plazo de contestación (Ley 60/2003); esa declinatoria no impide iniciar o continuar el arbitraje.",
+    "pagina": 48,
+    "cita": "Si una parte acude a los tribunales, la otra lo hace valer mediante declinatoria en los primeros 10 días del plazo de contestación."
+  },
+  {
+    "id": "p-k-3.5-01",
+    "apdo": "3.5",
+    "stem": "A la audiencia previa de un juicio ordinario acuden el abogado y el procurador de la demandante Salomé, pero no ella personalmente. El poder del procurador no le faculta para renunciar, allanarse ni transigir. ¿Qué consecuencia tiene?",
+    "options": [
+      "Ninguna: basta con que asistan a la audiencia su abogado y su procurador.",
+      "Se tiene a Salomé por no comparecida a la audiencia previa.",
+      "Se tiene a Salomé por conforme con los hechos alegados por el demandado.",
+      "Se impone a Salomé una multa, pero la audiencia continúa con normalidad."
+    ],
+    "correct": 1,
+    "clave": "Si la parte no acude personalmente a la audiencia previa, su procurador debe tener poder para renunciar, allanarse o transigir; de lo contrario se la tiene por no comparecida (art. 414 LEC).",
+    "pagina": 49,
+    "cita": "Si no acuden personalmente, su procurador debe tener poder para renunciar, allanarse o transigir; si no, se les tiene por no comparecidas."
+  },
+  {
+    "id": "p-k-3.5-02",
+    "apdo": "3.5",
+    "stem": "A la audiencia previa de un juicio ordinario comparece únicamente el demandado, Wenceslao, con su abogado; ni la actora ni su abogado asisten. Wenceslao no alega interés legítimo en que se dicte sentencia sobre el fondo. ¿Qué procede?",
+    "options": [
+      "Se celebra la audiencia solo con el demandado y el proceso sigue su curso.",
+      "Se tiene a la actora por renunciante a la acción y se absuelve al demandado.",
+      "Se señala una nueva fecha para la audiencia previa, por una sola vez.",
+      "Se acuerda el sobreseimiento del proceso, sin sentencia sobre el fondo."
+    ],
+    "correct": 3,
+    "clave": "Si a la audiencia previa solo comparece el demandado, se sobresee el proceso, salvo que este alegue interés legítimo en una sentencia sobre el fondo (art. 414 LEC). La audiencia solo se celebra con una parte cuando el que falta es el demandado.",
+    "pagina": 49,
+    "cita": "Sobreseimiento, salvo que alegue interés legítimo en una sentencia sobre el fondo"
+  },
+  {
+    "id": "p-k-3.5-03",
+    "apdo": "3.5",
+    "stem": "En la audiencia previa de un juicio ordinario, el abogado de Custodio propone oralmente su prueba, pero no aporta en el acto el escrito detallado que exige el artículo 429.1 LEC. ¿Qué ocurre con la prueba propuesta?",
+    "options": [
+      "No se inadmite, pero queda condicionada a que aporte el escrito en dos días.",
+      "Se inadmite en el acto, sin que quepa subsanar después la omisión.",
+      "Se admite sin más, porque el escrito detallado es meramente facultativo.",
+      "No se inadmite, pero queda condicionada a que aporte el escrito en diez días."
+    ],
+    "correct": 0,
+    "clave": "La prueba se propone oralmente aportando en el acto un escrito detallado; si no se presenta, la prueba no se inadmite, pero queda condicionada a que el escrito se aporte en 2 días (art. 429.1 LEC).",
+    "pagina": 51,
+    "cita": "Si no se presenta, la prueba no se inadmite, pero queda condicionada a que se aporte en 2 días."
+  },
+  {
+    "id": "p-k-3.5-04",
+    "apdo": "3.5",
+    "stem": "En la audiencia previa de un juicio ordinario, la única prueba propuesta y admitida es la documental ya aportada a los autos, que ninguna de las partes ha impugnado. ¿Cómo continúa el proceso?",
+    "options": [
+      "Se señala el juicio en el plazo de un mes para formular conclusiones.",
+      "Se dicta sentencia en veinte días, sin necesidad de celebrar el juicio.",
+      "Se dicta sentencia en diez días, previa vista para informar oralmente.",
+      "Se acuerda el sobreseimiento, al no existir prueba que practicar."
+    ],
+    "correct": 1,
+    "clave": "Si la única prueba es documental no impugnada (o hay dictámenes y nadie pide la presencia de los peritos), se dicta sentencia sin juicio en 20 días (art. 429 LEC).",
+    "pagina": 51,
+    "cita": "Si la única prueba es documental no impugnada, o hay dictámenes y nadie pide la presencia de los peritos, se dicta sentencia sin juicio en 20 días."
+  },
+  {
+    "id": "p-k-3.6-01",
+    "apdo": "3.6",
+    "stem": "El letrado de la Administración de Justicia admite por decreto la demanda de juicio verbal que Leire ha presentado contra Marcos en reclamación de 7.500 euros. ¿Cómo y en qué plazo debe contestar Marcos?",
+    "options": [
+      "Oralmente, en el acto de la vista.",
+      "Por escrito, en el plazo de veinte días.",
+      "Por escrito, en el plazo de diez días.",
+      "Por escrito, en el plazo de cinco días."
+    ],
+    "correct": 2,
+    "clave": "En el juicio verbal el demandado contesta por escrito en 10 días, con la forma del ordinario (arts. 437 a 439 LEC). Los 20 días son el plazo de contestación del juicio ordinario.",
+    "pagina": 52,
+    "cita": "El demandado contesta por escrito en 10 días, con la forma del ordinario."
+  },
+  {
+    "id": "p-k-3.6-02",
+    "apdo": "3.6",
+    "stem": "En un juicio verbal, presentada la contestación a la demanda, se da traslado de ella al actor. ¿De qué plazo disponen las partes para proponer la prueba que quieran practicar?",
+    "options": [
+      "De un plazo común de tres días.",
+      "De un plazo común de cinco días.",
+      "De un plazo común de diez días.",
+      "De un plazo común de veinte días."
+    ],
+    "correct": 1,
+    "clave": "Tras la contestación se da traslado al actor y se abre un plazo común de 5 días para proponer prueba e indicar a quién debe citarse (arts. 437 a 439 LEC); los 3 días son el plazo posterior para impugnar.",
+    "pagina": 52,
+    "cita": "Tras la contestación: traslado al actor y plazo común de 5 días para proponer prueba, indicar a quién debe citarse y pedir respuestas escritas a personas jurídicas o entidades públicas."
+  },
+  {
+    "id": "p-k-3.6-03",
+    "apdo": "3.6",
+    "stem": "Demandado en un juicio verbal en reclamación de 9.000 euros, Anselmo opone en su contestación un crédito compensable de 40.000 euros que afirma tener frente a la actora. ¿Qué tratamiento recibe esa alegación?",
+    "options": [
+      "Se admite, y el proceso continúa por los trámites del juicio ordinario.",
+      "Se admite, pero solo hasta el límite de 15.000 euros del juicio verbal.",
+      "Se suspende el verbal hasta que Anselmo reclame su crédito en otro proceso.",
+      "Se tiene por no hecha, porque el crédito excede de la cuantía del verbal."
+    ],
+    "correct": 3,
+    "clave": "En el juicio verbal puede oponerse un crédito compensable, pero si excede de la cuantía del verbal se tiene por no hecha la alegación (art. 438 LEC).",
+    "pagina": 52,
+    "cita": "Puede oponerse un crédito compensable; si excede de la cuantía del verbal, se tiene por no hecha la alegación."
+  },
+  {
+    "id": "p-k-3.7-01",
+    "apdo": "3.7",
+    "stem": "¿A qué demandas puede aplicarse el procedimiento testigo regulado en el artículo 438 bis LEC?",
+    "options": [
+      "A las acciones colectivas de cesación en defensa de los consumidores.",
+      "A cualquier juicio verbal que se siga por razón de la cuantía.",
+      "A las acciones individuales sobre condiciones generales de la contratación.",
+      "A las reclamaciones de cantidad en materia de propiedad horizontal."
+    ],
+    "correct": 2,
+    "clave": "El procedimiento testigo (art. 438 bis LEC) solo se aplica a las acciones individuales sobre condiciones generales de la contratación del art. 250.1.14.º LEC.",
+    "pagina": 55,
+    "cita": "Solo se aplica a las acciones individuales sobre condiciones generales de la contratación (art. 250.1.14.º)."
+  },
+  {
+    "id": "p-k-3.7-02",
+    "apdo": "3.7",
+    "stem": "El proceso de Macarena contra su banco quedó suspendido a la espera de un procedimiento testigo. Firme la sentencia testigo, y dentro de los cinco días de que dispone para elegir, Macarena opta por desistir de su demanda. ¿Cómo se resuelve ese desistimiento?",
+    "options": [
+      "Por decreto, sin condena en costas.",
+      "Por decreto, con imposición de las costas a la actora.",
+      "Por auto, con imposición de las costas a la actora.",
+      "Por sentencia absolutoria, sin condena en costas."
+    ],
+    "correct": 0,
+    "clave": "Firme la sentencia testigo, el actor tiene 5 días para elegir entre desistir, continuar o pedir la extensión de efectos; si desiste, se acuerda por decreto y sin costas (art. 438 bis LEC).",
+    "pagina": 55,
+    "cita": "el actor tiene 5 días para elegir: ◦ desistir: decreto, sin costas;"
+  }
+]

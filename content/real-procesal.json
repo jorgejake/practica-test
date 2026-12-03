@@ -1,0 +1,3062 @@
+[
+ {
+  "n": 1,
+  "code": "F24-A",
+  "date": "Febrero 2024",
+  "model": "Primera semana · Modelo A",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Andoni, abogado en ejercicio, se pregunta si en un juicio ordinario cabe practicar en un solo acto el reconocimiento judicial y el pericial sobre el mismo lugar, objeto o persona. Señale la respuesta correcta:",
+    "options": [
+     "Sí, cuando el tribunal lo considere conveniente podrá disponerlo así mediante auto motivado.",
+     "Sí, cuando el tribunal lo considere conveniente podrá disponerlo así mediante providencia.",
+     "No, el reconocimiento judicial y el pericial sobre un mismo lugar, objeto o persona deben realizarse siempre por separado.",
+     "Sí, cuando el letrado de la Administración de Justicia lo considere conveniente podrá disponerlo así mediante decreto."
+    ],
+    "correct": 1,
+    "clave": "Sí, si el tribunal lo considera conveniente, mediante providencia (art. 356).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "En una ejecución no dineraria de títulos judiciales se acuerda por decreto de la letrada de la Administración de Justicia el embargo de bienes del ejecutado en cantidad suficiente para asegurar el pago de las eventuales indemnizaciones sustitutorias y las costas de la ejecución (artículo 700 LEC). Zósimo, que es la parte ejecutada, le pregunta a su abogado Quilian si existe alguna forma de conseguir que se alce este embargo de garantía. Señale la respuesta correcta:",
+    "options": [
+     "Sí, mediante la consignación en el Juzgado del importe total de la cantidad por la que se hubiere despachado ejecución.",
+     "Sí, prestando la caución que haya fijado la letrada de la Administración de Justicia al acordar el embargo.",
+     "Sí, por medio de una tercería de dominio que resolverá la letrada de la Administración de Justicia.",
+     "No, en estos casos únicamente se podrá alzar el embargo si lo pidiere el ejecutante."
+    ],
+    "correct": 1,
+    "clave": "Prestando la caución que fijó el LAJ al acordar el embargo (art. 700).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Berta, procuradora en ejercicio, se pregunta si los tribunales pueden modificar las resoluciones que dicten una vez firmadas. Señale la respuesta correcta:",
+    "options": [
+     "No, no las pueden variar nunca, ni siquiera para aclarar conceptos oscuros o para rectificar cualquier error material de que adolezcan.",
+     "Sí, podrán modificar cualquier extremo que consideren necesario, requiriéndose tan solo para ello previa audiencia de las partes.",
+     "No podrán variar las resoluciones que pronuncien después de firmadas, ni aclarar conceptos oscuros, pero sí rectificar cualquier error material de que adolezcan.",
+     "No podrán variar las resoluciones que pronuncien después de firmadas, pero sí aclarar algún concepto oscuro y rectificar cualquier error material de que adolezcan."
+    ],
+    "correct": 3,
+    "clave": "No pueden variarse, pero sí aclarar conceptos oscuros y rectificar errores materiales (art. 214).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Juan demanda a Carlos en un juicio ordinario. Contestada la demanda por Carlos, el abogado de Juan se pregunta si su defendido puede acumular otras acciones que le corresponden contra el mismo demandado, pero que no ejercitó en un primer momento. Con carácter general, en el juicio ordinario:",
+    "options": [
+     "Una vez contestada la demanda se permitirá la acumulación de acciones en el plazo máximo de 7 días.",
+     "Una vez contestada la demanda se permitirá la acumulación de acciones hasta que se dicte sentencia en primera instancia.",
+     "Una vez contestada la demanda no se permitirá la acumulación de acciones.",
+     "Una vez contestada la demanda se permitirá la acumulación de acciones en el plazo máximo de 1 mes."
+    ],
+    "correct": 2,
+    "clave": "No se permite acumular acciones una vez contestada la demanda (art. 401.2).",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Tomás ha interpuesto demanda de juicio ordinario contra Izan. ¿Podrá Izan solicitar medidas cautelares en la primera instancia de dicho procedimiento?",
+    "options": [
+     "Sí, siempre y cuando vaya a reconvenir o haya formulado reconvención.",
+     "No, porque la ley solo permite solicitar medidas cautelares al actor principal.",
+     "Sí, en cualquier momento desde la notificación de la demanda y hasta la celebración del juicio.",
+     "Sí, siempre y cuando lo haga en la audiencia previa."
+    ],
+    "correct": 0,
+    "clave": "Sí, si va a reconvenir o ha reconvenido (art. 721).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Por la Audiencia Provincial se dicta auto de inadmisión del recurso de casación interpuesto por Federica contra una sentencia de segunda instancia. Frente a dicho auto de inadmisión:",
+    "options": [
+     "Cabe recurso de reposición.",
+     "Cabe recurso de queja.",
+     "No cabe recurso alguno.",
+     "Cabe exclusivamente recurso de amparo."
+    ],
+    "correct": 1,
+    "clave": "Recurso de queja ante la Sala 1.ª del TS (salvo desahucios cuya sentencia carezca de cosa juzgada).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Alberto recurre en apelación una sentencia dictada por un Juzgado de Primera Instancia en la que se condena a su defendido al pago de 30.000 euros, con los intereses y las costas. Durante la sustanciación del recurso de apelación ante la Audiencia, el juzgado que dictó la sentencia:",
+    "options": [
+     "No tendrá jurisdicción alguna.",
+     "Tendrá plena jurisdicción.",
+     "Tendrá jurisdicción limitada a las actuaciones relativas a la ejecución provisional de la resolución apelada.",
+     "Solo tendrá jurisdicción en materia de derechos fundamentales."
+    ],
+    "correct": 2,
+    "clave": "Jurisdicción limitada a la ejecución provisional (art. 462).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Encarnación desea recurrir en apelación una sentencia dictada en un juicio ordinario por un Juzgado de lo Mercantil. ¿Podrá aportar documentos junto con el escrito de interposición del recurso de apelación?",
+    "options": [
+     "Puede aportar los documentos que se encuentren en alguno de los casos previstos en el artículo 270 LEC y que no hayan podido aportarse en primera instancia.",
+     "No, no puede aportar ningún documento.",
+     "Sí, conforme a los artículos 264 y 265 LEC puede aportar cualquier tipo de documento, ya sea procesal o relativo al fondo.",
+     "Puede aportar exclusivamente documentos relativos a la capacidad de las partes."
+    ],
+    "correct": 0,
+    "clave": "Solo los del art. 270 que no pudieron aportarse en primera instancia (art. 460).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Miren, abogada en ejercicio, ha asumido la defensa de Koldo, a quien se le ha notificado un auto despachando ejecución provisional en relación con la sentencia de un juicio ordinario que le condenaba al pago de 9.000€. La sentencia está recurrida en apelación ante la Audiencia Provincial. ¿Hay alguna manera de lograr que se suspenda la ejecución provisional despachada contra Koldo?",
+    "options": [
+     "No, la ejecución provisional, una vez dictado el auto de despacho de ejecución, no puede suspenderse.",
+     "Sí, el ejecutado podrá solicitar la suspensión de la ejecución provisional siempre y cuando preste caución suficiente para responder, en su caso, por los daños y perjuicios que se deriven de la suspensión.",
+     "Sí, el ejecutado podrá solicitar la suspensión de la ejecución provisional mediante la consignación en el Juzgado del importe total de la cantidad por la que se hubiera despachado ejecución.",
+     "El ejecutado solo podrá solicitar la suspensión de la ejecución provisional si desiste del recurso que impide que la resolución ejecutada adquiera firmeza."
+    ],
+    "correct": 2,
+    "clave": "Consignando el importe de la condena (cantidad por la que se despachó ejecución).",
+    "apdo": null,
+    "marks": "NR",
+    "razonada": "Pregunta de ejecución provisional (bloque 7), materia que ya no entra y que los apuntes no recogen. Para las condenas dinerarias, la LEC no suspende la ejecución provisional por la mera caución: la suspensión procede si el ejecutado pone a disposición del juzgado la cantidad de la condena, con intereses y costas, es decir, el importe por el que se despachó ejecución. La b) describe una caución que la ley no prevé para este caso; la a) y la d) son falsas. Grado de seguridad: medio-alto."
+   },
+   {
+    "n": 10,
+    "stem": "Pablo fue correctamente notificado de una demanda de juicio verbal pero decidió ignorarla y no hacer nada, por lo que se le declaró en rebeldía. Si decide comparecer más adelante con el proceso todavía pendiente:",
+    "options": [
+     "Se le concederá nuevo plazo para contestar a la demanda.",
+     "Se declarará la nulidad de todo lo actuado y se repetirá el proceso desde el principio.",
+     "La tramitación del procedimiento no retrocederá en ningún caso.",
+     "Una vez declarada la rebeldía ya no se admite la comparecencia del demandado, por lo que deberá esperar a que el proceso concluya para instar la audiencia al demandado rebelde conforme a lo dispuesto en los artículos 501 a 508 LEC."
+    ],
+    "correct": 2,
+    "clave": "El procedimiento no retrocede en ningún caso (art. 499).",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "El mandante de Jimena, procuradora en ejercicio, le pregunta a partir de qué momento debe computarse el plazo para la interposición de los recursos en el proceso civil. Con carácter general dicho plazo se empezará a contar:",
+    "options": [
+     "Desde la fecha en que se haya dictado la correspondiente resolución que pretenda ser recurrida.",
+     "Desde la fecha en que la resolución se haya notificado a la parte adversa.",
+     "Desde la fecha en que la resolución se haya notificado a las partes.",
+     "Desde el día siguiente al de la notificación de la resolución que se recurra o, en su caso, al de la notificación de su aclaración o de la denegación de esta."
+    ],
+    "correct": 3,
+    "clave": "Desde el día siguiente a la notificación de la resolución o de su aclaración o denegación (art. 448.2).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Josefa demandó a Miguel reclamándole el pago de 25.000 euros. En su contestación, Miguel formuló reconvención en la que solicitó, a su vez, la condena de Josefa al pago de 17.000 euros. La sentencia que puso fin al procedimiento absolvió a Miguel, pero no se pronunció sobre la pretensión de condena planteada en la demanda reconvencional. Ante esta situación, ¿qué podrá hacer la abogada de Miguel?:",
+    "options": [
+     "Presentar un escrito en el Juzgado interesando el complemento de la sentencia en el plazo de cinco días a contar desde su notificación.",
+     "Plantear un incidente de nulidad de actuaciones por vulneración del derecho a la tutela judicial efectiva de su defendido.",
+     "Únicamente podrá recurrir la sentencia en apelación, realizando en el recurso las alegaciones que considere oportunas en relación con esta cuestión.",
+     "Presentar un escrito en cualquier momento en el que sea advertida la omisión, solicitando del Juzgado que dictó la resolución que proceda a rectificarla."
+    ],
+    "correct": 0,
+    "clave": "Pedir el complemento de la sentencia, en 5 días desde la notificación (art. 215.2).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Otto, procurador en ejercicio, representa a Mario, ejecutante en un proceso de ejecución en el que se practicó una anotación preventiva de embargo sobre un bien inmueble hace un año y medio. Mario le pregunta cuál es el tiempo de vigencia de este tipo de asiento registral. Señale la respuesta correcta:",
+    "options": [
+     "Las anotaciones preventivas de embargo caducarán a los dos años de la fecha de su anotación.",
+     "Las anotaciones preventivas de embargo no caducan hasta que la parte ejecutante solicita su cancelación mediante escrito dirigido al Registro de la Propiedad.",
+     "Las anotaciones preventivas de embargo no caducan mientras siga abierto el proceso de ejecución que dio lugar a su práctica.",
+     "Las anotaciones preventivas de embargo caducarán a los cuatro años de la fecha de su anotación."
+    ],
+    "correct": 3,
+    "clave": "Caducan a los cuatro años de su fecha (art. 86 LH).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Gerard se plantea demandar a Ibai ante los tribunales civiles. Salvo que la ley disponga otra cosa, y en defecto de sumisión de las partes a los tribunales de una determinada circunscripción, la competencia territorial corresponderá:",
+    "options": [
+     "Al tribunal del domicilio del demandante y, si no lo tuviere en el territorio nacional, será juez competente el de su residencia en dicho territorio.",
+     "Al tribunal del lugar de residencia del demandante.",
+     "Al tribunal del domicilio del demandado y, si no lo tuviere en el territorio nacional, será juez competente el de su residencia en dicho territorio.",
+     "Al tribunal del lugar donde se celebró el negocio jurídico al que se refiera la demanda."
+    ],
+    "correct": 2,
+    "clave": "Fuero general: domicilio del demandado; si no lo tiene en España, su residencia (art. 50.1).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "La poderdante de Susanna, procuradora en ejercicio, le pregunta cómo debe computarse un plazo de 20 días que se ha señalado durante el mes de julio para unas actuaciones urgentes en un proceso civil (artículo 131.2 LEC). Señale la respuesta correcta:",
+    "options": [
+     "Se excluirán del cómputo los sábados, domingos y festivos, pero no los días del mes de agosto, que se considerarán hábiles sin necesidad de expresa habilitación.",
+     "Se excluirán del cómputo los días del mes de agosto, pero no los sábados, domingos y festivos, que se considerarán hábiles sin necesidad de expresa habilitación.",
+     "El cómputo se hará en días naturales, sin excluir ningún día, pues al tratarse de actuaciones urgentes todos los días son hábiles sin necesidad de expresa habilitación.",
+     "El cómputo se hará con normalidad, excluyendo sábados, domingos, festivos y los días del mes de agosto, salvo que el tribunal habilite expresamente cualquiera de estos días para esas actuaciones en particular."
+    ],
+    "correct": 0,
+    "clave": "Se excluyen sábados, domingos y festivos, pero agosto es hábil sin necesidad de habilitación (art. 131.2).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Xoán es abogado en ejercicio. Entre sus clientes figura una entidad de crédito que desea iniciar un procedimiento de ejecución hipotecaria. ¿Frente a quién se deberá dirigir la demanda ejecutiva?",
+    "options": [
+     "Frente al deudor y el fiador y, en su caso, frente al hipotecante no deudor.",
+     "Frente al deudor y el fiador y, en su caso, frente al hipotecante no deudor o frente al tercer poseedor de los bienes hipotecados, siempre que este último hubiese acreditado al acreedor la adquisición de dichos bienes.",
+     "Únicamente frente al deudor y el fiador.",
+     "Frente al deudor y, en su caso, frente al hipotecante no deudor o frente al tercer poseedor de los bienes hipotecados, siempre que este último hubiese acreditado al acreedor la adquisición de dichos bienes."
+    ],
+    "correct": 3,
+    "clave": "Frente al deudor y, en su caso, el hipotecante no deudor o el tercer poseedor que acreditó su adquisición (art. 685.1).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "La sociedad ALFA, S.L. interpone una demanda de juicio verbal frente a la sociedad BETA, S.L. ¿Cuál será el domicilio de ALFA, S.L. a efectos de actos de comunicación?",
+    "options": [
+     "El domicilio que figure en el Registro Mercantil siempre y en todo caso; ya que se trata de una persona jurídica.",
+     "El domicilio del procurador de la sociedad demandante, siempre y cuando no estuviera colegiado en otro lugar distinto de donde tiene su domicilio.",
+     "El domicilio que la sociedad demandante haya hecho constar en la demanda.",
+     "El domicilio que la demandante haya utilizado en sus relaciones comerciales con la sociedad demandada."
+    ],
+    "correct": 2,
+    "clave": "El que haya hecho constar en la demanda (art. 155.2).",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Asun, procuradora en ejercicio, representa a Daniela en un procedimiento de divorcio contencioso, en cuya sentencia se estableció una pensión de alimentos mensual de 500 € a favor de su hija menor. La otra parte ha recurrido en apelación y se niega al pago de la pensión mientras no se resuelva el recurso. Daniela le pregunta a Asun si sería posible promover la ejecución provisional de la sentencia. Señale la respuesta correcta:",
+    "options": [
+     "Sí, la ejecución provisional por el impago de la pensión de alimentos podrá solicitarse en cualquier momento desde la notificación de la resolución en que se tenga por interpuesto el recurso de apelación, o, en su caso, desde el traslado a la parte apelante del escrito del apelado adhiriéndose al recurso, y siempre antes de que haya recaído sentencia en este.",
+     "Sí, pero la ejecución provisional solo podrá promoverse previa justificación y acreditación del peligro de mora procesal.",
+     "No, no cabe la ejecución provisional de las sentencias dictadas en los procesos de divorcio, por lo que no podrá promoverla.",
+     "Sí, podrá presentar la solicitud de ejecución provisional desde los veinte días de la notificación de la sentencia y hasta que transcurran seis meses desde que se dictó."
+    ],
+    "correct": 0,
+    "clave": "Sí cabe la ejecución provisional, desde que se tiene por interpuesta la apelación y antes de la sentencia del recurso (art. 527.1).",
+    "apdo": null,
+    "marks": "NR",
+    "razonada": "Pregunta de ejecución (bloque 7), fuera de los apuntes. Los pronunciamientos económicos de las sentencias de divorcio, como la pensión de alimentos, sí pueden ejecutarse provisionalmente (art. 525.1.1.ª LEC los excluye de la prohibición), y la ejecución provisional puede pedirse desde que se tiene por interpuesta la apelación y antes de que recaiga sentencia en ella (art. 527.1). La c) es falsa por esa excepción; la b) exige un peligro por la mora que la ley no pide, y la d) inventa los plazos. Grado de seguridad: alto."
+   },
+   {
+    "n": 19,
+    "stem": "Isabel, abogada en ejercicio, se pregunta si en un proceso civil pueden declarar como testigos los menores de edad. Señale la respuesta correcta:",
+    "options": [
+     "Podrán declarar como testigos tanto los mayores como los menores de edad, con independencia de la posible opinión del tribunal sobre su capacidad de discernimiento.",
+     "Sí, pero los menores de catorce años solo podrán declarar como testigos si, a juicio del tribunal, poseen el discernimiento necesario para conocer y para declarar verazmente.",
+     "Sí, pero los menores de dieciséis años solo podrán declarar como testigos si, a juicio del tribunal, poseen el discernimiento necesario para conocer y para declarar verazmente.",
+     "No, los menores de dieciocho años solo podrán declarar como testigos si, a juicio del tribunal, poseen el discernimiento necesario para conocer y para declarar verazmente."
+    ],
+    "correct": 1,
+    "clave": "Sí; los menores de 14 años solo si tienen discernimiento a juicio del tribunal (art. 361).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Un cliente de Mafalda, abogada en ejercicio, le pregunta si es posible solicitar medidas cautelares con carácter previo a la interposición de la demanda en un proceso civil por incumplimiento contractual. Señale la respuesta correcta:",
+    "options": [
+     "Sí, porque las medidas cautelares se pueden solicitar libremente en cualquier momento, tanto antes como después de interponerse la demanda o en la demanda misma.",
+     "No, porque las medidas cautelares deben solicitarse siempre con el proceso ya pendiente.",
+     "No, las medidas cautelares deben solicitarse durante la ejecución forzosa de la sentencia que en su caso se dicte.",
+     "Sí, pero en tal caso el solicitante debe alegar y acreditar razones de urgencia o necesidad."
+    ],
+    "correct": 3,
+    "clave": "Sí, alegando y acreditando razones de urgencia o necesidad (art. 730.2).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "Para la presentación de los recursos de revisión y apelación que en su caso se interpongan contra las resoluciones definitivas que se dicten en los expedientes de jurisdicción voluntaria:",
+    "options": [
+     "Será necesaria la actuación de abogado, pero no de procurador.",
+     "Será necesaria la actuación de procurador, pero no de abogado.",
+     "Será necesaria la actuación de abogado y procurador.",
+     "No será necesaria la actuación de abogado ni de procurador, ya que la intervención de estos profesionales no es preceptiva en los expedientes de jurisdicción voluntaria."
+    ],
+    "correct": 2,
+    "clave": "Abogado y procurador para los recursos de revisión y apelación contra la resolución definitiva (art. 3.2 LJV).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "Conforme al artículo 33 de la Ley de Jurisdicción Voluntaria, en los expedientes sobre adopción será competente:",
+    "options": [
+     "El Juzgado de Primera Instancia correspondiente al domicilio del adoptante.",
+     "El Letrado de la Administración de Justicia correspondiente a la sede de la entidad pública que tenga encomendada la protección del adoptando.",
+     "El Juzgado de Primera Instancia correspondiente al lugar del domicilio del adoptando y, en su defecto, el del lugar de residencia habitual del adoptante.",
+     "El Juzgado de Primera Instancia correspondiente a la sede de la entidad pública que tenga encomendada la protección del adoptando y, en su defecto, el del domicilio del adoptante."
+    ],
+    "correct": 3,
+    "clave": "El juzgado de la sede de la entidad pública que tenga encomendada la protección del adoptando y, en su defecto, el del domicilio del adoptante (art. 33 LJV).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 2,
+  "code": "F24-B",
+  "date": "Febrero 2024",
+  "model": "Segunda semana · Modelo B",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Patricia interpuso demanda de juicio ordinario contra Gabriel. En su contestación, Gabriel no admitió los hechos afirmados por Patricia en la demanda, pero tampoco los negó. Patricia le pregunta a Emilia, su abogada, qué consecuencias procesales puede tener esta circunstancia. Señale la respuesta correcta:",
+    "options": [
+     "El tribunal deberá considerar el silencio del demandado como admisión tácita de todos los hechos afirmados en la demanda.",
+     "El tribunal podrá considerar el silencio del demandado como admisión tácita de los hechos que le sean perjudiciales.",
+     "El tribunal deberá considerar el silencio del demandado como negación tácita de los hechos que le sean perjudiciales.",
+     "El tribunal no podrá extraer ninguna consecuencia en relación con los hechos afirmados en la demanda, porque el silencio del demandado en la contestación no equivale necesariamente a una admisión ni a una negación."
+    ],
+    "correct": 1,
+    "clave": "El tribunal podrá considerar el silencio como admisión tácita de los hechos que le perjudiquen (art. 405.2).",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "En un procedimiento de tasación de costas, el condenado al pago de las mismas impugna la tasación por considerar excesivos los honorarios de Carmen, abogada de la otra parte. ¿Qué sucederá si Carmen no acepta la reducción de honorarios que se le reclama?",
+    "options": [
+     "Se pasará testimonio de los autos al Colegio de Abogados para que emita informe y a continuación el letrado de la Administración de Justicia dictará un decreto manteniendo la tasación realizada o introduciendo, en su caso, las modificaciones que estime oportunas.",
+     "Se pasará testimonio de los autos al Colegio de Abogados, que resolverá la impugnación manteniendo los honorarios impugnados o introduciendo, en su caso, las modificaciones que estime oportunas.",
+     "Se pasará testimonio de los autos al Colegio de Abogados para que emita informe y a continuación el juez dictará un auto manteniendo la tasación realizada por el letrado de la Administración de Justicia o introduciendo, en su caso, las modificaciones que estime oportunas.",
+     "Se dará traslado a la otra parte por tres días para que se pronuncie sobre los honorarios impugnados y a continuación el juez dictará un auto manteniendo la tasación realizada por el letrado de la Administración de Justicia o introduciendo, en su caso, las modificaciones que estime oportunas."
+    ],
+    "correct": 0,
+    "clave": "Informe del Colegio de Abogados y decreto del LAJ (art. 246).",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Deogracias ha sido demandado en un juicio ordinario y se plantea formular reconvención. ¿Podrá dirigirla contra otros sujetos además de contra el demandante inicial?",
+    "options": [
+     "Sí, la reconvención puede dirigirse también contra cualquier sujeto no demandante frente al que el demandado tenga derecho a ejercitar acciones.",
+     "Sí, la reconvención puede dirigirse también contra sujetos no demandantes, pero únicamente si pueden considerarse litisconsortes necesarios del sujeto reconvenido por su relación con el objeto de la demanda reconvencional.",
+     "Sí, la reconvención puede dirigirse también contra sujetos no demandantes, siempre que puedan considerarse litisconsortes voluntarios o necesarios del sujeto reconvenido por su relación con el objeto de la demanda reconvencional.",
+     "No, la reconvención solamente se puede dirigir contra el actor principal."
+    ],
+    "correct": 2,
+    "clave": "Sí, si son litisconsortes voluntarios o necesarios del reconvenido (art. 407.1).",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Fouad demanda a Nerea en un juicio ordinario. Contestada la demanda por Nerea, se les cita a ambos para la audiencia previa. ¿Qué sucederá si no comparece a la audiencia ninguna de las partes, además de levantarse acta haciéndolo constar?",
+    "options": [
+     "El letrado de la Administración de Justicia dictará decreto de sobreseimiento, ordenando el archivo de las actuaciones.",
+     "El tribunal dictará auto teniendo al demandado por allanado a las pretensiones de la parte actora.",
+     "El tribunal dictará auto de sobreseimiento, ordenando el archivo de las actuaciones.",
+     "El tribunal dictará auto dando por renunciadas todas las pretensiones de la parte actora."
+    ],
+    "correct": 2,
+    "clave": "El tribunal dicta auto de sobreseimiento y archivo (art. 414.3).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "En la vista del juicio verbal que se sigue entre Dídac y Dolors, la juez inadmite una prueba testifical propuesta por la abogada de Dídac por considerarla impertinente. ¿Cabe recurso frente a esta decisión?",
+    "options": [
+     "Cabe recurso de reposición, que se sustanciará y resolverá en el acto. Si se desestimara, la parte podrá formular protesta a efectos de hacer valer sus derechos, en su caso, en la segunda instancia.",
+     "Cabe recurso de queja, que se sustanciará y resolverá en el acto. Si se desestimara, la parte podrá formular protesta a efectos de hacer valer sus derechos, en su caso, en la segunda instancia.",
+     "Cabe recurso de reposición, que se sustanciará y resolverá en el acto. Si se desestimara, la parte podrá formular recurso de apelación, que suspenderá la tramitación del proceso hasta que se resuelva lo procedente sobre la admisibilidad de la prueba.",
+     "La parte solo puede formular protesta a efectos de hacer valer sus derechos, en su caso, en la segunda instancia, ya que las decisiones sobre admisibilidad de las pruebas no se pueden recurrir directamente."
+    ],
+    "correct": 0,
+    "clave": "Reposición, resuelta en el acto; si se desestima, protesta para la segunda instancia.",
+    "apdo": "3.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Edurne presenta demanda de juicio ordinario contra Fermín. Concluido el plazo de 20 días para contestar a la demanda, Fermín no ha comparecido en las actuaciones, de manera que se le declara en rebeldía. La resolución que declare la rebeldía:",
+    "options": [
+     "No se le notifica en ningún caso al declarado rebelde.",
+     "Solo se notifica al demandado rebelde si se persona en autos.",
+     "Se notificará al demandado por correo si su domicilio fuese conocido y, si no lo fuese, mediante edictos.",
+     "Se notificará exclusivamente mediante edictos."
+    ],
+    "correct": 2,
+    "clave": "Por correo si el domicilio es conocido; si no, por edictos (art. 497.1).",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "María, abogada en ejercicio, tiene entre sus clientes a Luisa, que desea interponer una demanda de juicio ordinario contra la sociedad DELTA, S.A. Dado que existe peligro en la demora, Luisa le pregunta a María en qué momento procesal se podría solicitar la adopción de una medida cautelar. Señale la respuesta correcta:",
+    "options": [
+     "Las medidas cautelares se solicitarán, de ordinario, junto con la demanda principal, pudiendo solicitarse también con anterioridad, si se acreditan razones de urgencia o necesidad; o incluso con posterioridad, cuando la petición se base en hechos y circunstancias que justifiquen la solicitud en esos momentos.",
+     "Las medidas cautelares se solicitarán, necesariamente, antes de interponer la demanda principal, no pudiendo solicitarse en ningún otro momento.",
+     "Las medidas cautelares se solicitarán, de ordinario, junto con la demanda principal, pudiendo solicitarse, asimismo, con anterioridad, si se acreditan razones de urgencia o necesidad; pero en ningún caso con posterioridad al momento de admisión de la demanda.",
+     "Las medidas cautelares solo pueden acordarse de oficio por el tribunal que conozca del asunto en primera instancia, atendiendo a los hechos y circunstancias concurrentes, previa audiencia a las partes."
+    ],
+    "correct": 0,
+    "clave": "Con la demanda; antes, si hay urgencia o necesidad; después, si se basa en hechos o circunstancias nuevos (art. 730).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Julia, procuradora de los tribunales, representa en un juicio ordinario a Matías. Matías ha apelado la sentencia y le pregunta a Julia si se celebrará vista en la apelación. Señale la respuesta correcta:",
+    "options": [
+     "Solo se podrá celebrar vista si se propuso prueba, si una de las partes la solicita o si el tribunal lo considera necesario.",
+     "No, no cabe nunca la celebración de vista en apelación.",
+     "Solo se podrá celebrar vista si se ha propuesto la práctica de prueba.",
+     "Sí, la celebración de vista es obligatoria siempre, y se celebrará con arreglo a lo previsto para el juicio verbal."
+    ],
+    "correct": 0,
+    "clave": "Si se ha propuesto prueba, si la pide alguna parte o si el tribunal la estima necesaria (art. 464).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Doroteo, procurador en ejercicio, representa a la sociedad GAMMA, S.L. en un proceso de ejecución en el que se ha embargado un bien inmueble de la sociedad. El ejecutante ha solicitado la expedición de mandamiento para la anotación preventiva del embargo en el Registro de la Propiedad. El administrador único de GAMMA, S.L. le pregunta a Doroteo quién expedirá dicho mandamiento y cómo lo remitirá al Registro. Señale la respuesta correcta:",
+    "options": [
+     "El mandamiento se librará por el juez encargado de la ejecución, quien, el mismo día de su expedición, lo remitirá al Registro de la Propiedad por fax o en cualquiera de las formas previstas en el artículo 162 LEC.",
+     "El mandamiento se librará por el letrado de la Administración de Justicia encargado de la ejecución, quien, el mismo día de su expedición, lo remitirá al Registro de la Propiedad por fax o en cualquiera de las formas previstas en el artículo 162 LEC.",
+     "El mandamiento se librará por el juez encargado de la ejecución, quien, dentro de los tres días siguientes, lo remitirá al Registro de la Propiedad por fax o en cualquiera de las formas previstas en el artículo 162 LEC.",
+     "El mandamiento se librará por el letrado de la Administración de Justicia encargado de la ejecución, quien lo entregará directamente al procurador de la parte ejecutante para que lo remita al Registro de la Propiedad en cualquiera de las formas previstas en el artículo 162 LEC."
+    ],
+    "correct": 1,
+    "clave": "Lo libra el LAJ y lo remite al Registro el mismo día (art. 629).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En el pleito civil seguido entre Aquiles y Juana se dicta sentencia íntegramente desestimatoria de la demanda interpuesta por Aquiles. Varios meses después de adquirir firmeza la sentencia, Aquiles contacta de nuevo con su abogada porque tiene sospechas de que hubo una maquinación fraudulenta por parte de Juana, de manera que desea interponer una demanda de revisión conforme a lo dispuesto en los artículos 509 y siguientes de la LEC. ¿Ante quién debe solicitarse la revisión de la sentencia firme?",
+    "options": [
+     "Ante el tribunal que hubiera dictado la resolución en primera instancia o, en su caso, ante la Audiencia Provincial competente, según disponga la LOPJ.",
+     "Ante el Tribunal Europeo de Derechos Humanos.",
+     "Ante el Tribunal Constitucional.",
+     "Ante la Sala de lo Civil del Tribunal Supremo o, en su caso, ante la Sala de lo Civil y Penal del Tribunal Superior de Justicia de la Comunidad Autónoma correspondiente, según disponga la LOPJ."
+    ],
+    "correct": 3,
+    "clave": "Ante la Sala 1.ª del TS o, en su caso, la Sala de lo Civil y Penal del TSJ (art. 509).",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "En un juicio verbal en el que figura como parte demandada, Moisés ha interpuesto recurso de revisión contra un decreto de la letrada de la Administración de Justicia. Como no las tiene todas consigo, le pregunta a su abogado si cabe recurso frente al auto que resuelve el recurso de revisión:",
+    "options": [
+     "No, en el juicio verbal el auto por el que se resuelve el recurso de revisión no es susceptible de recurso alguno.",
+     "Sí, cabe recurso de apelación, pero solo si el auto pone fin al procedimiento o impide su continuación.",
+     "Sí, cabe recurso de apelación en todo caso.",
+     "Solo cabe recurso de reposición."
+    ],
+    "correct": 1,
+    "clave": "Apelación solo si el auto pone fin al procedimiento o impide su continuación (art. 454 bis. 3).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Con arreglo al fuero de competencia previsto en el artículo 50.1 LEC, Pere ha sido demandado en un juicio verbal ante los Juzgados de Primera Instancia de Barcelona, ciudad donde tenía su domicilio. Tras notificársele la demanda se mudó a Burgos. Como no le iba bien que el proceso se siguiera celebrando en Barcelona, Pere acudió a su abogado, Quim, para consultarle si podía conseguir que las actuaciones se trasladasen a los Juzgados de Burgos exponiendo ante el juez del proceso el cambio de domicilio. Con carácter general, ¿qué efectos tienen en el juicio verbal las alteraciones que se produzcan en cuanto al domicilio de las partes una vez iniciado el proceso?",
+    "options": [
+     "No modificarán la jurisdicción, pero sí la competencia del Juzgado que está conociendo de la demanda, que deberá inhibirse y remitir las actuaciones al que resulte territorialmente competente tras el cambio de domicilio.",
+     "Determinarán la nulidad de lo actuado, porque las normas de jurisdicción y competencia son de orden público, de manera que el demandante deberá volver a interponer la demanda ante los tribunales que resulten territorialmente competentes tras el cambio de domicilio.",
+     "No modificarán la jurisdicción y la competencia, que se determinan según lo que se acredite en el momento inicial de la litispendencia.",
+     "Modificarán de manera sobrevenida tanto la jurisdicción como la competencia, que se determinarán según lo que se acredite en cualquier momento posterior al inicio de la litispendencia."
+    ],
+    "correct": 2,
+    "clave": "No alteran la jurisdicción ni la competencia: perpetuatio iurisdictionis (art. 411).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Teodoro, procurador en ejercicio, representa a la parte ejecutante en un proceso de ejecución hipotecaria en el que la convocatoria de la subasta está ya publicada. Hace unos minutos ha recibido traslado previo del procurador del ejecutado comunicando su declaración de concurso. ¿Afectará dicha declaración de concurso a la subasta del inmueble?",
+    "options": [
+     "No, la declaración de concurso del deudor solo implica la suspensión de las subastas que todavía no están publicadas.",
+     "No, la declaración de concurso del deudor no suspende la celebración de las subastas en los procesos de ejecución que ya estuvieren iniciados con anterioridad al concurso.",
+     "Sí, la declaración de concurso del deudor suspenderá la subasta, se haya iniciado o no.",
+     "Sí, la declaración de concurso del deudor suspenderá la subasta, salvo que ya se hubiese empezado a celebrar."
+    ],
+    "correct": 0,
+    "clave": "No se suspende la subasta ya publicada: la suspensión afecta a las no publicadas (TRLC).",
+    "apdo": null,
+    "marks": "NR",
+    "razonada": "Pregunta de ejecución hipotecaria y concurso (bloque 7), fuera de los apuntes. La legislación concursal suspende las ejecuciones de garantías reales tras la declaración de concurso, pero exceptúa aquellas en las que ya se hubieran publicado los anuncios de subasta, siempre que no recaigan sobre bienes necesarios para la actividad del deudor. Por eso la a) es la única que encaja; la b) es demasiado amplia (no basta con que la ejecución se iniciara antes) y la c) y la d) contradicen la excepción. Grado de seguridad: medio."
+   },
+   {
+    "n": 14,
+    "stem": "Rodrigo, abogado en ejercicio, se pregunta en cuál de los siguientes casos prevé la LEC que se pueda interponer recurso de casación frente a una sentencia dictada en segunda instancia por una Audiencia Provincial:",
+    "options": [
+     "Cuando la cuantía del proceso sea superior a 600.000 euros.",
+     "En caso de vulneración de cualquier precepto constitucional.",
+     "Únicamente en caso de infracción de norma sustantiva, siempre que concurra interés casacional.",
+     "En caso de infracción de norma procesal o sustantiva, siempre que concurra interés casacional."
+    ],
+    "correct": 3,
+    "clave": "Por infracción de norma procesal o sustantiva, siempre que concurra interés casacional (art. 477.2).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "En el juicio ordinario que se sigue entre Leonardo y Victoria, a instancias de Leonardo se ha acordado como medida cautelar el embargo preventivo de un bien mueble perteneciente a Victoria. Andrés, que es un tercero titular de un crédito preferente al de Leonardo, se pregunta si podrá interponer tercería de mejor derecho, para cobrar antes que Leonardo en el caso de que haya sentencia de condena y el bien se termine realizando forzosamente. Señale la respuesta correcta:",
+    "options": [
+     "No, porque ante el embargo preventivo solo cabe la tercería de dominio.",
+     "No, porque ante un embargo preventivo no caben tercerías de ningún tipo.",
+     "Sí, en todo caso, igual que si se tratara de un embargo ejecutivo.",
+     "No, a menos que interponga la tercería de mejor derecho quien reclame del mismo deudor la entrega de una cantidad de dinero en otro proceso."
+    ],
+    "correct": 3,
+    "clave": "No, salvo que la interponga quien reclame al mismo deudor una cantidad en otro proceso.",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Con arreglo al artículo 207 de la LEC, son resoluciones definitivas:",
+    "options": [
+     "Todas las resoluciones judiciales.",
+     "Aquellas contra las que no cabe recurso alguno por no preverlo la ley.",
+     "Aquellas contra las que no cabe recurso alguno bien por no preverlo la ley, bien porque, estando previsto, ha transcurrido el plazo legalmente fijado sin que ninguna de las partes lo haya presentado.",
+     "Las que ponen fin a la primera instancia y las que decidan los recursos interpuestos frente a ellas."
+    ],
+    "correct": 3,
+    "clave": "Las que ponen fin a la primera instancia y las que deciden los recursos contra ellas (art. 207.1).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Laia, procuradora en ejercicio, ha recibido instrucciones de su cliente para llevar a cabo todos los actos de comunicación que deban realizarse durante un proceso de ejecución hipotecaria, incluyendo la notificación del auto por el que se autoriza y despacha la ejecución y se requiere de pago al deudor. ¿Pueden los procuradores de los tribunales como Laia desempeñar esta función?",
+    "options": [
+     "No, los procuradores reciben actos de comunicación en nombre de su poderdante, pero no los realizan, ya que esta última función corresponde, en exclusiva, a los funcionarios del Cuerpo de Auxilio Judicial.",
+     "No, dado que los procuradores no están legalmente habilitados para realizar actos de comunicación en los procesos de ejecución.",
+     "Sí, dado que en el orden civil los procuradores se encuentran legalmente habilitados para practicar toda clase de actos de comunicación a las partes y demás intervinientes en el proceso.",
+     "Sí, siempre que concurra causa justificada a criterio del letrado de la Administración de Justicia responsable de la ejecución, que deberá autorizarlo expresamente."
+    ],
+    "correct": 2,
+    "clave": "Sí: los procuradores están habilitados para toda clase de actos de comunicación (art. 152).",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "En el juicio ordinario seguido entre Norberto y Julián, se dicta sentencia condenando a Julián a la entrega de un bien inmueble. Firme la sentencia, el demandante vencedor insta el despacho de la ejecución no dineraria de títulos judiciales contra Julián. Se da la circunstancia de que el inmueble en cuestión constituye la vivienda habitual de Julián y de los dos hijos que tiene a su cargo. Julián le pregunta a su abogada Catalina qué sucederá a continuación. Señale la respuesta correcta:",
+    "options": [
+     "Se dará a los ocupantes un plazo de un mes para el desalojo, prorrogable por otro mes más si existiera motivo fundado.",
+     "Se dará a los ocupantes un plazo de un año para el desalojo, prorrogable por otro año más si existiera motivo fundado.",
+     "Se procederá de inmediato al lanzamiento, auxiliándose de la fuerza pública si fuera preciso, y el letrado de la Administración de Justicia dispondrá lo necesario para adecuar el Registro de la Propiedad al título ejecutivo.",
+     "Se suspenderá la ejecución hasta que los ocupantes del inmueble tuvieren asegurada otra vivienda."
+    ],
+    "correct": 0,
+    "clave": "Plazo de un mes para desalojar, prorrogable otro mes con motivo fundado (art. 704.1).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Marina desea reclamar la cantidad de 20.000 € a la sociedad EPSILON, S.L. a través de un proceso monitorio. ¿Necesita abogado y procurador para presentar la petición inicial del procedimiento monitorio?",
+    "options": [
+     "Necesita abogado, pero no procurador.",
+     "Necesita procurador, pero no abogado.",
+     "Necesita abogado y procurador.",
+     "No necesita abogado ni procurador."
+    ],
+    "correct": 3,
+    "clave": "No necesita abogado ni procurador para la petición inicial del monitorio.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Mireia, que tiene intención de demandar a Amadeo, contacta con un abogado para preparar la demanda. Como teme que Amadeo aproveche el tiempo que van a tardar en preparar el proceso para frustrar su posible resultado, Mireia le pide al abogado con el que ha contactado que solicite con carácter urgente medidas cautelares previas a la interposición de la demanda. ¿Ante qué tribunal deberá presentarse la solicitud?",
+    "options": [
+     "Ante el que sea competente para conocer de la demanda principal.",
+     "Ante el Juzgado de Primera Instancia del lugar donde tenga su domicilio el futuro demandado.",
+     "Ante el Juzgado de Primera Instancia del lugar donde tenga su domicilio el futuro demandante.",
+     "Ante cualquier tribunal del orden civil, dado el carácter urgente y necesario de la solicitud."
+    ],
+    "correct": 0,
+    "clave": "Ante el tribunal competente para la demanda principal (art. 723).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "Conforme al artículo 18 de la Ley de Jurisdicción Voluntaria, la comparecencia oral en los expedientes de jurisdicción voluntaria:",
+    "options": [
+     "Se celebrará exclusivamente ante el juez.",
+     "Se celebrará exclusivamente ante el letrado de la Administración de Justicia.",
+     "Se celebrará exclusivamente ante el Ministerio Fiscal.",
+     "Se celebrará ante el juez o el letrado de la Administración de Justicia, según quien tenga competencia para conocer del expediente."
+    ],
+    "correct": 3,
+    "clave": "Ante el juez o el LAJ, según quien sea competente para el expediente (art. 18 LJV).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "Podrán promover el expediente de aprobación judicial de la modificación de la mención registral del sexo de las personas mayores de doce años y menores de catorce:",
+    "options": [
+     "Las personas mayores de doce años y menores de catorce, asistidas por sus representantes legales.",
+     "Única y exclusivamente el defensor judicial de la persona menor.",
+     "Las personas mayores de doce años y menores de catorce, sin que sea necesaria la asistencia de sus representantes legales.",
+     "El Ministerio Fiscal, el defensor judicial de la persona menor y quienes ostentaren la representación legal o necesaria de la misma."
+    ],
+    "correct": 0,
+    "clave": "El propio menor de 12 a 14 años, asistido por sus representantes legales (arts. 26 bis y ss. LJV).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 3,
+  "code": "S24",
+  "date": "Septiembre 2024",
+  "model": "Convocatoria ordinaria",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Daniela es demandada en un juicio ordinario. Una vez que se le notifica la demanda y se le emplaza para contestar, ¿cómo deberá poner de manifiesto la falta de jurisdicción o la falta de competencia territorial u objetiva del tribunal ante el que se ha presentado la demanda?",
+    "options": [
+     "A través de una queja dirigida al Consejo General del Poder Judicial.",
+     "A través de una protesta en el momento de recibir la cédula de emplazamiento.",
+     "A través de la reconvención.",
+     "A través de la declinatoria."
+    ],
+    "correct": 3,
+    "clave": "Declinatoria.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Enrique presenta demanda de juicio ordinario contra Felipe. La admisión de la demanda por medio de decreto corresponde a:",
+    "options": [
+     "El procurador.",
+     "El letrado de la Administración de Justicia.",
+     "El Ministerio Fiscal.",
+     "El médico forense."
+    ],
+    "correct": 1,
+    "clave": "Decreto del LAJ, con 20 días para contestar.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Abel interpone demanda de juicio ordinario contra Beatriz. La demanda se le ha notificado correctamente a la demandada, emplazándola para contestar. Sin embargo, una vez transcurrido el plazo para la contestación se comprueba que Beatriz no ha comparecido en las actuaciones. En este caso:",
+    "options": [
+     "El proceso se suspenderá hasta que la demandada comparezca.",
+     "El proceso se sobreseerá por medio de un auto, ya que el juicio ordinario no se puede celebrar sin la presencia de ambas partes.",
+     "Se procederá sin más trámites a dictar sentencia estimatoria de la demanda, condenando en costas a la demandada.",
+     "Se declarará a la demandada en rebeldía."
+    ],
+    "correct": 3,
+    "clave": "Se la declara en rebeldía.",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Con arreglo a lo dispuesto en el artículo 52.1.9 LEC, en los juicios en los que se pida indemnización de los daños y perjuicios derivados de la circulación de vehículos de motor, será territorialmente competente de forma imperativa:",
+    "options": [
+     "El tribunal del lugar del domicilio del demandado.",
+     "El tribunal del lugar en que se causaron los daños.",
+     "El tribunal del lugar del domicilio de la aseguradora.",
+     "El tribunal del lugar de residencia del perjudicado o, en su defecto, el que el perjudicado elija por resultarle más próximo."
+    ],
+    "correct": 1,
+    "clave": "Lugar en que se causaron los daños (art. 52.1.9.º).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Las sociedades mercantiles ALFA, S.L. y BETA, S.L. incluyen en un contrato suscrito entre ambas una cláusula por la que se someten expresamente al Juzgado de lo Mercantil número 2 de Barcelona, cuya magistrada titular es conocida por su solvencia y rapidez, para la resolución de todas las posibles controversias que puedan derivar de la interpretación, aplicación o ejecución del contrato. ¿Es válida dicha cláusula?",
+    "options": [
+     "No, no es válida.",
+     "Sí, porque han designado con precisión el concreto juzgado al que se someten.",
+     "Sí, porque en España existe libertad de elección de tribunales.",
+     "Sí, porque se trata de un contrato celebrado exclusivamente entre empresas, en el que no intervienen consumidores o usuarios."
+    ],
+    "correct": 0,
+    "clave": "No es válida: solo cabe someterse a los tribunales de una circunscripción, y la competencia objetiva no es disponible.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Al término de la primera instancia del juicio ordinario seguido entre Inés y Javier, por el Juzgado de Primera Instancia número 5 de Valencia se dicta sentencia desestimatoria de la demanda. El procedimiento se ha seguido por razón de la cuantía, que asciende a 25.000 euros. ¿Puede recurrir la parte demandante?",
+    "options": [
+     "No, la sentencia de primera instancia es firme y no se puede recurrir.",
+     "Sí, puede interponer recurso de reposición.",
+     "Sí, puede interponer recurso de apelación.",
+     "Sí, puede interponer recurso de queja."
+    ],
+    "correct": 2,
+    "clave": "Cabe apelación.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Luisa se plantea interponer demanda de juicio ordinario contra María en reclamación de una cantidad de dinero que María le adeuda. Salvo que la ley disponga otra cosa, y en defecto de sumisión de las partes a los tribunales de una determinada circunscripción, según el artículo 50.1 LEC la competencia territorial corresponderá con carácter general:",
+    "options": [
+     "Al tribunal del lugar del domicilio del demandado.",
+     "Al tribunal del lugar del domicilio del demandante.",
+     "Al tribunal del lugar donde se encuentre el dinero objeto de reclamación.",
+     "Al tribunal del lugar donde se celebró el negocio jurídico al que se refiera la demanda."
+    ],
+    "correct": 0,
+    "clave": "Fuero general: domicilio del demandado; si no lo tiene en España, su residencia (art. 50.1).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "En el proceso civil de declaración, las actuaciones que, a instancia del demandante, se pueden llevar a cabo para asegurar la eficacia de una eventual sentencia estimatoria se denominan:",
+    "options": [
+     "Cuestiones incidentales de especial pronunciamiento.",
+     "Diligencias preliminares.",
+     "Diligencias finales.",
+     "Medidas cautelares."
+    ],
+    "correct": 3,
+    "clave": "Medidas cautelares.",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "¿Cuál de los siguientes es un proceso civil especial regulado en el Libro IV de la Ley de Enjuiciamiento Civil?",
+    "options": [
+     "Juicio cambiario.",
+     "Juicio verbal.",
+     "Juicio ordinario.",
+     "Juicio por delitos leves."
+    ],
+    "correct": 0,
+    "clave": "El juicio cambiario (Libro IV LEC).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En el proceso civil de declaración, la resolución definitiva en la que el juez se pronuncia sobre el fondo del asunto tras la tramitación completa del procedimiento se denomina:",
+    "options": [
+     "Diligencia.",
+     "Sentencia.",
+     "Decreto.",
+     "Providencia."
+    ],
+    "correct": 1,
+    "clave": "Sentencia.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "De conformidad con lo dispuesto en el artículo 71.1 LEC, si se acumulan varias acciones de forma válida, ¿cuál será el efecto principal de la acumulación?",
+    "options": [
+     "Las acciones acumuladas se discutirán en el mismo procedimiento, pero se resolverán en sentencias separadas.",
+     "Las acciones acumuladas se discutirán en el mismo procedimiento y se resolverán en la misma sentencia.",
+     "Las acciones acumuladas se discutirán y resolverán en procedimientos separados.",
+     "La acumulación carecerá de efectos, ya que la acumulación de acciones está prohibida en la Ley de Enjuiciamiento Civil."
+    ],
+    "correct": 1,
+    "clave": "Mismo procedimiento y misma sentencia (art. 71.1).",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Por el Juzgado de lo Mercantil n.º 2 de Málaga se dictó sentencia en un juicio ordinario seguido entre las sociedades mercantiles DELTA, S.A. y GAMMA, S.A. La demandante DELTA, S.A. recurrió la sentencia en apelación. ¿Cuál es el tribunal competente para resolver el recurso de DELTA, S.A.?",
+    "options": [
+     "Sala de lo Mercantil del Tribunal Superior de Justicia.",
+     "El mismo Juzgado que dictó la resolución recurrida.",
+     "Sala 1.ª del Tribunal Supremo.",
+     "Audiencia Provincial."
+    ],
+    "correct": 3,
+    "clave": "La Audiencia Provincial.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "De conformidad con lo dispuesto en el artículo 130.3 LEC, con carácter general son horas hábiles a efectos procesales:",
+    "options": [
+     "Todas las horas son hábiles a efectos procesales.",
+     "Desde las diez de la mañana a las dos de la tarde.",
+     "Desde las ocho de la mañana a las ocho de la tarde.",
+     "Desde las nueve de la mañana a las cinco de la tarde."
+    ],
+    "correct": 2,
+    "clave": "De las 8:00 a las 20:00 (art. 130.3).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "¿Cuál de las siguientes actuaciones se lleva a cabo en la audiencia previa del juicio ordinario?",
+    "options": [
+     "La práctica de la prueba y las conclusiones.",
+     "La contestación a la demanda.",
+     "Intentar un acuerdo entre las partes.",
+     "Las diligencias finales."
+    ],
+    "correct": 2,
+    "clave": "Intentar un acuerdo entre las partes (entre otras finalidades).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "El Juzgado de Primera Instancia número 3 de Madrid dicta sentencia condenando a la sociedad mercantil EPSILON, S.L. al pago de una indemnización de 18.000 euros por haber vulnerado el derecho al honor de Zacarías. Si EPSILON, S.L. recurre la sentencia, ¿puede Zacarías obtener la ejecución provisional del pronunciamiento indemnizatorio mientras se tramita la segunda instancia?",
+    "options": [
+     "No.",
+     "Sí, aunque deberá prestar la caución que el juez establezca.",
+     "Sí, todas las sentencias de condena se pueden ejecutar provisionalmente sin necesidad de prestar caución.",
+     "Sí, y la ejecución provisional se tramitará con carácter preferente por tratarse de una sentencia en materia de derechos fundamentales."
+    ],
+    "correct": 0,
+    "clave": "No: no cabe ejecutar provisionalmente la indemnización por vulneración del derecho al honor (art. 525).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "De conformidad con el artículo 317 LEC, a efectos de prueba en el proceso civil se consideran documentos públicos:",
+    "options": [
+     "Las facturas, los recibos y los albaranes de entrega.",
+     "Los dibujos, fotografías, croquis, planos y mapas.",
+     "La correspondencia escrita remitida por correo postal con acuse de recibo.",
+     "Los autorizados por notario con arreglo a Derecho."
+    ],
+    "correct": 3,
+    "clave": "Los autorizados por notario con arreglo a Derecho (art. 317).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Se dirige demanda de determinación de la filiación paterna no matrimonial contra Pau. Si Pau se niega injustificadamente a someterse a la prueba biológica de paternidad:",
+    "options": [
+     "El tribunal deducirá testimonio contra él por un delito de desobediencia.",
+     "El tribunal le impondrá multas coercitivas periódicas mientras no preste su consentimiento para someterse a la prueba biológica de paternidad.",
+     "La negativa injustificada del demandado a someterse a la prueba biológica de paternidad equivale al reconocimiento de los hechos afirmados en la demanda, por lo que el tribunal deberá dictar sentencia declarando la filiación reclamada sin acudir a otros indicios o pruebas.",
+     "El tribunal declarará la filiación reclamada, siempre y cuando existan otros indicios de la paternidad y ésta no se hubiera podido probar por otros medios."
+    ],
+    "correct": 3,
+    "clave": "Declarará la filiación si hay otros indicios y la paternidad no se pudo probar por otros medios (art. 767.4).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Ramón interpone demanda de juicio ordinario contra Susana, en la que pide que sea condenada al pago de 30.000 euros. Notificada la demanda, Susana ve que no tiene nada que hacer, por lo que se dirige a una abogada para preguntarle si, en caso de allanarse, evitaría por lo menos la condena en costas. Señale la respuesta correcta:",
+    "options": [
+     "Puede evitar la condena en costas allanándose antes de que se dicte sentencia, salvo que el tribunal aprecie mala fe en su actuación.",
+     "Puede evitar la condena en costas allanándose antes de contestar a la demanda, salvo que el tribunal aprecie mala fe en su actuación.",
+     "Si se allana se le impondrán las costas con independencia del momento en que lo haga, porque se aplicará el criterio del vencimiento.",
+     "Si se allana se le impondrán las costas, salvo que el tribunal aprecie mala fe en la actuación del demandante."
+    ],
+    "correct": 1,
+    "clave": "Sí, si se allana antes de contestar, salvo mala fe (art. 395).",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Tamara ha resultado vencedora en un proceso en el que se ha dictado sentencia condenando a Unai al pago de 47.500 euros. Firme la resolución, si Unai no cumple voluntariamente con lo ordenado en ella, ¿de cuánto tiempo dispone Tamara como máximo para instar el despacho de la ejecución?",
+    "options": [
+     "Cinco años desde la firmeza de la sentencia.",
+     "No hay límite de tiempo, ya que la acción ejecutiva no caduca nunca en virtud del principio de responsabilidad patrimonial universal del deudor.",
+     "Diez años desde la firmeza de la sentencia.",
+     "Diez años desde que la sentencia se hubiera dictado en primera instancia."
+    ],
+    "correct": 0,
+    "clave": "Cinco años desde la firmeza (art. 518).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Laura ha iniciado un proceso para la provisión de medidas de apoyo a una persona con discapacidad. Del proceso está conociendo el Juzgado de Primera Instancia número 1 de Burgos, lugar de residencia de Marta, que es la persona a la que se refiere el proceso. Sin embargo, antes de llegar el día señalado para la vista, Marta cambia su residencia habitual a Guadalajara. En tal caso:",
+    "options": [
+     "El proceso seguirá su curso ante el Juzgado de Primera Instancia de Burgos, en virtud del principio de perpetuatio iurisdictionis.",
+     "El Juzgado de Primera Instancia de Burgos dictará un auto acordando el sobreseimiento del proceso por carencia sobrevenida de competencia territorial, de manera que Laura deberá iniciarlo nuevamente donde corresponda.",
+     "El Juzgado de Primera Instancia de Burgos citará a Marta para que comparezca y elija el lugar donde prefiere que se tramite el proceso, pues prevalece siempre la voluntad de la persona con discapacidad.",
+     "Se remitirán las actuaciones al Juzgado de Primera Instancia del nuevo lugar de residencia habitual de Marta en el estado en que se encuentren."
+    ],
+    "correct": 3,
+    "clave": "Se remiten las actuaciones al juzgado de la nueva residencia, en el estado en que se encuentren (art. 756).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "Conforme a lo dispuesto en el artículo 330 LEC, y fuera de los supuestos contemplados en sede de diligencias preliminares, ¿puede requerirse a terceros no litigantes para que exhiban documentos que estén en su poder en un juicio ordinario?",
+    "options": [
+     "No, la exhibición de documentos solo se le puede requerir a quienes sean parte en el proceso.",
+     "Sí, a instancia de parte, siempre y cuando se trate de documentos cuyo conocimiento resulte trascendente a efectos de dictar sentencia.",
+     "Sí, tanto de oficio como a instancia de parte, siempre y cuando se trate de documentos cuyo conocimiento resulte trascendente a efectos de dictar sentencia.",
+     "Sí, se puede requerir a cualquier persona, tanto de oficio como a instancia de parte, para que exhiba los documentos que obren en su poder, aunque no guarden relación directa con el objeto del proceso."
+    ],
+    "correct": 1,
+    "clave": "Sí, a instancia de parte, si su conocimiento es trascendente para dictar sentencia (art. 330).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "Conforme al artículo 137.1 de la Ley de Jurisdicción Voluntaria, en los expedientes para el nombramiento de perito en los contratos de seguro será competente:",
+    "options": [
+     "El Juzgado de Primera Instancia del lugar donde se hubiere producido el siniestro.",
+     "El Juzgado de lo Mercantil del lugar del domicilio de la compañía aseguradora.",
+     "El Juzgado de Primera Instancia del lugar de celebración del contrato de seguro.",
+     "El Juzgado de lo Mercantil del lugar del domicilio del asegurado."
+    ],
+    "correct": 3,
+    "clave": "El Juzgado de lo Mercantil del domicilio del asegurado (art. 137.1 LJV).",
+    "apdo": null,
+    "marks": "N",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 4,
+  "code": "F25-A",
+  "date": "Febrero 2025",
+  "model": "Primera semana · Modelo A",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Los errores no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "De conformidad con lo dispuesto en el artículo 130.3 LEC, para los actos de comunicación y ejecución son horas hábiles:",
+    "options": [
+     "Únicamente desde las ocho de la mañana hasta las ocho de la tarde.",
+     "Desde las ocho de la mañana hasta las diez de la noche.",
+     "Desde las ocho de la mañana hasta las doce de la noche.",
+     "Todas las horas son hábiles a efectos de comunicación y ejecución."
+    ],
+    "correct": 1,
+    "clave": "De las 8:00 a las 22:00 para actos de comunicación y ejecución (art. 130.3).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Uno de los administradores de la mercantil OMEGA, S. A. desea formular demanda de impugnación de un acuerdo social adoptado recientemente. ¿Cuál será el procedimiento adecuado para tramitarla?",
+    "options": [
+     "Dependerá de la cuantía.",
+     "Juicio ordinario por razón de la materia.",
+     "Juicio verbal por razón de la materia.",
+     "Juicio societario."
+    ],
+    "correct": 1,
+    "clave": "Juicio ordinario por razón de la materia.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Rita desea interponer una demanda de reclamación de cantidad contra Sixto. Concretamente quiere que sea condenado al pago de 1.800 euros como parte del precio de una compraventa entre particulares que no se terminó de abonar en su integridad. ¿Necesita Rita abogado/a y procurador/a?",
+    "options": [
+     "No, no necesita abogado ni procurador.",
+     "Necesita abogado, pero no procurador.",
+     "Necesita procurador, pero no abogado.",
+     "Sí, necesita abogado y procurador."
+    ],
+    "correct": 0,
+    "clave": "No necesita abogado ni procurador (no supera 2.000 €).",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "En un contrato mercantil negociado entre las sociedades ALFA, S. A. y BETA, S. A., se incluye una cláusula por la que las partes acuerdan someter todas las controversias que puedan surgir en la interpretación y aplicación del contrato a los Juzgados de lo Social de la ciudad de Barcelona. De conformidad con lo dispuesto en los artículos 9 LOPJ y 54 y siguientes de la LEC, ¿es válida dicha cláusula?",
+    "options": [
+     "Sí, es perfectamente válida, ya que la ley admite la sumisión expresa salvo en los contratos de adhesión, o que contengan condiciones generales impuestas por una de las partes, o que se hayan celebrado con consumidores o usuarios.",
+     "Sí, pero solo si las partes han identificado con precisión el concreto Juzgado de lo Social al que se someten.",
+     "Sí, pero antes de interponer la demanda deberá intentarse obligatoriamente una conciliación.",
+     "No, no es válida, ya que se trata de un asunto del que deben conocer los tribunales del orden civil."
+    ],
+    "correct": 3,
+    "clave": "No es válida: la jurisdicción es improrrogable y el asunto es del orden civil.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Ángel formula demanda de juicio ordinario contra María del Carmen ante los Juzgados de Primera Instancia de Guadalajara, reclamándole el pago de 18.000 euros que la demandada le adeuda en concepto de restitución de un préstamo. El asunto al que se refiere la demanda de Ángel no presenta ningún elemento de extranjería. María del Carmen es correctamente notificada, pero no comparece dentro del plazo de veinte días para la contestación, por lo que es declarada en rebeldía. Según el artículo 56 LEC, si comparece más adelante, ¿podrá presentar declinatoria alegando la falta de competencia territorial?",
+    "options": [
+     "Sí, en todo caso.",
+     "Sí, pero solo si justifica las razones de su incomparecencia en un momento anterior.",
+     "No, ya que se le considera tácitamente sometida a los tribunales de Guadalajara.",
+     "No, ya que al tratarse de un supuesto de nulidad de actuaciones, lo que procede es instar la nulidad mediante un escrito dirigido al tribunal."
+    ],
+    "correct": 2,
+    "clave": "No puede: se le considera tácitamente sometido (art. 56).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "A Pablo se le notifica la sentencia dictada por el Juzgado de Primera Instancia n.º 8 de Valencia en un juicio verbal en el que él ha sido parte demandante. Leyendo la resolución, la abogada de Pablo advierte que el fallo contiene una frase ambigua que, según cómo se interprete, podría favorecer tanto a una parte como a la otra. ¿Qué se puede hacer al respecto?",
+    "options": [
+     "Solo cabe instar la nulidad de actuaciones.",
+     "Nada, ya que las sentencias de los juicios verbales son firmes.",
+     "La ambigüedad detectada únicamente se puede denunciar a través del recurso de apelación contra la sentencia.",
+     "Cabe solicitar la aclaración de la sentencia."
+    ],
+    "correct": 3,
+    "clave": "Solicitar la aclaración.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Al término de la primera instancia del juicio verbal seguido entre Ernestina y Floro, por el Juzgado de Primera Instancia número 2 de Oviedo se dicta sentencia íntegramente estimatoria de la demanda. El procedimiento se ha seguido por razón de la cuantía, que asciende a 2.800 euros. De conformidad con lo dispuesto en el artículo 455 LEC, ¿puede recurrir la parte demandada?",
+    "options": [
+     "Sí, puede interponer recurso de reposición.",
+     "Sí, puede interponer recurso de apelación.",
+     "Sí, puede interponer recurso de queja.",
+     "No, la sentencia de primera instancia es firme y no se puede recurrir."
+    ],
+    "correct": 3,
+    "clave": "Es firme: no cabe apelación en verbales de cuantía no superior a 3.000 € (art. 455).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Por el Juzgado de lo Mercantil n.º 3 de Madrid se dictó auto denegando las medidas cautelares solicitadas por la parte demandante en el juicio ordinario seguido a instancias de Esperanza contra la sociedad mercantil EPSILON, S. L. Según el artículo 736 LEC, ¿puede la demandante Esperanza recurrir la decisión?",
+    "options": [
+     "No.",
+     "Sí, a través del recurso de alzada.",
+     "Sí, a través del recurso de queja.",
+     "Sí, a través del recurso de apelación, al que se dará tramitación preferente."
+    ],
+    "correct": 3,
+    "clave": "Apelación, con tramitación preferente (art. 736).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "En un proceso declarativo ordinario que se sigue en el Juzgado de Primera Instancia n.º 2 de Valladolid, la parte demandada, que tiene su domicilio en León, desea interponer declinatoria, ya que considera que el tribunal ante el que se ha presentado la demanda carece de competencia objetiva, por corresponder el conocimiento del asunto a los Juzgados de lo Mercantil. Según el artículo 63 LEC, ¿a qué tribunal deberá dirigirse?",
+    "options": [
+     "Solo podrá dirigirse al tribunal que esté conociendo del proceso.",
+     "Solo podrá dirigirse al tribunal que el demandado considere competente para conocer del pleito.",
+     "Deberá dirigirse al inmediato superior común de los tribunales implicados.",
+     "La declinatoria podrá presentarse o bien directamente ante el tribunal que esté conociendo del pleito, o bien ante el tribunal del domicilio del demandado, que se la remitirá al tribunal que está conociendo del proceso a la mayor brevedad posible."
+    ],
+    "correct": 3,
+    "clave": "Ante el tribunal que conoce del pleito o ante el del domicilio del demandado (art. 63).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Greta formula demanda de juicio ordinario contra Hortensia. Hortensia propone declinatoria denunciando la falta de competencia territorial del tribunal ante el que se ha presentado la demanda. La declinatoria de Hortensia es admitida a trámite, de manera que el letrado de la Administración de Justicia suspende el curso del procedimiento principal. El abogado de Greta se pregunta si, de acuerdo con el artículo 64.2 LEC, cabe realizar alguna actuación en defensa de los intereses de su cliente mientras el proceso principal está en suspenso. Señale la respuesta correcta:",
+    "options": [
+     "No, no cabe realizar ninguna actuación hasta que la declinatoria sea resuelta.",
+     "No, la parte demandante no puede solicitar ninguna actuación, sin perjuicio de las medidas cautelares que pueda acordar de oficio el tribunal si considera que la suspensión del proceso principal podría generar un perjuicio irreparable a alguna de las partes.",
+     "Sí, la parte demandante puede solicitar tanto el aseguramiento de la prueba como aquellas medidas cautelares sin las cuales se le podría causar un perjuicio irreparable.",
+     "Únicamente cabe solicitar el aseguramiento o la anticipación de la prueba, pero en ningún caso medidas cautelares."
+    ],
+    "correct": 2,
+    "clave": "Puede pedir el aseguramiento de la prueba y medidas cautelares urgentes (art. 64.2).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Son resoluciones interlocutorias:",
+    "options": [
+     "Las que dan por terminado el proceso en cualquiera de sus instancias.",
+     "Las que se dictan durante el transcurso del proceso sin ponerle fin.",
+     "Todas las resoluciones judiciales.",
+     "Las resoluciones firmes."
+    ],
+    "correct": 1,
+    "clave": "Las que se dictan durante el proceso sin ponerle fin.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Las resoluciones procesales que pueden dictar las letradas y letrados de la Administración de Justicia (LAJ) se denominan:",
+    "options": [
+     "Diligencias y providencias.",
+     "Diligencias y decretos.",
+     "Decretos y providencias.",
+     "Exhortos, oficios, acuerdos, mandamientos y autos."
+    ],
+    "correct": 1,
+    "clave": "Diligencias y decretos.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "En la sentencia de un juicio ordinario se condena en costas a Ponc, que tiene reconocido el derecho a la asistencia jurídica gratuita. Según el artículo 36.2 de la Ley de Asistencia Jurídica Gratuita, ¿está obligado Ponc a pagar las costas?",
+    "options": [
+     "Sí, deberá pagar en todo caso tanto las costas causadas a su instancia como las de la parte contraria.",
+     "No, el derecho a la asistencia jurídica gratuita le exime completamente del pago de las costas del proceso para el que se reconoció.",
+     "No, salvo que viniera a mejor fortuna dentro de los tres años siguientes a la terminación del proceso.",
+     "No, salvo que viniera a mejor fortuna dentro de los diez años siguientes a la terminación del proceso."
+    ],
+    "correct": 2,
+    "clave": "No, salvo que venga a mejor fortuna en los 3 años siguientes (art. 36.2 LAJG).",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Karlos quiere interponer demanda de juicio ordinario. Un conocido le comenta que la interposición de la demanda en toda clase de procesos declarativos del orden jurisdiccional civil constituye un hecho imponible gravado con la tasa por el ejercicio de la potestad jurisdiccional. Según los artículos 4.2, 7.1 y 8.1 de la Ley 10/2012, ¿deberá Karlos ingresar alguna cantidad en concepto de tasa judicial, teniendo en cuenta que la cuantía del procedimiento es de 30.000 euros?",
+    "options": [
+     "Sí, deberá autoliquidar la tasa e ingresar la cantidad de 300 euros en el Tesoro Público, con una bonificación de 30 euros si utiliza medios telemáticos para la presentación de la demanda.",
+     "Sí, deberá autoliquidar la tasa e ingresar la cantidad de 3.000 euros en el Tesoro Público, con una bonificación de 300 euros si utiliza medios telemáticos para la presentación de la demanda.",
+     "No, pero junto con la demanda deberá presentar el impreso de autoliquidación de la tasa debidamente cumplimentado (modelo 696), pues de lo contrario no será admitida a trámite.",
+     "No, ni tampoco tendrá que cumplimentar el impreso de autoliquidación de la tasa."
+    ],
+    "correct": 3,
+    "clave": "Nada: las personas físicas están exentas de la tasa y del modelo 696.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "En el acto de la audiencia previa de un juicio ordinario, Laia formula recurso de reposición oral contra la inadmisión de una prueba testifical. De acuerdo con lo establecido en el apartado segundo de la Disposición Adicional 15.ª de la LOPJ:",
+    "options": [
+     "Antes de interponer el recurso la recurrente deberá constituir un depósito de 25 euros en la cuenta de depósitos y consignaciones del juzgado.",
+     "El depósito para recurrir no resulta exigible en este supuesto.",
+     "El mismo día de la audiencia previa, o en los dos días hábiles siguientes, la recurrente deberá constituir un depósito de 25 euros en la cuenta de depósitos y consignaciones del juzgado.",
+     "La recurrente deberá entregar en el acto al letrado de la Administración de Justicia la cantidad de 25 euros en concepto de depósito para recurrir."
+    ],
+    "correct": 1,
+    "clave": "El depósito no es exigible en este caso.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Según el artículo 728 LEC, ¿cuál de las siguientes condiciones debe darse, con carácter general, para la adopción de una medida cautelar en un proceso declarativo ordinario?",
+    "options": [
+     "La concurrencia de peligro por la mora procesal.",
+     "Que la cuantía del proceso sea superior a 15.000 euros, ya que no cabe adoptar medidas cautelares en los juicios verbales que se sigan por razón de la cuantía.",
+     "Que las pretensiones formuladas en la demanda afecten a menores de edad, personas mayores de sesenta y cinco años o personas con discapacidad.",
+     "Que la medida cautelar sea solicitada por el Ministerio Fiscal."
+    ],
+    "correct": 0,
+    "clave": "Peligro por la mora procesal (art. 728).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Según el artículo 363 LEC, en los procesos declarativos ordinarios, ¿cuál es el número máximo de testigos que las partes pueden proponer en relación con un mismo hecho?",
+    "options": [
+     "Las partes nunca podrán proponer más de tres testigos por cada hecho discutido.",
+     "Todos los que estimen conveniente, pero cuando el tribunal haya escuchado el testimonio de al menos tres de ellos, podrá prescindir de los que falten si ya se considera suficientemente ilustrado.",
+     "Todos los que estimen conveniente, y el tribunal deberá escuchar el testimonio de todos ellos, pues de lo contrario se vulnerará el derecho fundamental a valerse de los medios de prueba pertinentes para la defensa.",
+     "Todos los que estimen conveniente, pero cuando el tribunal haya escuchado el testimonio de al menos cinco de ellos, podrá prescindir de los que falten si ya se considera suficientemente ilustrado."
+    ],
+    "correct": 1,
+    "clave": "Todos los que quieran, pero oídos tres el tribunal puede prescindir del resto (art. 363).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Según el artículo 348 LEC, ¿cómo debe valorar el tribunal los dictámenes periciales?",
+    "options": [
+     "Con preferencia a cualesquiera otras pruebas practicadas, ya que se trata del medio de prueba más fiable por su elevado rigor científico.",
+     "Según las reglas de la sana crítica.",
+     "Siempre en último lugar, debido a su escasa fiabilidad.",
+     "Con preferencia al resto de las pruebas si el dictamen lo elaboró un perito designado judicialmente, pero en último lugar si el dictamen lo elaboró un perito de parte, ya que los peritos de parte carecen de la necesaria imparcialidad."
+    ],
+    "correct": 1,
+    "clave": "Según las reglas de la sana crítica (art. 348).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Según el artículo 477.3, párrafo primero de la LEC, se considera que un recurso de casación presenta interés casacional:",
+    "options": [
+     "Cuando la resolución recurrida aplique normas que lleven menos de cinco años en vigor.",
+     "Cuando la resolución recurrida resuelva puntos o cuestiones sobre los que exista jurisprudencia contradictoria de los Tribunales Superiores de Justicia de las Comunidades Autónomas.",
+     "Cuando la resolución recurrida se oponga a doctrina jurisprudencial del Tribunal Supremo.",
+     "Cuando la Sección de Admisión de la Sala 1.ª del Tribunal Supremo así lo considere discrecionalmente, por entender que la resolución del recurso contribuye al desarrollo jurisprudencial del Derecho privado en un ámbito concreto."
+    ],
+    "correct": 2,
+    "clave": "Cuando se oponga a la doctrina jurisprudencial del TS (art. 477.3).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Xurxo ha recibido un emplazamiento en el que se le indica que dispone de un mes para realizar una determinada actuación procesal. La procuradora de Xurxo consulta el calendario y comprueba que su poderdante tendría de plazo desde el 30 de enero hasta el 30 de febrero, pero resulta que el mes de febrero solo tiene 28 días. De conformidad con lo establecido en el artículo 133.3 LEC, ¿cuándo expira el plazo en este caso?",
+    "options": [
+     "Como en el mes del vencimiento no hay día equivalente al inicial del cómputo, se entenderá que el plazo expira el último día del mes, es decir, el 28 de febrero.",
+     "Como en el mes del vencimiento no hay día equivalente al inicial del cómputo, se entenderá que el plazo expira el primer día del mes siguiente, es decir, el 1 de marzo.",
+     "Como en el mes del vencimiento no hay día equivalente al inicial del cómputo, el plazo se prolongará tantos días como falten para completar un mes entero, de manera que expirará el día 2 de marzo.",
+     "La procuradora ha computado el plazo de forma errónea, ya que debería haber descontado los días inhábiles."
+    ],
+    "correct": 0,
+    "clave": "Expira el último día del mes: el 28 de febrero (art. 133.3).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "De acuerdo con lo prescrito en el artículo 256.3 LEC, si se acuerda la práctica de diligencias preliminares, ¿quién deberá pagar los gastos que se ocasionen a las personas que hayan de intervenir en ellas?",
+    "options": [
+     "El erario público.",
+     "El futuro demandado.",
+     "El solicitante de las diligencias preliminares.",
+     "Las propias personas que hayan de intervenir en la diligencia preliminar; porque, en virtud del deber general de colaboración con la Administración de Justicia, tienen el deber jurídico de soportar todos los gastos que se les ocasionen."
+    ],
+    "correct": 2,
+    "clave": "El solicitante de las diligencias (art. 256.3).",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "De acuerdo con lo establecido en el artículo 290 LEC, una vez admitidas las pruebas, ¿se puede efectuar señalamiento para la práctica de alguna de ellas fuera del acto del juicio o de la vista?",
+    "options": [
+     "No, todas las pruebas admitidas deben practicarse siempre en unidad de acto, salvo lo dispuesto en la ley para las diligencias finales.",
+     "Sí, con carácter excepcional, practicándose en todo caso antes del juicio o de la vista.",
+     "Sí, con carácter excepcional, practicándose en todo caso después del juicio o de la vista.",
+     "No, sin perjuicio de la posibilidad de acordar su práctica de oficio a través de las diligencias finales."
+    ],
+    "correct": 1,
+    "clave": "Sí, excepcionalmente, y siempre antes del juicio o la vista (art. 290).",
+    "apdo": "3.12",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 5,
+  "code": "F25-B",
+  "date": "Febrero 2025",
+  "model": "Segunda semana · Modelo B",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Los errores no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Meritxell, que está domiciliada en el partido judicial de Cieza, en la provincia de Murcia, ha sido demandada ante los Juzgados de Primera Instancia de Orense. Recibida la notificación, Meritxell se pone de inmediato en contacto con su abogada, quien considera que, en el asunto al que se refiere la demanda, existe un fuero imperativo de competencia territorial que obliga a litigar en Alicante. ¿Qué deberá hacer entonces?",
+    "options": [
+     "Presentar un recurso por defecto de jurisdicción.",
+     "Promover un incidente de nulidad de actuaciones.",
+     "Presentar declinatoria.",
+     "Promover una cuestión de competencia ante el inmediato superior común de los tribunales implicados."
+    ],
+    "correct": 2,
+    "clave": "Declinatoria.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "ALFA, S. L. formula demanda de juicio ordinario contra BETA, S. L. Examinadas las alegaciones contenidas en la demanda, la letrada de la Administración de Justicia (LAJ) entiende que el tipo de procedimiento indicado por la parte actora no se corresponde con el valor que ha señalado como cuantía del proceso, por lo que dicta una diligencia de ordenación acordando que se dé al asunto la tramitación propia del juicio verbal. Si la representación de ALFA, S. L. está en desacuerdo con la decisión de la LAJ, ¿qué podrá hacer al respecto, a tenor de lo establecido en el artículo 254.1 LEC?",
+    "options": [
+     "Interponer declinatoria por inadecuación de procedimiento.",
+     "Instar la nulidad de actuaciones, ya que la cuestión debía haberse resuelto por medio de un decreto.",
+     "Interponer recurso directo de revisión ante el tribunal.",
+     "Interponer recurso de reposición y subsidiario de apelación."
+    ],
+    "correct": 2,
+    "clave": "Recurso directo de revisión ante el tribunal (art. 254.1).",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Según el artículo 207.1 LEC, son resoluciones definitivas:",
+    "options": [
+     "Todas las resoluciones judiciales.",
+     "Las resoluciones firmes.",
+     "Las que ponen fin a la primera instancia y las que decidan los recursos interpuestos frente a ellas.",
+     "Las resoluciones interlocutorias."
+    ],
+    "correct": 2,
+    "clave": "Las que ponen fin a la primera instancia y las que deciden los recursos contra ellas (art. 207.1).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Julen desea ejercitar acción de división de cosa común. ¿Cuál será el procedimiento adecuado para tramitarla?",
+    "options": [
+     "Dependerá de la cuantía.",
+     "Juicio verbal por razón de la materia.",
+     "Juicio ordinario por razón de la materia.",
+     "Juicio ejecutivo."
+    ],
+    "correct": 1,
+    "clave": "Juicio verbal por razón de la materia.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Oriol desea interponer demanda de juicio ordinario contra Aniol. De conformidad con lo establecido en el artículo 72 LEC, además de contra Aniol, ¿puede Oriol dirigir su demanda simultáneamente también contra Maiol y contra Ferriol, ejercitando acciones contra ellos en el mismo proceso?",
+    "options": [
+     "Sí, puede demandar a los tres, porque el demandante en un proceso civil puede demandar a todos los sujetos que desee, acumulando todas las acciones que le puedan corresponder sin ningún requisito adicional.",
+     "Sí, puede demandar a los tres, salvo que entre las acciones acumuladas exista un nexo por razón del título o causa de pedir.",
+     "Sí, siempre y cuando entre las acciones acumuladas exista un nexo por razón del título o causa de pedir.",
+     "No, no es posible acumular acciones frente a varios sujetos diferentes en el mismo proceso."
+    ],
+    "correct": 2,
+    "clave": "Sí, si entre las acciones hay nexo por razón del título o causa de pedir (art. 72).",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Eneko desea interponer una demanda de juicio verbal contra Antxon, solicitando que sea condenado al pago de 2.500 euros en concepto de restitución de un préstamo. ¿Necesita Eneko abogado/a y procurador/a?",
+    "options": [
+     "No.",
+     "Sí, necesita abogado y procurador.",
+     "Necesita abogado, pero no procurador.",
+     "Necesita procurador, pero no abogado."
+    ],
+    "correct": 1,
+    "clave": "Abogado y procurador (supera 2.000 €).",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "De acuerdo con el artículo 86 quinquies de la LOPJ, en el ejercicio de su competencia para conocer de los litigios que se promuevan al amparo de lo previsto en el Reglamento sobre la Marca de la Unión Europea, los Juzgados de Marca de la Unión Europea radicados en Alicante extienden su jurisdicción:",
+    "options": [
+     "A todo el territorio de la Unión Europea.",
+     "A todo el territorio nacional.",
+     "Únicamente al territorio de la provincia de Alicante.",
+     "Únicamente a territorio de la Comunidad Valenciana."
+    ],
+    "correct": 1,
+    "clave": "Todo el territorio nacional.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Anna interpone demanda contra Manel y Jordi en un asunto de responsabilidad civil extracontractual. Según el artículo 301.1 LEC, ¿puede Manel proponer como prueba el interrogatorio de su codemandado Jordi?",
+    "options": [
+     "No, salvo que exista oposición o conflicto de intereses entre ambos codemandados en el proceso.",
+     "No, en el proceso civil no se puede proponer como medio de prueba el interrogatorio de las partes, ya que se trata de una actuación propia del ámbito penal.",
+     "Sí, cualquiera de las partes puede proponer el interrogatorio de otra u otras sin ningún límite, aun cuando ocupen la misma posición procesal.",
+     "No, los colitigantes no pueden proponer nunca como prueba el interrogatorio de otros colitigantes; únicamente el interrogatorio de la parte contraria."
+    ],
+    "correct": 0,
+    "clave": "Solo si hay oposición o conflicto de intereses entre los codemandados (art. 301.1).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Nuno se plantea demandar a GAMMA, S. A. por vulneración del derecho al honor. Nuno está domiciliado en Sevilla y GAMMA, S. A. está domiciliada en Barcelona. Con arreglo a lo dispuesto en el artículo 52.1.6.º LEC, será territorialmente competente de forma imperativa para conocer de la demanda:",
+    "options": [
+     "El tribunal del lugar del domicilio del demandado.",
+     "El tribunal del lugar del domicilio del demandante.",
+     "El tribunal del lugar donde se produjo el hecho que vulneró el derecho fundamental afectado y, si son varios lugares, el tribunal de cualquiera de ellos a elección del demandante.",
+     "El tribunal del lugar del domicilio del demandado o donde desarrolle su actividad, siempre que en dicho lugar tenga establecimiento abierto al público o representante autorizado para actuar en su nombre."
+    ],
+    "correct": 1,
+    "clave": "Domicilio del demandante (art. 52.1.6.º).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "A Delia se le notifica la sentencia dictada por el Juzgado de Primera Instancia n.º 2 de Huesca en un juicio ordinario en el que ella ha sido parte demandante. Leyendo la resolución, la abogada de Delia advierte que el texto de la misma no se pronuncia en ningún momento sobre una de las pretensiones acumuladas en la demanda, ni en la fundamentación ni en el fallo. ¿Qué puede hacer la abogada de Delia al respecto?",
+    "options": [
+     "Nada, ya que cuando una sentencia guarda silencio sobre una pretensión hay que considerarla tácitamente desestimada.",
+     "La omisión únicamente se puede denunciar a través del recurso de apelación contra la sentencia.",
+     "Solo cabe instar la nulidad de actuaciones.",
+     "Deberá solicitar el complemento de la sentencia."
+    ],
+    "correct": 3,
+    "clave": "Pedir el complemento de la sentencia, en 5 días desde la notificación (art. 215.2).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Al término de la primera instancia del juicio verbal sustanciado entre Andrés y Miguel Ángel, por el Juzgado de Primera Instancia número 4 de Sevilla se dicta sentencia íntegramente desestimatoria de la demanda, con condena en costas a la parte demandante. El procedimiento se ha seguido por razón de la cuantía, que asciende a 14.500 euros. Según lo dispuesto en el artículo 448.1 LEC, si la parte demandada decide recurrir, ¿se admitirá su recurso?",
+    "options": [
+     "No, no se admitirá.",
+     "Sí, los recursos deben admitirse siempre, ya que el derecho a los recursos legalmente establecidos forma parte del derecho fundamental a la tutela judicial efectiva.",
+     "Sí, ya que aunque la parte demandada haya resultado absuelta, si discrepa de la fundamentación jurídica del fallo puede recurrir a los solos efectos doctrinales, para que prevalezca su interpretación de las normas aplicables al caso.",
+     "Sí, ya que aunque la parte demandada haya resultado absuelta, puede recurrir en interés de ley o para que se unifiquen criterios jurisprudenciales."
+    ],
+    "correct": 0,
+    "clave": "No: al absuelto le falta gravamen (art. 448.1).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Nicolasa, jueza titular del Juzgado de Primera Instancia n.º 11 de Castellón se pregunta si, de acuerdo con el artículo 435.2 LEC, cabe acordar de oficio diligencias finales en un juicio verbal del que está conociendo. Señale la respuesta correcta:",
+    "options": [
+     "No, únicamente se pueden acordar a instancia de parte, sin excepciones.",
+     "No, ya que no cabe acordar diligencias finales en el juicio verbal, ni de oficio ni a instancia de parte.",
+     "Sí, se pueden acordar siempre de oficio a discreción total del juez que conoce del proceso, ya que su función es precisamente completar la información de la que dispone el juez antes de dictar sentencia.",
+     "Sí, excepcionalmente pueden acordarse, de oficio o a instancia de parte, para repetir actos de prueba practicados con anterioridad que no hubieran resultado conducentes por causas ajenas a la voluntad de los litigantes."
+    ],
+    "correct": 3,
+    "clave": "Sí caben diligencias finales en el verbal, excepcionalmente (art. 435.2; art. 445 tras la LO 1/2025).",
+    "apdo": "3.6 / 3.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Al término de la primera instancia de un juicio ordinario seguido ante el Juzgado de lo Mercantil n.º 1 de Lleida, se dicta sentencia absolutoria que deviene firme porque nadie la recurre. Según el artículo 745 LEC, ¿qué sucederá con las medidas cautelares que se hubieran adoptado en el proceso?",
+    "options": [
+     "Se alzarán de oficio.",
+     "Se mantendrán sin variación.",
+     "Se mantendrán si lo solicita el demandante.",
+     "Únicamente se alzarán si lo solicita el demandado."
+    ],
+    "correct": 0,
+    "clave": "Se alzan de oficio (art. 745).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "De acuerdo con lo establecido en el artículo 376 LEC, ¿cómo debe valorar el tribunal las declaraciones de los testigos?",
+    "options": [
+     "Con preferencia a cualesquiera otras pruebas practicadas, ya que se trata del medio de prueba más fiable por su proximidad absoluta con los hechos.",
+     "Siempre en último lugar, debido a su escaso valor.",
+     "Según las reglas de la sana crítica, tomando en consideración las circunstancias de los testigos y las tachas que en su caso se hubiesen formulado.",
+     "Con preferencia a la prueba documental, salvo que se hubiese formulado alguna tacha relevante que incida en la fiabilidad del testigo."
+    ],
+    "correct": 2,
+    "clave": "Sana crítica, considerando las circunstancias y las tachas (art. 376).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Idoia demanda a Ofelia reclamándole el pago de 20.000 euros. En su contestación, Ofelia introduce una excepción material alegando que ella es a su vez titular de un crédito compensable contra Idoia por importe de 30.000 euros. Según el artículo 408.1 LEC, ¿qué sucederá a continuación?",
+    "options": [
+     "El letrado o letrada de la Administración de Justicia (LAJ) convocará a las partes para la audiencia previa conforme a lo establecido en el artículo 414 LEC, continuando el proceso su desarrollo con normalidad.",
+     "Se dará traslado a la parte demandante para que formule contestación como si de una reconvención se tratase, pero únicamente si, además de su absolución, la demandada ha solicitado la condena al saldo de 10.000 euros a su favor.",
+     "Solo si la demandante lo pide expresamente, el letrado o letrada de la Administración de Justicia (LAJ) dictará un decreto permitiéndole contestar a la excepción de crédito compensable como si de una reconvención se tratase.",
+     "Se dará traslado a la parte demandante para que formule contestación como si de una reconvención se tratase, tanto si la demandada se limita a pedir su propia absolución como si además solicita la condena al saldo de 10.000 euros a su favor."
+    ],
+    "correct": 3,
+    "clave": "Traslado al actor para contestar como a una reconvención, pida o no el demandado la condena al saldo (art. 408.1).",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Al término de la primera instancia del juicio ordinario seguido entre las entidades DELTA, S. A. y EPSILON, S. A., se dicta sentencia íntegramente estimatoria de la demanda, condenando a EPSILON, S. A. al pago de 300.000 euros. Según la Disposición Adicional 15.ª de la LOPJ, si EPSILON, S. A. desea apelar la sentencia, ¿deberá consignar alguna cantidad en concepto de depósito para recurrir?",
+    "options": [
+     "Sí, deberá depositar la cantidad de 300 euros.",
+     "No, no tendrá que depositar ninguna cantidad.",
+     "Sí, deberá depositar la cantidad de 30 euros.",
+     "Sí, deberá depositar la cantidad de 50 euros."
+    ],
+    "correct": 3,
+    "clave": "50 € (DA 15.ª LOPJ).",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Según el artículo 431 LEC, ¿cuál de las siguientes actuaciones se lleva a cabo en el acto del juicio del juicio ordinario?",
+    "options": [
+     "La práctica de las pruebas.",
+     "La proposición, admisión y práctica de las pruebas.",
+     "El examen de las cuestiones procesales que pudieran obstar a la válida prosecución del proceso y a su terminación mediante sentencia sobre el fondo.",
+     "Intentar un acuerdo o transacción de las partes que ponga fin al proceso."
+    ],
+    "correct": 0,
+    "clave": "La práctica de las pruebas (y las conclusiones) (art. 431).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Por el Juzgado de lo Mercantil n.º 3 de Tarragona se dicta sentencia desestimando la demanda de juicio ordinario interpuesta por Xaquín contra LAMBDA, S. L. Si Xaquín quiere apelar la sentencia, según el artículo 458.1 LEC, ¿ante qué órgano deberá presentar el escrito de interposición del recurso de apelación?",
+    "options": [
+     "Ante el mismo Juzgado de lo Mercantil que dictó la sentencia recurrida, para que admita a trámite el escrito y lo remita junto con el resto de las actuaciones al tribunal competente para resolverlo.",
+     "Directamente ante la Audiencia Provincial de Tarragona, debiendo acompañarse copia de la sentencia recurrida.",
+     "Directamente ante el Tribunal Superior de Justicia de Catalunya, debiendo acompañarse copia de la sentencia recurrida.",
+     "Las sentencias de los Juzgados de lo Mercantil no son susceptibles de recurso de apelación, ya que los procesos de los que conocen estos juzgados son procesos de instancia única."
+    ],
+    "correct": 1,
+    "clave": "Directamente ante la Audiencia Provincial, con copia de la sentencia (art. 458.1).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Eudald ha interpuesto recurso de casación contra una sentencia dictada en segunda instancia por la Audiencia Provincial de Palencia. Según el artículo 450.1 LEC, ¿puede Eudald desistir del recurso de casación si no quiere seguir adelante con el procedimiento?",
+    "options": [
+     "Sí, a menos que ya se haya señalado fecha para la deliberación, votación y fallo.",
+     "Sí, puede desistir libremente del recurso de casación en cualquier momento hasta que recaiga resolución sobre el mismo.",
+     "No, no es posible desistir del recurso de casación, porque el desistimiento en la casación supone dilapidar recursos y horas de trabajo de los magistrados del Tribunal Supremo.",
+     "Sí, pero se le impondrá una multa por infracción de la buena fe procesal."
+    ],
+    "correct": 0,
+    "clave": "Sí, salvo que ya se haya señalado fecha para deliberación, votación y fallo (art. 450).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Según el artículo 149 LEC, para ordenar a un notario el libramiento de certificaciones o testimonios y, en general, la práctica de cualquier actuación que le corresponda llevar a cabo, deberá expedirse:",
+    "options": [
+     "Un oficio.",
+     "Un exhorto.",
+     "Un mandamiento.",
+     "Un requerimiento."
+    ],
+    "correct": 2,
+    "clave": "Un mandamiento (art. 149).",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "Mohamed, demandante en un juicio ordinario, aporta como prueba documental una carta manuscrita que le escribió la parte demandada. Al no disponer del original, que se perdió hace tiempo, Mohamed se limita a presentar una fotocopia. La demandada, Amira, impugna la exactitud de la reproducción del documento. Dado que no es posible cotejar la copia reprográfica con el original, ¿cómo deberá valorarla el tribunal, según el artículo 334 LEC?",
+    "options": [
+     "Hará prueba plena en los términos del artículo 319 LEC.",
+     "El tribunal no la tendrá en cuenta, ya que sin el original no cabe atribuirle ningún valor probatorio.",
+     "Constituirá un principio de prueba, que podrá hacer prueba plena si existen corroboraciones periféricas adicionales.",
+     "Conforme a las reglas de la sana crítica."
+    ],
+    "correct": 3,
+    "clave": "Se valora conforme a la sana crítica (art. 334).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "Gastón ejercita acción reivindicatoria contra Daniela y en la demanda pide que sea condenada a la entrega de una cosa mueble. En este supuesto, según la regla 2.ª del artículo 251 LEC, la cuantía del procedimiento será:",
+    "options": [
+     "Indeterminada.",
+     "Depende de si la reclamación se basa en un derecho real o en un derecho personal o de crédito.",
+     "El valor de la cosa reclamada al tiempo de interponerse la demanda, conforme a los precios corrientes en el mercado.",
+     "El valor que resulte de deducir del precio de adquisición de la cosa reclamada las cargas y gravámenes anteriores que pesen sobre ella."
+    ],
+    "correct": 2,
+    "clave": "Valor de mercado de la cosa al interponer la demanda (art. 251.2.ª).",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 6,
+  "code": "S25",
+  "date": "Septiembre 2025",
+  "model": "Convocatoria ordinaria",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Los errores no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "La declinatoria:",
+    "options": [
+     "La declinatoria se propondrá dentro de los diez primeros días del plazo para contestar a la demanda.",
+     "La declinatoria debe proponerse después de la contestación a la demanda.",
+     "Se propondrá al formular recurso de apelación.",
+     "Se propondrá al formular la petición de prueba."
+    ],
+    "correct": 0,
+    "clave": "En los diez primeros días del plazo para contestar.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "La acumulación de procesos:",
+    "options": [
+     "Se siguen en un mismo procedimiento, pero se dictan dos sentencias.",
+     "Se siguen en varios procedimientos y se dictan varias sentencias.",
+     "Supone que se sigan en un mismo procedimiento y que terminen por una misma sentencia.",
+     "Solo se pueden acumular si terminan por Auto."
+    ],
+    "correct": 2,
+    "clave": "Mismo procedimiento y misma sentencia.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Contra las resoluciones del tribunal sobre admisión o inadmisión de pruebas en el acto de la vista:",
+    "options": [
+     "Solo cabrá recurso de apelación, que se sustanciará y resolverá en el acto y, si se desestimare, la parte podrá formular protesta a efecto de hacer valer sus derechos, en su caso, en la casación.",
+     "Solo cabrá recurso de queja, que se sustanciará y resolverá en el acto y, si se desestimare, la parte podrá formular protesta a efecto de hacer valer sus derechos, en su caso, en la segunda instancia.",
+     "Solo cabrá recurso de reposición, que se sustanciará y resolverá en el acto y, si se desestimare, la parte podrá formular protesta a efecto de hacer valer sus derechos, en su caso, en la segunda instancia.",
+     "No cabrá recurso alguno."
+    ],
+    "correct": 2,
+    "clave": "Reposición, resuelta en el acto; si se desestima, protesta para la segunda instancia.",
+    "apdo": "3.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Entre otras condiciones la adopción de una medida cautelar exige:",
+    "options": [
+     "La concurrencia de peligro por la mora procesal.",
+     "Que se trate de pretensiones superiores a 15.000 euros.",
+     "Que afecten a menores de edad.",
+     "Que la solicite el Ministerio Fiscal."
+    ],
+    "correct": 0,
+    "clave": "Peligro por la mora procesal (art. 728).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿Cuál de las siguientes causas habilita la interposición del recurso de revisión conforme al art. 510 LEC?",
+    "options": [
+     "El error en la valoración de la prueba por parte del tribunal.",
+     "La existencia de prueba pericial contradictoria en autos.",
+     "La obtención de un documento decisivo, preexistente, no aportado por fuerza mayor.",
+     "Falta de motivación en la resolución recurrida."
+    ],
+    "correct": 2,
+    "clave": "Documentos decisivos no aportados por fuerza mayor o por obra de la parte favorecida (art. 510).",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En los procesos declarativos, las costas de la primera instancia se impondrán:",
+    "options": [
+     "A la parte que haya visto rechazadas todas o la mayor parte de sus pretensiones, salvo que el tribunal aprecie, y así lo razone, que el caso presentaba serias dudas de hecho o de derecho.",
+     "A la parte que haya visto rechazadas la mayor parte de sus pretensiones, salvo que el tribunal aprecie, y así lo razone, que el caso presentaba serias dudas de hecho o de derecho.",
+     "A la parte que haya visto rechazadas todas sus pretensiones, salvo que el tribunal aprecie, y así lo razone, que el caso presentaba serias dudas de hecho o de derecho.",
+     "A la parte que haya visto rechazadas todas sus pretensiones, siempre que el tribunal aprecie, y así lo razone, que el caso presentaba serias dudas de hecho o de derecho."
+    ],
+    "correct": 2,
+    "clave": "A quien vea rechazadas todas sus pretensiones, salvo serias dudas de hecho o de derecho (art. 394.1).",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Una vez examinada la demanda del juicio ordinario:",
+    "options": [
+     "El juez dictará decreto admitiendo la misma y dará traslado de ella al demandado para que la conteste en el plazo de veinte días.",
+     "El juez dictará decreto admitiendo la misma y dará traslado de ella al demandado para que la conteste en el plazo de diez días.",
+     "El Letrado de la Administración de Justicia dictará decreto admitiendo la misma y dará traslado de ella al demandado para que la conteste en el plazo de veinte días.",
+     "El Letrado de la Administración de Justicia dictará decreto admitiendo la misma y dará traslado de ella al demandado para que la conteste en el plazo de diez días."
+    ],
+    "correct": 2,
+    "clave": "Decreto del LAJ, con 20 días para contestar.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Señale cual es la única respuesta correcta:",
+    "options": [
+     "La reconvención podrá dirigirse exclusivamente contra los demandantes.",
+     "La reconvención no podrá dirigirse contra sujetos no demandantes.",
+     "La reconvención podrá dirigirse también contra sujetos no demandantes, salvo que puedan considerarse litisconsortes voluntarios o necesarios del actor reconvenido por su relación con el objeto de la demanda reconvencional.",
+     "La reconvención podrá dirigirse también contra sujetos no demandantes, siempre que puedan considerarse litisconsortes voluntarios o necesarios del actor reconvenido por su relación con el objeto de la demanda reconvencional."
+    ],
+    "correct": 3,
+    "clave": "Sí, si son litisconsortes voluntarios o necesarios del reconvenido (art. 407.1).",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Si después de la demanda o de la contestación ocurriese algún hecho de relevancia para fundamentar las pretensiones de las partes en el pleito, o hubiese llegado a noticia de las partes alguno anterior de esas características:",
+    "options": [
+     "Podrán alegarlo en la audiencia.",
+     "No podrán alegarlo en la audiencia.",
+     "Podrán alegarlo antes de la audiencia.",
+     "Podrán alegarlo en cualquier momento antes de la sentencia."
+    ],
+    "correct": 0,
+    "clave": "Pueden alegarse en la audiencia previa (art. 426.4).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Si el demandante no asistiese a la vista del juicio verbal, y el demandado no alegare interés legítimo en la continuación del proceso para que se dicte sentencia sobre el fondo:",
+    "options": [
+     "Se tendrá en el acto por desistido al demandante de la demanda, se le impondrán las costas causadas y se le condenará a indemnizar al demandado comparecido, si éste lo solicitare y acreditare los daños y perjuicios sufridos.",
+     "Se tendrá en el acto por renunciado al demandante de la demanda, se le impondrán las costas causadas y se le condenará a indemnizar al demandado comparecido, si éste lo solicitare y acreditare los daños y perjuicios sufridos.",
+     "Se tendrá en el acto por allanado al demandado, se le impondrán las costas causadas y se le condenará a indemnizar al demandante comparecido, si éste lo solicitare y acreditare los daños y perjuicios sufridos.",
+     "Se procederá a la celebración del juicio."
+    ],
+    "correct": 0,
+    "clave": "Se le tiene por desistido, con costas e indemnización si la pide el demandado (art. 442.1).",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "De conformidad con lo dispuesto en los artículos 249 y 250 LEC, ¿cuál es el procedimiento adecuado para tramitar una demanda de retracto de colindantes?",
+    "options": [
+     "Juicio ordinario por razón de la materia.",
+     "Dependerá de la cuantía.",
+     "Juicio verbal por razón de la materia.",
+     "Juicio ejecutivo."
+    ],
+    "correct": 0,
+    "clave": "Juicio ordinario por razón de la materia (retracto de cualquier tipo).",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "En un juicio ordinario el demandante quiere proponer como prueba una testifical, el interrogatorio de la parte contraria y un reconocimiento judicial. ¿Cómo y cuándo deberá hacerlo, según el artículo 429.1 LEC?",
+    "options": [
+     "Oralmente en la audiencia previa, debiendo aportar en el acto escrito detallado, que podrá completarse en la propia comparecencia.",
+     "Por escrito antes de la celebración de la audiencia previa y de forma detallada, exhaustiva y completa, ya que no se permite modificar el escrito con posterioridad.",
+     "Solo podrá proponer pruebas en la demanda por medio de otrosí, pudiendo completarse la proposición en la audiencia previa.",
+     "Oralmente en el acto del juicio, debiendo aportar escrito detallado, que podrá completarse durante el propio juicio en función del resultado de las demás pruebas practicadas."
+    ],
+    "correct": 0,
+    "clave": "Oralmente en la audiencia previa, con escrito detallado que puede completarse en el acto (art. 429.1).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Según el artículo 305 LEC, en la práctica del interrogatorio de parte, ¿puede el litigante interrogado valerse de un borrador de respuestas para contestar a las preguntas que se le hagan?",
+    "options": [
+     "No, no podrá valerse de ningún borrador de respuestas, pero se le permitirá consultar en el acto documentos, notas o apuntes cuando el tribunal lo considere conveniente para auxiliar la memoria.",
+     "Sí, podrá utilizar un borrador de respuestas y también cuantos documentos, notas o apuntes estime convenientes para auxiliar la memoria.",
+     "No, no podrá valerse de ningún borrador de respuestas, ni tampoco se le permitirá consultar en el acto documentos, notas o apuntes de ninguna clase para auxiliar la memoria, ya que la parte interrogada debe responder siempre por sí misma a las preguntas que se le formulen.",
+     "Sí, podrá valerse de un borrador de respuestas, pero no se le permitirá consultar en el acto ningún otro documento, ni tampoco notas o apuntes de ninguna clase."
+    ],
+    "correct": 0,
+    "clave": "No, aunque el tribunal puede permitir consultar documentos o notas (art. 305).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "¿Cuál es el plazo general que debe transcurrir para que se considere recibida una notificación en LexNET, si el destinatario no accede a ella?",
+    "options": [
+     "1 día después del envío.",
+     "3 días después del envío.",
+     "5 días después del envío.",
+     "10 días después del envío."
+    ],
+    "correct": 1,
+    "clave": "Se entiende practicada a los 3 días.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Fuero general de las personas físicas:",
+    "options": [
+     "Salvo que la ley disponga otra cosa, la competencia territorial corresponde al tribunal del domicilio del demandado.",
+     "Las personas físicas pueden ser demandadas en cualquier lugar.",
+     "Solo pueden ser demandadas en el domicilio del demandante.",
+     "Solo pueden ser demandadas en el domicilio del cumplimiento de la obligación."
+    ],
+    "correct": 0,
+    "clave": "Fuero general: domicilio del demandado; si no lo tiene en España, su residencia (art. 50.1).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Legitimación activa en el recurso de revisión de sentencias firmes:",
+    "options": [
+     "Corresponde exclusivamente al Ministerio Fiscal.",
+     "Corresponde exclusivamente al demandante.",
+     "Corresponde al Letrado o Letrada de la Administración de Justicia de la Sala Civil del Tribunal Supremo.",
+     "Podrá solicitar la revisión quien hubiere sido parte perjudicada por la sentencia firme impugnada."
+    ],
+    "correct": 3,
+    "clave": "Quien haya sido parte perjudicada por la sentencia firme.",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Soledad, demandada en un juicio civil, es declarada en rebeldía, a pesar de que tiene domicilio conocido, por no comparecer en forma en el plazo señalado en el primer emplazamiento. ¿Cómo se le debe notificar la resolución que acuerda la rebeldía?",
+    "options": [
+     "No se le debe notificar, pues una vez declarada la rebeldía no se notificará ninguna resolución hasta que se dicte la que ponga fin al proceso.",
+     "Por LexNET.",
+     "Por edictos.",
+     "Por correo."
+    ],
+    "correct": 3,
+    "clave": "Por correo si el domicilio es conocido; si no, por edictos (art. 497.1).",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "De conformidad con la Ley de Enjuiciamiento Civil, ¿cuándo comienza a contar un plazo procesal civil?",
+    "options": [
+     "Desde la fecha de la resolución.",
+     "Desde la fecha del hecho causante.",
+     "Desde el día siguiente a la notificación.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 2,
+    "clave": "Desde el día siguiente a la notificación.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Serán apelables:",
+    "options": [
+     "Las sentencias dictadas en toda clase de juicio, los autos no definitivos y aquéllos otros que la ley expresamente señale, con excepción de las sentencias dictadas en los juicios verbales por razón de la cuantía cuando ésta no supere los 6.000 euros.",
+     "Las sentencias dictadas en toda clase de juicio, los autos definitivos y aquéllos otros que la ley expresamente señale, con excepción de las sentencias dictadas en los juicios verbales por razón de la cuantía cuando ésta no supere los 6.000 euros.",
+     "Las sentencias dictadas en toda clase de juicio, los autos no definitivos y aquéllos otros que la ley expresamente señale, con excepción de las sentencias dictadas en los juicios verbales por razón de la cuantía cuando ésta no supere los 3.000 euros.",
+     "Las sentencias dictadas en toda clase de juicio, los autos definitivos y aquéllos otros que la ley expresamente señale, con excepción de las sentencias dictadas en los juicios verbales por razón de la cuantía cuando ésta no supere los 3.000 euros."
+    ],
+    "correct": 3,
+    "clave": "Sentencias, autos definitivos y los que diga la ley, salvo verbales por cuantía no superior a 3.000 € (art. 455).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Según el artículo 326.1 LEC, ¿qué fuerza probatoria tienen los documentos privados en el proceso civil?",
+    "options": [
+     "Harán prueba plena, en los mismos términos que los documentos públicos, cuando su autenticidad no sea impugnada por la parte a quien perjudiquen.",
+     "Siempre harán prueba plena, en los mismos términos que los documentos públicos.",
+     "Nunca harán prueba plena, sino que se valorarán siempre según las reglas de la sana crítica.",
+     "Harán prueba plena, en los mismos términos que los documentos públicos, cuando el tribunal así lo decida libremente, razonándolo de forma motivada en la sentencia."
+    ],
+    "correct": 0,
+    "clave": "Prueba plena si su autenticidad no se impugna (art. 326.1).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "Ante la inadmisión del incidente de nulidad de actuaciones:",
+    "options": [
+     "Se podrá interponer un recurso de apelación.",
+     "Se podrá interponer un recurso de reposición.",
+     "Se podrá interponer un recurso de revisión ante el Letrado de la Administración de Justicia.",
+     "No cabe recurso alguno contra la inadmisión."
+    ],
+    "correct": 3,
+    "clave": "Ninguno (art. 228.1).",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "¿Puede el demandado solicitar la intervención de un tercero con posterioridad al plazo de contestación a la demanda?",
+    "options": [
+     "Sí, hasta el momento de la audiencia previa.",
+     "No, debe hacerlo dentro del plazo de contestación.",
+     "Sí, si se trata de un litisconsorte necesario.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 1,
+    "clave": "No: debe pedirlo dentro del plazo para contestar (art. 14.2).",
+    "apdo": "1.7",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 7,
+  "code": "F26-A",
+  "date": "Febrero 2026",
+  "model": "Primera semana · Modelo A",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Los errores no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "La Audiencia Provincial dicta sentencia en segunda instancia. La parte vencida presenta recurso de casación por interés casacional. Recibido el escrito, la Audiencia Provincial dicta auto DENEGANDO la tramitación del recurso, al considerar que no concurre ninguno de los supuestos recogidos en la LEC. Conforme al régimen de recursos de la LEC, ¿qué recurso procede contra dicho auto?",
+    "options": [
+     "Recurso de reposición ante la propia Audiencia Provincial.",
+     "Recurso de apelación ante la Sala Civil y Penal del TSJ.",
+     "Recurso de queja.",
+     "No cabe recurso alguno, ya que el auto es firme."
+    ],
+    "correct": 2,
+    "clave": "Recurso de queja ante la Sala 1.ª del TS (salvo desahucios cuya sentencia carezca de cosa juzgada).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "En un procedimiento ordinario por reclamación de cantidad, el Juzgado estima íntegramente la demanda presentada por Laura y desestima por completo las alegaciones del demandado. Atendiendo al criterio legal aplicable en primera instancia, ¿qué regla debe aplicar el juez para decidir sobre las costas?",
+    "options": [
+     "El criterio dispositivo, atendiendo a la voluntad de las partes.",
+     "El criterio del vencimiento objetivo, que impone las costas al litigante que ha perdido totalmente el pleito.",
+     "El criterio del vencimiento subjetivo, según la conducta procesal de cada parte.",
+     "Un criterio de proporcionalidad entre las pretensiones ejercitadas."
+    ],
+    "correct": 1,
+    "clave": "Vencimiento objetivo.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "En un juicio ordinario, la demandante solicita 10.000 €. El juez, al dictar sentencia, condena al demandado a pagar 15.000 €, al considerar que la prueba acredita un daño mayor. ¿Qué tipo de incongruencia se produce?",
+    "options": [
+     "Incongruencia infra petita.",
+     "Incongruencia ultra petita.",
+     "Incongruencia extra petita.",
+     "Incongruencia por omisión parcial."
+    ],
+    "correct": 1,
+    "clave": "Incongruencia ultra petita.",
+    "apdo": "3.13",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "¿Cuál es uno de los cambios estructurales principales introducidos por la Ley Orgánica 1/2025?",
+    "options": [
+     "Crear nuevos Juzgados unipersonales para cada materia.",
+     "Convertir los Juzgados unipersonales en órganos colegiados (los Tribunales de Instancia)",
+     "Suprimir la figura de la oficina judicial.",
+     "Eliminar las Oficinas de Justicia en el municipio."
+    ],
+    "correct": 1,
+    "clave": "Los juzgados unipersonales se integran en órganos colegiados: los Tribunales de Instancia.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿Qué principio establece que el proceso, así como la determinación de su objeto dependen de las partes?",
+    "options": [
+     "Principio de oficialidad.",
+     "Principio dispositivo.",
+     "Principio de inmediación.",
+     "Principio de aportación de parte."
+    ],
+    "correct": 1,
+    "clave": "Principio dispositivo.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Un matrimonio con dos hijos menores presenta una demanda de divorcio contencioso solicitando medidas sobre custodia, visitas y pensión de alimentos. ¿A qué órgano corresponde conocer del asunto?",
+    "options": [
+     "Al Tribunal de Instancia — Sección Civil.",
+     "Al Tribunal de Instancia — Sección de Familia, Infancia y Capacidad.",
+     "Al Tribunal de Instancia — Sección Penal.",
+     "Al Tribunal de Instancia — Secciones de Violencia contra la Infancia y la Adolescencia."
+    ],
+    "correct": 1,
+    "clave": "Sección de Familia, Infancia y Capacidad del Tribunal de Instancia.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Según el artículo 39 LEC, el demandado podrá denunciar la falta de jurisdicción del tribunal ante el que se ha presentado la demanda por pertenecer el asunto a otro orden jurisdiccional:",
+    "options": [
+     "A través de la declinatoria.",
+     "A través del recurso de queja.",
+     "A través de la inhibitoria.",
+     "A través del recurso por defecto de jurisdicción."
+    ],
+    "correct": 0,
+    "clave": "Declinatoria.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Según el artículo 52.1 LEC, en los juicios sobre arrendamientos de inmuebles será territorialmente competente de forma imperativa:",
+    "options": [
+     "El tribunal del lugar en que esté sita la finca.",
+     "El tribunal del lugar del domicilio del demandado.",
+     "El tribunal del lugar del domicilio del demandante.",
+     "El tribunal del lugar de celebración del contrato de arrendamiento."
+    ],
+    "correct": 0,
+    "clave": "Lugar en que esté sita la finca.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Según los artículos 249 y 250 LEC, las demandas en las que se soliciten alimentos debidos por disposición legal o por otro título se tramitarán:",
+    "options": [
+     "A través del juicio verbal.",
+     "A través del juicio ordinario.",
+     "A través del procedimiento que corresponda por razón de la cuantía.",
+     "A través del juicio monitorio."
+    ],
+    "correct": 0,
+    "clave": "Juicio verbal, por razón de la materia.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "La ampliación del objeto procesal mediante reconvención:",
+    "options": [
+     "Forma parte de la demanda inicial.",
+     "Amplía el objeto procesal incorporando una pretensión del demandado.",
+     "Solo procede si la acción principal es de cuantía indeterminada.",
+     "No implica variación del objeto procesal."
+    ],
+    "correct": 1,
+    "clave": "Amplía el objeto procesal incorporando una pretensión del demandado.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Cuál de los siguientes es un acto de comunicación procesal?",
+    "options": [
+     "La providencia.",
+     "El emplazamiento.",
+     "El apud acta.",
+     "El recurso de casación."
+    ],
+    "correct": 1,
+    "clave": "El emplazamiento.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "El oficio como acto de comunicación tiene por objeto:",
+    "options": [
+     "Informar de una resolución judicial.",
+     "Convocar a una persona para que comparezca en un lugar, día y hora determinados.",
+     "Publicar una sentencia en el BOE.",
+     "Solicitar información, documentación o la práctica de una actuación necesaria en el procedimiento de un órgano judicial a otra autoridad, organismo público o entidad privada."
+    ],
+    "correct": 3,
+    "clave": "Pedir información, documentación o actuaciones a autoridades u organismos no judiciales o entidades.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Una empresa demanda a otra por incumplimiento contractual y solicita embargo preventivo alegando que la demandada está transfiriendo bienes a terceros. El juez solo podrá acordarlo si:",
+    "options": [
+     "La demandante acredita riesgo de insolvencia futura con sentencia firme.",
+     "Concurre apariencia de buen derecho y riesgo de frustración de la ejecución.",
+     "El demandado consiente expresamente.",
+     "Se haya presentado reconvención."
+    ],
+    "correct": 1,
+    "clave": "Apariencia de buen derecho y riesgo de frustración de la ejecución (peligro por la mora).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "¿Cuál de los siguientes NO es considerado un MASC reconocido dentro del sistema español de solución extrajudicial de conflictos?",
+    "options": [
+     "Mediación.",
+     "Conciliación.",
+     "Oferta vinculante confidencial.",
+     "Arbitraje de consumo de carácter obligatorio."
+    ],
+    "correct": 3,
+    "clave": "El arbitraje de consumo obligatorio no es un MASC.",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "La confidencialidad en mediación implica que:",
+    "options": [
+     "Lo dicho no puede usarse como prueba salvo excepciones contempladas en la ley.",
+     "Solo obliga a las partes, no al mediador.",
+     "Es renunciable unilateralmente.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Lo dicho no puede usarse como prueba, salvo las excepciones legales.",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "El objeto del proceso se determina por:",
+    "options": [
+     "Las conclusiones del Ministerio Fiscal.",
+     "La decisión del juez.",
+     "La contestación del demandado.",
+     "La pretensión deducida por el demandante."
+    ],
+    "correct": 3,
+    "clave": "La pretensión deducida por el demandante.",
+    "apdo": "1.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "¿Puede iniciarse un juicio ordinario sin la celebración de la audiencia previa contemplada en el artículo 414 LEC?",
+    "options": [
+     "No, en ningún caso.",
+     "Sí, es un trámite potestativo.",
+     "Sí, si así lo decide el Letrado de la Administración de Justicia.",
+     "Sí, cuando el demandado haya sido declarado en rebeldía procesal."
+    ],
+    "correct": 0,
+    "clave": "No, en ningún caso: la audiencia previa es una fase necesaria del ordinario.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Según el artículo 445 LEC tras su reforma por la LO 1/2025, ¿pueden solicitarse diligencias finales en el juicio verbal?",
+    "options": [
+     "Sí.",
+     "No, las diligencias finales solo están previstas para el juicio ordinario.",
+     "No, las diligencias finales únicamente pueden acordarse de oficio.",
+     "No, la LO 1/2025 ha suprimido las diligencias finales del articulado de la LEC."
+    ],
+    "correct": 0,
+    "clave": "Sí caben diligencias finales en el verbal, excepcionalmente (art. 435.2; art. 445 tras la LO 1/2025).",
+    "apdo": "3.6 / 3.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Según el artículo 477, apartados 3 y 4 LEC en su redacción vigente tras las reformas procesales de 2023, tratándose de un recurso de casación del que deba conocer la Sala Primera del Tribunal Supremo, ¿en cuál de los siguientes supuestos se considera que hay interés casacional?",
+    "options": [
+     "Cuando la sentencia recurrida resuelva puntos y cuestiones sobre los que exista jurisprudencia contradictoria de las Audiencias Provinciales.",
+     "Cuando la sentencia recurrida aplique normas que lleven menos de cinco años en vigor.",
+     "Cuando la sentencia recurrida se haya dictado en un proceso en el que sean parte personas aforadas.",
+     "Cuando la sentencia recurrida resuelva puntos y cuestiones sobre los que exista jurisprudencia contradictoria de los Tribunales de Instancia."
+    ],
+    "correct": 0,
+    "clave": "Jurisprudencia contradictoria de las Audiencias Provinciales.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Tasación de costas:",
+    "options": [
+     "La tasación de costas se practicará por el Juez que haya dictado la sentencia.",
+     "En todo tipo de procesos e instancias, la tasación de costas se practicará por el Letrado de la Administración de Justicia que hubiera conocido el proceso o recurso.",
+     "La práctica de la tasación de costas es competencia del Ministerio Fiscal.",
+     "La práctica de la tasación de costas es competencia del Procurador actuante."
+    ],
+    "correct": 1,
+    "clave": "El LAJ que conoció del proceso o recurso.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "Intervención de sujetos originariamente no demandantes ni demandados:",
+    "options": [
+     "No cabe en el proceso la intervención de sujetos no originariamente demandados.",
+     "Solo cabe si lo acepta el demandado.",
+     "Solo puede intervenir a instancia del Ministerio Fiscal.",
+     "El interviniente podrá, asimismo, utilizar los recursos que procedan contra las resoluciones que estime perjudiciales a su interés, aunque las consienta su litisconsorte."
+    ],
+    "correct": 3,
+    "clave": "El interviniente puede recurrir lo que le perjudique aunque lo consienta su litisconsorte (art. 13.3).",
+    "apdo": "1.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "En los supuestos de terminación del proceso por satisfacción extraprocesal o carencia sobrevenida del objeto y en los que se dicte auto:",
+    "options": [
+     "No cabe recurso alguno.",
+     "Cabe siempre recurso de apelación.",
+     "Cabe directamente recurso de casación.",
+     "Contra el auto que ordene la continuación del juicio no cabrá recurso alguno. Contra el que acuerde su terminación, cabrá recurso de apelación."
+    ],
+    "correct": 3,
+    "clave": "Contra el auto de continuación, ninguno; contra el de terminación, apelación (art. 22).",
+    "apdo": "3.13",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 8,
+  "code": "F26-B",
+  "date": "Febrero 2026",
+  "model": "Segunda semana · Modelo B",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Los errores no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Según el artículo 47 LEC tras su modificación por la LO 1/2025, ¿de qué asuntos conocen en primera instancia los jueces de paz?",
+    "options": [
+     "Asuntos civiles de cuantía no superior a 150 euros que no estén comprendidos en ninguno de los casos a los que, por razón de la materia, se refiere el artículo 250.1 LEC.",
+     "Asuntos civiles de cuantía no superior a 150 euros, siempre y cuando estén comprendidos en alguno de los casos a los que, por razón de la materia, se refiere el artículo 250.1 LEC.",
+     "Asuntos civiles de cuantía no superior a 90 euros que no estén comprendidos en ninguno de los casos a los que, por razón de la materia, se refiere el artículo 250.1 LEC.",
+     "Asuntos civiles que deban seguir la tramitación del juicio verbal por razón de la cuantía, cuando esta no exceda de 2.000 euros."
+    ],
+    "correct": 0,
+    "clave": "Hasta 150 € y fuera de las materias del art. 250.1 (art. 47).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Según el artículo 50.1 LEC, si el demandado es una persona física, ¿a qué tribunal le corresponderá la competencia territorial para conocer de la demanda, con carácter general?",
+    "options": [
+     "Al tribunal del domicilio del demandado y, si no lo tuviere en el territorio nacional, será juez competente el de su residencia en dicho territorio.",
+     "Al tribunal del domicilio del demandante y, si no lo tuviere en el territorio nacional, será juez competente el de su residencia en dicho territorio.",
+     "Al tribunal del lugar donde se encuentre el demandado dentro del territorio nacional.",
+     "Al tribunal del lugar del domicilio del demandado, al del lugar de su residencia o al del lugar donde se encuentre dentro del territorio nacional, a elección de la parte actora."
+    ],
+    "correct": 0,
+    "clave": "Fuero general: domicilio del demandado; si no lo tiene en España, su residencia (art. 50.1).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Según el artículo 84.1 LOPJ tras su modificación por la LO 1/2025, habrá un Tribunal de Instancia:",
+    "options": [
+     "En cada partido judicial.",
+     "En cada municipio.",
+     "En cada provincia.",
+     "En cada Comunidad Autónoma."
+    ],
+    "correct": 0,
+    "clave": "Uno en cada partido judicial (art. 84.1 LOPJ).",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "De acuerdo con lo establecido en la regla 4.ª del artículo 251 LEC, cuando la reclamación contenida en la demanda verse sobre el usufructo o la nuda propiedad, la cuantía del procedimiento:",
+    "options": [
+     "Se fijará atendiendo a la base imponible tributaria sobre la que gire el impuesto para la constitución o transmisión de estos derechos.",
+     "Se determinará conforme a los precios corrientes en el mercado.",
+     "Será la vigésima parte del valor de los bienes.",
+     "Se considerará indeterminada."
+    ],
+    "correct": 0,
+    "clave": "La base imponible del impuesto de constitución o transmisión (art. 251.4.ª).",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿Cuál de los siguientes principios rige en el proceso judicial en España?",
+    "options": [
+     "Principio de oportunidad.",
+     "Principio de legalidad.",
+     "Principio de discrecionalidad.",
+     "Principio de conveniencia."
+    ],
+    "correct": 1,
+    "clave": "Principio de legalidad.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Tienen capacidad para ser parte en un proceso:",
+    "options": [
+     "Solo a las personas físicas mayores de edad.",
+     "Los menores no emancipados.",
+     "Los españoles de origen, con exclusión de los nacionalizados.",
+     "Únicamente a las personas jurídicas privada."
+    ],
+    "correct": 1,
+    "clave": "Los menores no emancipados (como personas físicas, tienen capacidad para ser parte).",
+    "apdo": "1.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "La legitimación procesal hace referencia a:",
+    "options": [
+     "La relación entre las partes y el objeto litigioso que justifica su intervención.",
+     "La aptitud para ser parte en el proceso.",
+     "La competencia del tribunal.",
+     "La imparcialidad del juez."
+    ],
+    "correct": 0,
+    "clave": "La relación entre las partes y el objeto litigioso que justifica su intervención.",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Una empresa demanda a un proveedor por incumplimiento contractual y, junto con la demanda, solicita medidas cautelares de embargo preventivo sobre sus cuentas bancarias. Tras la celebración de la comparecencia del art. 734 LEC, el juez dicta auto DENEGANDO íntegramente las medidas cautelares, por entender que no se acredita el fumus boni juris ni el periculum in mora. La parte actora quiere recurrir dicho auto mediante reposición ante el mismo juez. Conforme a la LEC, ¿qué recurso procede?",
+    "options": [
+     "Reposición, porque es un auto dictado por el juez durante la tramitación.",
+     "Reposición y, en su caso, queja ante la Audiencia Provincial.",
+     "Apelación, porque el auto que deniega medidas cautelares es apelable directamente.",
+     "No cabe recurso alguno, ya que la denegación no es recurrible."
+    ],
+    "correct": 2,
+    "clave": "Apelación directamente.",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "En un desahucio por falta de pago, la actora pide solo la restitución de la vivienda. La sentencia, además de acordar el lanzamiento, impone al demandado una indemnización no reclamada. ¿Qué tipo de incongruencia se produce?",
+    "options": [
+     "Incongruencia extra petita.",
+     "Incongruencia infra petita.",
+     "Incongruencia ultra petita.",
+     "Incongruencia por pronunciamiento omitido."
+    ],
+    "correct": 0,
+    "clave": "Incongruencia extra petita.",
+    "apdo": "3.13",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "La renuncia a la pretensión por una parte debe resolverse:",
+    "options": [
+     "Por decreto del Letrado de la Administración de Justicia.",
+     "Por auto.",
+     "Por sentencia.",
+     "Mediante providencia motivada."
+    ],
+    "correct": 2,
+    "clave": "Por sentencia absolutoria (art. 20.1).",
+    "apdo": "3.13",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Están exentas de MASC previo obligatorio:",
+    "options": [
+     "Las reclamaciones inferiores a 3.000 €.",
+     "La tutela de derechos fundamentales.",
+     "Los procesos monitorios.",
+     "Las acciones de responsabilidad contractual."
+    ],
+    "correct": 1,
+    "clave": "La tutela de derechos fundamentales.",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Las acciones relativas a la tutela sumaria de la posesión:",
+    "options": [
+     "Son competencia exclusiva del juicio ordinario.",
+     "Deben tramitarse mediante proceso monitorio.",
+     "Se tramitan por juicio verbal.",
+     "Únicamente proceden en arbitraje."
+    ],
+    "correct": 2,
+    "clave": "Juicio verbal.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "La falta de intento de MASC previo, siendo preceptivo, produce:",
+    "options": [
+     "Inadmisión de la demanda.",
+     "Caducidad de la acción.",
+     "Subsanación por el Letrado de la Administración de Justicia en 10 días.",
+     "Archivo automático."
+    ],
+    "correct": 0,
+    "clave": "Inadmisión de la demanda.",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Entre las medidas cautelares típicas está:",
+    "options": [
+     "La incautación penal preventiva.",
+     "La administración judicial.",
+     "La diligencia preliminar de declaración.",
+     "La ejecución provisional inmediata."
+    ],
+    "correct": 1,
+    "clave": "La administración judicial.",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Para que sean admisibles, las diligencias preliminares deben:",
+    "options": [
+     "Ser estrictamente necesarias para preparar la demanda.",
+     "Sustituir la carga de la prueba del actor.",
+     "Probar el fondo del asunto antes del proceso.",
+     "Sustituir a las medidas cautelares."
+    ],
+    "correct": 0,
+    "clave": "Ser necesarias para preparar la demanda.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "No puede haber acumulación cuando:",
+    "options": [
+     "La acumulación generaría un cambio de procedimiento.",
+     "El proceso principal está en ejecución provisional.",
+     "La acumulación provoque alteración de la competencia objetiva.",
+     "Los demandados no se identifiquen plenamente."
+    ],
+    "correct": 2,
+    "clave": "No cabe si altera la competencia objetiva.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Un arbitraje civil domiciliado en la Comunidad Autónoma finaliza con un laudo. Una parte quiere solicitar la anulación del laudo. ¿Qué órgano es competente?",
+    "options": [
+     "Tribunal de Instancia.",
+     "Audiencia Provincial.",
+     "Sala de lo Civil y Penal del Tribunal Superior de Justicia.",
+     "Tribunal Supremo."
+    ],
+    "correct": 2,
+    "clave": "Sala de lo Civil y Penal del TSJ.",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Un pasajero solicita a una compañía aérea una indemnización por un retraso de más de tres horas, al amparo del Reglamento (CE) 261/2004. ¿Qué sección jurisdiccional resulta competente?",
+    "options": [
+     "Civil.",
+     "Mercantil.",
+     "Contencioso-administrativa.",
+     "Arbitral."
+    ],
+    "correct": 0,
+    "clave": "Sección Civil.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En un juicio verbal por cuantía inferior a 2.000 €, el demandado quiere formular reconvención por 3.000 €. ¿Qué ocurre con la postulación?",
+    "options": [
+     "Nadie necesita abogado/procurador.",
+     "Ambas partes deben intervenir con abogado y procurador.",
+     "Solo el demandado debe ir asistido.",
+     "Depende del juez."
+    ],
+    "correct": 1,
+    "clave": "Ambas partes, con abogado y procurador.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Cuando el domicilio facilitado por la parte resulta erróneo y no permite practicar la notificación, ¿cómo debe proceder el tribunal?",
+    "options": [
+     "El tribunal debe acudir directamente a edictos.",
+     "El tribunal debe activar mecanismos de averiguación domiciliaria (Padrón, AEAT, DGT, etc.).",
+     "Se considera válido el intento y se sigue el trámite.",
+     "El demandante pierde su derecho de acción."
+    ],
+    "correct": 1,
+    "clave": "Averiguación domiciliaria (Padrón, AEAT, DGT…) antes de acudir a los edictos.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "María, jueza que conoce de un procedimiento civil, ha dictado sentencia oral en un juicio verbal. Lucía, abogada de la parte demandada, tiene intención de interponer recurso contra dicha resolución. ¿A partir de cuándo comienza a computarse el plazo para recurrir?",
+    "options": [
+     "El plazo para recurrir empezará a contar desde la notificación de la sentencia redactada por escrito.",
+     "El plazo para recurrir empezará a contar desde que la resolución fue pronunciada oralmente durante la vista del juicio verbal.",
+     "El plazo para recurrir empezará a contar desde que la LAJ entregue copia del acta de la vista, aun sin haberse facilitado la grabación.",
+     "El plazo para recurrir empezará a contar desde la notificación al Ministerio Fiscal del acta sucinta en la que conste el fallo emitido por la jueza."
+    ],
+    "correct": 0,
+    "clave": "Desde la notificación de la sentencia redactada por escrito.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "Daniel, procurador en un procedimiento civil, desea llevar a cabo actuaciones materiales propias de la fase de ejecución. ¿Es necesario que dichas actuaciones le sean delegadas expresamente por el órgano judicial?",
+    "options": [
+     "Podrá realizar las actuaciones materiales propias de la ejecución que le hayan sido expresamente delegadas por el letrado o la letrada de la Administración de Justicia, dentro de los límites y supuestos establecidos.",
+     "Podrá realizar las actuaciones materiales propias de la ejecución que le hayan sido expresamente delegadas por el juez, la jueza o el tribunal, dentro de los límites y supuestos establecidos.",
+     "Podrá realizar las actuaciones materiales propias de la ejecución que le hayan sido expresamente delegadas por el abogado o la abogada que dirija el procedimiento, dentro de los límites y supuestos establecidos.",
+     "Podrá realizar las actuaciones materiales propias de la ejecución sin necesidad de delegación expresa alguna por parte de la autoridad judicial."
+    ],
+    "correct": 1,
+    "clave": "Las actuaciones de ejecución que le haya delegado expresamente el juez o tribunal.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 9,
+  "code": "S26",
+  "date": "Septiembre 2026",
+  "model": "Convocatoria ordinaria",
+  "rule": "20 preguntas + 2 de reserva 4 opciones 60 minutos Sin material Acierto +0,50 Los errores no restan",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Conforme al artículo 4 LEC, la Ley de Enjuiciamiento Civil tiene carácter:",
+    "options": [
+     "Principal y preferente en todos los procesos del orden jurisdiccional penal.",
+     "Estrictamente limitado a los procesos del orden jurisdiccional civil.",
+     "Supletorio en los procesos penales, contencioso-administrativos, laborales y militares.",
+     "Subsidiario únicamente respecto de los procesos del orden jurisdiccional social."
+    ],
+    "correct": 2,
+    "clave": "Supletorio en los procesos penales, contencioso-administrativos, laborales y militares (art. 4).",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Según los artículos 214.4 y 215.5 LEC, contra los autos o decretos que decidan sobre la aclaración, rectificación, subsanación o complemento de otra resolución:",
+    "options": [
+     "Cabe recurso de reposición.",
+     "Cabe recurso de apelación.",
+     "Cabe recurso de revisión.",
+     "No cabe recurso alguno, sin perjuicio de los recursos que procedan, en su caso, contra la resolución aclarada, rectificada, subsanada o completada."
+    ],
+    "correct": 3,
+    "clave": "Ninguno, sin perjuicio de recurrir la resolución principal.",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Si la parte demandada en un juicio verbal de reclamación de cantidad propone la declinatoria por falta de competencia territorial:",
+    "options": [
+     "Podrá proponerla ante el tribunal del domicilio del demandado, aunque éste no sea el mismo Tribunal que esté conociendo del pleito.",
+     "Si la declinatoria es estimada, inmediatamente se remitirán las actuaciones el Tribunal competente, el cual, a su vez, podrá declarar de oficio su falta de competencia territorial.",
+     "El plazo para proponer declinatoria es de veinte días, coincidiendo con el plazo para contestar la demanda.",
+     "La proposición de declinatoria no tiene como efecto la suspensión del plazo para contestar la demanda."
+    ],
+    "correct": 0,
+    "clave": "Puede presentarse ante el tribunal del domicilio del demandado.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "El principio de igualdad de armas:",
+    "options": [
+     "Exige que las partes conozcan las alegaciones de las otras partes, a los efectos de poder hacer las suyas.",
+     "No rige en los procesos especiales en los que está presente un interés público.",
+     "Exige que las partes dispongan de los mismos medios para defender sus respectivas posiciones en el proceso, correspondiéndoles idénticas facultades y cargas de alegación, prueba e impugnación.",
+     "Obliga a la parte a ser asistida por abogado en los procesos en los que no es preceptiva dicha asistencia si la parte contraria está personada con asistencia letrada, de forma que se acordará la suspensión del proceso hasta que se verifique que ambas partes son asistidas por abogado."
+    ],
+    "correct": 2,
+    "clave": "Mismos medios, facultades y cargas de alegación, prueba e impugnación.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Diga cuál de las siguientes afirmaciones es falsa:",
+    "options": [
+     "Las corporaciones, asociaciones y fundaciones de interés público no gozan de capacidad para ser parte en un proceso civil.",
+     "En los procesos sobre adaptación de medidas judiciales de apoyo a las personas con discapacidad, nulidad matrimonial, sustracción internacional de menores y determinación e impugnación de la filiación, siempre será parte el Ministerio fiscal.",
+     "Las comunidades de propietarios de bienes, que son entes sin personalidad jurídica, gozan de capacidad para ser parte.",
+     "Los menores de edad no emancipados tienen capacidad para comparecer en juicio según la LEC."
+    ],
+    "correct": 0,
+    "clave": "Es falso que corporaciones, asociaciones y fundaciones de interés público no tengan capacidad para ser parte.",
+    "apdo": "1.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Juan vende a Elena un inmueble vivienda de 120 m2 en el centro de Valencia, el cual está siendo, en el momento de la compraventa, objeto de litigio pues Andrea reclama la propiedad de dicho inmueble al haber sido adquirente del mismo vendedor y con anterioridad a Juan. Señale la respuesta correcta.",
+    "options": [
+     "Elena, obligatoriamente, deberá comunicar la compraventa al Tribunal que conozca del asunto y solicitar que se le tenga como parte en la posición que ocupaba Juan.",
+     "Elena podrá solicitar al Tribunal que conozca del asunto que se le tenga como parte en la posición que ocupaba Juan.",
+     "Solicitada la sucesión procesal, la parte contraria no podrá, en ningún caso, oponerse a la misma.",
+     "La solicitud de sucesión procesal inter vivos no suspenderá el proceso."
+    ],
+    "correct": 1,
+    "clave": "El adquirente podrá pedir que se le tenga como parte (art. 17).",
+    "apdo": "1.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Su cliente es víctima de la ocupación por terceros de su segunda residencia desde hace diez meses. Hasta ahora ha estado intentando convencer a las personas que han ocupado su vivienda mediante conversaciones telefónicas o personándose él mismo en la vivienda para tratar el asunto y conseguir que abandonasen la vivienda sin mayores conflictos. Comprobado su fracaso en estos intentos de negociación, acude a su consulta y usted decide que el cauce más adecuado es el de formular demanda para la tutela sumaria de la tenencia o de la posesión de una cosa o derecho por quien haya sido despojado de ellas o perturbado en su disfrute (art. 250.1.4.º LEC). Indique la respuesta correcta:",
+    "options": [
+     "Puede interponer demanda contra la persona ocupante directamente, sin acudir previamente a MASC.",
+     "Dada la cercanía para que se cumpla el año desde la ocupación de la vivienda puede enviar un burofax al ocupante para interrumpir la prescripción de modo que reinicie el cómputo de dicho plazo para presentar la demanda.",
+     "Decidirá el MASC más adecuado al caso e invitará a la contraparte a negociar, pues resulta preceptivo en este caso con carácter previo a la presentación de la demanda.",
+     "Solo podrá acudir al MASC consistente en una conciliación ante el juez/a de paz dado que es el único tipo de MASC que le permitiría suspender el plazo para presentar la demanda."
+    ],
+    "correct": 0,
+    "clave": "Puede demandar directamente, sin MASC previo.",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Durante la celebración de la audiencia previa en un procedimiento de juicio ordinario, propone una testifical que es denegada por el juez.",
+    "options": [
+     "Inmediatamente deberá formular protesta al efecto de poder practicar la prueba denegada en la segunda instancia.",
+     "Para poder practicar en segunda instancia la prueba testifical denegada en la audiencia previa existe como único requisito la formulación del recurso de reposición.",
+     "Podrá formular recurso de reposición oral en ese momento que se sustanciará y resolverá en el plazo de cinco días, con suspensión del acto de la audiencia previa.",
+     "Deberá formular protesta únicamente si es desestimado el recurso de reposición oral, que se sustanciará y resolverá en el propio acto, al efecto de poder practicar la prueba denegada en la segunda instancia."
+    ],
+    "correct": 3,
+    "clave": "Reposición, resuelta en el acto; si se desestima, protesta para la segunda instancia.",
+    "apdo": "3.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "La falta de jurisdicción del tribunal:",
+    "options": [
+     "Es un defecto subsanable.",
+     "Debe ser apreciada de oficio y determina la inadmisión o archivo.",
+     "Solo puede alegarla el demandado.",
+     "No afecta a la validez del proceso."
+    ],
+    "correct": 1,
+    "clave": "Se aprecia de oficio y lleva a la inadmisión o al archivo.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Las costas procesales se impondrán, con carácter general, según el criterio de:",
+    "options": [
+     "Equidad del tribunal.",
+     "Vencimiento objetivo.",
+     "Complejidad del asunto.",
+     "Conducta procesal del demandado."
+    ],
+    "correct": 1,
+    "clave": "Vencimiento objetivo.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "La Ley Orgánica 1/2025:",
+    "options": [
+     "Ha suprimido las Audiencias Provinciales.",
+     "Ha eliminado los antiguos Juzgados unipersonales, integrando a los jueces y magistrados que servían en ellos en los nuevos Tribunales de Instancia.",
+     "Ha suprimido el Tribunal Supremo.",
+     "Ha unificado todos los órdenes jurisdiccionales."
+    ],
+    "correct": 1,
+    "clave": "Los juzgados unipersonales se integran en órganos colegiados: los Tribunales de Instancia.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "Según la redacción vigente del artículo 47 LEC, los jueces y juezas de paz conocen en primera instancia de asuntos civiles:",
+    "options": [
+     "De cuantía hasta 300 euros, cualquiera que sea la materia.",
+     "De cuantía hasta 150 euros, siempre que no estén comprendidos en los casos del artículo 250.1 LEC.",
+     "De cuantía hasta 150 euros, incluso si son del artículo 250.1 LEC.",
+     "Solo cuando las partes se sometan expresamente a ellos."
+    ],
+    "correct": 1,
+    "clave": "Hasta 150 € y fuera de las materias del art. 250.1 (art. 47).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Según el artículo 342.3 LEC, cuando un perito de designación judicial acepta el encargo:",
+    "options": [
+     "Tiene un mes para pedir la provisión de fondos que considere necesaria.",
+     "Deberá esperar a la sentencia de la primera instancia para saber cuánto puede solicitar en concepto de provisión de fondos.",
+     "Puede solicitar la provisión de fondos que considere necesaria dentro de los tres días siguientes a su nombramiento.",
+     "No puede solicitar provisión de fondos."
+    ],
+    "correct": 2,
+    "clave": "Puede pedir la provisión de fondos en los 3 días siguientes al nombramiento (art. 342.3).",
+    "apdo": "3.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Según el artículo 510 LEC, ¿en cuál de los siguientes supuestos puede solicitarse la revisión de una sentencia firme?",
+    "options": [
+     "Discrepancia con la valoración jurídica o con la reconstrucción de los hechos realizada por el tribunal en la sentencia.",
+     "Existencia de jurisprudencia contradictoria o contravención de la doctrina jurisprudencial del Tribunal Supremo.",
+     "Obtención de documentos decisivos de los que no se pudo disponer en su momento por fuerza mayor o por obra de la parte favorecida por la sentencia.",
+     "Cualquier error material en que hubiera incurrido la sentencia."
+    ],
+    "correct": 2,
+    "clave": "Documentos decisivos no aportados por fuerza mayor o por obra de la parte favorecida (art. 510).",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Se ha cometido un delito de lesiones en el ámbito de la violencia de género, del cual ha conocido la Sección de Violencia sobre la Mujer del Tribunal de Instancia de Collado Villalba (Madrid), población en la que tenía su domicilio de la víctima, incoando procedimiento en el que resulta investigado el agresor, marido de aquella. Ambos estaban separados de hecho. Transcurridos 20 días, la víctima presentó demanda de divorcio. ¿Ante qué órgano judicial?",
+    "options": [
+     "Debió presentarla ante la Sección de Familia, Infancia y Capacidad del Tribunal de Instancia del último domicilio conyugal.",
+     "Pudo presentarla, indistintamente, ante la Sección de Violencia sobre la Mujer del Tribunal de Instancia de Collado Villalba (Madrid) o ante la Sección de Familia, Infancia y Capacidad del Tribunal de Instancia del último domicilio conyugal.",
+     "Debió presentarla, necesariamente, ante la Sección de Violencia sobre la Mujer del Tribunal de Instancia de Collado Villalba (Madrid).",
+     "Debió presentarla, necesariamente, ante la Sección de Violencia sobre la Mujer del Tribunal de Instancia del último domicilio conyugal."
+    ],
+    "correct": 2,
+    "clave": "Necesariamente ante la Sección de Violencia sobre la Mujer que conoce del proceso penal.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "No es un requisito para la acumulación de procesos.",
+    "options": [
+     "Que entre los objetos de los procesos de cuya acumulación se trate exista tal conexión que, de seguirse por separado, pudieren dictarse sentencias con pronunciamientos o fundamentos contradictorios, incompatibles o mutuamente excluyentes.",
+     "Que entre las acciones exista un nexo por razón del título o causa de pedir.",
+     "Que la sentencia que haya de recaer en uno de los procesos pueda producir efectos prejudiciales en el otro.",
+     "Que la competencia territorial del tribunal que conozca del proceso más moderno no tenga en la Ley carácter inderogable para las partes."
+    ],
+    "correct": 1,
+    "clave": "El nexo por razón del título o causa de pedir es requisito de la acumulación de acciones, no de procesos.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Es preceptiva la intervención de letrado (señale la respuesta correcta):",
+    "options": [
+     "En los juicios verbales cuya determinación se haya efectuado por razón de la cuantía y ésta no exceda de 2.000 euros.",
+     "Para la petición inicial de los procedimientos monitorios conforme a lo previsto en esta Ley.",
+     "En el escrito que se remita a la parte contraria, en vía no jurisdiccional, previa a la presentación de la demanda, como oferta vinculante confidencial (MASC).",
+     "En los escritos que tengan por objeto acreditar ante la Oficina judicial o Tribunal el cumplimiento de las actividades materiales del proceso de ejecución que les hayan sido expresamente delegadas a los procuradores por el juez, jueza o Tribunal en los términos previstos por la ley, sin perjuicio de la obligación de informar de su presentación a la dirección letrada del procedimiento."
+    ],
+    "correct": 2,
+    "clave": "En la oferta vinculante confidencial (MASC).",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Señale la respuesta incorrecta:",
+    "options": [
+     "Cuando el allanamiento sea total tras la presentación de la demanda y el consiguiente traslado a la parte demandada, la resolución judicial al que ponga término al procedimiento gozará de fuerza de cosa juzgada.",
+     "En caso de desistimiento tras la presentación de la demanda, la resolución que dicte el Tribunal poniendo término al proceso no gozará de la fuerza de cosa juzgada.",
+     "La renuncia del demandante comportará que el tribunal dicte, si estima admisible el abandono del objeto, una resolución con fuerza de cosa juzgada.",
+     "Si se da el allanamiento parcial, la resolución que dicte el Tribunal poniendo término a esa parte del proceso no gozará de fuerza de cosa juzgada en ninguna de sus partes."
+    ],
+    "correct": 3,
+    "clave": "Es incorrecto que el auto de allanamiento parcial no tenga fuerza de cosa juzgada.",
+    "apdo": "3.13",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "La Audiencia Provincial de Valencia dicta un auto por el que se le deniega la tramitación del recurso de casación.",
+    "options": [
+     "Dicha resolución no es susceptible de recurso alguno.",
+     "Podrá recurrir dicho auto ante la Sala de lo Civil y Penal del Tribunal Superior de justicia de la Comunidad Valenciana.",
+     "Cabrá interponer recurso de queja que resolverá la Sala Primera del Tribunal Supremo, salvo que se trate de un proceso de desahucio de finca urbana y rústica y la sentencia que procediera dictar careciese de cosa juzgada.",
+     "En todo caso cabrá interponer recurso de queja que resolverá la Sala Primera del Tribunal Supremo."
+    ],
+    "correct": 2,
+    "clave": "Recurso de queja ante la Sala 1.ª del TS (salvo desahucios cuya sentencia carezca de cosa juzgada).",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Ha solicitado usted la tasación de costas en un procedimiento en el que le han estimado íntegramente la demanda, habiendo sido tasadas oportunamente por el/la LAJ.",
+    "options": [
+     "El condenado al pago podrá solicitar la exoneración de dicho pago, o bien su moderación, si formuló propuesta a la parte contraria en cualquiera de los posibles MASC, dicha propuesta no resultó aceptada y la resolución judicial que ha puesto fin al proceso coincide sustancialmente con el contenido de dicha propuesta.",
+     "En el caso anterior, debido a la vigencia de la confidencialidad en este momento procesal, no podrá aportar, junto con la solicitud, la documentación íntegra referida a la propuesta formulada.",
+     "En caso de impugnación de la tasación de las costas con estimación total o parcial de la misma, se impondrán, en todo caso, las costas del incidente a la parte defendida por el abogado cuyos honorarios se hubieran considerado excesivos o indebidos.",
+     "La parte contraria podrá impugnar la tasación de costas alegando, que una partida de honorarios es, bien indebida, o bien excesiva, sin que le resulte posible alegar ambas, ni siquiera subsidiariamente una de la otra."
+    ],
+    "correct": 0,
+    "clave": "El condenado puede pedir la exoneración o moderación si la sentencia coincide sustancialmente con su propuesta MASC rechazada.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 21,
+    "stem": "En relación con la audiencia al rebelde involuntario, señale la afirmación que considere correcta:",
+    "options": [
+     "Está legitimado para instar la audiencia al rebelde involuntario el demandado que haya permanecido en rebeldía la mayor parte del procedimiento.",
+     "Procederá cuando la citación o emplazamiento si hubiesen practicado por cédula, pero esta no hubiese llegado a poder del demandado, incluso por causa imputable al mismo, provocando desconocimiento de la demanda y del pleito.",
+     "La competencia para conocer de la demanda de rescisión corresponde siempre al Tribunal que hubiera dictado la sentencia firme que se pretende rescindir, aunque no coincida con el Tribunal que conoció del asunto en primera instancia.",
+     "La rescisión de sentencia firme a instancia del demandado rebelde solo procederá si se solicita dentro del plazo de 10 días a partir de la notificación de la sentencia firme si dicha notificación se le ha practicado personalmente al demandado rebelde."
+    ],
+    "correct": 2,
+    "clave": "Es competente el tribunal que dictó la sentencia firme que se pretende rescindir.",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 22,
+    "stem": "Señale cuál de las siguientes afirmaciones NO es correcta.",
+    "options": [
+     "Cuando el órgano judicial inadmita el recurso, el recurrente que haya depositado la cantidad de dinero procedente para recurrir, perderá dicho depósito.",
+     "Es un requisito general para la admisión de los recursos que no haya transcurrido el plazo legalmente establecido para interponer el recurso, que se contará desde el día siguiente al de la notificación de la resolución que se recurra o, en su caso, a la notificación de su aclaración o complemento, o bien de la denegación de éstas, aunque esta última notificación se haya producido trascurrido el plazo para recurrir contado desde la notificación de la resolución a impugnar.",
+     "Es un requisito general para la admisión de los recursos que la resolución que se pretende impugnar, necesariamente, haya producido gravamen a la parte recurrente.",
+     "Es un requisito general para la admisión de los recursos que se haya constituido el depósito para recurrir, salvo en caso de que se recurran resoluciones interlocutorias."
+    ],
+    "correct": 3,
+    "clave": "Es incorrecto que no haga falta depósito para recurrir resoluciones interlocutorias.",
+    "apdo": "5.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ }
+]

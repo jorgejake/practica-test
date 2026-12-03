@@ -1,0 +1,1360 @@
+[
+ {
+  "id": "c-k-1.1-01",
+  "apdo": "1.1",
+  "stem": "Carmen y Andrés inician su divorcio cuando su hijo Óscar, con una discapacidad intelectual, tiene ya 19 años y sigue conviviendo con su madre. ¿Puede la sentencia de divorcio establecer las medidas de apoyo de Óscar?",
+  "options": [
+   "Sí, porque Óscar convive con su madre y depende de ella.",
+   "No: hace falta un expediente independiente de provisión de apoyos.",
+   "Sí, si lo pide cualquiera de los cónyuges o el Ministerio Fiscal."
+  ],
+  "correct": 1,
+  "clave": "El art. 91.2 CC solo alcanza a los hijos comunes de 16 a 18 años. Si el hijo ya es mayor de edad al iniciarse la crisis, el juez de familia no puede pronunciarse, aunque conviva o dependa de un progenitor: expediente independiente de jurisdicción voluntaria o proceso de provisión de apoyos.",
+  "pagina": 9,
+  "cita": "Si el hijo ya es mayor de edad al iniciarse la crisis, el juez de familia no puede pronunciarse: hay que acudir a un expediente independiente de jurisdicción voluntaria"
+ },
+ {
+  "id": "c-k-1.1-02",
+  "apdo": "1.1",
+  "stem": "En 2023 se constituyó judicialmente una curatela a favor de Rosario. Según el art. 268 CC, ¿en qué plazo máximo debe revisarse periódicamente esa medida de apoyo?",
+  "options": [
+   "En 3 años o, excepcionalmente y de forma motivada, hasta 6.",
+   "En 1 año o, excepcionalmente y de forma motivada, hasta 3.",
+   "En 5 años o, excepcionalmente y de forma motivada, hasta 10."
+  ],
+  "correct": 0,
+  "clave": "Las medidas judiciales de apoyo se revisan periódicamente en un plazo máximo de 3 años o, excepcionalmente y de forma motivada, de hasta 6 (art. 268 CC), y en todo caso ante cualquier cambio de situación. El plazo de 1 año es el de resolución de la revisión transitoria de las antiguas tutelas.",
+  "pagina": 8,
+  "cita": "Revisión de las medidas judiciales: periódicamente, en un plazo máximo de 3 años o, excepcionalmente y de forma motivada, de hasta 6 años (art. 268)"
+ },
+ {
+  "id": "c-k-1.1-03",
+  "apdo": "1.1",
+  "stem": "Don Emilio, de 82 años, vive en una residencia privada en virtud de un contrato y necesita una curatela. Su familia propone que se nombre curadora a la directora de la residencia. ¿Es posible?",
+  "options": [
+   "Sí, pero solo como curadora asistencial, nunca representativa.",
+   "Sí, si el juez lo motiva por no haber familiares dispuestos.",
+   "No, porque le presta servicios residenciales por contrato."
+  ],
+  "correct": 2,
+  "clave": "No pueden ejercer ninguna medida de apoyo quienes, en virtud de una relación contractual, presten a la persona servicios asistenciales, residenciales o análogos (art. 250 in fine CC): ni la residencia ni el cuidador contratado.",
+  "pagina": 8,
+  "cita": "no pueden ejercer ninguna medida de apoyo quienes, en virtud de una relación contractual, presten a la persona servicios asistenciales, residenciales o análogos (art. 250 in fine)"
+ },
+ {
+  "id": "c-k-1.2-01",
+  "apdo": "1.2",
+  "stem": "Elvira otorgó en escritura pública un poder preventivo a favor de su marido, Tomás, sin incluir ninguna previsión para el caso de ruptura. Dos años después se divorcian. ¿Qué ocurre con el poder?",
+  "options": [
+   "Sigue vigente hasta que Elvira lo revoque ante notario.",
+   "Cesa por el divorcio, al no haber dispuesto Elvira otra cosa.",
+   "Sigue vigente hasta que se constituya una curatela a su favor."
+  ],
+  "correct": 1,
+  "clave": "Los poderes preventivos otorgados a favor del cónyuge o pareja de hecho cesan por la separación, el divorcio o la ruptura, salvo que el poderdante disponga otra cosa (art. 258 CC).",
+  "pagina": 12,
+  "cita": "Si se otorgaron a favor del cónyuge o pareja de hecho, cesan por la separación, el divorcio o la ruptura, salvo que el poderdante disponga otra cosa."
+ },
+ {
+  "id": "c-k-1.2-02",
+  "apdo": "1.2",
+  "stem": "Julián designó en escritura pública de autocuratela a su sobrina Marta como curadora. Años después se tramita la provisión judicial de apoyos para Julián. ¿Qué valor tiene esa propuesta para el juez?",
+  "options": [
+   "Le vincula, salvo circunstancias graves desconocidas o sobrevenidas.",
+   "Es orientativa: prevalece el orden legal de llamamientos del art. 276.",
+   "Le vincula siempre, sin que pueda apartarse de ella en ningún caso."
+  ],
+  "correct": 0,
+  "clave": "La propuesta de autocuratela vincula al juez (art. 272 CC), que solo puede apartarse de ella motivadamente si hay circunstancias graves desconocidas por quien la hizo o variación de las que tuvo en cuenta.",
+  "pagina": 13,
+  "cita": "La propuesta vincula al juez (art. 272), que solo puede apartarse de ella motivadamente si existen circunstancias graves desconocidas por quien la hizo o variación de las que tuvo en cuenta."
+ },
+ {
+  "id": "c-k-1.2-03",
+  "apdo": "1.2",
+  "stem": "Aurora otorga ante notario un poder a favor de su hijo Daniel «solo para el caso de que llegue a necesitar apoyo». Años después, Daniel quiere utilizarlo. ¿Cómo se acredita que ha surgido la necesidad de apoyo?",
+  "options": [
+   "Mediante resolución judicial que declare la necesidad de apoyo.",
+   "Mediante la previa inscripción de la discapacidad en el Registro Civil.",
+   "Como previera Aurora; para garantizarlo, acta notarial con informe pericial."
+  ],
+  "correct": 2,
+  "clave": "En el poder preventivo puro o de eficacia diferida (art. 257 CC) la necesidad de apoyo se acredita como haya previsto el poderdante; para garantizarlo, el notario autoriza, a solicitud del apoderado, un acta con su juicio y un informe pericial. No requiere ratificación judicial.",
+  "pagina": 12,
+  "cita": "La necesidad se acredita como haya previsto el poderdante; para garantizarlo, el notario autoriza, a solicitud del apoderado, un acta notarial con su juicio y un informe pericial."
+ },
+ {
+  "id": "c-k-1.3-01",
+  "apdo": "1.3",
+  "stem": "Ignacio se marcha a trabajar a Chile y confiere a su prima Sara un mandato «para administrar todos mis bienes», sin más precisión. Sara recibe una buena oferta y quiere vender un piso de Ignacio. ¿Puede hacerlo con ese mandato?",
+  "options": [
+   "Sí, porque el mandato comprende todos los bienes del mandante.",
+   "No, porque para enajenar se necesita mandato expreso.",
+   "Sí, siempre que la venta resulte ventajosa para el mandante."
+  ],
+  "correct": 1,
+  "clave": "El mandato concebido en términos generales solo comprende actos de administración; para transigir, enajenar, hipotecar o cualquier acto de riguroso dominio se necesita mandato expreso (art. 1713 CC).",
+  "pagina": 15,
+  "cita": "Para transigir, enajenar, hipotecar o cualquier acto de riguroso dominio se necesita mandato expreso."
+ },
+ {
+  "id": "c-k-1.3-02",
+  "apdo": "1.3",
+  "stem": "Nuria encarga a Pablo que compre un cuadro por su cuenta. Pablo lo compra al anticuario Ramiro actuando en nombre propio, sin revelar el encargo, y no paga el precio. ¿Contra quién tiene acción Ramiro?",
+  "options": [
+   "Contra Nuria, por ser la verdadera interesada en la compra.",
+   "Contra Nuria y Pablo, que responden solidariamente del precio.",
+   "Contra Pablo, que es quien queda obligado frente a él."
+  ],
+  "correct": 2,
+  "clave": "En el mandato sin representación el mandatario actúa en nombre propio y queda obligado él frente al tercero: el mandante no tiene acción contra el tercero ni este contra el mandante (art. 1717 CC).",
+  "pagina": 16,
+  "cita": "la relación jurídica directa se da entre el mandatario y el tercero; el mandante no tiene acción contra el tercero ni este contra el mandante"
+ },
+ {
+  "id": "c-k-1.4-01",
+  "apdo": "1.4",
+  "stem": "Benito, mandatario de doña Amparo para vender una finca, la vende a Lorenzo ignorando que doña Amparo había fallecido dos días antes. Lorenzo tampoco lo sabía. ¿Qué eficacia tiene la venta?",
+  "options": [
+   "Es válida y surte todos sus efectos, por la buena fe de ambos.",
+   "Es nula, porque el mandato se extinguió al morir la mandante.",
+   "Es ineficaz mientras no la ratifiquen los herederos de la mandante."
+  ],
+  "correct": 0,
+  "clave": "Lo hecho por el mandatario ignorando la muerte del mandante es válido y surte todos sus efectos respecto de los terceros que contrataron con él de buena fe (art. 1738 CC). Exige la doble buena fe, de mandatario y tercero.",
+  "pagina": 18,
+  "cita": "ignorando la muerte del mandante u otra cualquiera de las causas que hacen cesar el mandato, es válido y surtirá todos sus efectos respecto a los terceros que hayan contratado con él de buena fe"
+ },
+ {
+  "id": "c-k-1.4-02",
+  "apdo": "1.4",
+  "stem": "Leonor confiere a Hugo un mandato retribuido por un plazo de dos años. Al cabo de un año lo revoca sin que concurra motivo alguno. ¿Qué consecuencia tiene?",
+  "options": [
+   "La revocación es ineficaz hasta que venza el plazo pactado.",
+   "La revocación es válida y no genera indemnización alguna.",
+   "La revocación es válida, pero debe indemnizar los perjuicios."
+  ],
+  "correct": 2,
+  "clave": "El mandato es revocable aunque sea retribuido y un simple plazo no lo hace irrevocable; pero el mandato retribuido y sujeto a plazo revocado anticipadamente sin justa causa obliga a indemnizar los perjuicios al mandatario.",
+  "pagina": 17,
+  "cita": "el mandato retribuido y sujeto a plazo revocado anticipadamente sin justa causa obliga a indemnizar los perjuicios al mandatario"
+ },
+ {
+  "id": "c-k-1.5-01",
+  "apdo": "1.5",
+  "stem": "Gonzalo quiere reclamar a un cliente una deuda de 30.000 euros mediante un proceso monitorio. ¿Necesita procurador para presentar la petición inicial?",
+  "options": [
+   "Sí, porque la cantidad reclamada supera los 2.000 euros.",
+   "No, cualquiera que sea el importe de la petición inicial.",
+   "Sí, porque solo se dispensa hasta los 5.000 euros."
+  ],
+  "correct": 1,
+  "clave": "Los litigantes pueden comparecer por sí mismos en los verbales por cuantía que no exceda de 2.000 € y en la petición inicial del monitorio, cualquiera que sea su importe (art. 23.2 LEC).",
+  "pagina": 20,
+  "cita": "en los juicios verbales cuya determinación se haya hecho por razón de la cuantía y esta no exceda de 2.000 €, y en la petición inicial del monitorio (cualquiera que sea su importe)"
+ },
+ {
+  "id": "c-k-1.5-02",
+  "apdo": "1.5",
+  "stem": "La procuradora Adela decide renunciar voluntariamente a la representación de su cliente en un pleito en curso. ¿Cómo debe proceder?",
+  "options": [
+   "Comunicarlo al cliente y al tribunal y seguir hasta que se acredite.",
+   "Comunicarlo solo al cliente y cesar desde ese mismo momento.",
+   "Comunicarlo al tribunal, que designará de oficio a otro procurador."
+  ],
+  "correct": 0,
+  "clave": "La renuncia voluntaria del procurador debe comunicarse al poderdante y al tribunal, y el procurador está obligado a seguir con la representación hasta que se acredite la renuncia (art. 30 LEC).",
+  "pagina": 21,
+  "cita": "El procurador renuncia: debe comunicarlo al cliente y al tribunal y seguir hasta que se acredite."
+ },
+ {
+  "id": "c-k-1.5-03",
+  "apdo": "1.5",
+  "stem": "A Remedios se le ha reconocido el derecho a la asistencia jurídica gratuita y se le ha designado procurador de oficio. ¿Qué apoderamiento necesita ese procurador para representarla?",
+  "options": [
+   "Un poder apud acta otorgado ante el LAJ, que es gratuito.",
+   "Un poder notarial, cuyo coste cubre la justicia gratuita.",
+   "Ninguno: basta el documento de designación de oficio."
+  ],
+  "correct": 2,
+  "clave": "En la asistencia jurídica gratuita no hay apoderamiento: basta el documento de designación del procurador de oficio, que supone ya el apoderamiento para ese asunto.",
+  "pagina": 19,
+  "cita": "Asistencia jurídica gratuita: no hay apoderamiento; basta el documento de designación del procurador de oficio, que supone ya el apoderamiento para ese asunto."
+ },
+ {
+  "id": "c-k-2.1-01",
+  "apdo": "2.1",
+  "stem": "Tres hermanas son copropietarias de un local. Una vende su cuota a un extraño y la venta no se inscribe en el Registro. Irene, otra de las comuneras, se entera de la venta y, doce días después, quiere ejercitar el retracto. ¿Está en plazo?",
+  "options": [
+   "Sí: el plazo de 9 días no corre hasta que la venta se inscriba.",
+   "No: el plazo de 9 días desde que conoció la venta ha caducado.",
+   "Sí: dispone de 30 días desde que tuvo conocimiento de la venta."
+  ],
+  "correct": 1,
+  "clave": "El retracto de comuneros se ejercita en 9 días (art. 1524 CC) desde la inscripción en el Registro o, en su defecto, desde que el retrayente tuvo conocimiento de la venta; es un plazo de caducidad.",
+  "pagina": 26,
+  "cita": "Plazo: 9 días (art. 1524) contados desde la inscripción en el Registro o, en su defecto, desde que el retrayente tuvo conocimiento de la venta. Es de caducidad."
+ },
+ {
+  "id": "c-k-2.1-02",
+  "apdo": "2.1",
+  "stem": "Tres primos, copropietarios de una finca, pactaron no dividirla durante 15 años. Transcurridos 12 años sin ningún nuevo pacto, Clara pide la división y los otros dos se oponen invocando aquel acuerdo. ¿Puede pedirla?",
+  "options": [
+   "No, porque el pacto la vincula durante los 15 años convenidos.",
+   "No, salvo que al menos otro comunero se adhiera a su petición.",
+   "Sí, porque el pacto de indivisión no puede exceder de 10 años."
+  ],
+  "correct": 2,
+  "clave": "Ningún copropietario está obligado a permanecer en la comunidad; cabe pactar la indivisión solo por un tiempo que no exceda de 10 años, prorrogable por nueva convención (art. 400 CC). Para pedir la división basta la voluntad de uno solo.",
+  "pagina": 23,
+  "cita": "Cabe pactar la indivisión por un tiempo determinado que no exceda de 10 años, prorrogable por nueva convención."
+ },
+ {
+  "id": "c-k-2.2-01",
+  "apdo": "2.2",
+  "stem": "Rafael es copropietario, con sus dos hermanos, de una nave que un tercero ocupa sin título. Sus hermanos no quieren pleitear. ¿Puede Rafael ejercitar por sí solo la acción reivindicatoria?",
+  "options": [
+   "Sí, siempre que actúe en beneficio de la comunidad.",
+   "No, porque existe un litisconsorcio activo necesario.",
+   "Sí, pero solo por su cuota y en su propio beneficio."
+  ],
+  "correct": 0,
+  "clave": "Para reivindicar no hace falta un dominio pleno y exclusivo: están legitimados el nudo propietario, el comunero en beneficio de la comunidad o un cónyuge para la sociedad de gananciales.",
+  "pagina": 27,
+  "cita": "pueden reivindicar el nudo propietario, el comunero en beneficio de la comunidad o un cónyuge para la sociedad de gananciales"
+ },
+ {
+  "id": "c-k-2.2-02",
+  "apdo": "2.2",
+  "stem": "Marta vive en la casa que heredó de su madre. Un primo suyo sostiene ante todo el pueblo que la casa le pertenece a él, aunque no la ha ocupado ni ha perturbado materialmente la posesión de Marta. ¿Qué acción es la adecuada para Marta?",
+  "options": [
+   "La acción reivindicatoria.",
+   "La acción declarativa de dominio.",
+   "La tutela sumaria de la posesión."
+  ],
+  "correct": 1,
+  "clave": "La acción declarativa de dominio pretende solo que se declare la titularidad, sin recuperar la posesión (el actor puede estar poseyendo). No puede reivindicar quien ya posee.",
+  "pagina": 28,
+  "cita": "Solo que se declare la titularidad, sin recuperar la posesión (el actor puede estar poseyendo)."
+ },
+ {
+  "id": "c-k-2.2-03",
+  "apdo": "2.2",
+  "stem": "Esteban reivindica una finca frente a Paula, que la posee y opone una escritura de compraventa por la que dice ser dueña. Esteban considera nula esa escritura. ¿Qué debe hacer?",
+  "options": [
+   "Obtener antes, en un pleito previo, la nulidad de ese título.",
+   "Limitarse a probar su propio dominio, sin impugnar ese título.",
+   "Pedir a la vez, en el mismo juicio, la nulidad de ese título."
+  ],
+  "correct": 2,
+  "clave": "La posesión del demandado ha de ser indebida; si alega un título de dueño, el actor debe pedir a la vez su nulidad o ineficacia en el mismo juicio.",
+  "pagina": 27,
+  "cita": "Si el demandado alega un título de dueño, el actor debe pedir a la vez su nulidad o ineficacia en el mismo juicio."
+ },
+ {
+  "id": "c-k-2.3-01",
+  "apdo": "2.3",
+  "stem": "Matías fue despojado hace catorce meses de un huerto que poseía y ahora quiere acudir a la tutela sumaria de la posesión para recobrarlo. ¿Puede?",
+  "options": [
+   "No: la acción caducó al año; solo le queda el declarativo.",
+   "Sí: el plazo para recobrar la posesión es de dos años.",
+   "Sí: el plazo no corre mientras el despojo se mantenga."
+  ],
+  "correct": 0,
+  "clave": "La tutela sumaria de la posesión debe ejercitarse en el plazo de 1 año desde el acto de despojo o perturbación (art. 439.1 LEC); es de caducidad, apreciable de oficio, y pasado ese plazo solo queda el declarativo.",
+  "pagina": 29,
+  "cita": "Plazo de 1 año desde el acto (art. 439.1 LEC), de caducidad, apreciable de oficio. Si pasa, solo queda el declarativo."
+ },
+ {
+  "id": "c-k-2.3-02",
+  "apdo": "2.3",
+  "stem": "Un vecino ha levantado y terminado por completo un muro que priva de luces a la vivienda de Julia. Ella quiere interponer ahora una demanda de suspensión de obra nueva. ¿Procede?",
+  "options": [
+   "Sí, y la sentencia ordenará además la demolición del muro.",
+   "No: terminada la obra, debe acudir al juicio declarativo.",
+   "Sí, si demanda dentro del año siguiente al fin de la obra."
+  ],
+  "correct": 1,
+  "clave": "La suspensión de obra nueva sirve para paralizar una obra en construcción, no terminada; si ya está terminada no procede y hay que acudir al declarativo. Además es cautelar: no ordena la demolición.",
+  "pagina": 30,
+  "cita": "Si la obra ya está terminada, no procede: hay que acudir al declarativo."
+ },
+ {
+  "id": "c-k-2.4-01",
+  "apdo": "2.4",
+  "stem": "Teodoro, de 60 años, sin dependencia ni discapacidad, contrata con un banco un crédito con garantía hipotecaria sobre su vivienda habitual, exigible solo a su fallecimiento. ¿Qué calificación merece la operación?",
+  "options": [
+   "Es nula, por no alcanzar el solicitante los 65 años.",
+   "Es válida y disfruta de los beneficios de la Ley 41/2007.",
+   "Es válida, pero sin beneficios fiscales ni arancelarios."
+  ],
+  "correct": 2,
+  "clave": "La hipoteca inversa que no cumple los requisitos de la DA 1ª de la Ley 41/2007 (edad, dependencia o discapacidad; vivienda habitual; prestamista) es atípica: válida, pero sin los beneficios fiscales y arancelarios de esa ley.",
+  "pagina": 31,
+  "cita": "la que no cumple los requisitos (edad, dependencia o discapacidad; vivienda no habitual; prestamista distinto) es válida, pero sin los beneficios fiscales y arancelarios de la Ley 41/2007"
+ },
+ {
+  "id": "c-k-2.4-02",
+  "apdo": "2.4",
+  "stem": "Doña Herminia, titular de una hipoteca inversa, decide vender voluntariamente a un tercero la vivienda hipotecada. ¿Qué puede hacer la entidad acreedora?",
+  "options": [
+   "Declarar el vencimiento anticipado, salvo que se sustituya la garantía.",
+   "Nada, porque la deuda solo es exigible al fallecer doña Herminia.",
+   "Impugnar la venta, que es nula mientras subsista la hipoteca inversa."
+  ],
+  "correct": 0,
+  "clave": "Si el deudor transmite voluntariamente la vivienda hipotecada, el acreedor puede declarar el vencimiento anticipado, salvo que se sustituya la garantía de manera suficiente.",
+  "pagina": 32,
+  "cita": "Vencimiento anticipado: si el deudor transmite voluntariamente la vivienda hipotecada, el acreedor puede declararlo, salvo que se sustituya la garantía de manera suficiente."
+ },
+ {
+  "id": "c-k-2.4-03",
+  "apdo": "2.4",
+  "stem": "Al fallecer Anselmo, titular de una hipoteca inversa, sus hijas deciden cancelar el préstamo abonando al banco todo lo debido con sus intereses. El banco pretende cobrar además una compensación por la cancelación. ¿Puede hacerlo?",
+  "options": [
+   "Sí, si la compensación se pactó en la escritura.",
+   "No, el acreedor no puede exigir compensación.",
+   "Sí, pero limitada al 1 % del capital pendiente."
+  ],
+  "correct": 1,
+  "clave": "Al fallecer el deudor, sus herederos pueden cancelar el préstamo en el plazo estipulado abonando los débitos vencidos con sus intereses, sin que el acreedor pueda exigir compensación por la cancelación (DA 1ª Ley 41/2007).",
+  "pagina": 32,
+  "cita": "sus herederos pueden cancelar el préstamo en el plazo estipulado, abonando la totalidad de los débitos vencidos con sus intereses, sin que el acreedor pueda exigir compensación por la cancelación"
+ },
+ {
+  "id": "c-k-2.5-01",
+  "apdo": "2.5",
+  "stem": "Belén, gestora administrativa, presentó en el Registro de la Propiedad la escritura de compra de su cliente y, ante la reclamación del registrador, pagó los honorarios de su bolsillo. ¿Qué puede hacer ahora?",
+  "options": [
+   "Repetir contra su cliente lo pagado.",
+   "Reclamar al Registro su devolución.",
+   "Nada, pues pagó una deuda propia."
+  ],
+  "correct": 0,
+  "clave": "Los honorarios son exigibles también al presentante, pero, una vez paga, este tiene derecho de repetición contra su cliente; de ahí el consejo de pedir siempre provisión de fondos.",
+  "pagina": 33,
+  "cita": "Una vez paga, el presentante tiene derecho de repetición contra su cliente."
+ },
+ {
+  "id": "c-k-2.5-02",
+  "apdo": "2.5",
+  "stem": "El registrador demanda al gestor administrativo Fermín los honorarios de una inscripción. Fermín opone que carece de legitimación pasiva porque la factura se emitió a nombre de su cliente. Según el criterio seguido por los juzgados:",
+  "options": [
+   "Se estima: solo responde quien figura en la factura.",
+   "Se estima: el presentante solo responde si tenía poder notarial.",
+   "Se rechaza: basta su condición de presentante para responder."
+  ],
+  "correct": 2,
+  "clave": "Los juzgados rechazan la excepción de falta de legitimación pasiva del presentante: que la factura no esté a su nombre no elimina su responsabilidad, pues basta su condición de presentante (JPI nº 12 de Granada, S. 129/2014).",
+  "pagina": 33,
+  "cita": "que la factura no esté a su nombre no elimina su responsabilidad: basta su condición de presentante"
+ },
+ {
+  "id": "c-k-2.6-01",
+  "apdo": "2.6",
+  "stem": "Una sociedad mercantil demanda el desahucio de la vivienda habitual de Rocío. Tras el informe de los servicios sociales sobre su vulnerabilidad, el juzgado acuerda por auto suspender el lanzamiento. ¿Cuánto puede durar como máximo la suspensión?",
+  "options": [
+   "Hasta 2 meses.",
+   "Hasta 4 meses.",
+   "Hasta 6 meses."
+  ],
+  "correct": 1,
+  "clave": "Tras la Ley 12/2023, la suspensión de la vista o del lanzamiento se acuerda por auto por un máximo de 2 meses si el actor es persona física o de 4 meses si es persona jurídica; agotado el plazo, se alza automáticamente.",
+  "pagina": 35,
+  "cita": "Suspensión: por auto, de la vista o del lanzamiento, hasta 2 meses si el actor es persona física o 4 meses si es persona jurídica"
+ },
+ {
+  "id": "c-k-2.6-02",
+  "apdo": "2.6",
+  "stem": "Valeria quiere destinar su piso, situado en un edificio en régimen de propiedad horizontal, a vivienda de uso turístico. Tras la LO 1/2025, ¿qué necesita de la comunidad de propietarios?",
+  "options": [
+   "La aprobación previa y expresa por mayoría de tres quintos.",
+   "La aprobación previa y expresa por unanimidad de la junta.",
+   "Nada más que comunicarlo, salvo prohibición en los estatutos."
+  ],
+  "correct": 0,
+  "clave": "Desde la LO 1/2025, el propietario que quiera destinar su piso a vivienda de uso turístico necesita la aprobación previa y expresa de la comunidad por la mayoría de 3/5 de propietarios y cuotas (art. 7.3 LPH), la misma que se exige para limitar el alquiler turístico (art. 17.12 LPH).",
+  "pagina": 36,
+  "cita": "el propietario que quiera destinar su piso a vivienda de uso turístico necesita la aprobación previa y expresa de la comunidad por esa mayoría (art. 7.3 LPH)"
+ },
+ {
+  "id": "c-k-3.1-01",
+  "apdo": "3.1",
+  "stem": "Andrés y Elena están casados en separación de bienes. La vivienda habitual de la familia pertenece solo a Andrés, que quiere venderla sin contar con Elena. Señale la respuesta correcta:",
+  "options": [
+   "Puede venderla solo: en separación cada cónyuge dispone libremente de sus bienes.",
+   "Necesita el consentimiento de Elena o, en su defecto, autorización judicial.",
+   "Solo necesitaría el consentimiento de Elena si el régimen fuera el de gananciales."
+  ],
+  "correct": 1,
+  "clave": "Art. 1320 CC (régimen primario, aplicable a todo régimen): para disponer de la vivienda habitual, aunque pertenezca a uno solo, hace falta el consentimiento de ambos o autorización judicial.",
+  "pagina": 38,
+  "cita": "para disponer de los derechos sobre la vivienda habitual y los muebles de uso ordinario, aunque pertenezcan a uno solo, se requiere el consentimiento de ambos o autorización judicial"
+ },
+ {
+  "id": "c-k-3.1-02",
+  "apdo": "3.1",
+  "stem": "Marta y Julián, de vecindad civil común, otorgan capitulaciones en las que se limitan a pactar que entre ellos no regirá la sociedad de gananciales, sin expresar por qué reglas se regirán. ¿Qué régimen se les aplica?",
+  "options": [
+   "El de participación, como régimen supletorio de segundo grado.",
+   "El de gananciales, porque el pacto es ineficaz al no fijar otro.",
+   "El de separación de bienes, como supletorio de segundo grado."
+  ],
+  "correct": 2,
+  "clave": "Art. 1435.2º CC: si los cónyuges pactan que no rijan los gananciales sin expresar las reglas aplicables, rige la separación de bienes (supletorio de segundo grado). La participación nunca es supletoria.",
+  "pagina": 41,
+  "cita": "Cónyuges que pactan en capitulaciones «que no rijan los gananciales», sin decir más: separación de bienes (art. 1435.2º)."
+ },
+ {
+  "id": "c-k-3.1-03",
+  "apdo": "3.1",
+  "stem": "Jordi y Núria, ambos de vecindad civil catalana, se casaron sin otorgar capitulaciones. Años después se trasladan a Madrid y adquieren la vecindad civil común. ¿Cuál es ahora su régimen económico matrimonial?",
+  "options": [
+   "Siguen en separación de bienes: el cambio de vecindad no altera el régimen.",
+   "Pasan a gananciales desde que adquieren la vecindad civil común.",
+   "Pasan a gananciales solo para los bienes adquiridos tras el cambio."
+  ],
+  "correct": 0,
+  "clave": "El régimen supletorio lo fija la vecindad civil al casarse; el cambio posterior de vecindad no lo altera (STS 16-12-2015): solo las capitulaciones pueden modificarlo.",
+  "pagina": 40,
+  "cita": "El cambio posterior de vecindad no altera el régimen (STS 16-12-2015): solo las capitulaciones pueden hacerlo."
+ },
+ {
+  "id": "c-k-3.2-01",
+  "apdo": "3.2",
+  "stem": "Tras el divorcio se atribuyó a Carmen el uso de la vivienda familiar, propiedad de su exmarido, por quedar con ella los hijos menores. Carmen convive ahora en esa vivienda con su nueva pareja. Según el Tribunal Supremo:",
+  "options": [
+   "El uso se extingue, porque la vivienda deja de ser «familiar».",
+   "El uso se mantiene hasta la mayoría de edad de los hijos.",
+   "El uso solo se extingue si Carmen contrae nuevo matrimonio."
+  ],
+  "correct": 0,
+  "clave": "La convivencia con una nueva pareja en la vivienda extingue el uso, porque deja de ser vivienda «familiar» (STS 20-11-2018), sin perjuicio de que los padres cubran la necesidad de vivienda de los hijos.",
+  "pagina": 43,
+  "cita": "Convivencia con una nueva pareja en la vivienda: extingue el uso, porque deja de ser vivienda «familiar» (STS 20-11-2018)"
+ },
+ {
+  "id": "c-k-3.2-02",
+  "apdo": "3.2",
+  "stem": "Los padres de Álvaro cedieron gratuitamente un piso a su hijo y a su nuera Rocío como vivienda familiar. Tras el divorcio, el uso se atribuye a Rocío y a los hijos menores. Según la tesis que hoy prevalece, ¿pueden los padres de Álvaro recuperar el piso?",
+  "options": [
+   "No, mientras los nietos sean menores: el uso atribuido les es oponible.",
+   "Sí, por su mera voluntad, mediante el desahucio por precario.",
+   "Solo si acreditan una urgente necesidad, por tratarse de un comodato."
+  ],
+  "correct": 1,
+  "clave": "En la vivienda cedida gratuitamente por un tercero prevalece la tesis del precario: el propietario puede recuperarla por su mera voluntad mediante el desahucio por precario; la protección de la familia no se traslada a terceros ajenos.",
+  "pagina": 43,
+  "cita": "Prevalece hoy la segunda: el propietario puede recuperarla por su mera voluntad mediante el desahucio por precario"
+ },
+ {
+  "id": "c-k-3.3-01",
+  "apdo": "3.3",
+  "stem": "Clara y Hugo pactaron en capitulaciones el régimen de participación, sin fijar una proporción especial. Al extinguirse, Clara ha obtenido una ganancia de 200.000 € y Hugo de 80.000 €. ¿Qué crédito de participación surge?",
+  "options": [
+   "Hugo tiene un crédito de 100.000 €, la mitad de la ganancia de Clara.",
+   "Hugo tiene un crédito de 120.000 €, la diferencia entre ambas ganancias.",
+   "Hugo tiene un crédito de 60.000 €, la mitad de la diferencia de ganancias."
+  ],
+  "correct": 2,
+  "clave": "Arts. 1427 ss CC: si ambos han ganado, el que ganó menos tiene un crédito por la mitad de la diferencia: (200.000 − 80.000) / 2 = 60.000 €.",
+  "pagina": 45,
+  "cita": "Si ambos han ganado, el que haya ganado menos tiene un crédito por la mitad de la diferencia"
+ },
+ {
+  "id": "c-k-3.3-02",
+  "apdo": "3.3",
+  "stem": "Inés y Pablo están casados en régimen de participación. Durante su vigencia, Inés hereda de su padre una finca. Al liquidar el régimen, ¿cómo se trata esa herencia?",
+  "options": [
+   "Se suma al patrimonio inicial de Inés, por lo que no es ganancia.",
+   "Es ganancia de Inés, en la que Pablo participa por mitad.",
+   "Se integra en una masa común que se divide entre ambos por mitad."
+  ],
+  "correct": 0,
+  "clave": "El patrimonio inicial incluye los bienes adquiridos después a título gratuito (herencia, donación, legado), arts. 1418-1421 CC: la herencia no es ganancia. En la participación no hay masa común.",
+  "pagina": 46,
+  "cita": "La herencia recibida por un cónyuge durante el régimen: se suma a su patrimonio inicial (no es ganancia)."
+ },
+ {
+  "id": "c-k-3.4-01",
+  "apdo": "3.4",
+  "stem": "Irene y Tomás, sin hijos, se casaron hace dos meses y quieren divorciarse de mutuo acuerdo en escritura pública ante notario. ¿Pueden hacerlo ya?",
+  "options": [
+   "Sí: en el divorcio de mutuo acuerdo ante notario no rige plazo mínimo alguno.",
+   "No: deben haber transcurrido tres meses desde la celebración del matrimonio.",
+   "No: debe haber transcurrido un año desde la celebración del matrimonio."
+  ],
+  "correct": 1,
+  "clave": "La separación y el divorcio de mutuo acuerdo ante el LAJ o ante notario exigen que hayan transcurrido 3 meses desde la celebración del matrimonio (arts. 82 y 87 CC; art. 54 LN).",
+  "pagina": 46,
+  "cita": "en escritura pública ante notario (competencia alternativa), transcurridos 3 meses desde la celebración del matrimonio"
+ },
+ {
+  "id": "c-k-3.4-02",
+  "apdo": "3.4",
+  "stem": "Óscar y Raquel se divorcian de mutuo acuerdo en escritura pública ante notario. ¿Desde cuándo produce efectos el divorcio frente a terceros de buena fe?",
+  "options": [
+   "Desde la manifestación del consentimiento en la escritura.",
+   "Desde que el juez apruebe la escritura mediante resolución firme.",
+   "Desde la inscripción de la escritura en el Registro Civil."
+  ],
+  "correct": 2,
+  "clave": "Entre los cónyuges los efectos se producen desde la manifestación del consentimiento en la escritura (art. 83 CC), sin resolución judicial posterior; frente a terceros de buena fe, desde la inscripción en el Registro Civil.",
+  "pagina": 48,
+  "cita": "Frente a terceros de buena fe: desde la inscripción en el Registro Civil, al que el notario remite copia."
+ },
+ {
+  "id": "c-k-4.1-01",
+  "apdo": "4.1",
+  "stem": "El hijo de Beatriz nació con vida, enteramente desprendido del seno materno, y falleció a los veinte minutos. ¿Llegó a tener personalidad?",
+  "options": [
+   "Sí: basta nacer con vida y el entero desprendimiento; pudo heredar y transmitir.",
+   "No: para adquirirla debía vivir veinticuatro horas enteramente desprendido.",
+   "No: al morir tan pronto se le trata como nasciturus, sin personalidad."
+  ],
+  "correct": 0,
+  "clave": "Art. 30 CC (redacción de 2011): la personalidad se adquiere en el momento del nacimiento con vida, producido el entero desprendimiento; ya no se exigen las 24 horas. Tuvo personalidad y pudo heredar y transmitir.",
+  "pagina": 51,
+  "cita": "Niño que nace vivo y muere a los 10 minutos: ha tenido personalidad (basta el entero desprendimiento con vida); puede heredar y transmitir."
+ },
+ {
+  "id": "c-k-4.1-02",
+  "apdo": "4.1",
+  "stem": "Sonia y Raúl han puesto nombre a su hija, fallecida intrauterinamente a los siete meses de gestación. ¿Qué efectos jurídicos produce esa constancia en el Registro Civil?",
+  "options": [
+   "Le atribuye personalidad a los solos efectos que le sean favorables.",
+   "Equivale a una inscripción de nacimiento ordinaria en el Registro Civil.",
+   "Ninguno: consta en un archivo del Registro Civil sin efectos jurídicos."
+  ],
+  "correct": 2,
+  "clave": "DA 4ª LRC: los fallecimientos intrauterinos a partir de los seis meses constan, con el nombre asignado, en un archivo del Registro Civil sin efectos jurídicos y de publicidad restringida.",
+  "pagina": 50,
+  "cita": "Esos fallecimientos constan en un archivo del Registro Civil, sin efectos jurídicos y de publicidad restringida"
+ },
+ {
+  "id": "c-k-4.1-03",
+  "apdo": "4.1",
+  "stem": "El embarazo de Teresa se malogra a los cinco meses de gestación. Ella y su pareja desean enterrar los restos. Conforme a la STC 11/2016:",
+  "options": [
+   "No pueden hacerlo: solo cabe a partir de los seis meses de gestación.",
+   "Pueden enterrarlos o incinerarlos sin inscripción ni autorización judicial.",
+   "Pueden enterrarlos, pero necesitan autorización judicial previa."
+  ],
+  "correct": 1,
+  "clave": "Con menos de seis meses de gestación no cabe constar con nombre en el archivo del Registro Civil, pero la STC 11/2016 admitió que los restos puedan ser enterrados o incinerados sin inscripción ni autorización judicial.",
+  "pagina": 50,
+  "cita": "La STC 11/2016 admitió que, aunque no se alcancen los 6 meses, los restos puedan ser enterrados o incinerados sin inscripción ni autorización judicial."
+ },
+ {
+  "id": "c-k-4.2-01",
+  "apdo": "4.2",
+  "stem": "Gonzalo paga una pensión de alimentos a su hijo menor, que pasa todo el mes de agosto con él. Pide que se suspenda la pensión correspondiente a ese mes. ¿Procede?",
+  "options": [
+   "Sí, porque en agosto ya atiende directamente las necesidades del hijo.",
+   "No: no cabe suspenderla; se devengan doce mensualidades.",
+   "Sí, aunque solo se reduce a la mitad durante ese mes."
+  ],
+  "correct": 1,
+  "clave": "El contenido de los alimentos es amplio (art. 142 CC) e incluye gastos no mensuales; por eso no cabe suspender la pensión durante el mes de vacaciones con el otro progenitor: se devengan 12 mensualidades.",
+  "pagina": 52,
+  "cita": "Por eso no cabe suspender la pensión durante el mes de vacaciones con el otro progenitor: se devengan 12 mensualidades."
+ },
+ {
+  "id": "c-k-4.2-02",
+  "apdo": "4.2",
+  "stem": "Nerea no cobra la pensión de alimentos fijada judicialmente para su hija menor y acude al Fondo de Garantía del Pago de Alimentos. ¿Durante cuánto tiempo, como máximo, puede percibir los anticipos?",
+  "options": [
+   "Durante un máximo de 18 meses.",
+   "Durante un máximo de 12 meses.",
+   "Durante un máximo de 24 meses."
+  ],
+  "correct": 0,
+  "clave": "Fondo de Garantía del Pago de Alimentos (RD 1618/2007): anticipos de unos 100 € al mes durante un máximo de 18 meses; el Estado se subroga y repite contra el obligado.",
+  "pagina": 53,
+  "cita": "Unos 100 € al mes durante un máximo de 18 meses. El Estado se subroga y repite contra el obligado."
+ },
+ {
+  "id": "c-k-4.3-01",
+  "apdo": "4.3",
+  "stem": "Daniel, nacido mediante donación de gametos, padece una enfermedad genética grave y sus médicos necesitan conocer la identidad del donante. ¿Puede revelarse?",
+  "options": [
+   "No: el anonimato del donante es absoluto y no admite excepción alguna.",
+   "Sí, y la revelación permite además reclamar la filiación frente al donante.",
+   "Sí, excepcionalmente y de forma restringida, ante un peligro cierto para su vida o su salud."
+  ],
+  "correct": 2,
+  "clave": "Art. 5.5 LTRHA: la identidad del donante puede revelarse excepcionalmente en circunstancias extraordinarias que comporten un peligro cierto para la vida o la salud del hijo, siempre de forma restringida y sin afectar a la filiación.",
+  "pagina": 54,
+  "cita": "la identidad puede revelarse en circunstancias extraordinarias que comporten un peligro cierto para la vida o la salud del hijo o cuando proceda con arreglo a las leyes procesales penales"
+ },
+ {
+  "id": "c-k-4.3-02",
+  "apdo": "4.3",
+  "stem": "Alba fue adoptada y Marcos nació mediante donación anónima de gametos. Ambos quieren conocer sus orígenes biológicos. ¿Qué les dirá su abogado?",
+  "options": [
+   "Alba tiene reconocido ese derecho (art. 180.6 CC); Marcos solo puede obtener información general del donante.",
+   "Ambos tienen reconocido el derecho a conocer la identidad de sus progenitores biológicos.",
+   "Ninguno de los dos lo tiene reconocido, porque prima siempre la intimidad de los progenitores biológicos."
+  ],
+  "correct": 0,
+  "clave": "En la adopción el CC sí reconoce el derecho a conocer los orígenes (art. 180.6); en la reproducción asistida el hijo solo puede obtener información general del donante que no incluya su identidad (art. 5.5 LTRHA).",
+  "pagina": 54,
+  "cita": "Contraste: en la adopción sí se reconoce el derecho a conocer los orígenes (art. 180.6 CC)."
+ },
+ {
+  "id": "c-k-4.4-01",
+  "apdo": "4.4",
+  "stem": "Amparo, de 80 años y con una discapacidad intelectual, acude al notario para otorgar testamento. ¿Es necesario el dictamen de dos facultativos?",
+  "options": [
+   "Sí: sin el dictamen favorable de dos facultativos el testamento es nulo.",
+   "No: basta el juicio del notario, que puede pedir un dictamen si duda.",
+   "No, pero necesita autorización judicial previa para poder otorgarlo."
+  ],
+  "correct": 1,
+  "clave": "Arts. 665 y 696 CC: el notario declara que, a su juicio, el testador tiene la capacidad necesaria; ya no se exigen facultativos, aunque puede pedir un dictamen si duda.",
+  "pagina": 56,
+  "cita": "el notario declara que, a su juicio, el testador tiene la capacidad necesaria; ya no se exigen facultativos, aunque puede pedir un dictamen si duda"
+ },
+ {
+  "id": "c-k-4.4-02",
+  "apdo": "4.4",
+  "stem": "Tras fallecer Ramón, su sobrino y heredero impugna una escritura que este otorgó ante notario, alegando que Ramón tenía una discapacidad intelectual. ¿Qué debe probar para que prospere la impugnación?",
+  "options": [
+   "Le basta aportar un informe médico posterior que acredite la discapacidad.",
+   "Nada: el juicio del notario es una presunción que no admite prueba en contrario.",
+   "Que, aun con apoyos, Ramón no pudo conformar su voluntad al otorgar la escritura."
+  ],
+  "correct": 2,
+  "clave": "El juicio notarial de discernimiento genera una presunción iuris tantum muy cualificada: solo cae probando que, aun con apoyos, la persona no pudo conformar su voluntad en el momento del otorgamiento.",
+  "pagina": 57,
+  "cita": "Heredero que impugna una escritura alegando que el otorgante tenía discapacidad intelectual: debe probar que, aun con apoyos, no pudo consentir en ese momento."
+ },
+ {
+  "id": "c-k-4.5-01",
+  "apdo": "4.5",
+  "stem": "Pilar es guardadora de hecho de su madre, que padece Alzheimer avanzado, y necesita vender el piso de esta para pagar la residencia. La guarda funciona correctamente. ¿Qué debe hacer?",
+  "options": [
+   "Pedir autorización judicial para ese acto concreto; no hace falta constituir curatela.",
+   "Promover una curatela representativa, porque el guardador nunca puede representar.",
+   "Vender por sí sola, porque la guarda de hecho no requiere intervención judicial."
+  ],
+  "correct": 0,
+  "clave": "Art. 264 CC: para los actos representativos concretos el guardador necesita autorización judicial (siempre para los del art. 287, como enajenar inmuebles); para un acto aislado basta esa autorización, sin necesidad de curatela.",
+  "pagina": 60,
+  "cita": "Hija guardadora que quiere vender el piso de su madre con Alzheimer para pagar la residencia: basta autorización judicial para ese acto; no hace falta curatela."
+ },
+ {
+  "id": "c-k-4.5-02",
+  "apdo": "4.5",
+  "stem": "Lucas atiende desde hace años, como guardador de hecho, a su tío Emilio, y ha pagado de su bolsillo gastos necesarios para su cuidado. ¿Qué puede reclamar con cargo a los bienes de Emilio?",
+  "options": [
+   "Una retribución por su labor, igual que la que corresponde al curador.",
+   "El reembolso de los gastos justificados, pero no una retribución.",
+   "Nada: el carácter altruista de la guarda excluye también el reembolso."
+  ],
+  "correct": 1,
+  "clave": "Art. 266 CC: el guardador tiene derecho al reembolso de los gastos justificados y a la indemnización de los daños sufridos, a cargo de los bienes de la persona; no hay retribución, por su carácter altruista (a diferencia del curador, art. 281).",
+  "pagina": 60,
+  "cita": "¿Tiene derecho a retribución el guardador? No; sí al reembolso de gastos e indemnización de daños."
+ },
+ {
+  "id": "c-k-5.1-01",
+  "apdo": "5.1",
+  "stem": "Doña Remedios, de vecindad civil común, deshereda justamente en su testamento a su hijo Tomás, que tiene una hija, Irene. Al fallecer Doña Remedios, ¿qué ocurre con la legítima que habría correspondido a Tomás?",
+  "options": [
+   "Acrece a los demás hijos de Doña Remedios, porque la estirpe del desheredado queda excluida.",
+   "Irene ocupa el lugar de su padre y conserva los derechos de heredera forzosa sobre la legítima.",
+   "Pasa al tercio de libre disposición, del que Doña Remedios pudo disponer sin limitación."
+  ],
+  "correct": 1,
+  "clave": "Los hijos o descendientes del desheredado ocupan su lugar y conservan los derechos de herederos forzosos respecto de la legítima (art. 857 CC).",
+  "pagina": 61,
+  "cita": "Los hijos o descendientes del desheredado ocupan su lugar y conservan los derechos de herederos forzosos respecto de la legítima (art. 857)."
+ },
+ {
+  "id": "c-k-5.1-02",
+  "apdo": "5.1",
+  "stem": "Don Leandro deshereda en su testamento a su hija Noelia sin expresar causa alguna, instituye heredero único a su otro hijo, Borja, y ordena un legado a favor de un amigo que cabe en el tercio libre. Noelia impugna la desheredación y esta se declara injusta. ¿Qué consecuencia tiene?",
+  "options": [
+   "El testamento es nulo en su totalidad y se abre la sucesión intestada de Don Leandro.",
+   "Se anulan el legado y las demás disposiciones, pero la institución de heredero subsiste íntegra.",
+   "Se anula la institución de heredero solo en cuanto perjudique a Noelia; el resto del testamento vale."
+  ],
+  "correct": 2,
+  "clave": "La desheredación injusta anula la institución de heredero en cuanto perjudique al desheredado; valen los legados, mejoras y demás disposiciones que no perjudiquen su legítima (art. 851 CC).",
+  "pagina": 64,
+  "cita": "Desheredación injusta de un hijo: se anula la institución de heredero solo en lo que perjudique su legítima; el resto del testamento vale."
+ },
+ {
+  "id": "c-k-5.1-03",
+  "apdo": "5.1",
+  "stem": "Don Ramiro, de vecindad civil común, deshereda a su hijo Óscar por maltrato de obra, alegando que este cortó todo trato con él hace diez años por su exclusiva voluntad. Los herederos no alegan ni prueban que esa falta de relación causara a Don Ramiro daño físico o psicológico alguno. Según la doctrina del Tribunal Supremo, ¿hay justa causa de desheredación?",
+  "options": [
+   "No: el daño al causante, de entidad suficiente, debe alegarse y probarse; no se presume.",
+   "Sí: la ausencia continuada de relación imputable al hijo es causa autónoma en el Código Civil.",
+   "Sí: tras diez años sin trato, el daño psicológico del padre se presume salvo prueba en contrario."
+  ],
+  "correct": 0,
+  "clave": "En Derecho común la falta de relación solo es maltrato de obra si, además de absoluta, continuada e imputable en exclusiva al legitimario, causa un daño que debe alegarse y probarse (STS 24-5-2022). La causa autónoma sin prueba del daño es propia de Cataluña (art. 451-17.2.e CCCat).",
+  "pagina": 63,
+  "cita": "Que cause un daño físico o psicológico al causante de entidad suficiente, que debe alegarse y probarse (no se presume)."
+ },
+ {
+  "id": "c-k-5.2-01",
+  "apdo": "5.2",
+  "stem": "Don Germán, de vecindad civil común, fallece sin descendientes. Le sobreviven sus padres y su esposa, Doña Elvira, de la que no estaba separado. ¿Qué legítimas corresponden a unos y a otra?",
+  "options": [
+   "A los padres, la mitad del haber; a la viuda, el usufructo de un tercio.",
+   "A los padres, un tercio del haber; a la viuda, el usufructo de dos tercios.",
+   "A los padres, un tercio del haber; a la viuda, el usufructo de la mitad."
+  ],
+  "correct": 2,
+  "clave": "La legítima de los padres es de 1/2, pero de 1/3 si concurren con el viudo (art. 809 CC); el viudo que concurre con ascendientes tiene el usufructo de la mitad (art. 837 CC).",
+  "pagina": 67,
+  "cita": "Causante de vecindad común, sin hijos, con padres y esposa: los padres tienen 1/3 y la viuda el usufructo de la mitad."
+ },
+ {
+  "id": "c-k-5.2-02",
+  "apdo": "5.2",
+  "stem": "Doña Montserrat, de vecindad civil catalana, fallece dejando tres hijos y habiendo instituido heredera universal a una amiga. ¿Qué pueden reclamar los hijos en concepto de legítima?",
+  "options": [
+   "Una cuarta parte en conjunto, configurada como un derecho de crédito.",
+   "Un tercio en conjunto, como cuota de la herencia a partes iguales.",
+   "La mitad como legítima colectiva, que la causante pudo dejar a uno solo."
+  ],
+  "correct": 0,
+  "clave": "En Cataluña la legítima de hijos y descendientes es de 1/4 y se configura como un derecho de crédito que se extingue si no se reclama. La legítima colectiva de 1/2 es la aragonesa.",
+  "pagina": 67,
+  "cita": "Catalana con tres hijos: la legítima global es 1/4 (1/12 cada uno) y es un derecho de crédito."
+ },
+ {
+  "id": "c-k-5.2-03",
+  "apdo": "5.2",
+  "stem": "Doña Amparo, viuda de vecindad civil común, concurre a la herencia de su marido con los dos hijos de ambos, instituidos herederos. Se plantea sustituir su usufructo legitimario por un capital en efectivo. ¿A quién corresponde decidir la conmutación?",
+  "options": [
+   "A la viuda, que elige libremente entre la renta, los productos o el capital.",
+   "A los herederos, si bien la forma se acuerda con la viuda o la fija el juez.",
+   "Al juez en todo caso, a petición de la viuda o de cualquiera de los herederos."
+  ],
+  "correct": 1,
+  "clave": "El usufructo del viudo es conmutable por una renta vitalicia, los productos de determinados bienes o un capital en efectivo: deciden los herederos, aunque la forma se acuerda con el viudo o, en su defecto, la fija el juez (arts. 839-840 CC).",
+  "pagina": 66,
+  "cita": "deciden los herederos, aunque la forma se acuerda con el viudo o, en su defecto, la fija el juez (arts. 839-840)"
+ },
+ {
+  "id": "c-k-5.3-01",
+  "apdo": "5.3",
+  "stem": "Doña Herminia, al amparo del art. 808 CC, dispone a favor de su hijo Raúl, que tiene una discapacidad, de la legítima estricta de sus otros dos hijos, sin añadir ninguna otra previsión. Fallecida la madre, Raúl quiere donar a un amigo un inmueble recibido de esa porción. ¿Puede hacerlo?",
+  "options": [
+   "No: de esa porción solo puede disponer a título oneroso entre vivos para sus necesidades.",
+   "Sí: lo recibido por la vía del art. 808 lo adquiere en pleno dominio y libre de gravamen.",
+   "No por donación, aunque sí puede dejarlo en su testamento a la persona que él elija."
+  ],
+  "correct": 0,
+  "clave": "Lo recibido de la legítima estricta de los demás queda gravado, salvo disposición contraria del testador, con sustitución fideicomisaria de residuo: el beneficiario puede disponer a título oneroso inter vivos, pero no a título gratuito ni por testamento (art. 808 CC).",
+  "pagina": 68,
+  "cita": "el beneficiario puede disponer a título oneroso inter vivos para atender sus necesidades, pero no a título gratuito ni por testamento"
+ },
+ {
+  "id": "c-k-5.3-02",
+  "apdo": "5.3",
+  "stem": "Doña Fuensanta, de vecindad civil común, tiene dos hijos, Marcos y Sara, y un nieto con discapacidad, Hugo, hijo de Marcos. Viviendo Marcos, quiere disponer a favor de Hugo de la legítima estricta de sus dos hijos, invocando el art. 808 CC. ¿Es posible?",
+  "options": [
+   "Sí: el art. 808 permite favorecer a cualquier descendiente que tenga discapacidad.",
+   "No: Hugo no es legitimario de su abuela mientras viva su padre, y el art. 808 lo exige.",
+   "Sí, siempre que se grave con sustitución fideicomisaria de residuo a favor de los hijos."
+  ],
+  "correct": 1,
+  "clave": "La facultad del art. 808 CC solo opera a favor de un legitimario con discapacidad; el nieto cuyo padre vive no es legitimario del abuelo (con la Ley 41/2003 sí era posible).",
+  "pagina": 68,
+  "cita": "Solo a favor de un legitimario con discapacidad: no del nieto con discapacidad cuyo padre vive (no es legitimario del abuelo; con la Ley 41/2003 sí podía)."
+ },
+ {
+  "id": "c-k-5.4-01",
+  "apdo": "5.4",
+  "stem": "Don Fermín, de vecindad civil común, fallece dejando dos hijos. Sus bienes valen 420.000 €, sus deudas ascienden a 60.000 € y en vida donó 90.000 € a un amigo. ¿Cuál es la base de cálculo de la legítima y a cuánto asciende la legítima global de los hijos?",
+  "options": [
+   "Base de 360.000 €; legítima de los hijos de 240.000 €.",
+   "Base de 510.000 €; legítima de los hijos de 340.000 €.",
+   "Base de 450.000 €; legítima de los hijos de 300.000 €."
+  ],
+  "correct": 2,
+  "clave": "Computación (art. 818 CC): relictum líquido (420.000 − 60.000 = 360.000) más el valor de todas las donaciones, también a extraños (90.000) = 450.000; la legítima de los hijos es de 2/3 (art. 808 CC) = 300.000.",
+  "pagina": 70,
+  "cita": "Relictum de 300, deudas de 60 y donación a un amigo de 60: base de cálculo 300 (240 + 60); legítima de los hijos 200."
+ },
+ {
+  "id": "c-k-5.4-02",
+  "apdo": "5.4",
+  "stem": "Para cubrir la legítima de Lucas es preciso reducir disposiciones inoficiosas. Su padre ordenó dos legados en el testamento, sin declarar preferente ninguno, y había hecho dos donaciones a extraños, una en 2015 y otra en 2021. ¿En qué orden se practica la reducción?",
+  "options": [
+   "Primero los legados, a prorrata; si no basta, la donación de 2021 y después la de 2015.",
+   "Primero los legados, a prorrata; si no basta, la donación de 2015 y después la de 2021.",
+   "Primero las dos donaciones, a prorrata; si no basta, los legados por su orden en el testamento."
+  ],
+  "correct": 0,
+  "clave": "Art. 820 CC: se respetan las donaciones mientras pueda cubrirse la legítima reduciendo los legados, a prorrata; si no basta, se reducen las donaciones empezando por las de fecha más reciente (art. 656 CC).",
+  "pagina": 70,
+  "cita": "Hay que reducir para pagar la legítima: primero los legados (a prorrata), después las donaciones, de la más reciente a la más antigua."
+ },
+ {
+  "id": "c-k-5.5-01",
+  "apdo": "5.5",
+  "stem": "Don Iker, de vecindad civil vasca, designa a su hija Ane sucesora en el caserío familiar mediante pacto sucesorio. Años después otorga un testamento en el que deja ese mismo caserío a su hijo Unai. Conforme a la Ley 5/2015, de Derecho Civil Vasco, ¿qué disposición prevalece?",
+  "options": [
+   "El testamento, porque es posterior y toda disposición mortis causa es esencialmente revocable.",
+   "El pacto sucesorio, porque el testamento no lo revoca y queda sin efecto en lo que lo contradiga.",
+   "Ninguna, porque los contratos sobre la herencia futura son nulos y se abre la sucesión legal."
+  ],
+  "correct": 1,
+  "clave": "En el Derecho civil vasco el testamento no revoca el pacto sucesorio, y el pacto deja sin efecto el testamento que lo contradiga (Ley 5/2015).",
+  "pagina": 70,
+  "cita": "El testamento no revoca el pacto, pero el pacto deja sin efecto el testamento que lo contradiga."
+ },
+ {
+  "id": "c-k-5.5-02",
+  "apdo": "5.5",
+  "stem": "Sergio, de vecindad civil común, firma con su madre una escritura pública en la que renuncia a la legítima que le corresponda en su futura herencia, a cambio de 50.000 € que recibe en ese acto. Fallecida la madre, ¿qué valor tiene esa renuncia?",
+  "options": [
+   "Es válida, porque se otorgó en escritura pública y medió una contraprestación.",
+   "Es válida como «definición», al haber recibido Sergio una atribución en vida.",
+   "Es nula: el Código Civil no admite renunciar a la legítima futura ni transigir sobre ella."
+  ],
+  "correct": 2,
+  "clave": "Es nula la renuncia o transacción sobre la legítima futura entre el que la debe y sus herederos forzosos (art. 816 CC). La «definición» es una figura del Derecho balear, no del Derecho común.",
+  "pagina": 71,
+  "cita": "Hijo que renuncia en vida a la legítima futura de su madre (Derecho común): renuncia nula (art. 816)."
+ },
+ {
+  "id": "c-k-5.6-01",
+  "apdo": "5.6",
+  "stem": "Don Eusebio, de vecindad civil común, fallece sin testamento, sin descendientes ni ascendientes. Le sobreviven su esposa, Doña Carmina, con la que convivía, y dos hermanos. ¿Quién hereda abintestato?",
+  "options": [
+   "Doña Carmina hereda todos los bienes, con preferencia a los hermanos.",
+   "Los hermanos heredan, y Doña Carmina tiene el usufructo de dos tercios.",
+   "Doña Carmina y los hermanos heredan por mitad, ella en pleno dominio."
+  ],
+  "correct": 0,
+  "clave": "En la sucesión intestada del CC, a falta de descendientes y ascendientes hereda todo el cónyuge viudo, antes que los colaterales, salvo que estuviera separado legalmente o de hecho (arts. 943-945 CC).",
+  "pagina": 72,
+  "cita": "A falta de descendientes y ascendientes, hereda todo, antes que los colaterales, salvo que estuviera separado legalmente o de hecho."
+ },
+ {
+  "id": "c-k-5.6-02",
+  "apdo": "5.6",
+  "stem": "Nerea, de 16 años, escribe íntegramente de su puño y letra un testamento, lo firma y expresa en él el año, mes y día. ¿Es válido como testamento ológrafo?",
+  "options": [
+   "Sí: puede testar desde los 14 años y el documento cumple los requisitos de forma.",
+   "No: los menores de edad no pueden otorgar testamento en ninguna de sus formas.",
+   "No: puede testar a su edad, pero el ológrafo se reserva a los mayores de edad."
+  ],
+  "correct": 2,
+  "clave": "No pueden testar los menores de 14 años (art. 663 CC), pero el testamento ológrafo solo pueden otorgarlo los mayores de edad (art. 688 CC).",
+  "pagina": 72,
+  "cita": "Ológrafo (arts. 678, 688-693): escrito todo él y firmado por el testador, con expresión del año, mes y día; solo mayores de edad."
+ },
+ {
+  "id": "c-k-6.1-01",
+  "apdo": "6.1",
+  "stem": "Marta Soler Pujol, mayor de edad, quiere pasar a llamarse Marta Pujol Soler. Conforme a la Ley 20/2011, del Registro Civil, ¿cómo puede conseguirlo?",
+  "options": [
+   "Mediante expediente ante el Encargado, acreditando el uso habitual del nuevo orden.",
+   "Mediante declaración de voluntad ante el Encargado, sin necesidad de expediente.",
+   "Mediante Orden del Ministerio de Justicia, previa solicitud motivada de la interesada."
+  ],
+  "correct": 1,
+  "clave": "Invertir el orden de los apellidos es uno de los cambios que el art. 53 LRC permite por simple declaración de voluntad ante el Encargado, sin expediente.",
+  "pagina": 76,
+  "cita": "Invertir el orden de los propios apellidos: basta declaración de voluntad ante el Encargado (art. 53), sin expediente."
+ },
+ {
+  "id": "c-k-6.1-02",
+  "apdo": "6.1",
+  "stem": "Doña Aurora promueve expediente para cambiar un apellido que le ocasiona graves inconvenientes. Reconoce que nunca ha usado el apellido que propone en su lugar. ¿Impide esa falta de uso habitual el cambio?",
+  "options": [
+   "No: en ese caso bastan la pertenencia legítima del apellido y que no resulten de la misma línea.",
+   "Sí: la situación de hecho es un requisito del art. 54.2 LRC que no admite excepción alguna.",
+   "No: en ese caso el cambio se autoriza sin exigir ninguno de los requisitos del art. 54.2 LRC."
+  ],
+  "correct": 0,
+  "clave": "Art. 54.4 LRC: para cambiar un apellido contrario a la dignidad o que ocasione graves inconvenientes no hace falta el uso habitual; bastan la pertenencia legítima y que los apellidos resultantes no provengan de la misma línea.",
+  "pagina": 75,
+  "cita": "art. 54.4: no hace falta el uso habitual (bastan b y c) para cambiar un apellido contrario a la dignidad o que ocasione graves inconvenientes"
+ },
+ {
+  "id": "c-k-6.1-03",
+  "apdo": "6.1",
+  "stem": "Rubén y Celia quieren inscribir a su hijo recién nacido con tres nombres simples: «Juan Pedro Luis». Conforme al art. 51 LRC, ¿es admisible?",
+  "options": [
+   "Sí: la libertad de elección del nombre no está sujeta a ningún límite numérico.",
+   "Sí: el límite legal es de tres nombres simples o de dos nombres compuestos.",
+   "No: no pueden imponerse más de dos nombres simples o uno compuesto."
+  ],
+  "correct": 2,
+  "clave": "El art. 51 LRC consagra la libertad de elección del nombre, pero con límites: no más de dos nombres simples o uno compuesto.",
+  "pagina": 76,
+  "cita": "no más de dos nombres simples o uno compuesto; no el mismo que un hermano vivo (salvo que haya fallecido)"
+ },
+ {
+  "id": "c-k-6.2-01",
+  "apdo": "6.2",
+  "stem": "¿Qué declaró la STC 99/2019, de 18 de julio, sobre el art. 1.1 de la Ley 3/2007, que reservaba la rectificación registral del sexo a los mayores de edad?",
+  "options": [
+   "Que es constitucional, porque exigir la mayoría de edad es una medida proporcionada y justificada.",
+   "Que es inconstitucional en cuanto excluye a los menores maduros y en situación estable de transexualidad.",
+   "Que es inconstitucional y nulo, de modo que cualquier menor puede rectificar su sexo sin más requisitos."
+  ],
+  "correct": 1,
+  "clave": "La STC 99/2019 declaró inconstitucional el art. 1.1 de la Ley 3/2007 en la medida en que se aplica a todos los menores sin un cauce para los que tienen suficiente madurez y una situación estable de transexualidad (arts. 18.1 y 10.1 CE).",
+  "pagina": 77,
+  "cita": "sin habilitar un cauce de individualización de aquellos menores de edad con suficiente madurez y en una situación estable de transexualidad"
+ },
+ {
+  "id": "c-k-6.2-02",
+  "apdo": "6.2",
+  "stem": "Bajo la Ley 3/2007, de 15 de marzo (hoy derogada por la Ley 4/2023), ¿qué se exigía al español mayor de edad para rectificar la mención registral de su sexo?",
+  "options": [
+   "Informe de disforia de género y dos años de tratamiento médico, sin cirugía de reasignación.",
+   "Informe de disforia de género y cirugía de reasignación sexual completa, sin plazo alguno.",
+   "Dos comparecencias ante el Encargado en un máximo de tres meses, sin informe médico alguno."
+  ],
+  "correct": 0,
+  "clave": "La Ley 3/2007 exigía informe médico o psicológico de disforia de género y 2 años de tratamiento médico (salvo razones de salud o edad), sin exigir cirugía de reasignación. La doble comparecencia sin informes es el sistema de la Ley 4/2023.",
+  "pagina": 77,
+  "cita": "exigía informe médico o psicológico de disforia de género y 2 años de tratamiento médico (salvo razones de salud o edad), sin exigir cirugía de reasignación"
+ },
+ {
+  "id": "c-k-6.3-01",
+  "apdo": "6.3",
+  "stem": "Irati, de 13 años y nacionalidad española, quiere rectificar la mención registral de su sexo. Conforme al art. 43 de la Ley 4/2023, ¿cómo puede hacerlo?",
+  "options": [
+   "Por sí misma ante el Registro Civil, asistida por sus representantes legales.",
+   "No puede rectificar el sexo; a su edad solo cabe el cambio de nombre.",
+   "Solo con autorización judicial, en expediente de jurisdicción voluntaria."
+  ],
+  "correct": 2,
+  "clave": "Art. 43 Ley 4/2023: de 12 a 14 años, solo con autorización judicial (arts. 26 bis a 26 sexies LJV); de 14 a 16, por sí mismos asistidos por sus representantes; los menores de 12 solo pueden cambiar el nombre.",
+  "pagina": 80,
+  "cita": "Menor de 13 años: necesita autorización judicial; menor de 11: solo puede cambiar de nombre."
+ },
+ {
+  "id": "c-k-6.3-02",
+  "apdo": "6.3",
+  "stem": "Noa obtuvo la rectificación registral de la mención de su sexo conforme a la Ley 4/2023 y ahora desea recuperar la mención anterior. ¿Cuándo y cómo puede hacerlo?",
+  "options": [
+   "Pasados tres meses desde la inscripción, mediante una única comparecencia.",
+   "Pasados seis meses desde la inscripción, por el mismo procedimiento.",
+   "En cualquier momento, pero siempre con aprobación judicial previa."
+  ],
+  "correct": 1,
+  "clave": "Art. 47 Ley 4/2023: la reversión cabe pasados 6 meses desde la inscripción, por el mismo procedimiento; solo una nueva rectificación posterior requiere aprobación judicial.",
+  "pagina": 79,
+  "cita": "Pasados 6 meses desde la inscripción, por el mismo procedimiento; se recupera la mención anterior."
+ },
+ {
+  "id": "c-k-6.4-01",
+  "apdo": "6.4",
+  "stem": "En los asuntos Mennesson y Labassee c. Francia (2014), sobre menores nacidos en EE. UU. por gestación por sustitución con material genético del padre comitente, ¿qué vulneración del art. 8 CEDH apreció el TEDH al negarse todo reconocimiento de la filiación?",
+  "options": [
+   "La del derecho a la vida privada de los menores, por afectar a su identidad.",
+   "La del derecho a la vida familiar de los padres comitentes con los menores.",
+   "La del derecho de los comitentes a fundar una familia, que ese precepto garantiza."
+  ],
+  "correct": 0,
+  "clave": "El TEDH entendió que no se vulneraba la vida familiar de los padres (ya convivían), pero sí la vida privada del menor (identidad, nacionalidad, derechos sucesorios) al negar todo reconocimiento de la filiación habiendo vínculo biológico con el padre. El art. 8 no garantiza un derecho a fundar una familia.",
+  "pagina": 83,
+  "cita": "¿Qué derecho del menor vulnera, según el TEDH, negar toda filiación con el padre biológico? Su vida privada (identidad), no la vida familiar de los padres."
+ },
+ {
+  "id": "c-k-6.4-02",
+  "apdo": "6.4",
+  "stem": "Doña Inés y Don Álvaro celebran un contrato de gestación por sustitución; el embrión se formó con óvulos de Doña Inés. Según el art. 10.2 de la Ley 14/2006 (LTRHA), ¿cómo se determina la filiación materna del nacido?",
+  "options": [
+   "Por el vínculo genético: es madre quien aportó el óvulo.",
+   "Por el contrato: es madre la comitente designada en él.",
+   "Por el parto: es madre la mujer que ha gestado al niño."
+  ],
+  "correct": 2,
+  "clave": "Art. 10.2 LTRHA: la filiación de los nacidos por gestación de sustitución se determina por el parto; para la madre comitente, aun genética, la vía ordinaria es la adopción.",
+  "pagina": 81,
+  "cita": "la filiación de los nacidos por gestación de sustitución será determinada por el parto"
+ },
+ {
+  "id": "c-k-6.5-01",
+  "apdo": "6.5",
+  "stem": "Conforme al modelo de la Ley 20/2011, ya plenamente en vigor, ¿quién desempeña la función de Encargado del Registro Civil?",
+  "options": [
+   "Un juez de primera instancia o de paz, con dependencia funcional de la DGSJFP.",
+   "Un letrado de la Administración de Justicia, con dependencia funcional de la DGSJFP.",
+   "Un notario o un registrador de la propiedad, con dependencia funcional de la DGSJFP."
+  ],
+  "correct": 1,
+  "clave": "El Registro Civil de la Ley 20/2011 está desjudicializado: los encargados ya no son jueces de primera instancia y de paz, sino letrados de la Administración de Justicia, bajo la dependencia funcional de la DGSJFP.",
+  "pagina": 85,
+  "cita": "los encargados ya no son jueces de primera instancia y de paz, sino letrados de la Administración de Justicia"
+ },
+ {
+  "id": "c-k-6.5-02",
+  "apdo": "6.5",
+  "stem": "Pablo y Rut contraen matrimonio civil el 3 de mayo y su inscripción en el Registro Civil se practica el 20 de junio. ¿Desde cuándo se produce el cambio de estado civil?",
+  "options": [
+   "Desde la celebración, el 3 de mayo: la inscripción del matrimonio no es constitutiva.",
+   "Desde la inscripción, el 20 de junio: es constitutiva, como la del cambio de apellidos.",
+   "Desde la aprobación del expediente previo: celebración e inscripción solo lo publican."
+  ],
+  "correct": 0,
+  "clave": "La inscripción del matrimonio hace fe de este y produce el pleno reconocimiento de sus efectos civiles frente a terceros de buena fe (art. 59.4 LRC; art. 61 CC), pero no es constitutiva: el cambio de estado se produce desde la celebración.",
+  "pagina": 85,
+  "cita": "pero no es constitutiva: el cambio de estado se produce desde la celebración"
+ },
+ {
+  "id": "c-k-7.1-01",
+  "apdo": "7.1",
+  "stem": "Bruno compró a los 15 años una motocicleta sin el consentimiento de sus padres, que nunca impugnaron el contrato. Acaba de cumplir 18 años y quiere anularlo él mismo. ¿De qué plazo dispone?",
+  "options": [
+   "Cuatro años desde que salió de la patria potestad.",
+   "Cuatro años desde la celebración del contrato.",
+   "De ninguno: la acción es imprescriptible."
+  ],
+  "correct": 0,
+  "clave": "El contrato celebrado por el menor sin el consentimiento de sus padres es anulable (art. 1302.2 CC) y puede impugnarlo el propio menor en el plazo de 4 años desde que salga de la patria potestad (art. 1301 CC).",
+  "pagina": 88,
+  "cita": "pueden impugnarlos los representantes legales o el propio menor al llegar a la mayoría, en el plazo de 4 años desde que salga de la patria potestad (art. 1301)."
+ },
+ {
+  "id": "c-k-7.1-02",
+  "apdo": "7.1",
+  "stem": "Nerea, de 17 años y no emancipada, heredó un piso de su abuela. Sus padres quieren venderlo. ¿Necesitan autorización judicial para la venta?",
+  "options": [
+   "Sí, siempre que se enajene un inmueble de un hijo menor de edad.",
+   "No, si Nerea consiente la venta en documento público.",
+   "No, basta el consentimiento verbal de Nerea por tener ya 16 años."
+  ],
+  "correct": 1,
+  "clave": "Art. 166 CC: si el hijo ha cumplido 16 años y consiente en documento público, los padres pueden enajenar sus inmuebles sin autorización judicial.",
+  "pagina": 88,
+  "cita": "con 16 años y su consentimiento en documento público, los padres pueden enajenar o gravar sus inmuebles, establecimientos u objetos de extraordinario valor sin autorización judicial (art. 166)"
+ },
+ {
+  "id": "c-k-7.2-01",
+  "apdo": "7.2",
+  "stem": "Elvira dona un piso a su sobrino en escritura pública. El sobrino acepta en otra escritura posterior, pero Elvira fallece sin que se le haya notificado la aceptación. ¿Qué eficacia tiene la donación?",
+  "options": [
+   "Es válida: la aceptación consta en escritura pública.",
+   "Es válida, aunque los herederos de Elvira pueden revocarla.",
+   "No surte efecto: faltó notificar la aceptación a la donante."
+  ],
+  "correct": 2,
+  "clave": "Art. 633 CC: la aceptación en escritura separada debe notificarse en forma auténtica al donante y no surte efecto si no se hace en vida de este.",
+  "pagina": 90,
+  "cita": "Donación de un piso aceptada en escritura posterior no notificada al donante, que muere antes: la donación no surte efecto."
+ },
+ {
+  "id": "c-k-7.2-02",
+  "apdo": "7.2",
+  "stem": "Don Anselmo regala de palabra a su ahijada un reloj de pulsera y se lo entrega en ese mismo acto. ¿Es válida la donación?",
+  "options": [
+   "Sí: la de muebles puede ser verbal si hay entrega simultánea.",
+   "No: la de muebles exige documento escrito y aceptación escrita.",
+   "No: toda donación exige escritura pública como forma sustancial."
+  ],
+  "correct": 0,
+  "clave": "Art. 632 CC: la donación de cosa mueble puede hacerse verbalmente, con entrega simultánea, o por escrito, con aceptación también por escrito. La escritura pública es forma sustancial solo para los inmuebles (art. 633).",
+  "pagina": 89,
+  "cita": "Muebles (art. 632): verbal, con entrega simultánea, o por escrito, con aceptación también por escrito."
+ },
+ {
+  "id": "c-k-7.3-01",
+  "apdo": "7.3",
+  "stem": "Un padre regala un coche a su hija por haber terminado la carrera con matrícula de honor. Según la autora de la doctrina del curso, ¿cómo se califica esta donación?",
+  "options": [
+   "Donación simple: no remunera ningún servicio ni beneficio.",
+   "Donación remuneratoria: premia los méritos de la donataria.",
+   "Donación modal u onerosa: impone un gravamen a la donataria."
+  ],
+  "correct": 0,
+  "clave": "Para la autora, la donación por méritos es una donación simple motivada por la admiración, no remuneratoria, porque no remunera ningún servicio ni beneficio (arts. 619 y 1274 CC).",
+  "pagina": 91,
+  "cita": "La donación por méritos (regalo por buenas notas) es, para la autora, una donación simple motivada por la admiración, no remuneratoria: no remunera ningún servicio ni beneficio."
+ },
+ {
+  "id": "c-k-7.3-02",
+  "apdo": "7.3",
+  "stem": "Doña Remedios donó a su hijo Gonzalo un local en agradecimiento por haberla cuidado durante años, sin dispensarle de colación. A su muerte, Gonzalo concurre a la herencia con sus dos hermanos. Según la STS (Pleno) de 20-7-2018, ¿qué debe colacionar?",
+  "options": [
+   "Solo el exceso sobre el valor de los cuidados prestados.",
+   "La donación entera, porque el Código Civil no distingue.",
+   "Nada: la donación remuneratoria no es colacionable."
+  ],
+  "correct": 1,
+  "clave": "La STS (Pleno) 20-7-2018 declaró colacionable en su totalidad la donación remuneratoria; la doctrina mayoritaria, en cambio, limita la colación al exceso sobre el valor del servicio.",
+  "pagina": 92,
+  "cita": "Donación remuneratoria a un hijo que concurre con sus hermanos: según la STS 2018, se colaciona entera; la doctrina mayoritaria, solo el exceso."
+ },
+ {
+  "id": "c-k-7.3-03",
+  "apdo": "7.3",
+  "stem": "Don Fausto donó una finca a su hija y, en la propia escritura de donación, la dispensó expresamente de colación. Años después quiere dejar sin efecto esa dispensa en su testamento. Según la STS de 20-7-2018:",
+  "options": [
+   "No puede: la dispensa hecha en la donación es irrevocable.",
+   "Solo puede hacerlo si la hija donataria lo consiente.",
+   "Puede revocarla en testamento, incluso de forma tácita."
+  ],
+  "correct": 2,
+  "clave": "Frente a la doctrina clásica (dispensa irrevocable si se hizo en la donación), la STS 20-7-2018 admitió revocar en testamento, incluso tácitamente, la dispensa de colación hecha en la donación (art. 1036 CC).",
+  "pagina": 91,
+  "cita": "Sin embargo, la STS 20-7-2018 admitió revocar en testamento una dispensa hecha en la donación, e incluso de forma tácita"
+ },
+ {
+  "id": "c-k-7.4-01",
+  "apdo": "7.4",
+  "stem": "Irene, propietaria de un único piso, lo alquila como vivienda a través de una agencia inmobiliaria. Tras la Ley 12/2023, ¿quién debe pagar los gastos de gestión inmobiliaria y de formalización del contrato?",
+  "options": [
+   "Irene, como arrendadora, aunque sea persona física.",
+   "El arrendatario, porque Irene no es persona jurídica.",
+   "Ambas partes por mitad, salvo pacto en contrario."
+  ],
+  "correct": 0,
+  "clave": "Art. 20.1 LAU, redactado por la Ley 12/2023: los gastos de gestión inmobiliaria y de formalización del contrato son a cargo del arrendador, sea persona física o jurídica.",
+  "pagina": 93,
+  "cita": "Gastos de gestión inmobiliaria y formalización del contrato: a cargo del arrendador, sea persona física o jurídica (art. 20.1 LAU)"
+ },
+ {
+  "id": "c-k-7.4-02",
+  "apdo": "7.4",
+  "stem": "Conforme al art. 18 de la Ley 12/2023, ¿quién declara una zona de mercado residencial tensionado y cuántos de los dos criterios legales (carga superior al 30 % de los ingresos; subida de 3 puntos sobre el IPC en 5 años) deben cumplirse?",
+  "options": [
+   "La comunidad autónoma, y deben concurrir a la vez los dos criterios.",
+   "La comunidad autónoma, y basta que se cumpla uno de los dos criterios.",
+   "El Ministerio de Vivienda, y basta que se cumpla uno de los dos criterios."
+  ],
+  "correct": 1,
+  "clave": "Art. 18 Ley 12/2023: la declaración corresponde a la comunidad autónoma y basta que se cumpla uno de los dos criterios (antes se exigían ambos).",
+  "pagina": 94,
+  "cita": "¿Quién declara una zona tensionada? La comunidad autónoma, con un criterio de los dos (30 % de ingresos o 3 puntos sobre el IPC en 5 años)."
+ },
+ {
+  "id": "c-k-7.5-01",
+  "apdo": "7.5",
+  "stem": "Doña Aurora transmite su vivienda a cambio de una renta vitalicia constituida sobre su propia vida. Fallece quince días después de la firma a causa de un cáncer que ya padecía al otorgar el contrato. ¿Qué ocurre con la renta?",
+  "options": [
+   "Es válida: la duración incierta de la vida es el alea propio del contrato.",
+   "Es rescindible por lesión, a instancia de los herederos de doña Aurora.",
+   "Es nula: murió dentro de los 20 días por una enfermedad que ya padecía."
+  ],
+  "correct": 2,
+  "clave": "Art. 1804 CC: es nula la renta constituida sobre la vida de quien, al otorgarse, padece una enfermedad que le causa la muerte dentro de los 20 días siguientes (falta el alea).",
+  "pagina": 96,
+  "cita": "es nula la renta constituida sobre la vida de una persona muerta a la fecha del otorgamiento o que en el mismo tiempo padezca una enfermedad que llegue a causar su muerte dentro de los 20 días siguientes"
+ },
+ {
+  "id": "c-k-7.5-02",
+  "apdo": "7.5",
+  "stem": "Don Julián cedió su piso a una sociedad a cambio de una renta vitalicia, sin pacto expreso de resolución. La sociedad lleva seis meses sin pagarle. ¿Qué puede exigir don Julián?",
+  "options": [
+   "La resolución del contrato y la devolución del piso (art. 1124 CC).",
+   "El pago de las rentas atrasadas y el aseguramiento de las futuras.",
+   "El reembolso del capital, es decir, el valor del piso que entregó."
+  ],
+  "correct": 1,
+  "clave": "Art. 1805 CC: el impago de las pensiones no autoriza a exigir el reembolso del capital ni a recuperar el bien; solo a reclamar judicialmente las rentas atrasadas y el aseguramiento de las futuras, salvo pacto expreso de resolución.",
+  "pagina": 96,
+  "cita": "la falta de pago de las pensiones vencidas no autoriza al perceptor a exigir el reembolso del capital ni a volver a entrar en la posesión del bien enajenado"
+ },
+ {
+  "id": "c-k-7.6-01",
+  "apdo": "7.6",
+  "stem": "Olga firmó hace ocho meses un contrato de arrendamiento de vivienda por cinco años y quiere marcharse por un cambio de trabajo. Conforme a la LAU, ¿puede desistir del contrato?",
+  "options": [
+   "Sí: han pasado al menos seis meses; debe preavisar con 30 días.",
+   "No: el desistimiento solo cabe una vez cumplido el primer año.",
+   "Sí, en cualquier momento, preavisando con dos meses de antelación."
+  ],
+  "correct": 0,
+  "clave": "Art. 11 LAU: el arrendatario puede desistir transcurridos al menos 6 meses, con un preaviso de 30 días; puede pactarse una indemnización de una mensualidad por cada año que reste.",
+  "pagina": 97,
+  "cita": "Desistimiento del arrendatario (art. 11): transcurridos al menos 6 meses, con preaviso de 30 días; puede pactarse una indemnización de una mensualidad por cada año que reste."
+ },
+ {
+  "id": "c-k-7.6-02",
+  "apdo": "7.6",
+  "stem": "En el pleito por la venta de un negocio, el tribunal aprecia que el vendedor incurrió en un dolo meramente incidental. Conforme al art. 1270 CC, ¿qué consecuencia tiene?",
+  "options": [
+   "El contrato es anulable durante cuatro años.",
+   "El contrato es nulo de pleno derecho.",
+   "Solo obliga al vendedor a indemnizar."
+  ],
+  "correct": 2,
+  "clave": "Art. 1270 CC: para anular el contrato el dolo debe ser grave y no haber sido empleado por ambas partes; el dolo incidental solo obliga a indemnizar.",
+  "pagina": 97,
+  "cita": "dolo (art. 1269; debe ser grave y no empleado por ambas partes; el dolo incidental solo obliga a indemnizar, art. 1270)"
+ },
+ {
+  "id": "c-k-8.1-01",
+  "apdo": "8.1",
+  "stem": "Unai fue emancipado por concesión de sus padres al cumplir 17 años. Con 18 años y medio quiere optar por la vecindad civil de su lugar de nacimiento. ¿Puede hacerlo?",
+  "options": [
+   "Sí: el plazo termina un año después de alcanzar la mayoría de edad.",
+   "No: el plazo terminó un año después de su emancipación.",
+   "Sí: la opción puede ejercitarse en cualquier momento desde los 14 años."
+  ],
+  "correct": 1,
+  "clave": "Art. 14.3 CC: la opción puede ejercitarse desde los 14 años y hasta que transcurra un año después de la emancipación; emancipado a los 17, el plazo acabó a los 18.",
+  "pagina": 100,
+  "cita": "desde que cumpla 14 años y hasta que transcurra un año después de su emancipación, puede optar por la vecindad del lugar de nacimiento o por la última vecindad de cualquiera de sus padres."
+ },
+ {
+  "id": "c-k-8.1-02",
+  "apdo": "8.1",
+  "stem": "Pilar, de vecindad civil aragonesa, reside de forma continuada en Barcelona desde hace once años sin haber hecho declaración alguna. Ahora comparece ante el Encargado del Registro Civil y declara que quiere conservar su vecindad aragonesa. Esa declaración:",
+  "options": [
+   "Es válida: puede hacerse en cualquier momento mientras dure la residencia.",
+   "Es innecesaria: la residencia sin declaración expresa no altera la vecindad.",
+   "Es extemporánea e inválida: debió hacerla antes de cumplirse los diez años."
+  ],
+  "correct": 2,
+  "clave": "Art. 14.5.2º CC: la declaración de conservación debe hacerse antes de cumplirse los 10 años de residencia; después es extemporánea, porque la nueva vecindad ya se adquirió automáticamente.",
+  "pagina": 101,
+  "cita": "el residente debe declarar ante el Encargado, antes de cumplirse los 10 años, su voluntad de conservar la vecindad que tiene; después es extemporánea e inválida."
+ },
+ {
+  "id": "c-k-8.1-03",
+  "apdo": "8.1",
+  "stem": "Andrés, de vecindad civil común, lleva tres años residiendo en Bilbao y quiere adquirir la vecindad civil vasca. En lugar de acudir al Registro Civil, formaliza la declaración ante notario por medio de un apoderado con poder especial. Esa declaración:",
+  "options": [
+   "No vale: ha de ser personal, ante el Encargado del Registro Civil.",
+   "Vale: para esta declaración basta un poder notarial especial.",
+   "Sobra: adquirió la vecindad vasca al cumplir dos años de residencia."
+  ],
+  "correct": 0,
+  "clave": "Art. 14.5.1º CC: la adquisición por residencia de dos años exige una declaración expresa y personal ante el Encargado del Registro Civil del domicilio; no vale ante notario mediante poder especial.",
+  "pagina": 101,
+  "cita": "Declaración bienal (de adquisición): expresa y personal ante el Encargado del RC del domicilio (no vale ante notario mediante poder especial)"
+ },
+ {
+  "id": "c-k-8.1-04",
+  "apdo": "8.1",
+  "stem": "Youssef, de origen marroquí, adquiere la nacionalidad española. Vive en Pamplona desde hace solo ocho meses. Al inscribir la adquisición de la nacionalidad, ¿puede optar por la vecindad civil navarra?",
+  "options": [
+   "No: necesita dos años de residencia en Navarra y declaración expresa.",
+   "Sí: puede optar por la del lugar de residencia, sin plazo mínimo.",
+   "No: al nacionalizado se le atribuye siempre la vecindad común."
+  ],
+  "correct": 1,
+  "clave": "Art. 15.1 CC: el extranjero que adquiere la nacionalidad debe optar, entre otras, por la vecindad del lugar de residencia; es una adquisición originaria que no exige plazo mínimo de residencia.",
+  "pagina": 100,
+  "cita": "Aquí la residencia es una adquisición originaria y no exige plazo mínimo (basta una breve estancia)"
+ },
+ {
+  "id": "c-k-8.2-01",
+  "apdo": "8.2",
+  "stem": "Ignacio, madrileño, se instala realmente en Navarra; a los dos años declara ante el Registro Civil su voluntad de adquirir la vecindad navarra y después testa dejándolo todo a un amigo. Sus hijos alegan fraude de ley. Según la STS de 14-9-2009:",
+  "options": [
+   "Hay fraude: el cambio buscaba una ley sucesoria más favorable.",
+   "El fraude se presume, salvo prueba de otro interés en el cambio.",
+   "No hay fraude por el mero cambio cumpliendo los requisitos legales."
+  ],
+  "correct": 2,
+  "clave": "STS 14-9-2009: el fraude de ley (art. 12.4 CC) no se presume por adquirir otra vecindad cumpliendo los requisitos legales, debe probarse; buscar una ley más favorable no es fraude, pues todos los ordenamientos civiles españoles son iguales y legítimos.",
+  "pagina": 103,
+  "cita": "no se presume del simple hecho de adquirir otra vecindad cumpliendo los requisitos legales: debe probarse"
+ },
+ {
+  "id": "c-k-8.2-02",
+  "apdo": "8.2",
+  "stem": "Según la STS de 14-9-2009, la regla del antiguo art. 14.4 CC por la que la mujer casada seguía la vecindad civil de su marido quedó derogada:",
+  "options": [
+   "Desde la entrada en vigor de la Constitución, por inconstitucionalidad sobrevenida.",
+   "Desde la Ley 11/1990, que dispuso que el matrimonio no altera la vecindad civil.",
+   "Desde la Ley 14/1975, que suprimió la unidad familiar también en la vecindad."
+  ],
+  "correct": 0,
+  "clave": "STS 14-9-2009: el antiguo art. 14.4 CC quedó derogado por inconstitucionalidad sobrevenida desde la entrada en vigor de la Constitución, por discriminar por razón de sexo (arts. 14 y 32 CE); la Ley 14/1975 solo suprimió la unidad familiar en la nacionalidad.",
+  "pagina": 103,
+  "cita": "El antiguo art. 14.4 quedó derogado por inconstitucionalidad sobrevenida desde la entrada en vigor de la Constitución, por discriminar por razón de sexo (arts. 14 y 32 CE)."
+ },
+ {
+  "id": "c-k-8.3-01",
+  "apdo": "8.3",
+  "stem": "Jordi, de vecindad civil catalana, y Marisa, de vecindad civil aragonesa, eligen en escritura pública, antes de casarse, la ley catalana para regir los efectos de su matrimonio. Se casan en Zaragoza y fijan allí su residencia, sin pactar régimen económico. ¿Cuál rige?",
+  "options": [
+   "El consorcio conyugal aragonés, por la residencia común tras la boda.",
+   "La separación de bienes catalana, por la ley elegida antes de casarse.",
+   "Los gananciales del Código Civil, por no tener vecindad civil común."
+  ],
+  "correct": 1,
+  "clave": "Art. 9.2 CC: a falta de ley personal común, rige la ley personal o de la residencia habitual de cualquiera de los cónyuges elegida por ambos en documento auténtico antes de la celebración (2ª conexión), que prevalece sobre la residencia común posterior.",
+  "pagina": 105,
+  "cita": "Catalán y aragonesa que eligen antes de casarse, en escritura, la ley catalana: rige la separación catalana (2ª conexión)."
+ },
+ {
+  "id": "c-k-8.3-02",
+  "apdo": "8.3",
+  "stem": "El art. 16.1 CC resuelve los conflictos entre el Derecho común y los Derechos forales con las normas de Derecho internacional privado, pero con particularidades. ¿Cuál de estas figuras del art. 12 CC sí se aplica a los conflictos internos?",
+  "options": [
+   "El reenvío.",
+   "El orden público.",
+   "El fraude de ley."
+  ],
+  "correct": 2,
+  "clave": "Art. 16.1 CC: en los conflictos internos no se aplican la calificación, el reenvío ni el orden público (art. 12.1, 2 y 3), pero sí el fraude de ley (art. 12.4).",
+  "pagina": 104,
+  "cita": "no se aplican la calificación, el reenvío ni el orden público (art. 12, apartados 1, 2 y 3). Sí el fraude (art. 12.4)."
+ },
+ {
+  "id": "c-k-8.4-01",
+  "apdo": "8.4",
+  "stem": "En un divorcio con una conflictividad grave y continuada que pone en riesgo a los hijos, uno de los progenitores se niega a aceptar un coordinador parental. Según la doctrina del TSJ de Cataluña:",
+  "options": [
+   "El juez puede imponerlo, a diferencia de la mediación, que es voluntaria.",
+   "No cabe nombrarlo sin acuerdo de ambos, igual que ocurre con la mediación.",
+   "El juez puede imponerlo, y también terapias familiares sin consentimiento."
+  ],
+  "correct": 0,
+  "clave": "STSJ Cataluña 26-2-2015: el coordinador parental es una figura excepcional que puede ser impuesta por el juez, a diferencia de la mediación (Ley 5/2012), que es voluntaria; no pueden imponerse terapias familiares sin consentimiento (STSJ Cataluña 28-7-2016).",
+  "pagina": 106,
+  "cita": "puede ser impuesto por el juez, a diferencia de la mediación (Ley 5/2012), que es voluntaria. Pero no pueden imponerse terapias familiares sin consentimiento (STSJ Cataluña 28-7-2016)."
+ },
+ {
+  "id": "c-k-8.4-02",
+  "apdo": "8.4",
+  "stem": "Una abogada explica a sus clientes dónde está regulado en España el plan de parentalidad. ¿Qué afirmación es correcta?",
+  "options": [
+   "Lo regula el art. 90 CC como contenido mínimo del convenio regulador.",
+   "Lo regula la Ley 5/2012, de mediación en asuntos civiles y mercantiles.",
+   "El Código Civil no lo regula; sí lo hace el Código Civil de Cataluña."
+  ],
+  "correct": 2,
+  "clave": "El Código Civil no regula el plan de parentalidad (el Anteproyecto de 2014 que lo llevaba al art. 90 no se aprobó); sí lo regula Cataluña en los arts. 233-8 y 233-9 CCCat.",
+  "pagina": 107,
+  "cita": "¿Regula el CC el plan de parentalidad? No; sí Cataluña (arts. 233-8 y 233-9 CCCat)."
+ },
+ {
+  "id": "c-k-8.5-01",
+  "apdo": "8.5",
+  "stem": "Fermín, de vecindad civil navarra, otorgó testamento conforme al Derecho navarro. Años después adquirió la vecindad civil común y falleció con ella. ¿Qué ocurre con su testamento?",
+  "options": [
+   "Queda sin efecto, al regirse la sucesión por la ley de la vecindad al morir.",
+   "Conserva su validez, pero las legítimas se ajustan a la ley de la sucesión.",
+   "Conserva su validez y las legítimas siguen rigiéndose por la ley navarra."
+  ],
+  "correct": 1,
+  "clave": "Art. 9.8 CC: el testamento otorgado conforme a la ley de la vecindad del causante al tiempo del otorgamiento conserva su validez aunque la sucesión se rija por otra ley, pero las legítimas se ajustan a esta última (aquí, el Código Civil).",
+  "pagina": 107,
+  "cita": "otorgados conforme a la ley de la vecindad del causante al tiempo del otorgamiento conservan su validez aunque la sucesión se rija por otra ley, pero las legítimas se ajustan a esta última."
+ },
+ {
+  "id": "c-k-8.5-02",
+  "apdo": "8.5",
+  "stem": "Una comunidad autónoma con Derecho civil propio quiere aprobar sus propias normas para resolver los conflictos de leyes con los demás Derechos civiles españoles. Conforme al art. 149.1.8ª CE:",
+  "options": [
+   "Puede hacerlo, como desarrollo de su Derecho civil foral o especial.",
+   "Puede hacerlo, siempre que respete su propio sistema de fuentes.",
+   "No puede: es materia que corresponde en todo caso al Estado."
+  ],
+  "correct": 2,
+  "clave": "Art. 149.1.8ª CE: las normas para resolver los conflictos de leyes corresponden en todo caso al Estado, aunque las comunidades autónomas puedan conservar, modificar y desarrollar sus Derechos civiles.",
+  "pagina": 107,
+  "cita": "las bases de las obligaciones contractuales, las normas para resolver los conflictos de leyes y la determinación de las fuentes del Derecho"
+ }
+]

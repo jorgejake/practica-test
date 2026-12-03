@@ -1,0 +1,1517 @@
+[
+ {
+  "id": "p-k-1.1-01",
+  "apdo": "1.1",
+  "stem": "Al preparar un recurso, la letrada Begoña sostiene que una práctica seguida desde hace décadas por los tribunales de su ciudad constituye una costumbre que es fuente del Derecho procesal. Sobre las fuentes del Derecho procesal civil, señale la respuesta correcta:",
+  "options": [
+   "La costumbre es fuente del Derecho procesal, pero solo cuando es secundum legem.",
+   "La costumbre es fuente supletoria del Derecho procesal, en defecto de ley aplicable.",
+   "La costumbre nunca es fuente del Derecho procesal: solo la ley y los principios generales.",
+   "La costumbre y los usos forenses son fuente del Derecho procesal si el tribunal los admite."
+  ],
+  "correct": 2,
+  "clave": "El Derecho procesal solo tiene dos fuentes: la ley y los principios generales del Derecho. La costumbre nunca lo es, ni siquiera secundum legem o praeter legem, y los usos forenses no vinculan.",
+  "pagina": 5,
+  "cita": "La costumbre nunca es fuente del Derecho procesal, ni siquiera secundum legem o praeter legem."
+ },
+ {
+  "id": "p-k-1.1-02",
+  "apdo": "1.1",
+  "stem": "Con arreglo al principio tempus regit actum que recoge el artículo 2 LEC, ¿cómo se aplican en el tiempo las normas procesales civiles?",
+  "options": [
+   "Se aplica la vigente al practicarse cada actuación y nunca son retroactivas.",
+   "Son retroactivas cuando resultan más favorables para la parte demandada.",
+   "Se aplica la vigente al nacer el derecho material que se discute en el pleito.",
+   "Son retroactivas salvo que una disposición transitoria establezca lo contrario."
+  ],
+  "correct": 0,
+  "clave": "Art. 2 LEC (tempus regit actum): se aplica la norma procesal vigente al practicarse cada actuación, y las normas procesales nunca son retroactivas.",
+  "pagina": 5,
+  "cita": "Se aplica la norma vigente al practicarse cada actuación y las normas procesales nunca son retroactivas."
+ },
+ {
+  "id": "p-k-1.1-03",
+  "apdo": "1.1",
+  "stem": "En la audiencia previa de un juicio ordinario de reclamación de cantidad, la magistrada advierte que las pruebas propuestas por las partes pueden resultar insuficientes para esclarecer los hechos controvertidos. Conforme al principio de aportación de parte, ¿qué puede hacer?",
+  "options": [
+   "Acordar de oficio en ese acto las pruebas que considere convenientes.",
+   "Investigar los hechos por sí misma y servirse de su conocimiento privado.",
+   "Dar traslado al Ministerio Fiscal para que proponga la prueba omitida.",
+   "Sugerir a las partes que propongan alguna prueba, sin acordarla de oficio."
+  ],
+  "correct": 3,
+  "clave": "Rige la aportación de parte: el juez no puede acordar de oficio pruebas no propuestas (art. 282); como mucho puede sugerir a las partes que propongan alguna si advierte insuficiencia (art. 429.1 LEC).",
+  "pagina": 6,
+  "cita": "Como mucho, puede sugerir a las partes que propongan alguna prueba si advierte insuficiencia (arts. 429.1 y 443.3)"
+ },
+ {
+  "id": "p-k-1.2-01",
+  "apdo": "1.2",
+  "stem": "El Ayuntamiento de un pequeño municipio que no es capital de partido judicial pregunta cómo ha quedado la justicia de paz tras la LO 1/2025. Señale la respuesta correcta:",
+  "options": [
+   "Los Juzgados de Paz subsisten como únicos órganos judiciales unipersonales.",
+   "Desaparecen los Juzgados de Paz, pero se mantiene la figura del juez de paz.",
+   "Desaparecen tanto los Juzgados de Paz como la figura del juez de paz.",
+   "Los jueces de paz se integran en la Sección Civil del Tribunal de Instancia."
+  ],
+  "correct": 1,
+  "clave": "La LO 1/2025 hace desaparecer los Juzgados de Paz pero mantiene al juez de paz, apoyado por las Oficinas de Justicia en el municipio; el juez de paz no se integra en ningún tribunal.",
+  "pagina": 7,
+  "cita": "Los antiguos Juzgados de Paz desaparecen, pero se mantiene la figura del juez de paz, apoyado por las Oficinas de Justicia en el municipio."
+ },
+ {
+  "id": "p-k-1.2-02",
+  "apdo": "1.2",
+  "stem": "Una plaza de la Sección Civil y otra de la Sección de lo Social del Tribunal de Instancia de Valencia se consideran ambas competentes para conocer de una misma reclamación. ¿Qué órgano resuelve este conflicto de competencia entre tribunales de distintos órdenes jurisdiccionales?",
+  "options": [
+   "El Tribunal de Conflictos de Jurisdicción, mediante sentencia.",
+   "El inmediato superior común de ambos tribunales, mediante auto.",
+   "La Sala de Gobierno del Tribunal Superior de Justicia, por acuerdo.",
+   "La Sala Especial de Conflictos del Tribunal Supremo, mediante auto."
+  ],
+  "correct": 3,
+  "clave": "Los conflictos de competencia entre tribunales de distintos órdenes (arts. 42-50 LOPJ) los resuelve la Sala Especial de Conflictos del TS por auto, sin recurso. El Tribunal de Conflictos de Jurisdicción interviene frente a la Administración o la jurisdicción militar, y el superior común en las cuestiones de competencia dentro del mismo orden.",
+  "pagina": 10,
+  "cita": "Sala Especial de Conflictos del TS (presidente del TS y un magistrado de cada orden). Resuelve por auto, sin recurso."
+ },
+ {
+  "id": "p-k-1.2-03",
+  "apdo": "1.2",
+  "stem": "¿Cuál de las siguientes Secciones del Tribunal de Instancia tiene, por regla general, ámbito provincial y radica en el Tribunal de Instancia de la capital de la provincia?",
+  "options": [
+   "La Sección de lo Mercantil.",
+   "La Sección de Familia, Infancia y Capacidad.",
+   "La Sección de Violencia sobre la Mujer.",
+   "La Sección Civil."
+  ],
+  "correct": 0,
+  "clave": "La Sección de lo Mercantil está en la capital de provincia y tiene ámbito provincial (art. 8.1 LDP). Las Secciones Civil, de Familia, Infancia y Capacidad y de Violencia sobre la Mujer son de ámbito de partido judicial.",
+  "pagina": 11,
+  "cita": "Sección de lo Mercantil: en la capital de provincia, con ámbito provincial."
+ },
+ {
+  "id": "p-k-1.2-04",
+  "apdo": "1.2",
+  "stem": "En un proceso civil en el que interviene el Ministerio Fiscal, el abogado Íñigo considera que el fiscal actuante mantiene una amistad íntima con la parte contraria. ¿Puede recusarlo?",
+  "options": [
+   "Sí, por las mismas causas y por los mismos trámites previstos para jueces y magistrados.",
+   "Sí, y la recusación la resuelve el propio tribunal que conoce del proceso.",
+   "No: el fiscal debe abstenerse, y solo cabe pedir a su superior que lo aparte.",
+   "No: a los fiscales no les alcanzan las causas de abstención de los jueces."
+  ],
+  "correct": 2,
+  "clave": "Las causas del art. 219 LOPJ obligan también al Ministerio Fiscal a abstenerse, pero el fiscal no puede ser recusado: solo cabe pedir a su superior que lo aparte.",
+  "pagina": 13,
+  "cita": "El MF debe abstenerse, pero no puede ser recusado: solo cabe pedir a su superior que lo aparte."
+ },
+ {
+  "id": "p-k-1.3-01",
+  "apdo": "1.3",
+  "stem": "Rosa y Fermín, dos particulares, pactaron en un contrato negociado individualmente que cualquier litigio se sometería a los tribunales de Granada. Surge una controversia que debe tramitarse por juicio verbal y a la que no se aplica ningún fuero imperativo. ¿Es eficaz esa sumisión expresa?",
+  "options": [
+   "Sí, porque no es un contrato de adhesión ni interviene un consumidor.",
+   "No, porque la sumisión expresa no vale en los asuntos de juicio verbal.",
+   "Sí, porque el pacto designa con precisión la circunscripción elegida.",
+   "No, porque la sumisión expresa exige designar un juzgado concreto."
+  ],
+  "correct": 1,
+  "clave": "Entre los límites de la sumisión expresa (art. 55 LEC) está que no vale en los asuntos de juicio verbal, aunque no haya fuero imperativo, contrato de adhesión ni consumidores.",
+  "pagina": 17,
+  "cita": "no vale en asuntos de juicio verbal; ◦ se somete a la circunscripción, no a un juez concreto"
+ },
+ {
+  "id": "p-k-1.3-02",
+  "apdo": "1.3",
+  "stem": "Nerea presenta en Cáceres una demanda de juicio ordinario en reclamación de cantidad contra Óscar, domiciliado en Lugo. No hay sumisión y solo resulta aplicable el fuero general del artículo 50 LEC. ¿Puede el tribunal de Cáceres apreciar de oficio su falta de competencia territorial?",
+  "options": [
+   "Sí, en cualquier momento del proceso, incluso en apelación.",
+   "Sí, pero únicamente en el trámite de admisión de la demanda.",
+   "No, porque solo cabe de oficio cuando el fuero es imperativo.",
+   "No, porque la competencia territorial nunca se aprecia de oficio."
+  ],
+  "correct": 2,
+  "clave": "La competencia territorial solo se aprecia de oficio si el fuero es imperativo, y además solo en el trámite de admisión (arts. 58 y 59 LEC). El fuero general del art. 50 es dispositivo.",
+  "pagina": 18,
+  "cita": "De oficio (arts. 58 y 59): solo si el fuero es imperativo y solo en el trámite de admisión."
+ },
+ {
+  "id": "p-k-1.3-03",
+  "apdo": "1.3",
+  "stem": "Valentín ha sido demandado en un juicio verbal y quiere denunciar la falta de competencia territorial del tribunal. ¿Dentro de qué plazo debe proponer la declinatoria?",
+  "options": [
+   "En los cinco primeros días del plazo para contestar a la demanda.",
+   "En los diez primeros días del plazo para contestar a la demanda.",
+   "En cualquier momento anterior a la celebración de la vista.",
+   "En los tres días siguientes a la notificación de la demanda."
+  ],
+  "correct": 0,
+  "clave": "La declinatoria se propone en los 10 primeros días del plazo para contestar en el juicio ordinario y en los 5 primeros en el verbal (arts. 63 a 65 LEC); el plazo es preclusivo.",
+  "pagina": 19,
+  "cita": "Plazo: en los 10 primeros días del plazo para contestar en el ordinario y en los 5 primeros en el verbal."
+ },
+ {
+  "id": "p-k-1.3-04",
+  "apdo": "1.3",
+  "stem": "El abogado Lorenzo repasa en qué actuaciones puede su cliente proponer declinatoria. ¿En cuál de las siguientes NO se admite?",
+  "options": [
+   "En el juicio verbal, cuando se discute la competencia territorial.",
+   "En el juicio ordinario, cuando el asunto se ha sometido a arbitraje.",
+   "En el juicio ordinario, cuando el fuero territorial es dispositivo.",
+   "En las diligencias preliminares solicitadas antes de la demanda."
+  ],
+  "correct": 3,
+  "clave": "No se admite declinatoria en las diligencias preliminares, en las medidas cautelares previas a la demanda (art. 725) ni en los supuestos de Violencia sobre la Mujer del art. 49 bis LEC.",
+  "pagina": 19,
+  "cita": "No se admite declinatoria en las diligencias preliminares, en las medidas cautelares previas a la demanda (art. 725) ni en los supuestos de Violencia sobre la Mujer del art. 49 bis."
+ },
+ {
+  "id": "p-k-1.3-05",
+  "apdo": "1.3",
+  "stem": "Un tribunal español admite una demanda contra Dieter, domiciliado en Alemania, en un asunto en el que la competencia internacional de los tribunales españoles solo podría fundarse en la sumisión tácita del demandado. Dieter, emplazado en forma, no comparece. ¿Qué debe hacer el tribunal?",
+  "options": [
+   "Declararlo en rebeldía y continuar, pues no comparecer equivale a sumisión tácita.",
+   "Sobreseer el proceso, pues aquí la incomparecencia no supone sumisión tácita.",
+   "Remitir de oficio las actuaciones al tribunal alemán del domicilio del demandado.",
+   "Suspender el proceso hasta que el demandado decida proponer la declinatoria."
+  ],
+  "correct": 1,
+  "clave": "En competencia internacional la incomparecencia del demandado no es sumisión tácita: si no comparece, el tribunal sobresee (art. 36.2.3.º LEC). Es lo contrario de lo que ocurre con la competencia territorial (art. 56).",
+  "pagina": 14,
+  "cita": "si no comparece, se sobresee, porque en competencia internacional la incomparecencia no es sumisión tácita (art. 36.2.3.º)"
+ },
+ {
+  "id": "p-k-1.3-06",
+  "apdo": "1.3",
+  "stem": "En un juicio ordinario, el tribunal desestima por auto la declinatoria por falta de competencia territorial que había propuesto Jimena. ¿Qué recurso cabe contra ese auto?",
+  "options": [
+   "Recurso de apelación, que se tramita con carácter preferente y con efecto suspensivo.",
+   "Recurso de reposición y, si este se desestima, recurso de queja.",
+   "Ninguno, aunque la cuestión puede reproducirse al recurrir la resolución final.",
+   "Solo recurso de reposición ante el mismo tribunal que dictó el auto."
+  ],
+  "correct": 2,
+  "clave": "Contra los autos sobre competencia territorial no cabe recurso alguno; la cuestión puede reproducirse en el recurso contra la resolución que ponga fin al proceso. La reposición es el recurso contra el auto que rechaza la falta de jurisdicción o de competencia objetiva.",
+  "pagina": 20,
+  "cita": "Ninguno. Puede reproducirse en el recurso contra la resolución que ponga fin al proceso"
+ },
+ {
+  "id": "p-k-1.3-07",
+  "apdo": "1.3",
+  "stem": "Tras el fallecimiento de doña Remedios, cuyo último domicilio estuvo en Zaragoza, sus hijos discuten sobre la herencia. Mateo, vecino de Bilbao, quiere demandar a su hermana Irene, vecina de Cádiz; la mayor parte de los bienes hereditarios está en Teruel. Conforme al artículo 52.1.4.º LEC, ¿qué tribunal es territorialmente competente?",
+  "options": [
+   "El de Cádiz, por ser el domicilio de la demandada.",
+   "El de Teruel, por radicar allí la mayor parte de los bienes.",
+   "El de Bilbao, por ser el domicilio del demandante.",
+   "El de Zaragoza, por ser el último domicilio de la causante."
+  ],
+  "correct": 3,
+  "clave": "En las cuestiones hereditarias es competente el tribunal del último domicilio del causante (art. 52.1.4.º LEC). El lugar de la mayor parte de los bienes solo entra en juego si el último domicilio estuvo en el extranjero.",
+  "pagina": 16,
+  "cita": "Último domicilio del causante; si fue en el extranjero, último domicilio en España o lugar de la mayor parte de los bienes, a elección"
+ },
+ {
+  "id": "p-k-1.4-01",
+  "apdo": "1.4",
+  "stem": "Aitana, de 14 años y no emancipada, debe comparecer en un proceso civil en el que existe un conflicto de intereses únicamente con su padre, no con su madre. ¿Quién comparece por ella en el proceso?",
+  "options": [
+   "Su madre, como progenitora con la que no existe conflicto.",
+   "Un defensor judicial nombrado al efecto por el tribunal.",
+   "El Ministerio Fiscal, mientras dure el conflicto de intereses.",
+   "La propia Aitana, asistida de abogado y procurador."
+  ],
+  "correct": 0,
+  "clave": "Los menores no emancipados comparecen mediante sus representantes legales (art. 7.2 LEC). Si el conflicto de intereses es con ambos progenitores se nombra defensor judicial; si es solo con uno, representa el otro.",
+  "pagina": 21,
+  "cita": "Si hay conflicto con los progenitores se nombra defensor judicial; si el conflicto es solo con uno, representa el otro."
+ },
+ {
+  "id": "p-k-1.4-02",
+  "apdo": "1.4",
+  "stem": "Según el artículo 7 bis LEC, son de tramitación preferente los procesos en los que alguna de las partes tenga una edad de:",
+  "options": [
+   "Sesenta y cinco años o más.",
+   "Setenta y cinco años o más.",
+   "Ochenta años o más.",
+   "Setenta años o más."
+  ],
+  "correct": 2,
+  "clave": "El art. 7 bis LEC, sobre ajustes para personas con discapacidad y mayores, dispone la tramitación preferente de los procesos en que una parte tenga 80 o más años.",
+  "pagina": 21,
+  "cita": "Los procesos en que una parte tenga 80 o más años son de tramitación preferente."
+ },
+ {
+  "id": "p-k-1.4-03",
+  "apdo": "1.4",
+  "stem": "Respecto del tratamiento procesal de la capacidad para ser parte y de la capacidad procesal (art. 9 LEC), señale la respuesta correcta:",
+  "options": [
+   "Solo puede denunciar su falta el demandado, como excepción en la contestación.",
+   "El tribunal puede apreciar su falta de oficio en cualquier momento del proceso.",
+   "El tribunal solo puede apreciar su falta de oficio al admitir la demanda.",
+   "Su falta es siempre insubsanable y determina la nulidad de todo lo actuado."
+  ],
+  "correct": 1,
+  "clave": "Ambas capacidades son presupuestos procesales apreciables de oficio en cualquier momento (art. 9 LEC). También puede alegarlas el demandado en la contestación o el actor en la audiencia previa o en la vista, y el defecto subsanable se corrige conforme al art. 418.",
+  "pagina": 22,
+  "cita": "Ambas capacidades son presupuestos procesales apreciables de oficio en cualquier momento (art. 9)."
+ },
+ {
+  "id": "p-k-1.5-01",
+  "apdo": "1.5",
+  "stem": "El procurador Samuel representa a Leonor en un juicio ordinario en virtud de un poder general para pleitos. Leonor le comunica que quiere desistir del proceso. ¿Puede Samuel formular el desistimiento con ese poder?",
+  "options": [
+   "Sí, porque el poder general comprende todos los actos del proceso.",
+   "Sí, siempre que el escrito lo firme también el abogado de Leonor.",
+   "No, porque el desistimiento exige autorización previa del tribunal.",
+   "No, porque para desistir se necesita un poder especial."
+  ],
+  "correct": 3,
+  "clave": "El poder general cubre los actos de la tramitación ordinaria; el especial es necesario para la renuncia, la transacción, el desistimiento, el allanamiento y la sumisión a arbitraje (art. 25 LEC).",
+  "pagina": 22,
+  "cita": "especial, necesario para la renuncia, transacción, desistimiento, allanamiento, sumisión a arbitraje"
+ },
+ {
+  "id": "p-k-1.5-02",
+  "apdo": "1.5",
+  "stem": "Candela demanda a Rubén en un juicio verbal por razón de la cuantía, en reclamación de 1.500 euros, sin valerse de abogado ni de procurador. Rubén decide defenderse con abogado y procurador. ¿En qué plazo debe comunicarlo al tribunal?",
+  "options": [
+   "En los cinco días siguientes a la notificación de la demanda.",
+   "En los tres días siguientes a la notificación de la demanda.",
+   "En los diez días siguientes a la notificación de la demanda.",
+   "En cualquier momento anterior a la celebración de la vista."
+  ],
+  "correct": 1,
+  "clave": "En los verbales de hasta 2.000 €, el demandado que decide ir con abogado y procurador debe comunicarlo en 3 días desde la notificación de la demanda; el actor puede entonces hacer lo mismo en otros 3 días.",
+  "pagina": 23,
+  "cita": "En los verbales de hasta 2.000 €, si el demandado decide ir con abogado y procurador debe comunicarlo en 3 días desde la notificación de la demanda."
+ },
+ {
+  "id": "p-k-1.5-03",
+  "apdo": "1.5",
+  "stem": "En la audiencia previa de un juicio ordinario se advierte que el poder del procurador de la demandada, MERIDIANO, S.L., es insuficiente. Se le concede plazo para subsanarlo y no lo hace. ¿Qué consecuencia tiene la falta de subsanación?",
+  "options": [
+   "Se declara a la demandada en rebeldía y lo actuado por ella no consta.",
+   "Se dicta auto que pone fin al proceso, sin efecto de cosa juzgada material.",
+   "Se dicta sentencia estimatoria de la demanda sin más trámites.",
+   "Se le designa de oficio un procurador y el proceso continúa."
+  ],
+  "correct": 0,
+  "clave": "El defecto de postulación no subsanado se trata según quién lo padece: si es el demandado, se le declara en rebeldía y lo actuado no consta (art. 418.3 LEC); si es el actor, auto que pone fin al proceso (art. 418.2).",
+  "pagina": 24,
+  "cita": "el demandado: se le declara en rebeldía y lo actuado no consta (art. 418.3)"
+ },
+ {
+  "id": "p-k-1.5-04",
+  "apdo": "1.5",
+  "stem": "Joaquín quiere apoderar a su procuradora mediante comparecencia personal, sin acudir a un notario. Según el artículo 24 LEC, ¿ante quién puede otorgar ese poder apud acta?",
+  "options": [
+   "Solo ante el letrado de la Administración de Justicia del tribunal que conozca del asunto.",
+   "Ante el decano del Colegio de Procuradores del lugar de su domicilio.",
+   "Ante el letrado de la Administración de Justicia de cualquier oficina judicial.",
+   "Ante el juez de paz o, en su defecto, ante el alcalde de su municipio."
+  ],
+  "correct": 2,
+  "clave": "El poder puede otorgarse apud acta por comparecencia electrónica en sede judicial, por comparecencia personal ante el LAJ de cualquier oficina judicial, o ante notario (art. 24 LEC).",
+  "pagina": 22,
+  "cita": "apud acta por comparecencia electrónica en sede judicial (registro electrónico de apoderamientos judiciales), o personal ante el LAJ de cualquier oficina judicial, o ante notario"
+ },
+ {
+  "id": "p-k-1.6-01",
+  "apdo": "1.6",
+  "stem": "Gonzalo, acreedor de Fabián, ejercita la acción subrogatoria del artículo 1111 CC para reclamar a un tercero un crédito cuyo titular es Fabián. ¿Qué clase de legitimación ostenta Gonzalo?",
+  "options": [
+   "Ordinaria, porque afirma ser el titular del derecho que reclama.",
+   "Extraordinaria por sustitución: actúa en nombre propio por un derecho ajeno.",
+   "Extraordinaria representativa, propia de la defensa de intereses supraindividuales.",
+   "Ninguna propia, pues actúa como representante voluntario de su deudor."
+  ],
+  "correct": 1,
+  "clave": "La acción subrogatoria es un caso de legitimación extraordinaria por sustitución (art. 10.2 LEC): la ley permite actuar en nombre propio por un derecho ajeno. La ordinaria deriva de la titularidad del derecho.",
+  "pagina": 24,
+  "cita": "Por sustitución (se actúa en nombre propio por un derecho ajeno): acción subrogatoria (art. 1111 CC); acreedor pignoraticio (art. 1869 CC)"
+ },
+ {
+  "id": "p-k-1.6-02",
+  "apdo": "1.6",
+  "stem": "Un producto defectuoso ha causado daños a un número indeterminado de consumidores (intereses difusos). Conforme al artículo 11 LEC, entre las asociaciones, entidades y grupos de afectados, ¿quién está legitimado para demandar en defensa de esos intereses difusos?",
+  "options": [
+   "Cualquier asociación de consumidores legalmente constituida.",
+   "El propio grupo de afectados, si reúne a la mayoría de ellos.",
+   "Cualquier entidad constituida para la defensa de los afectados.",
+   "Solo las asociaciones de consumidores más representativas."
+  ],
+  "correct": 3,
+  "clave": "Para los intereses colectivos (afectados determinados o fácilmente determinables) están legitimados las asociaciones, las entidades de defensa y los grupos; para los difusos (afectados indeterminados), solo las asociaciones de consumidores más representativas (art. 11 LEC), además del MF y los organismos públicos de consumo.",
+  "pagina": 24,
+  "cita": "para intereses difusos (afectados indeterminados), solo las asociaciones de consumidores más representativas"
+ },
+ {
+  "id": "p-k-1.7-01",
+  "apdo": "1.7",
+  "stem": "Adrián demanda en juicio ordinario solo a uno de los dos obligados por una obligación indivisible. El demandado alega en su contestación la falta de litisconsorcio pasivo necesario. ¿En qué momento se resuelve esa cuestión?",
+  "options": [
+   "En la sentencia, como cuestión previa al fondo del asunto.",
+   "En el trámite de admisión de la demanda.",
+   "En la audiencia previa al juicio.",
+   "En el acto del juicio, tras la práctica de la prueba."
+  ],
+  "correct": 2,
+  "clave": "La falta de litisconsorcio pasivo necesario se alega en la contestación (art. 405.3 LEC) y se resuelve en la audiencia previa (arts. 416 y 420) o, en el juicio verbal, en la vista.",
+  "pagina": 25,
+  "cita": "La falta se alega en la contestación (art. 405.3) y se resuelve en la audiencia previa (arts. 416 y 420) o en la vista del verbal."
+ },
+ {
+  "id": "p-k-1.7-02",
+  "apdo": "1.7",
+  "stem": "Noelia, deudora solidaria no demandada, solicita intervenir en el juicio ordinario que el acreedor sigue contra su codeudor, cuando ya se ha celebrado la audiencia previa. Admitida su intervención por auto, ¿qué ocurre con las actuaciones ya practicadas?",
+  "options": [
+   "No se retrotraen: entra en el proceso en el estado en que se halle.",
+   "Se retrotraen al momento de la contestación a la demanda.",
+   "Se anulan, y el proceso se reinicia con un nuevo emplazamiento a las partes.",
+   "Se suspenden hasta que Noelia presente su propia demanda."
+  ],
+  "correct": 0,
+  "clave": "El interviniente voluntario (art. 13 LEC) es parte a todos los efectos y entra en el proceso en el estado en que se halle, sin retroacción, aunque puede formular las alegaciones que no pudo hacer.",
+  "pagina": 25,
+  "cita": "el interviniente es parte a todos los efectos y entra en el estado en que se halle el proceso, sin retroacción"
+ },
+ {
+  "id": "p-k-1.7-03",
+  "apdo": "1.7",
+  "stem": "Durante un juicio ordinario fallece el demandante, don Eusebio. Sus sucesores, que han sido localizados, no quieren comparecer para continuar el proceso. Conforme al artículo 16 LEC, ¿qué consecuencia tiene?",
+  "options": [
+   "Se tiene al demandante por desistido y se archivan las actuaciones.",
+   "Se declara a los sucesores en rebeldía y el proceso continúa.",
+   "Se suspende el proceso hasta que acepten o repudien la herencia.",
+   "Se entiende que la parte demandante renuncia a la acción."
+  ],
+  "correct": 3,
+  "clave": "Sucesión mortis causa (art. 16 LEC): si fallece el demandante y sus sucesores no son localizados, hay desistimiento y archivo (salvo oposición del demandado); si son localizados pero no quieren comparecer, se entiende que hay renuncia a la acción. La rebeldía es para el demandado fallecido cuyos sucesores no se conocen.",
+  "pagina": 25,
+  "cita": "si los sucesores no son localizados, desistimiento y archivo, salvo oposición del demandado; si son localizados pero no quieren comparecer, renuncia a la acción"
+ },
+ {
+  "id": "p-k-1.8-01",
+  "apdo": "1.8",
+  "stem": "Macarena presenta el 3 de marzo una demanda contra Bruno, que es admitida a trámite el 20 de marzo; Bruno es emplazado el 2 de abril. Según el artículo 410 LEC, ¿desde cuándo se produce la litispendencia?",
+  "options": [
+   "Desde la admisión a trámite de la demanda, el 20 de marzo.",
+   "Desde la interposición de la demanda, el 3 de marzo.",
+   "Desde el emplazamiento del demandado, el 2 de abril.",
+   "Desde que el demandado conteste a la demanda."
+  ],
+  "correct": 1,
+  "clave": "La litispendencia, con todos sus efectos, se produce desde la interposición de la demanda, si después es admitida (art. 410 LEC).",
+  "pagina": 26,
+  "cita": "la litispendencia, que se produce desde la interposición de la demanda, si después se admite (art. 410)"
+ },
+ {
+  "id": "p-k-1.8-02",
+  "apdo": "1.8",
+  "stem": "En un juicio ordinario en el que Salomé reclama a Teodoro el pago de una deuda, se acredita la existencia de una causa criminal sobre los hechos en que se funda la demanda, con influencia decisiva en el pleito. No se discute la falsedad de ningún documento. Conforme al artículo 40 LEC, ¿cuándo se acuerda la suspensión del proceso civil?",
+  "options": [
+   "De inmediato, en cuanto se acredite la existencia de la causa penal.",
+   "En la audiencia previa, mediante providencia del tribunal.",
+   "Cuando el proceso esté pendiente solo de sentencia, mediante auto.",
+   "Nunca, porque la prejudicialidad penal no suspende el proceso civil."
+  ],
+  "correct": 2,
+  "clave": "Prejudicialidad penal (art. 40 LEC): concurriendo causa criminal sobre los hechos e influencia decisiva, la suspensión se acuerda por auto cuando el proceso esté pendiente solo de sentencia. La suspensión inmediata es la regla especial para la falsedad de un documento decisivo.",
+  "pagina": 27,
+  "cita": "La suspensión se acuerda por auto cuando el proceso esté pendiente solo de sentencia."
+ },
+ {
+  "id": "p-k-1.9-01",
+  "apdo": "1.9",
+  "stem": "Olga quiere reclamar a Germán, en una misma demanda de juicio ordinario, la devolución de un préstamo y el precio impagado de una compraventa distinta. Las dos acciones nacen de títulos diferentes, no son incompatibles entre sí y el tribunal es competente para ambas. ¿Puede acumularlas?",
+  "options": [
+   "Sí, aunque provengan de títulos diferentes, porque no son incompatibles.",
+   "No, porque las acciones acumuladas deben fundarse en los mismos hechos.",
+   "Sí, pero solo si ejercita una de ellas como subsidiaria de la otra.",
+   "No, salvo que el demandado consienta expresamente la acumulación."
+  ],
+  "correct": 0,
+  "clave": "Acumulación objetiva (art. 71.2 LEC): un actor puede acumular frente a un demandado cuantas acciones le competan, aunque provengan de títulos diferentes, si no son incompatibles. El nexo por el título o causa de pedir solo se exige en la acumulación subjetiva (art. 72).",
+  "pagina": 28,
+  "cita": "un actor frente a un demandado puede acumular cuantas acciones le competan, aunque provengan de títulos diferentes, siempre que no sean incompatibles"
+ },
+ {
+  "id": "p-k-1.9-02",
+  "apdo": "1.9",
+  "stem": "Ismael interpone demanda de juicio ordinario contra Paloma y pretende acumular una segunda acción contra ella que, atendida solo su cuantía, debería tramitarse por juicio verbal. Conforme al artículo 73 LEC, ¿es posible la acumulación?",
+  "options": [
+   "No, porque nunca cabe acumular acciones que correspondan a juicios distintos.",
+   "Sí, pero solo si ambas acciones nacen del mismo título o causa de pedir.",
+   "No, salvo que la demandada se someta expresamente a la acumulación.",
+   "Sí, porque a la acción de juicio ordinario puede acumularse esa otra."
+  ],
+  "correct": 3,
+  "clave": "El art. 73 LEC exige competencia objetiva para las acciones acumuladas, con una salvedad: a la acción que deba sustanciarse en juicio ordinario puede acumularse la que, por su cuantía, iría al verbal. Lo que impide acumular es la diferencia de juicio por razón de la materia.",
+  "pagina": 28,
+  "cita": "Salvedad: a la acción de juicio ordinario puede acumularse la que, por su cuantía, iría al verbal"
+ },
+ {
+  "id": "p-k-1.9-03",
+  "apdo": "1.9",
+  "stem": "Ante dos tribunales distintos se siguen dos juicios ordinarios conexos: uno iniciado por demanda presentada en enero en Toledo y otro por demanda presentada en mayo en Cuenca. Una de las partes quiere pedir la acumulación de procesos. ¿A qué tribunal debe solicitarla?",
+  "options": [
+   "Al de Cuenca, por conocer del proceso más moderno.",
+   "Al de Toledo, por conocer del proceso más antiguo.",
+   "Al inmediato superior común de ambos tribunales.",
+   "A cualquiera de los dos, a elección del solicitante."
+  ],
+  "correct": 1,
+  "clave": "La acumulación de procesos se pide siempre al tribunal que conoce del proceso más antiguo, que es el de la demanda presentada antes. El superior común solo decide si hay discrepancia entre los tribunales.",
+  "pagina": 29,
+  "cita": "se pide siempre al tribunal del proceso más antiguo (el de la demanda presentada antes)"
+ },
+ {
+  "id": "p-k-1.9-04",
+  "apdo": "1.9",
+  "stem": "Hernán es parte en dos procesos declarativos conexos: uno se encuentra en primera instancia y el otro está pendiente de recurso de apelación ante la Audiencia Provincial. ¿Cabe acordar la acumulación de ambos procesos?",
+  "options": [
+   "Sí, y la solicitud debe dirigirse a la Audiencia Provincial.",
+   "Sí, siempre que exista riesgo de sentencias contradictorias.",
+   "No, porque todos los procesos deben estar en primera instancia.",
+   "No, salvo que ambas partes lo soliciten de común acuerdo."
+  ],
+  "correct": 2,
+  "clave": "Entre los requisitos procesales de la acumulación de procesos (art. 77 LEC) está que todos se encuentren en primera instancia y que en ninguno haya concluido el juicio (art. 433).",
+  "pagina": 28,
+  "cita": "que todos estén en primera instancia y en ninguno haya concluido el juicio (art. 433)"
+ },
+ {
+  "id": "p-k-2.1-01",
+  "apdo": "2.1",
+  "stem": "A Nerea, procuradora de la parte demandada, le vence hoy martes el plazo para presentar un escrito de alegaciones. Conforme al artículo 135 LEC, ¿hasta qué momento, como máximo, podrá presentarlo válidamente?",
+  "options": [
+   "Hasta las 20:00 del día del vencimiento, última hora hábil.",
+   "Hasta las 15:00 del día hábil siguiente al del vencimiento.",
+   "Hasta las 24:00 del día hábil siguiente al del vencimiento.",
+   "Hasta las 15:00 del propio día del vencimiento del plazo."
+  ],
+  "correct": 1,
+  "clave": "Art. 135 LEC: cuando vence un plazo, el escrito puede presentarse hasta las 15:00 del día hábil siguiente al del vencimiento.",
+  "pagina": 32,
+  "cita": "Cuando vence un plazo, el escrito puede presentarse hasta las 15:00 del día hábil siguiente al vencimiento."
+ },
+ {
+  "id": "p-k-2.1-02",
+  "apdo": "2.1",
+  "stem": "Íker, abogado, quiere saber si el miércoles 3 de enero, que no es festivo en su localidad, cuenta como día hábil para el cómputo de un plazo procesal civil ordinario. Según el artículo 130 LEC:",
+  "options": [
+   "Sí, porque solo son inhábiles los sábados, los domingos, los festivos y los días de agosto.",
+   "Sí, porque la inhabilidad navideña solo alcanza del 24 de diciembre al 1 de enero.",
+   "No, porque son inhábiles los días del 24 de diciembre al 6 de enero, ambos inclusive.",
+   "No, porque todo el mes de enero es inhábil, igual que sucede con el mes de agosto."
+  ],
+  "correct": 2,
+  "clave": "Art. 130 LEC: son inhábiles los sábados, domingos, festivos, todo agosto y los días del 24 de diciembre al 6 de enero, ambos inclusive.",
+  "pagina": 31,
+  "cita": "Días inhábiles: sábados, domingos, del 24 de diciembre al 6 de enero (ambos inclusive), festivos nacionales, autonómicos y locales, y todo agosto."
+ },
+ {
+  "id": "p-k-2.1-03",
+  "apdo": "2.1",
+  "stem": "Tomás, abogado de la parte actora, sufre un accidente que exige su hospitalización cuando tiene un plazo procesal en curso. De acuerdo con el artículo 134.3 LEC, introducido por el RDL 5/2023, ¿qué efecto tiene esa circunstancia sobre el plazo?",
+  "options": [
+   "El plazo se interrumpe durante tres días hábiles.",
+   "El plazo se interrumpe durante diez días naturales.",
+   "Ninguno: los plazos son improrrogables y no se interrumpen.",
+   "El plazo queda en suspenso hasta que reciba el alta médica."
+  ],
+  "correct": 0,
+  "clave": "Art. 134.3 LEC (RDL 5/2023): los plazos se interrumpen 3 días hábiles por causas que afecten al abogado o procurador, como el accidente con hospitalización.",
+  "pagina": 32,
+  "cita": "Interrupción de 3 días hábiles (art. 134.3, RDL 5/2023) por causas que afecten a los abogados o procuradores: nacimiento y cuidado de hijos, enfermedad grave o accidente con hospitalización"
+ },
+ {
+  "id": "p-k-2.2-01",
+  "apdo": "2.2",
+  "stem": "Al practicarse un acto de comunicación en su domicilio, Ramiro insiste en que quede constancia de lo que tiene que responder. Según el artículo 152.5 LEC, ¿cuál es el único acto de comunicación en el que se consigna la respuesta del destinatario?",
+  "options": [
+   "La notificación.",
+   "El emplazamiento.",
+   "La citación.",
+   "El requerimiento."
+  ],
+  "correct": 3,
+  "clave": "Art. 152.5 LEC: el requerimiento (ordenar una conducta o una abstención) es el único acto de comunicación en que se consigna la respuesta del destinatario.",
+  "pagina": 33,
+  "cita": "Ordenar una conducta o una abstención, normalmente con apercibimiento. Es el único en que se consigna la respuesta del destinatario (art. 152.5)"
+ },
+ {
+  "id": "p-k-2.2-02",
+  "apdo": "2.2",
+  "stem": "GAMMA, S.L., obligada a relacionarse electrónicamente con la Administración de Justicia y todavía sin procurador, es demandada en un juicio ordinario. El primer emplazamiento se pone a su disposición por vía electrónica y transcurren tres días sin que acceda a su contenido. Tras la LO 1/2025, ¿qué procede?",
+  "options": [
+   "Entender practicado el emplazamiento y computar el plazo para contestar desde el día siguiente a ese tercer día.",
+   "Acudir a la comunicación domiciliaria del artículo 161 LEC y, solo si esta fracasa, a los edictos.",
+   "Publicar directamente el emplazamiento por edictos en el Tablón Edictal Judicial Único.",
+   "Declarar a la demandada en rebeldía y continuar el proceso sin nuevas comunicaciones."
+  ],
+  "correct": 1,
+  "clave": "En el primer emplazamiento o citación el silencio de 3 días no basta (regla general del art. 162.2): se acude a la comunicación domiciliaria del art. 161 y, si fracasa, a edictos (novedad de la LO 1/2025).",
+  "pagina": 35,
+  "cita": "el silencio de 3 días no basta. Se acude a la comunicación domiciliaria del art. 161 (novedad de la LO 1/2025, conforme a la doctrina del TC) y, si fracasa, a edictos."
+ },
+ {
+  "id": "p-k-2.2-03",
+  "apdo": "2.2",
+  "stem": "Un funcionario del Cuerpo de Auxilio Judicial acude al domicilio de Olga para entregarle una cédula de emplazamiento. Olga no está, y abre la puerta su hijo Pol, de 15 años, que vive con ella. Según el artículo 161 LEC, ¿puede hacerse la entrega a Pol?",
+  "options": [
+   "No, porque la entrega a un conviviente exige que este sea mayor de edad.",
+   "No, porque la entrega a un familiar exige que tenga cumplidos los 16 años.",
+   "Sí, en sobre cerrado, porque basta que el conviviente sea mayor de 14 años.",
+   "No, porque en ausencia del destinatario solo cabe la entrega al conserje."
+  ],
+  "correct": 2,
+  "clave": "Art. 161 LEC: si el destinatario está ausente, la entrega se hace en sobre cerrado a un empleado, familiar o conviviente mayor de 14 años, o al conserje.",
+  "pagina": 36,
+  "cita": "si está ausente: entrega en sobre cerrado a un empleado, familiar o conviviente mayor de 14 años, o al conserje"
+ },
+ {
+  "id": "p-k-2.2-04",
+  "apdo": "2.2",
+  "stem": "Bruno fue emplazado mediante una cédula que no se ajustaba a los requisitos legales. Aun así, se dio por enterado, se personó y contestó a la demanda sin denunciar defecto alguno. Meses después pretende que se declare nulo aquel emplazamiento. Conforme al artículo 166 LEC:",
+  "options": [
+   "El emplazamiento surte efectos como si fuera válido, al no haberse denunciado la nulidad en la primera comparecencia.",
+   "El emplazamiento es nulo de pleno derecho y la nulidad puede denunciarse en cualquier momento del proceso.",
+   "El emplazamiento es nulo, pero la nulidad solo puede denunciarse hasta que se dicte la sentencia de primera instancia.",
+   "El emplazamiento debe repetirse de oficio, con retroacción de las actuaciones al momento en que se produjo el defecto."
+  ],
+  "correct": 0,
+  "clave": "Art. 166 LEC: si el destinatario se da por enterado y no denuncia la nulidad en su primera comparecencia, el acto de comunicación surte efectos como si fuera válido.",
+  "pagina": 36,
+  "cita": "si el destinatario se da por enterado y no denuncia la nulidad en su primera comparecencia, el acto surte efectos como si fuera válido"
+ },
+ {
+  "id": "p-k-5.1-01",
+  "apdo": "5.1",
+  "stem": "Noelia reclama a Darío 40.000 euros en un juicio ordinario. La sentencia estima parcialmente la demanda y condena a Darío a pagar 22.000 euros, sin apreciar temeridad en ninguno de los litigantes, que además habían acudido al MASC previo. Según el artículo 394.2 LEC, ¿cómo se resuelve sobre las costas?",
+  "options": [
+   "Se imponen a Darío, por aplicación del criterio del vencimiento objetivo.",
+   "Se imponen a Noelia, porque ha visto rechazada una parte de sus pretensiones.",
+   "Se reparten en proporción a la parte de la cuantía estimada y desestimada.",
+   "Cada parte abona las causadas a su instancia y las comunes por mitad."
+  ],
+  "correct": 3,
+  "clave": "Art. 394.2 LEC: en caso de estimación parcial, cada parte paga sus costas y las comunes por mitad, salvo temeridad.",
+  "pagina": 72,
+  "cita": "Cada parte paga las suyas y las comunes por mitad, salvo temeridad."
+ },
+ {
+  "id": "p-k-5.1-02",
+  "apdo": "5.1",
+  "stem": "Antes de demandar, Aitana envió a Sergi un burofax con un requerimiento fehaciente y justificado de pago, que este desatendió. Presentada la demanda de juicio ordinario, Sergi se allana a todas las pretensiones antes de contestar. De acuerdo con el artículo 395.1 LEC, ¿se le impondrán las costas?",
+  "options": [
+   "No, porque el allanamiento anterior a la contestación excluye en todo caso la condena en costas.",
+   "Sí, porque al haber desatendido ese requerimiento previo se entiende que ha actuado con mala fe.",
+   "No, salvo que Aitana acredite que el retraso en el pago le ha causado un perjuicio grave.",
+   "Sí, pero solo las costas comunes, pues en el allanamiento cada parte abona las de su instancia."
+  ],
+  "correct": 1,
+  "clave": "Art. 395.1 LEC: el allanamiento antes de contestar evita las costas salvo mala fe, y la hay en todo caso si antes de la demanda hubo requerimiento fehaciente y justificado de pago.",
+  "pagina": 73,
+  "cita": "Sin costas, salvo mala fe o abuso. Hay mala fe iuris et de iure si antes de la demanda hubo requerimiento fehaciente y justificado de pago"
+ },
+ {
+  "id": "p-k-5.1-03",
+  "apdo": "5.1",
+  "stem": "OMEGA, S.A., que no tiene reconocido el derecho a la asistencia jurídica gratuita, va a interponer una demanda de juicio ordinario en reclamación de 80.000 euros. Conforme a la Ley 10/2012, ¿qué cuota fija de la tasa judicial corresponde a este proceso?",
+  "options": [
+   "100 euros.",
+   "200 euros.",
+   "300 euros.",
+   "Ninguna, por estar exenta."
+  ],
+  "correct": 2,
+  "clave": "Ley 10/2012: las personas jurídicas sin AJG no están exentas, y la cuota fija del juicio ordinario es de 300 € (100 € el verbal; 200 € la ejecución extrajudicial).",
+  "pagina": 75,
+  "cita": "Cuota fija según el proceso: verbal y cambiario 100 €; ordinario 300 €; monitorio y demanda incidental concursal 100 €"
+ },
+ {
+  "id": "p-k-5.1-04",
+  "apdo": "5.1",
+  "stem": "Lucas interpone demanda de juicio verbal contra Vera. Tras la contestación, Lucas desiste del proceso y Vera, a quien se da traslado, consiente expresamente el desistimiento. Según el artículo 396 LEC, ¿qué pronunciamiento procede sobre las costas?",
+  "options": [
+   "No se condena en costas a ninguno de los litigantes.",
+   "Se imponen todas las costas a Lucas, por haber desistido.",
+   "Se imponen a Vera, por haber consentido el desistimiento.",
+   "Se imponen a Lucas solo las anteriores a la contestación."
+  ],
+  "correct": 0,
+  "clave": "Art. 396 LEC: el desistimiento consentido por el demandado no lleva condena en costas; solo el que no necesita su consentimiento supone todas las costas para el actor.",
+  "pagina": 73,
+  "cita": "Unilateral (sin necesidad de consentimiento): todas las costas al actor. Consentido por el demandado: sin costas"
+ },
+ {
+  "id": "p-k-5.1-05",
+  "apdo": "5.1",
+  "stem": "La Audiencia Provincial deniega la tramitación del recurso de casación interpuesto por Mireia, que decide recurrir en queja. Según la Disposición Adicional 15.ª de la LOPJ, ¿qué depósito debe constituir para interponer el recurso de queja?",
+  "options": [
+   "25 euros.",
+   "30 euros.",
+   "50 euros.",
+   "300 euros."
+  ],
+  "correct": 1,
+  "clave": "DA 15.ª LOPJ: el depósito para el recurso de queja es de 30 € (25 € la reposición; 50 € la apelación y la casación; 300 € la revisión de sentencia firme).",
+  "pagina": 82,
+  "cita": "cuando la sentencia carezca de efecto de cosa juzgada. • Depósito de 30 €."
+ },
+ {
+  "id": "p-k-5.2-01",
+  "apdo": "5.2",
+  "stem": "El 3 de marzo se notifica a Candela la sentencia que desestima su demanda de juicio ordinario. Su abogado le explica de qué plazo dispone para interponer el recurso de apelación conforme al artículo 458 LEC. Ese plazo es de:",
+  "options": [
+   "Cinco días desde la notificación.",
+   "Diez días desde la notificación.",
+   "Veinte días desde la notificación.",
+   "Treinta días desde la notificación."
+  ],
+  "correct": 2,
+  "clave": "Art. 458 LEC: la apelación se interpone ante la Audiencia Provincial en 20 días desde la notificación de la resolución.",
+  "pagina": 81,
+  "cita": "Interposición (art. 458): directamente ante el tribunal que ha de resolver (la AP), en 20 días desde la notificación, con copia de la resolución apelada."
+ },
+ {
+  "id": "p-k-5.2-02",
+  "apdo": "5.2",
+  "stem": "La Audiencia Provincial de Lugo, actuando como órgano colegiado, dicta sentencia en segunda instancia contraria a Fermín, que quiere recurrir en casación ante la Sala Primera del Tribunal Supremo. ¿Ante qué órgano debe presentar el escrito de interposición del recurso?",
+  "options": [
+   "Ante la propia Audiencia Provincial que dictó la sentencia.",
+   "Directamente ante la Sala Primera del Tribunal Supremo.",
+   "Ante el órgano que conoció del asunto en primera instancia.",
+   "Ante la Sala de lo Civil y Penal del Tribunal Superior de Justicia."
+  ],
+  "correct": 0,
+  "clave": "La casación se interpone ante la Audiencia Provincial que dictó la sentencia (en 20 días), aunque la resuelve el TS o, en su caso, el TSJ.",
+  "pagina": 83,
+  "cita": "la casación se presenta también ante la AP, pero la resuelve el TS (o el TSJ)"
+ },
+ {
+  "id": "p-k-5.2-03",
+  "apdo": "5.2",
+  "stem": "La Audiencia Provincial de Cádiz dicta auto denegando la tramitación del recurso de casación interpuesto por Rut, que decide recurrir en queja. Conforme a los artículos 494 y 495 LEC, ¿dónde y en qué plazo debe interponer la queja?",
+  "options": [
+   "Ante la propia Audiencia Provincial, en el plazo de cinco días.",
+   "Ante la propia Audiencia Provincial, en el plazo de diez días.",
+   "Directamente ante el tribunal de casación, en el plazo de veinte días.",
+   "Directamente ante el tribunal de casación, en el plazo de diez días."
+  ],
+  "correct": 3,
+  "clave": "Arts. 494 y 495 LEC: la queja se interpone directamente ante el tribunal de casación (Sala 1.ª del TS o Sala Civil y Penal del TSJ) en 10 días, con copia del auto.",
+  "pagina": 83,
+  "cita": "el plazo de reposición y revisión es 5 días, el de la queja 10 y el de apelación y casación 20"
+ },
+ {
+  "id": "p-k-5.2-04",
+  "apdo": "5.2",
+  "stem": "Joel reclama a Sonia 9.000 euros en un juicio verbal seguido por razón de la cuantía. Apelada la sentencia, la Audiencia Provincial resuelve el recurso con un solo magistrado y confirma la desestimación de la demanda. Joel sostiene que existe interés casacional. ¿Cabe recurso de casación?",
+  "options": [
+   "Sí, siempre que justifique el interés casacional que invoca.",
+   "Sí, pero únicamente por infracción de normas procesales.",
+   "No, porque la Audiencia no ha actuado como órgano colegiado.",
+   "No, porque la casación exige una cuantía superior a 600.000 euros."
+  ],
+  "correct": 2,
+  "clave": "Art. 477.1 LEC: son recurribles las sentencias de la AP en segunda instancia cuando actúa como órgano colegiado; en los verbales por cuantía actúa con un solo magistrado, así que nunca cabe casación.",
+  "pagina": 82,
+  "cita": "Como en los verbales por cuantía la AP actúa con un solo magistrado, en ellos nunca cabe casación"
+ },
+ {
+  "id": "p-k-5.2-05",
+  "apdo": "5.2",
+  "stem": "Tres meses después de notificada una sentencia, la abogada de Paula advierte que el fallo contiene un error aritmético manifiesto en la suma de las partidas de la condena. Conforme a los artículos 214 y 215 LEC, ¿puede rectificarse todavía ese error?",
+  "options": [
+   "Sí, porque los errores materiales manifiestos y los aritméticos pueden rectificarse en cualquier momento.",
+   "No, porque la rectificación debía pedirse en los dos días hábiles siguientes a la publicación de la sentencia.",
+   "No, porque la rectificación debía pedirse en los cinco días siguientes a la notificación de la sentencia.",
+   "Sí, pero solo promoviendo un incidente de nulidad de actuaciones ante el mismo tribunal que la dictó."
+  ],
+  "correct": 0,
+  "clave": "Art. 214 LEC: los errores materiales manifiestos y los aritméticos pueden rectificarse en cualquier momento, de oficio o a instancia de parte (los 2 días son para la aclaración; los 5, para el complemento).",
+  "pagina": 78,
+  "cita": "En cualquier momento, de oficio o a instancia de parte"
+ },
+ {
+  "id": "p-k-5.2-06",
+  "apdo": "5.2",
+  "stem": "En un juicio ordinario, Héctor interpone por escrito recurso de reposición contra una providencia. Tras el traslado a la parte contraria, el juez lo desestima mediante auto. ¿Qué puede hacer Héctor frente a ese auto?",
+  "options": [
+   "Interponer recurso de apelación ante la Audiencia Provincial en veinte días.",
+   "Interponer recurso de queja ante la Audiencia Provincial en diez días.",
+   "Interponer recurso de revisión ante el mismo tribunal en cinco días.",
+   "No cabe recurso; podrá reproducir la cuestión al recurrir la definitiva."
+  ],
+  "correct": 3,
+  "clave": "Contra el auto que resuelve la reposición no cabe recurso alguno, sin perjuicio de reproducir la cuestión al recurrir la resolución definitiva.",
+  "pagina": 80,
+  "cita": "Ese auto no tiene recurso, sin perjuicio de reproducir la cuestión al recurrir la resolución definitiva."
+ },
+ {
+  "id": "p-k-5.2-07",
+  "apdo": "5.2",
+  "stem": "En un juicio verbal, la letrada de la Administración de Justicia dicta una diligencia de ordenación por la que tiene por presentado un escrito de la demandante y da traslado a la demandada. Si esta última quiere impugnar la diligencia, ¿qué recurso procede?",
+  "options": [
+   "Recurso de revisión ante el juez, en el plazo de cinco días.",
+   "Recurso de apelación ante la Audiencia Provincial, en veinte días.",
+   "Recurso de reposición ante la propia letrada, en cinco días.",
+   "Recurso de reposición ante el juez, en el plazo de cinco días."
+  ],
+  "correct": 2,
+  "clave": "Contra las diligencias de ordenación y los decretos no definitivos cabe reposición ante el propio LAJ, en 5 días y sin efecto suspensivo (salvo los casos de revisión directa).",
+  "pagina": 83,
+  "cita": "Reposición ante el propio LAJ, contra diligencias de ordenación y decretos no definitivos (salvo revisión directa). En 5 días, sin efecto suspensivo."
+ },
+ {
+  "id": "p-k-5.2-08",
+  "apdo": "5.2",
+  "stem": "Tras la reforma de 2023, el recurso de casación exige como regla justificar la concurrencia de interés casacional. ¿En qué caso no es necesario ese requisito?",
+  "options": [
+   "En los procesos cuya cuantía supere los 600.000 euros.",
+   "En los recursos fundados solo en la infracción de normas procesales.",
+   "En los procesos en que se apliquen normas con menos de cinco años de vigencia.",
+   "En los procesos de tutela civil de derechos fundamentales."
+  ],
+  "correct": 3,
+  "clave": "Art. 477 LEC: el interés casacional es siempre necesario, salvo en la tutela civil de derechos fundamentales; la cuantía ya no abre la casación.",
+  "pagina": 82,
+  "cita": "Interés casacional: siempre necesario, salvo en la tutela civil de derechos fundamentales."
+ },
+ {
+  "id": "p-k-5.2-09",
+  "apdo": "5.2",
+  "stem": "Uxía quiere recurrir en casación una sentencia dictada en segunda instancia por la Audiencia Provincial de Pontevedra. Su recurso se funda, en parte, en la infracción de normas del Código Civil y, en parte, en la infracción de normas del Derecho civil propio de Galicia, y el Estatuto de Autonomía prevé esta competencia. ¿Qué órgano conocerá del recurso?",
+  "options": [
+   "La Sala Primera del Tribunal Supremo, al no fundarse el recurso de manera exclusiva en normas de Derecho civil propio.",
+   "La Sala de lo Civil y Penal del Tribunal Superior de Justicia, aunque solo se funde en parte en Derecho propio.",
+   "La Sala Primera y el Tribunal Superior de Justicia, cada uno respecto de las infracciones de su ámbito.",
+   "La propia Audiencia Provincial en pleno, por tratarse de una sentencia dictada por una de sus secciones."
+  ],
+  "correct": 1,
+  "clave": "Conoce de la casación la Sala Civil y Penal del TSJ si el recurso se funda, aunque sea en parte, en Derecho civil foral o especial propio y el Estatuto lo prevé; en otro caso, la Sala 1.ª del TS.",
+  "pagina": 83,
+  "cita": "la Sala Civil y Penal del TSJ si se funda, aunque sea en parte, en Derecho civil foral o especial propio y el Estatuto lo prevé"
+ },
+ {
+  "id": "p-k-5.3-01",
+  "apdo": "5.3",
+  "stem": "Dos años después de publicada una sentencia firme que le fue desfavorable, Elvira descubre que se obtuvo mediante una maquinación fraudulenta de la parte contraria. Según los artículos 509 y siguientes de la LEC, ¿de qué plazo dispone para solicitar la revisión?",
+  "options": [
+   "Veinte días desde el descubrimiento, con un máximo de cinco años desde la publicación.",
+   "Tres meses desde el descubrimiento, con un máximo de cinco años desde la publicación.",
+   "Cuatro meses desde el descubrimiento, con un máximo de dieciséis meses desde la publicación.",
+   "Un año desde el descubrimiento, con un máximo de cinco años desde la publicación."
+  ],
+  "correct": 1,
+  "clave": "La revisión se pide en 3 meses desde el descubrimiento de la causa, con un máximo de 5 años desde la publicación de la sentencia (1 año desde la firmeza si se basa en una sentencia del TEDH).",
+  "pagina": 84,
+  "cita": "3 meses desde el descubrimiento, con un máximo de 5 años desde la publicación de la sentencia. TEDH: 1 año desde la firmeza de su sentencia"
+ },
+ {
+  "id": "p-k-5.3-02",
+  "apdo": "5.3",
+  "stem": "Gael permaneció constantemente en rebeldía, sin culpa suya, en un juicio ordinario, porque se encontraba en el extranjero cuando fue emplazado por edictos. La sentencia firme tampoco se le notificó personalmente, sino mediante edicto. ¿En qué plazo puede pedir la rescisión de la sentencia (audiencia al rebelde)?",
+  "options": [
+   "Veinte días desde la publicación del edicto que notificó la sentencia.",
+   "Tres meses desde la publicación del edicto que notificó la sentencia.",
+   "Cuatro meses desde la publicación del edicto que notificó la sentencia.",
+   "Cinco años desde la publicación del edicto que notificó la sentencia."
+  ],
+  "correct": 2,
+  "clave": "Audiencia al rebelde (arts. 501 a 508 LEC): 20 días desde la notificación personal de la sentencia o 4 meses desde el edicto, prorrogables por fuerza mayor hasta un máximo de 16 meses.",
+  "pagina": 84,
+  "cita": "20 días desde la notificación personal; 4 meses desde el edicto. Prorrogable por fuerza mayor, con un máximo de 16 meses"
+ },
+ {
+  "id": "p-k-5.3-03",
+  "apdo": "5.3",
+  "stem": "Notificada una sentencia firme contra la que no cabe recurso alguno, Íngrid entiende que se ha vulnerado su derecho fundamental a la tutela judicial efectiva por un defecto procesal que no pudo denunciar antes. ¿Ante qué órgano debe promover el incidente de nulidad de actuaciones?",
+  "options": [
+   "Ante el mismo tribunal que dictó la resolución firme.",
+   "Ante el tribunal superior jerárquico del que la dictó.",
+   "Ante la Sala Primera del Tribunal Supremo, en todo caso.",
+   "Ante el Tribunal Constitucional, por la vía de amparo."
+  ],
+  "correct": 0,
+  "clave": "Arts. 241 LOPJ y 228 LEC: del incidente de nulidad de actuaciones conoce el mismo tribunal que dictó la resolución firme (plazo de 20 días, con un máximo de 5 años).",
+  "pagina": 84,
+  "cita": "El mismo tribunal que dictó la resolución firme"
+ },
+ {
+  "id": "p-k-5.3-04",
+  "apdo": "5.3",
+  "stem": "El Tribunal Europeo de Derechos Humanos declara que una sentencia civil firme española se dictó con vulneración del Convenio. ¿Quién puede pedir la revisión de esa sentencia firme por este motivo y en qué plazo?",
+  "options": [
+   "Cualquiera de las partes del proceso civil, en tres meses desde que conoció la sentencia del TEDH.",
+   "El Ministerio Fiscal, en cinco años desde la publicación de la sentencia civil firme.",
+   "La Abogacía del Estado, en un año desde la firmeza de la sentencia del TEDH.",
+   "Solo quien fue demandante ante el TEDH, en un año desde la firmeza de su sentencia."
+  ],
+  "correct": 3,
+  "clave": "Revisión por sentencia del TEDH: solo la pide quien fue demandante ante el TEDH, en 1 año desde la firmeza de esa sentencia; la Abogacía del Estado puede intervenir sin ser parte.",
+  "pagina": 85,
+  "cita": "Revisión por sentencia del TEDH: solo la pide quien fue demandante ante el TEDH, en 1 año"
+ },
+ {
+  "id": "p-k-3.1-01",
+  "apdo": "3.1",
+  "stem": "La comunidad de propietarios del edificio Miramar quiere reclamar judicialmente a Olalla, dueña del 3.º B, 22.000 euros de cuotas impagadas, sin ejercitar ninguna otra acción. Si opta por un proceso declarativo y no por el monitorio, ¿cuál será el procedimiento adecuado?",
+  "options": [
+   "Juicio ordinario por razón de la cuantía, porque se superan los 15.000 euros.",
+   "Juicio ordinario por razón de la materia, como toda acción de propiedad horizontal.",
+   "Juicio verbal por razón de la materia, sea cual sea la cantidad reclamada.",
+   "Juicio verbal, pero solo si la comunidad reduce la reclamación a 15.000 euros."
+  ],
+  "correct": 2,
+  "clave": "En propiedad horizontal, las reclamaciones exclusivamente de cantidad van al juicio verbal por razón de la materia, cualquiera que sea su importe (art. 250.1.15.º LEC); el resto de acciones de la LPH van al ordinario (art. 249.1).",
+  "pagina": 38,
+  "cita": "Propiedad horizontal: si se reclama solo una cantidad, va al verbal, sea cual sea la cantidad (o al monitorio)."
+ },
+ {
+  "id": "p-k-3.1-02",
+  "apdo": "3.1",
+  "stem": "Leandro demanda a su antiguo socio para que se le reconozca el derecho a percibir una prestación periódica vitalicia de 1.200 euros al año. Según las reglas de los artículos 251 y 252 LEC, ¿cómo se calcula la cuantía de la demanda?",
+  "options": [
+   "Por el importe de una sola anualidad de la prestación.",
+   "Multiplicando por diez el importe de una anualidad.",
+   "Sumando las prestaciones ya vencidas al interponer la demanda.",
+   "Se considera indeterminada y procede el juicio ordinario."
+  ],
+  "correct": 1,
+  "clave": "En las prestaciones periódicas la cuantía es una anualidad multiplicada por diez (si duran menos de un año, el total). La regla de una sola anualidad es la de los arrendamientos (art. 251 LEC).",
+  "pagina": 39,
+  "cita": "Prestaciones periódicas: una anualidad multiplicada por diez (si duran menos de un año, el total)."
+ },
+ {
+  "id": "p-k-3.1-03",
+  "apdo": "3.1",
+  "stem": "Noelia reclama a Fermín el pago de varias facturas, pero su demanda se limita a indicar que se tramite por el juicio verbal, sin expresar ni justificar la cuantía. ¿Qué consecuencia tiene este defecto?",
+  "options": [
+   "Se inadmite de plano la demanda por inadecuación del procedimiento.",
+   "Se requiere al demandado para que sea él quien determine la cuantía.",
+   "Se tramita como juicio ordinario, al tenerse la cuantía por indeterminada.",
+   "No se da curso a los autos hasta que el defecto se subsane en diez días."
+  ],
+  "correct": 3,
+  "clave": "Nunca se inadmite la demanda por inadecuación del procedimiento por razón de la cuantía: si la demanda se limita a indicar la clase de juicio, no se da curso a los autos hasta que se subsane en 10 días (arts. 253 y 254 LEC). Tampoco puede cargarse al demandado la determinación de la cuantía.",
+  "pagina": 39,
+  "cita": "Si la demanda se limita a indicar la clase de juicio, si la cuantía es incorrecta o si faltan datos para calcularla, no se da curso a los autos hasta que se subsane en 10 días."
+ },
+ {
+  "id": "p-k-3.1-04",
+  "apdo": "3.1",
+  "stem": "GAMMA, S. L. ha sido demandada en un juicio ordinario seguido por razón de la cuantía. Su abogada considera que, bien calculado el valor de lo reclamado, el asunto debería tramitarse por juicio verbal. Según el artículo 255 LEC, ¿cómo y cuándo se ventila esta impugnación?",
+  "options": [
+   "Se alega en la contestación a la demanda y se resuelve en la audiencia previa.",
+   "Se plantea mediante declinatoria en los diez primeros días para contestar.",
+   "Se alega en la contestación y se resuelve por el auto del artículo 438 LEC.",
+   "Se interpone recurso de reposición contra el decreto que admitió la demanda."
+  ],
+  "correct": 0,
+  "clave": "La impugnación de la cuantía por el demandado (art. 255 LEC) se alega en la contestación; en el ordinario se resuelve en la audiencia previa, mientras que la resolución por el auto del art. 438 es la regla del verbal.",
+  "pagina": 39,
+  "cita": "En el ordinario se alega en la contestación y se resuelve en la audiencia previa."
+ },
+ {
+  "id": "p-k-3.2-01",
+  "apdo": "3.2",
+  "stem": "Íñigo va a demandar al taller que reparó su embarcación. Antes de presentar la demanda, teme que el taller desguace el motor averiado, que quiere utilizar como prueba en el futuro proceso. ¿Qué instrumento procesal sirve específicamente para conservar esa prueba material frente al riesgo de destrucción?",
+  "options": [
+   "La prueba anticipada.",
+   "Las diligencias preliminares.",
+   "El aseguramiento de la prueba.",
+   "El embargo preventivo."
+  ],
+  "correct": 2,
+  "clave": "El aseguramiento de la prueba (arts. 297 y 298 LEC) conserva pruebas materiales en riesgo de alteración o destrucción. La prueba anticipada practica ya una prueba personal que puede perderse, las diligencias preliminares obtienen información y las cautelares garantizan la ejecución.",
+  "pagina": 43,
+  "cita": "Prueba anticipada = practicar ya una prueba personal que se puede perder. Aseguramiento = conservar una prueba material."
+ },
+ {
+  "id": "p-k-3.2-02",
+  "apdo": "3.2",
+  "stem": "A petición de Candela, y antes de iniciarse el proceso, el tribunal ha practicado como prueba anticipada el interrogatorio de un testigo gravemente enfermo. Salvo fuerza mayor, ¿en qué plazo debe Candela presentar la demanda?",
+  "options": [
+   "En los veinte días siguientes.",
+   "En el mes siguiente.",
+   "En los diez días siguientes.",
+   "En los dos meses siguientes."
+  ],
+  "correct": 3,
+  "clave": "Practicada la prueba anticipada antes del proceso, la demanda debe presentarse en los 2 meses siguientes (art. 295 LEC). Los 20 días son el plazo de las medidas cautelares y del aseguramiento de la prueba; el mes, el de la caución de las diligencias preliminares.",
+  "pagina": 42,
+  "cita": "Si se practicó antes del proceso, la demanda debe presentarse en los 2 meses siguientes, salvo fuerza mayor."
+ },
+ {
+  "id": "p-k-3.2-03",
+  "apdo": "3.2",
+  "stem": "Aitana prepara una demanda contra Bruno y solicita, como diligencia preliminar, que este exhiba la cosa a la que se referirá el juicio. ¿A qué tribunal corresponde conocer de la solicitud de diligencias preliminares?",
+  "options": [
+   "Al del domicilio de la persona que deba declarar o exhibir.",
+   "Al del domicilio de quien solicita la diligencia preliminar.",
+   "Al que sea competente para conocer de la demanda principal.",
+   "Al del lugar donde deba ejecutarse la futura sentencia."
+  ],
+  "correct": 0,
+  "clave": "De las diligencias preliminares conoce el juez de primera instancia o de lo mercantil del domicilio de quien deba declarar o exhibir; no cabe declinatoria, aunque el tribunal revisa de oficio su competencia (arts. 256 a 263 LEC).",
+  "pagina": 42,
+  "cita": "Competencia: el juez de primera instancia o de lo mercantil del domicilio de quien deba declarar o exhibir."
+ },
+ {
+  "id": "p-k-3.3-01",
+  "apdo": "3.3",
+  "stem": "A solicitud de Rodrigo, el tribunal acuerda por auto, sin oír previamente a la demandada, el embargo preventivo de varios bienes de TAU, S. L. Notificado el auto, ¿cómo puede reaccionar TAU, S. L. frente a la medida?",
+  "options": [
+   "Formulando oposición en el plazo de veinte días desde la notificación.",
+   "Interponiendo directamente apelación, que tendrá tramitación preferente.",
+   "Interponiendo recurso de reposición en el plazo de cinco días.",
+   "De ningún modo, hasta que recaiga sentencia en el proceso principal."
+  ],
+  "correct": 0,
+  "clave": "Frente a la medida cautelar acordada inaudita parte (art. 733 LEC), el demandado puede formular oposición en 20 días desde la notificación; es el auto que resuelve esa oposición el que resulta apelable, sin efecto suspensivo.",
+  "pagina": 45,
+  "cita": "El demandado puede oponerse en 20 días desde la notificación."
+ },
+ {
+  "id": "p-k-3.3-02",
+  "apdo": "3.3",
+  "stem": "Acordada una anotación preventiva de demanda sobre una finca de Marcial, este ofrece una caución para que sustituya a la medida. Tras el traslado y la vista, el tribunal resuelve por auto sobre la caución sustitutoria. ¿Qué recurso cabe contra ese auto?",
+  "options": [
+   "Apelación, sin efectos suspensivos.",
+   "Apelación, con tramitación preferente.",
+   "Reposición ante el mismo tribunal.",
+   "Ninguno: el auto no es recurrible."
+  ],
+  "correct": 3,
+  "clave": "El auto que resuelve sobre la caución sustitutoria (art. 746 LEC) no admite recurso alguno. La apelación sin efectos suspensivos corresponde al auto que acuerda la medida, y la preferente al que la deniega.",
+  "pagina": 44,
+  "cita": "Traslado de 5 días, vista y auto en 5 días, sin recurso."
+ },
+ {
+  "id": "p-k-3.3-03",
+  "apdo": "3.3",
+  "stem": "En un juicio ordinario en el que se había acordado un embargo preventivo se dicta sentencia que absuelve a la demandada. La actora, Jimena, va a recurrirla en apelación. Según el artículo 744 LEC, ¿qué ocurre con el embargo mientras la sentencia no es firme?",
+  "options": [
+   "Se mantiene sin variación hasta que la sentencia absolutoria gane firmeza.",
+   "Se alza de inmediato, salvo que Jimena pida mantenerlo y el tribunal lo acuerde.",
+   "Se alza de inmediato y en todo caso, sin que pueda mantenerse durante el recurso.",
+   "Se integra en la ejecución provisional de la sentencia de primera instancia."
+  ],
+  "correct": 1,
+  "clave": "Con sentencia absolutoria no firme (art. 744 LEC) las medidas se alzan de inmediato, salvo que el recurrente pida mantenerlas y el tribunal, oída la contraria y aumentando la caución, lo acuerde. El alzamiento de oficio sin más es la regla de la absolutoria firme (art. 745).",
+  "pagina": 46,
+  "cita": "Sentencia absolutoria no firme (art. 744): las medidas se alzan de inmediato, salvo que el recurrente pida mantenerlas y el tribunal, oída la contraria y aumentando la caución, lo acuerde."
+ },
+ {
+  "id": "p-k-3.3-04",
+  "apdo": "3.3",
+  "stem": "KAPPA, S. A. y LAMBDA, S. L. mantienen un arbitraje pendiente. KAPPA quiere solicitar a un tribunal una medida cautelar en relación con ese arbitraje. Según el artículo 724 LEC, ¿qué tribunal es competente?",
+  "options": [
+   "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de la sede arbitral.",
+   "El del domicilio de la parte que solicita la medida cautelar.",
+   "Ninguno: pendiente el arbitraje, solo los árbitros pueden acordar la medida.",
+   "El del lugar de ejecución del laudo o, en su defecto, el de eficacia de la medida."
+  ],
+  "correct": 3,
+  "clave": "Pendiente un arbitraje, es competente el tribunal del lugar donde deba ejecutarse el laudo o, en su defecto, el del lugar donde las medidas deban surtir eficacia (art. 724 LEC). La Sala de lo Civil y Penal del TSJ conoce de la anulación del laudo, no de las cautelares.",
+  "pagina": 44,
+  "cita": "Si hay un arbitraje pendiente o un proceso extranjero: el tribunal del lugar donde deba ejecutarse el laudo o, en su defecto, el del lugar donde las medidas deban surtir eficacia (art. 724)."
+ },
+ {
+  "id": "p-k-3.3-05",
+  "apdo": "3.3",
+  "stem": "Acreditando razones de urgencia, Elvira obtiene un embargo preventivo antes de interponer la demanda contra su deudor. ¿En qué plazo debe presentar la demanda para que la medida cautelar no quede sin efecto?",
+  "options": [
+   "En diez días.",
+   "En un mes.",
+   "En veinte días.",
+   "En dos meses."
+  ],
+  "correct": 2,
+  "clave": "Las medidas cautelares solicitadas antes de la demanda quedan sin efecto si esta no se presenta en 20 días (art. 730 LEC). Los 2 meses son el plazo de la prueba anticipada, y el mes, el de la caución de las diligencias preliminares.",
+  "pagina": 45,
+  "cita": "Quedan sin efecto si la demanda no se presenta en 20 días."
+ },
+ {
+  "id": "p-k-3.4-01",
+  "apdo": "3.4",
+  "stem": "Tras la LO 1/2025, ¿en qué casos corresponde al juez de paz, y no al letrado de la Administración de Justicia, conocer del acto de conciliación regulado en la Ley de la Jurisdicción Voluntaria?",
+  "options": [
+   "Cuando la cuantía sea inferior a 6.000 euros y no se trate de materia mercantil.",
+   "Cuando la cuantía sea inferior a 10.000 euros y no se trate de materia mercantil.",
+   "Cuando la cuantía sea inferior a 15.000 euros, cualquiera que sea la materia.",
+   "Cuando la cuantía sea inferior a 2.000 euros, cualquiera que sea la materia."
+  ],
+  "correct": 1,
+  "clave": "La conciliación corresponde al juez de paz del domicilio del requerido si la cuantía es inferior a 10.000 euros y no es materia mercantil; el límite de 6.000 euros es el anterior a la LO 1/2025.",
+  "pagina": 47,
+  "cita": "Corresponde al juez de paz si la cuantía es inferior a 10.000 € (antes de la LO 1/2025, 6.000 €) y no es materia mercantil."
+ },
+ {
+  "id": "p-k-3.4-02",
+  "apdo": "3.4",
+  "stem": "Antes de demandar, Ulises remite a Paloma una oferta vinculante confidencial como medio adecuado de solución de controversias. ¿Qué régimen tiene esa oferta?",
+  "options": [
+   "Ulises puede retirarla libremente, incluso después de que Paloma la haya aceptado.",
+   "Paloma puede revocar su aceptación mientras no se haya presentado la demanda.",
+   "Ulises queda obligado si Paloma la acepta expresamente, y esa aceptación es irrevocable.",
+   "Se entiende aceptada por Paloma si esta guarda silencio durante el plazo de un mes."
+  ],
+  "correct": 2,
+  "clave": "En la oferta vinculante confidencial (LO 1/2025), quien la formula queda obligado si la otra parte la acepta expresamente, y la aceptación es irrevocable.",
+  "pagina": 46,
+  "cita": "la oferta vinculante confidencial: quien la formula queda obligado si la otra parte la acepta"
+ },
+ {
+  "id": "p-k-3.4-03",
+  "apdo": "3.4",
+  "stem": "Cuando faltan pocas semanas para que se agote el plazo de ejercicio de su acción, Regina presenta una solicitud de inicio de mediación conforme a la Ley 5/2012. ¿Qué efecto produce esa solicitud sobre los plazos?",
+  "options": [
+   "Suspende tanto la prescripción como la caducidad de las acciones.",
+   "Interrumpe la prescripción, pero no afecta a los plazos de caducidad.",
+   "No produce ningún efecto hasta que se celebre la sesión constitutiva.",
+   "Solo suspende los plazos si la otra parte acepta acudir a la mediación."
+  ],
+  "correct": 0,
+  "clave": "La solicitud de inicio de la mediación suspende la prescripción y la caducidad (Ley 5/2012). No debe confundirse con la conciliación, cuya admisión interrumpe la prescripción.",
+  "pagina": 48,
+  "cita": "La solicitud suspende la prescripción y la caducidad."
+ },
+ {
+  "id": "p-k-3.4-04",
+  "apdo": "3.4",
+  "stem": "Pese a que el contrato que los une contiene un convenio arbitral, SIGMA, S. L. demanda a Hugo ante los tribunales civiles. ¿Cómo debe Hugo hacer valer el convenio arbitral?",
+  "options": [
+   "Como excepción procesal en el escrito de contestación a la demanda.",
+   "Oralmente en la audiencia previa, al examinarse las cuestiones procesales.",
+   "No necesita alegarlo: el tribunal lo aprecia de oficio al admitir la demanda.",
+   "Mediante declinatoria, en los diez primeros días del plazo para contestar."
+  ],
+  "correct": 3,
+  "clave": "Si una parte acude a los tribunales existiendo convenio arbitral, la otra lo hace valer mediante declinatoria en los primeros 10 días del plazo de contestación (Ley 60/2003); esa declinatoria no impide iniciar o continuar el arbitraje.",
+  "pagina": 48,
+  "cita": "Si una parte acude a los tribunales, la otra lo hace valer mediante declinatoria en los primeros 10 días del plazo de contestación."
+ },
+ {
+  "id": "p-k-3.5-01",
+  "apdo": "3.5",
+  "stem": "A la audiencia previa de un juicio ordinario acuden el abogado y el procurador de la demandante Salomé, pero no ella personalmente. El poder del procurador no le faculta para renunciar, allanarse ni transigir. ¿Qué consecuencia tiene?",
+  "options": [
+   "Ninguna: basta con que asistan a la audiencia su abogado y su procurador.",
+   "Se tiene a Salomé por no comparecida a la audiencia previa.",
+   "Se tiene a Salomé por conforme con los hechos alegados por el demandado.",
+   "Se impone a Salomé una multa, pero la audiencia continúa con normalidad."
+  ],
+  "correct": 1,
+  "clave": "Si la parte no acude personalmente a la audiencia previa, su procurador debe tener poder para renunciar, allanarse o transigir; de lo contrario se la tiene por no comparecida (art. 414 LEC).",
+  "pagina": 49,
+  "cita": "Si no acuden personalmente, su procurador debe tener poder para renunciar, allanarse o transigir; si no, se les tiene por no comparecidas."
+ },
+ {
+  "id": "p-k-3.5-02",
+  "apdo": "3.5",
+  "stem": "A la audiencia previa de un juicio ordinario comparece únicamente el demandado, Wenceslao, con su abogado; ni la actora ni su abogado asisten. Wenceslao no alega interés legítimo en que se dicte sentencia sobre el fondo. ¿Qué procede?",
+  "options": [
+   "Se celebra la audiencia solo con el demandado y el proceso sigue su curso.",
+   "Se tiene a la actora por renunciante a la acción y se absuelve al demandado.",
+   "Se señala una nueva fecha para la audiencia previa, por una sola vez.",
+   "Se acuerda el sobreseimiento del proceso, sin sentencia sobre el fondo."
+  ],
+  "correct": 3,
+  "clave": "Si a la audiencia previa solo comparece el demandado, se sobresee el proceso, salvo que este alegue interés legítimo en una sentencia sobre el fondo (art. 414 LEC). La audiencia solo se celebra con una parte cuando el que falta es el demandado.",
+  "pagina": 49,
+  "cita": "Sobreseimiento, salvo que alegue interés legítimo en una sentencia sobre el fondo"
+ },
+ {
+  "id": "p-k-3.5-03",
+  "apdo": "3.5",
+  "stem": "En la audiencia previa de un juicio ordinario, el abogado de Custodio propone oralmente su prueba, pero no aporta en el acto el escrito detallado que exige el artículo 429.1 LEC. ¿Qué ocurre con la prueba propuesta?",
+  "options": [
+   "No se inadmite, pero queda condicionada a que aporte el escrito en dos días.",
+   "Se inadmite en el acto, sin que quepa subsanar después la omisión.",
+   "Se admite sin más, porque el escrito detallado es meramente facultativo.",
+   "No se inadmite, pero queda condicionada a que aporte el escrito en diez días."
+  ],
+  "correct": 0,
+  "clave": "La prueba se propone oralmente aportando en el acto un escrito detallado; si no se presenta, la prueba no se inadmite, pero queda condicionada a que el escrito se aporte en 2 días (art. 429.1 LEC).",
+  "pagina": 51,
+  "cita": "Si no se presenta, la prueba no se inadmite, pero queda condicionada a que se aporte en 2 días."
+ },
+ {
+  "id": "p-k-3.5-04",
+  "apdo": "3.5",
+  "stem": "En la audiencia previa de un juicio ordinario, la única prueba propuesta y admitida es la documental ya aportada a los autos, que ninguna de las partes ha impugnado. ¿Cómo continúa el proceso?",
+  "options": [
+   "Se señala el juicio en el plazo de un mes para formular conclusiones.",
+   "Se dicta sentencia en veinte días, sin necesidad de celebrar el juicio.",
+   "Se dicta sentencia en diez días, previa vista para informar oralmente.",
+   "Se acuerda el sobreseimiento, al no existir prueba que practicar."
+  ],
+  "correct": 1,
+  "clave": "Si la única prueba es documental no impugnada (o hay dictámenes y nadie pide la presencia de los peritos), se dicta sentencia sin juicio en 20 días (art. 429 LEC).",
+  "pagina": 51,
+  "cita": "Si la única prueba es documental no impugnada, o hay dictámenes y nadie pide la presencia de los peritos, se dicta sentencia sin juicio en 20 días."
+ },
+ {
+  "id": "p-k-3.6-01",
+  "apdo": "3.6",
+  "stem": "El letrado de la Administración de Justicia admite por decreto la demanda de juicio verbal que Leire ha presentado contra Marcos en reclamación de 7.500 euros. ¿Cómo y en qué plazo debe contestar Marcos?",
+  "options": [
+   "Oralmente, en el acto de la vista.",
+   "Por escrito, en el plazo de veinte días.",
+   "Por escrito, en el plazo de diez días.",
+   "Por escrito, en el plazo de cinco días."
+  ],
+  "correct": 2,
+  "clave": "En el juicio verbal el demandado contesta por escrito en 10 días, con la forma del ordinario (arts. 437 a 439 LEC). Los 20 días son el plazo de contestación del juicio ordinario.",
+  "pagina": 52,
+  "cita": "El demandado contesta por escrito en 10 días, con la forma del ordinario."
+ },
+ {
+  "id": "p-k-3.6-02",
+  "apdo": "3.6",
+  "stem": "En un juicio verbal, presentada la contestación a la demanda, se da traslado de ella al actor. ¿De qué plazo disponen las partes para proponer la prueba que quieran practicar?",
+  "options": [
+   "De un plazo común de tres días.",
+   "De un plazo común de cinco días.",
+   "De un plazo común de diez días.",
+   "De un plazo común de veinte días."
+  ],
+  "correct": 1,
+  "clave": "Tras la contestación se da traslado al actor y se abre un plazo común de 5 días para proponer prueba e indicar a quién debe citarse (arts. 437 a 439 LEC); los 3 días son el plazo posterior para impugnar.",
+  "pagina": 52,
+  "cita": "Tras la contestación: traslado al actor y plazo común de 5 días para proponer prueba, indicar a quién debe citarse y pedir respuestas escritas a personas jurídicas o entidades públicas."
+ },
+ {
+  "id": "p-k-3.6-03",
+  "apdo": "3.6",
+  "stem": "Demandado en un juicio verbal en reclamación de 9.000 euros, Anselmo opone en su contestación un crédito compensable de 40.000 euros que afirma tener frente a la actora. ¿Qué tratamiento recibe esa alegación?",
+  "options": [
+   "Se admite, y el proceso continúa por los trámites del juicio ordinario.",
+   "Se admite, pero solo hasta el límite de 15.000 euros del juicio verbal.",
+   "Se suspende el verbal hasta que Anselmo reclame su crédito en otro proceso.",
+   "Se tiene por no hecha, porque el crédito excede de la cuantía del verbal."
+  ],
+  "correct": 3,
+  "clave": "En el juicio verbal puede oponerse un crédito compensable, pero si excede de la cuantía del verbal se tiene por no hecha la alegación (art. 438 LEC).",
+  "pagina": 52,
+  "cita": "Puede oponerse un crédito compensable; si excede de la cuantía del verbal, se tiene por no hecha la alegación."
+ },
+ {
+  "id": "p-k-3.7-01",
+  "apdo": "3.7",
+  "stem": "¿A qué demandas puede aplicarse el procedimiento testigo regulado en el artículo 438 bis LEC?",
+  "options": [
+   "A las acciones colectivas de cesación en defensa de los consumidores.",
+   "A cualquier juicio verbal que se siga por razón de la cuantía.",
+   "A las acciones individuales sobre condiciones generales de la contratación.",
+   "A las reclamaciones de cantidad en materia de propiedad horizontal."
+  ],
+  "correct": 2,
+  "clave": "El procedimiento testigo (art. 438 bis LEC) solo se aplica a las acciones individuales sobre condiciones generales de la contratación del art. 250.1.14.º LEC.",
+  "pagina": 55,
+  "cita": "Solo se aplica a las acciones individuales sobre condiciones generales de la contratación (art. 250.1.14.º)."
+ },
+ {
+  "id": "p-k-3.7-02",
+  "apdo": "3.7",
+  "stem": "El proceso de Macarena contra su banco quedó suspendido a la espera de un procedimiento testigo. Firme la sentencia testigo, y dentro de los cinco días de que dispone para elegir, Macarena opta por desistir de su demanda. ¿Cómo se resuelve ese desistimiento?",
+  "options": [
+   "Por decreto, sin condena en costas.",
+   "Por decreto, con imposición de las costas a la actora.",
+   "Por auto, con imposición de las costas a la actora.",
+   "Por sentencia absolutoria, sin condena en costas."
+  ],
+  "correct": 0,
+  "clave": "Firme la sentencia testigo, el actor tiene 5 días para elegir entre desistir, continuar o pedir la extensión de efectos; si desiste, se acuerda por decreto y sin costas (art. 438 bis LEC).",
+  "pagina": 55,
+  "cita": "el actor tiene 5 días para elegir: ◦ desistir: decreto, sin costas;"
+ },
+ {
+  "id": "p-k-3.8-01",
+  "apdo": "3.8",
+  "stem": "Gerard presenta el 3 de marzo una demanda de juicio ordinario contra Ibai, que es admitida a trámite el 20 de marzo; Ibai es emplazado el 2 de abril. Conforme al artículo 410 LEC, ¿desde cuándo se produce la litispendencia?",
+  "options": [
+   "Desde el 20 de marzo, fecha de la resolución que admite a trámite la demanda.",
+   "Desde el 2 de abril, fecha en que el demandado es emplazado para contestar.",
+   "Desde el 3 de marzo, fecha de interposición de la demanda luego admitida.",
+   "Desde que el demandado contesta a la demanda o transcurre el plazo para hacerlo."
+  ],
+  "correct": 2,
+  "clave": "La litispendencia se produce desde la interposición de la demanda, si después es admitida (art. 410 LEC); no desde la admisión ni desde el emplazamiento.",
+  "pagina": 56,
+  "cita": "La litispendencia se produce desde la interposición de la demanda, si después es admitida (art. 410), y dura hasta la sentencia firme."
+ },
+ {
+  "id": "p-k-3.8-02",
+  "apdo": "3.8",
+  "stem": "Laia acompaña a su demanda, como documento en que funda su derecho, una escritura notarial que presenta mediante copia simple en imagen digitalizada. Según el artículo 267 LEC, ¿es correcta esta forma de presentación?",
+  "options": [
+   "Sí; los documentos públicos pueden presentarse por copia simple y, si se impugnan, se aporta el original o copia fehaciente.",
+   "No; los documentos públicos deben presentarse siempre en original o mediante copia autenticada por el fedatario competente.",
+   "Sí; pero si la copia simple se impugna pierde todo valor, sin que quepa aportar después el original ni otra copia.",
+   "No; la copia simple solo se admite para los documentos privados, mientras que los públicos exigen copia fehaciente."
+  ],
+  "correct": 0,
+  "clave": "Los documentos públicos pueden presentarse por copia simple, en papel o imagen digitalizada; solo si se impugnan hay que aportar el original o una copia fehaciente (art. 267 LEC). Son los privados los que se presentan en original o copia autenticada (art. 268).",
+  "pagina": 56,
+  "cita": "los documentos públicos pueden presentarse por copia simple, en papel o imagen digitalizada; si se impugnan, se aporta el original o una copia fehaciente (art. 267)"
+ },
+ {
+  "id": "p-k-3.9-01",
+  "apdo": "3.9",
+  "stem": "Hugo, emplazado en forma en un juicio ordinario, no comparece y es declarado en rebeldía. La abogada de la actora sostiene que, por ello, deben tenerse por admitidos los hechos de la demanda. ¿Qué efecto tiene, como regla, la declaración de rebeldía?",
+  "options": [
+   "Equivale a un allanamiento, por lo que se dicta sentencia condenatoria conforme a lo pedido.",
+   "No equivale a allanamiento ni a admisión de los hechos, salvo que la ley disponga otra cosa.",
+   "Equivale a la admisión tácita de los hechos de la demanda que perjudiquen al demandado.",
+   "Permite tener por ciertos los hechos de la demanda si el actor lo pide en la audiencia previa."
+  ],
+  "correct": 1,
+  "clave": "La rebeldía no equivale a allanamiento ni a admisión de los hechos, salvo que la ley disponga otra cosa (arts. 496 y ss. LEC): el actor sigue teniendo que probar los hechos constitutivos.",
+  "pagina": 57,
+  "cita": "La rebeldía no equivale a allanamiento ni a admisión de los hechos, salvo que la ley disponga otra cosa."
+ },
+ {
+  "id": "p-k-3.9-02",
+  "apdo": "3.9",
+  "stem": "Noelia demanda a Ramiro en un juicio ordinario. Después de que Ramiro, ya emplazado, haya comparecido y contestado a la demanda, Noelia presenta un escrito de desistimiento. ¿Cómo se tramita?",
+  "options": [
+   "El desistimiento es unilateral: el LAJ dicta sin más trámite decreto de sobreseimiento.",
+   "Se da traslado al demandado por cinco días y, se oponga o no, el juez resuelve por auto.",
+   "Se dicta sentencia absolutoria del demandado, que impide un nuevo juicio sobre lo mismo.",
+   "Traslado al demandado por diez días; si no se opone, decreto del LAJ de sobreseimiento."
+  ],
+  "correct": 3,
+  "clave": "Emplazado el demandado y no siendo rebelde, el desistimiento ya no es unilateral: traslado por 10 días; si no se opone, decreto del LAJ de sobreseimiento, y si se opone resuelve el juez (art. 20.3 LEC).",
+  "pagina": 58,
+  "cita": "Si no, se da traslado al demandado por 10 días: si no se opone, decreto del LAJ de sobreseimiento; si se opone, resuelve el juez"
+ },
+ {
+  "id": "p-k-3.9-03",
+  "apdo": "3.9",
+  "stem": "Demandada por Elvira, que reclama la propiedad de un inmueble, Sabina se allana a todas las pretensiones de la demanda. El tribunal aprecia que el allanamiento se hace en fraude de ley y en perjuicio de los acreedores de Sabina. ¿Qué resolución procede?",
+  "options": [
+   "Auto que rechaza el allanamiento, siguiendo el proceso adelante.",
+   "Sentencia condenatoria conforme a lo pedido, con cosa juzgada.",
+   "Decreto del LAJ de sobreseimiento, sin imposición de costas.",
+   "Sentencia absolutoria de la demandada, sin cosa juzgada."
+  ],
+  "correct": 0,
+  "clave": "El allanamiento total lleva a sentencia condenatoria, salvo que se haga en fraude de ley o contra el interés general o de terceros: entonces se dicta auto que lo rechaza y el proceso sigue (art. 21.1 LEC).",
+  "pagina": 58,
+  "cita": "Si es en fraude de ley o contra el interés general o de terceros: auto que lo rechaza y el proceso sigue"
+ },
+ {
+  "id": "p-k-3.9-04",
+  "apdo": "3.9",
+  "stem": "Tomás reclama a Vera el precio de un contrato. En su contestación, Vera no formula reconvención, pero alega que el contrato en que se funda la demanda es nulo de pleno derecho. Según el artículo 408 LEC, ¿qué puede hacer Tomás frente a esa alegación?",
+  "options": [
+   "Nada hasta la audiencia previa, único momento en que podrá rebatirla como alegación complementaria.",
+   "Recurrir en reposición la admisión de la contestación, por contener una reconvención tácita.",
+   "Pedir que se le permita contestarla en el plazo de la reconvención, lo que el LAJ acuerda por decreto.",
+   "Pedir al juez que la inadmita por auto, pues la nulidad solo cabe alegarla por reconvención expresa."
+  ],
+  "correct": 2,
+  "clave": "La alegación de nulidad absoluta del negocio en que se basa la demanda es una reconvención implícita: el actor puede pedir contestarla en el plazo de la reconvención y el LAJ lo acuerda por decreto (art. 408.2 LEC).",
+  "pagina": 59,
+  "cita": "nulidad absoluta del negocio en que se basa la demanda: el actor puede pedir contestar en el plazo de la reconvención, y el LAJ lo acuerda por decreto"
+ },
+ {
+  "id": "p-k-3.10-01",
+  "apdo": "3.10",
+  "stem": "En un juicio ordinario, Malika funda su pretensión en una norma del Derecho marroquí, aplicable al contrato litigioso. Conforme al artículo 281 LEC, ¿debe probarse ese Derecho?",
+  "options": [
+   "No; el Derecho nunca es objeto de prueba, porque el tribunal lo conoce (iura novit curia).",
+   "Solo si la parte contraria no está conforme con su existencia y afecta al orden público.",
+   "No; basta con invocarlo, y el tribunal debe averiguar siempre de oficio su contenido.",
+   "Sí; el Derecho extranjero debe probarse en lo que respecta a su contenido y vigencia."
+  ],
+  "correct": 3,
+  "clave": "El Derecho no es objeto de prueba (iura novit curia), con excepciones: entre ellas el Derecho extranjero, que debe probarse en su contenido y vigencia (art. 281 LEC). La conformidad de las partes es la regla de la costumbre.",
+  "pagina": 59,
+  "cita": "el Derecho extranjero, que debe probarse en su contenido y vigencia"
+ },
+ {
+  "id": "p-k-3.10-02",
+  "apdo": "3.10",
+  "stem": "Una empresa demanda a su competidora, Frescor, S.L., por publicidad ilícita, al considerar inexactas las afirmaciones de un anuncio. Según el artículo 217.4 LEC, ¿a quién corresponde la carga de probar la exactitud y veracidad de lo anunciado?",
+  "options": [
+   "A la demandante, porque la inexactitud del anuncio es un hecho constitutivo de su pretensión.",
+   "A la demandada, que debe probar la exactitud y veracidad de las indicaciones del anuncio.",
+   "A ninguna de las partes: el tribunal debe acordar de oficio las pruebas que estime necesarias.",
+   "A la demandada, pero solo respecto de los hechos extintivos o excluyentes que haya opuesto."
+  ],
+  "correct": 1,
+  "clave": "Regla especial de carga de la prueba: en competencia desleal y publicidad, es el demandado quien prueba la exactitud y veracidad de lo anunciado (art. 217.4 LEC).",
+  "pagina": 60,
+  "cita": "en competencia desleal y publicidad, el demandado prueba la exactitud y veracidad de lo anunciado (art. 217.4)"
+ },
+ {
+  "id": "p-k-3.11-01",
+  "apdo": "3.11",
+  "stem": "Citado en forma y con el apercibimiento legal para responder al interrogatorio propuesto por la actora, el demandado Ernesto no comparece al juicio. Según el artículo 304 LEC, ¿qué consecuencia puede tener su incomparecencia, además de la multa?",
+  "options": [
+   "El tribunal debe tener por ciertos todos los hechos afirmados en la demanda.",
+   "El tribunal lo declara en rebeldía y prescinde de practicar el interrogatorio.",
+   "El tribunal puede tener por ciertos los hechos personales que le perjudiquen.",
+   "El tribunal lo tiene por allanado y dicta sentencia conforme a lo pedido."
+  ],
+  "correct": 2,
+  "clave": "Ficta confessio (arts. 304 y 307 LEC): si la parte citada no comparece, el tribunal puede (no debe) tener por ciertos los hechos en que intervino personalmente y que le son perjudiciales, previo apercibimiento; además se le impone multa.",
+  "pagina": 61,
+  "cita": "si la parte citada no comparece, se niega a declarar o da respuestas evasivas o inconcluyentes, el tribunal puede tener por ciertos los hechos en que intervino personalmente y que le son perjudiciales"
+ },
+ {
+  "id": "p-k-3.11-02",
+  "apdo": "3.11",
+  "stem": "Con su contestación a la demanda, Pilar aporta un dictamen elaborado por un perito que es hermano suyo. Bruno, el demandante, quiere hacer valer esa circunstancia frente al perito. ¿Qué puede hacer?",
+  "options": [
+   "Tacharlo; no cabe recusarlo, pues solo son recusables los peritos designados judicialmente.",
+   "Recusarlo por las causas de la LOPJ, pues todo perito puede ser recusado por parentesco.",
+   "Pedir que el dictamen se tenga por no aportado, pues un pariente de la parte no puede ser perito.",
+   "Nada por ahora; la imparcialidad del perito de parte solo puede discutirse en la apelación."
+  ],
+  "correct": 0,
+  "clave": "Solo los peritos designados judicialmente pueden ser recusados; los peritos de parte solo pueden ser objeto de tacha (art. 343 LEC), entre otras causas por parentesco hasta el cuarto grado.",
+  "pagina": 64,
+  "cita": "Los peritos de parte solo pueden ser objeto de tacha (art. 343): parentesco hasta el 4.º grado, interés en el asunto, dependencia, amistad o enemistad, u otra causa que les haga desmerecer."
+ },
+ {
+  "id": "p-k-3.11-03",
+  "apdo": "3.11",
+  "stem": "En un juicio verbal, Leire anuncia en su demanda un dictamen pericial que no ha podido aportar con ella, justificando que la defensa de su derecho no le permitía esperar a tenerlo. Según el artículo 337 LEC, ¿cuál es el plazo máximo para aportarlo?",
+  "options": [
+   "Hasta cinco días antes de la celebración de la audiencia previa.",
+   "Hasta cinco días antes de la fecha señalada para la vista.",
+   "Hasta el propio acto de la vista, al proponer la prueba.",
+   "Treinta días desde la presentación de la demanda."
+  ],
+  "correct": 3,
+  "clave": "Los dictámenes de parte anunciados se aportan en cuanto se disponga de ellos y, como tarde, 5 días antes de la audiencia previa en el ordinario o en 30 días desde la demanda o la contestación en el verbal (art. 337 LEC).",
+  "pagina": 64,
+  "cita": "como tarde, 5 días antes de la audiencia previa (ordinario) o en 30 días desde la demanda o la contestación (verbal) (art. 337)"
+ },
+ {
+  "id": "p-k-3.11-04",
+  "apdo": "3.11",
+  "stem": "En un juicio ordinario, Íker propone como prueba testifical la declaración de una entidad bancaria que no es parte, sobre hechos relativos a su actividad y sin que sea necesario individualizar a ninguna persona física. Según el artículo 381 LEC, ¿cómo puede responder la entidad?",
+  "options": [
+   "Solo oralmente en el juicio, por medio de su representante legal, que jura decir verdad.",
+   "Por escrito, respondiendo sobre esos hechos en los diez días anteriores al juicio.",
+   "Por escrito, como diligencia final, en los veinte días siguientes a la celebración del juicio.",
+   "De ningún modo, porque las personas jurídicas no pueden ser llamadas a declarar como testigos."
+  ],
+  "correct": 1,
+  "clave": "Las personas jurídicas y entidades públicas, cuando los hechos se refieren a su actividad y no hace falta individualizar a una persona física, pueden responder por escrito en los 10 días anteriores al juicio (art. 381 LEC).",
+  "pagina": 66,
+  "cita": "cuando los hechos se refieran a su actividad y no sea necesario individualizar a una persona física, pueden responder por escrito en los 10 días anteriores al juicio"
+ },
+ {
+  "id": "p-k-3.11-05",
+  "apdo": "3.11",
+  "stem": "Claudia aporta copia simple de una escritura pública y la parte contraria impugna su autenticidad. Conforme al artículo 320 LEC, ¿quién practica el cotejo de la copia con el original?",
+  "options": [
+   "El notario autorizante, que remite al tribunal certificación del resultado.",
+   "Un perito calígrafo designado por el tribunal, a costa de quien impugna.",
+   "El juez, mediante reconocimiento judicial en el archivo de la matriz.",
+   "El letrado de la Administración de Justicia, dondequiera que esté el original."
+  ],
+  "correct": 3,
+  "clave": "Impugnado un documento público, el cotejo con el original lo practica el LAJ, dondequiera que esté (art. 320 LEC); si resulta auténtico, las costas del cotejo son para el impugnante.",
+  "pagina": 62,
+  "cita": "Impugnación y cotejo (art. 320): el LAJ coteja con el original, dondequiera que esté."
+ },
+ {
+  "id": "p-k-3.12-01",
+  "apdo": "3.12",
+  "stem": "Celebrada ya la audiencia previa de un juicio ordinario, Carla tiene noticia de un hecho anterior a la demanda, relevante para el pleito, que hasta entonces desconocía. Según el artículo 286 LEC, ¿cómo y hasta cuándo puede introducirlo en el proceso?",
+  "options": [
+   "Por escrito de ampliación de hechos, antes de que empiece a correr el plazo para dictar sentencia.",
+   "Por escrito de ampliación de hechos, en cualquier momento anterior a la firmeza de la sentencia.",
+   "No puede hacerlo en la primera instancia; solo cabe alegarlo al interponer el recurso de apelación.",
+   "No puede hacerlo, porque se lo impide la prohibición de modificar la demanda (mutatio libelli)."
+  ],
+  "correct": 0,
+  "clave": "Los hechos nuevos o de nueva noticia se introducen mediante escrito de ampliación de hechos, como máximo antes de que empiece a correr el plazo para dictar sentencia, con un principio de prueba (art. 286 LEC).",
+  "pagina": 67,
+  "cita": "Se introducen mediante un escrito de ampliación de hechos, como máximo antes de que empiece a correr el plazo para dictar sentencia, con un principio de prueba."
+ },
+ {
+  "id": "p-k-3.12-02",
+  "apdo": "3.12",
+  "stem": "En la audiencia previa de un juicio ordinario, el tribunal advirtió de una posible insuficiencia probatoria, pero Rubén no propuso entonces una pericial que tenía a su alcance. Celebrado el juicio, la solicita como diligencia final. ¿Procede acordarla?",
+  "options": [
+   "Sí, porque el aviso de insuficiencia probatoria le reabre la posibilidad de proponer prueba.",
+   "Sí, siempre que la solicite por escrito dentro de los cinco días siguientes al juicio.",
+   "No: no se practican como diligencias finales las pruebas que pudieron proponerse en tiempo y forma.",
+   "No, porque las diligencias finales solo puede acordarlas el tribunal de oficio, nunca a instancia de parte."
+  ],
+  "correct": 2,
+  "clave": "No se practican como diligencias finales las pruebas que pudieron proponerse en tiempo y forma, ni siquiera tras el aviso de insuficiencia probatoria (art. 435.1 LEC).",
+  "pagina": 68,
+  "cita": "No se practicarán como diligencias finales las pruebas que pudieron proponerse en tiempo y forma, ni siquiera tras el aviso de insuficiencia probatoria."
+ },
+ {
+  "id": "p-k-3.12-03",
+  "apdo": "3.12",
+  "stem": "Aitana, testigo citada en forma para el juicio, no comparece ni alega causa alguna que lo justifique. Según el artículo 292 LEC, ¿qué procede?",
+  "options": [
+   "Multa de 60 a 600 euros, previa audiencia, y se prescinde definitivamente de su declaración.",
+   "Multa de 180 a 600 euros, previa audiencia, y nueva citación bajo apercibimiento de desobediencia.",
+   "Multa de 120 a 600 euros, impuesta en el acto, y suspensión obligatoria del juicio o la vista.",
+   "Ninguna multa; su declaración se practica necesariamente después como diligencia final."
+  ],
+  "correct": 1,
+  "clave": "Al testigo citado que no comparece se le impone multa de 180 a 600 €, previa audiencia de 5 días, y se le cita de nuevo bajo apercibimiento de desobediencia; el tribunal decide por providencia si suspende (art. 292 LEC). La de 60 a 600 € es la del litigante del art. 288.",
+  "pagina": 68,
+  "cita": "A los testigos, peritos o partes citados que no comparecen se les impone una multa de 180 a 600 €, previa audiencia de 5 días, y se les cita de nuevo bajo apercibimiento de desobediencia."
+ },
+ {
+  "id": "p-k-3.13-01",
+  "apdo": "3.13",
+  "stem": "Marcos reclama 12.000 € a Olga. En su contestación, Olga reconoce deber 8.000 €. La sentencia la condena a pagar únicamente 5.000 €. ¿En qué clase de incongruencia incurre la sentencia?",
+  "options": [
+   "Incongruencia ultra petita, porque se aparta de la cantidad pedida en la demanda.",
+   "Incongruencia extra petita, porque resuelve sobre algo distinto de lo pedido.",
+   "En ninguna, porque conceder menos de lo pedido no constituye incongruencia.",
+   "Incongruencia infra petita, porque concede menos de lo admitido por la demandada."
+  ],
+  "correct": 3,
+  "clave": "La incongruencia infra o citra petita consiste en conceder menos de lo admitido por el demandado (art. 218.1 LEC). Conceder menos de lo pedido no es incongruencia, pero aquí se baja de lo reconocido por la demandada.",
+  "pagina": 69,
+  "cita": "El demandado reconoce deber 8.000 € y se le condena a 5.000 €"
+ },
+ {
+  "id": "p-k-3.13-02",
+  "apdo": "3.13",
+  "stem": "Un juicio ordinario permanece paralizado en primera instancia, sin actividad procesal alguna pese al impulso de oficio. Según el artículo 237 LEC, ¿cuánto tiempo debe transcurrir desde la última notificación para que la instancia se tenga por abandonada (caducidad de la instancia)?",
+  "options": [
+   "Seis meses.",
+   "Un año.",
+   "Dos años.",
+   "Cuatro años."
+  ],
+  "correct": 2,
+  "clave": "La instancia caduca si no hay actividad durante 2 años en primera instancia, o 1 año en segunda instancia o casación, contados desde la última notificación (art. 237 LEC).",
+  "pagina": 70,
+  "cita": "no hay actividad durante 2 años en primera instancia o 1 año en segunda instancia o casación, contados desde la última notificación"
+ },
+ {
+  "id": "p-k-3.13-03",
+  "apdo": "3.13",
+  "stem": "Las partes de un juicio ordinario, que están negociando un acuerdo, solicitan conjuntamente la suspensión del proceso. Según el artículo 19.4 LEC, ¿quién la acuerda y con qué límite temporal?",
+  "options": [
+   "El juez, mediante auto, por el tiempo que las partes estimen necesario.",
+   "El LAJ, mediante decreto, por un plazo máximo de sesenta días.",
+   "El LAJ, mediante diligencia de ordenación, por un máximo de veinte días.",
+   "El juez, mediante providencia, por un plazo máximo de seis meses."
+  ],
+  "correct": 1,
+  "clave": "La suspensión a petición de las partes la acuerda el LAJ por decreto, si no perjudica al interés general ni a terceros, por un máximo de 60 días (art. 19.4 LEC).",
+  "pagina": 70,
+  "cita": "Suspensión a petición de las partes (art. 19.4): la acuerda el LAJ por decreto si no perjudica al interés general ni a terceros, por un máximo de 60 días."
+ }
+]

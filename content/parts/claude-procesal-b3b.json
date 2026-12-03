@@ -1,0 +1,287 @@
+[
+  {
+    "id": "p-k-3.8-01",
+    "apdo": "3.8",
+    "stem": "Gerard presenta el 3 de marzo una demanda de juicio ordinario contra Ibai, que es admitida a trámite el 20 de marzo; Ibai es emplazado el 2 de abril. Conforme al artículo 410 LEC, ¿desde cuándo se produce la litispendencia?",
+    "options": [
+      "Desde el 20 de marzo, fecha de la resolución que admite a trámite la demanda.",
+      "Desde el 2 de abril, fecha en que el demandado es emplazado para contestar.",
+      "Desde el 3 de marzo, fecha de interposición de la demanda luego admitida.",
+      "Desde que el demandado contesta a la demanda o transcurre el plazo para hacerlo."
+    ],
+    "correct": 2,
+    "clave": "La litispendencia se produce desde la interposición de la demanda, si después es admitida (art. 410 LEC); no desde la admisión ni desde el emplazamiento.",
+    "pagina": 56,
+    "cita": "La litispendencia se produce desde la interposición de la demanda, si después es admitida (art. 410), y dura hasta la sentencia firme."
+  },
+  {
+    "id": "p-k-3.8-02",
+    "apdo": "3.8",
+    "stem": "Laia acompaña a su demanda, como documento en que funda su derecho, una escritura notarial que presenta mediante copia simple en imagen digitalizada. Según el artículo 267 LEC, ¿es correcta esta forma de presentación?",
+    "options": [
+      "Sí; los documentos públicos pueden presentarse por copia simple y, si se impugnan, se aporta el original o copia fehaciente.",
+      "No; los documentos públicos deben presentarse siempre en original o mediante copia autenticada por el fedatario competente.",
+      "Sí; pero si la copia simple se impugna pierde todo valor, sin que quepa aportar después el original ni otra copia.",
+      "No; la copia simple solo se admite para los documentos privados, mientras que los públicos exigen copia fehaciente."
+    ],
+    "correct": 0,
+    "clave": "Los documentos públicos pueden presentarse por copia simple, en papel o imagen digitalizada; solo si se impugnan hay que aportar el original o una copia fehaciente (art. 267 LEC). Son los privados los que se presentan en original o copia autenticada (art. 268).",
+    "pagina": 56,
+    "cita": "los documentos públicos pueden presentarse por copia simple, en papel o imagen digitalizada; si se impugnan, se aporta el original o una copia fehaciente (art. 267)"
+  },
+  {
+    "id": "p-k-3.9-01",
+    "apdo": "3.9",
+    "stem": "Hugo, emplazado en forma en un juicio ordinario, no comparece y es declarado en rebeldía. La abogada de la actora sostiene que, por ello, deben tenerse por admitidos los hechos de la demanda. ¿Qué efecto tiene, como regla, la declaración de rebeldía?",
+    "options": [
+      "Equivale a un allanamiento, por lo que se dicta sentencia condenatoria conforme a lo pedido.",
+      "No equivale a allanamiento ni a admisión de los hechos, salvo que la ley disponga otra cosa.",
+      "Equivale a la admisión tácita de los hechos de la demanda que perjudiquen al demandado.",
+      "Permite tener por ciertos los hechos de la demanda si el actor lo pide en la audiencia previa."
+    ],
+    "correct": 1,
+    "clave": "La rebeldía no equivale a allanamiento ni a admisión de los hechos, salvo que la ley disponga otra cosa (arts. 496 y ss. LEC): el actor sigue teniendo que probar los hechos constitutivos.",
+    "pagina": 57,
+    "cita": "La rebeldía no equivale a allanamiento ni a admisión de los hechos, salvo que la ley disponga otra cosa."
+  },
+  {
+    "id": "p-k-3.9-02",
+    "apdo": "3.9",
+    "stem": "Noelia demanda a Ramiro en un juicio ordinario. Después de que Ramiro, ya emplazado, haya comparecido y contestado a la demanda, Noelia presenta un escrito de desistimiento. ¿Cómo se tramita?",
+    "options": [
+      "El desistimiento es unilateral: el LAJ dicta sin más trámite decreto de sobreseimiento.",
+      "Se da traslado al demandado por cinco días y, se oponga o no, el juez resuelve por auto.",
+      "Se dicta sentencia absolutoria del demandado, que impide un nuevo juicio sobre lo mismo.",
+      "Traslado al demandado por diez días; si no se opone, decreto del LAJ de sobreseimiento."
+    ],
+    "correct": 3,
+    "clave": "Emplazado el demandado y no siendo rebelde, el desistimiento ya no es unilateral: traslado por 10 días; si no se opone, decreto del LAJ de sobreseimiento, y si se opone resuelve el juez (art. 20.3 LEC).",
+    "pagina": 58,
+    "cita": "Si no, se da traslado al demandado por 10 días: si no se opone, decreto del LAJ de sobreseimiento; si se opone, resuelve el juez"
+  },
+  {
+    "id": "p-k-3.9-03",
+    "apdo": "3.9",
+    "stem": "Demandada por Elvira, que reclama la propiedad de un inmueble, Sabina se allana a todas las pretensiones de la demanda. El tribunal aprecia que el allanamiento se hace en fraude de ley y en perjuicio de los acreedores de Sabina. ¿Qué resolución procede?",
+    "options": [
+      "Auto que rechaza el allanamiento, siguiendo el proceso adelante.",
+      "Sentencia condenatoria conforme a lo pedido, con cosa juzgada.",
+      "Decreto del LAJ de sobreseimiento, sin imposición de costas.",
+      "Sentencia absolutoria de la demandada, sin cosa juzgada."
+    ],
+    "correct": 0,
+    "clave": "El allanamiento total lleva a sentencia condenatoria, salvo que se haga en fraude de ley o contra el interés general o de terceros: entonces se dicta auto que lo rechaza y el proceso sigue (art. 21.1 LEC).",
+    "pagina": 58,
+    "cita": "Si es en fraude de ley o contra el interés general o de terceros: auto que lo rechaza y el proceso sigue"
+  },
+  {
+    "id": "p-k-3.9-04",
+    "apdo": "3.9",
+    "stem": "Tomás reclama a Vera el precio de un contrato. En su contestación, Vera no formula reconvención, pero alega que el contrato en que se funda la demanda es nulo de pleno derecho. Según el artículo 408 LEC, ¿qué puede hacer Tomás frente a esa alegación?",
+    "options": [
+      "Nada hasta la audiencia previa, único momento en que podrá rebatirla como alegación complementaria.",
+      "Recurrir en reposición la admisión de la contestación, por contener una reconvención tácita.",
+      "Pedir que se le permita contestarla en el plazo de la reconvención, lo que el LAJ acuerda por decreto.",
+      "Pedir al juez que la inadmita por auto, pues la nulidad solo cabe alegarla por reconvención expresa."
+    ],
+    "correct": 2,
+    "clave": "La alegación de nulidad absoluta del negocio en que se basa la demanda es una reconvención implícita: el actor puede pedir contestarla en el plazo de la reconvención y el LAJ lo acuerda por decreto (art. 408.2 LEC).",
+    "pagina": 59,
+    "cita": "nulidad absoluta del negocio en que se basa la demanda: el actor puede pedir contestar en el plazo de la reconvención, y el LAJ lo acuerda por decreto"
+  },
+  {
+    "id": "p-k-3.10-01",
+    "apdo": "3.10",
+    "stem": "En un juicio ordinario, Malika funda su pretensión en una norma del Derecho marroquí, aplicable al contrato litigioso. Conforme al artículo 281 LEC, ¿debe probarse ese Derecho?",
+    "options": [
+      "No; el Derecho nunca es objeto de prueba, porque el tribunal lo conoce (iura novit curia).",
+      "Solo si la parte contraria no está conforme con su existencia y afecta al orden público.",
+      "No; basta con invocarlo, y el tribunal debe averiguar siempre de oficio su contenido.",
+      "Sí; el Derecho extranjero debe probarse en lo que respecta a su contenido y vigencia."
+    ],
+    "correct": 3,
+    "clave": "El Derecho no es objeto de prueba (iura novit curia), con excepciones: entre ellas el Derecho extranjero, que debe probarse en su contenido y vigencia (art. 281 LEC). La conformidad de las partes es la regla de la costumbre.",
+    "pagina": 59,
+    "cita": "el Derecho extranjero, que debe probarse en su contenido y vigencia"
+  },
+  {
+    "id": "p-k-3.10-02",
+    "apdo": "3.10",
+    "stem": "Una empresa demanda a su competidora, Frescor, S.L., por publicidad ilícita, al considerar inexactas las afirmaciones de un anuncio. Según el artículo 217.4 LEC, ¿a quién corresponde la carga de probar la exactitud y veracidad de lo anunciado?",
+    "options": [
+      "A la demandante, porque la inexactitud del anuncio es un hecho constitutivo de su pretensión.",
+      "A la demandada, que debe probar la exactitud y veracidad de las indicaciones del anuncio.",
+      "A ninguna de las partes: el tribunal debe acordar de oficio las pruebas que estime necesarias.",
+      "A la demandada, pero solo respecto de los hechos extintivos o excluyentes que haya opuesto."
+    ],
+    "correct": 1,
+    "clave": "Regla especial de carga de la prueba: en competencia desleal y publicidad, es el demandado quien prueba la exactitud y veracidad de lo anunciado (art. 217.4 LEC).",
+    "pagina": 60,
+    "cita": "en competencia desleal y publicidad, el demandado prueba la exactitud y veracidad de lo anunciado (art. 217.4)"
+  },
+  {
+    "id": "p-k-3.11-01",
+    "apdo": "3.11",
+    "stem": "Citado en forma y con el apercibimiento legal para responder al interrogatorio propuesto por la actora, el demandado Ernesto no comparece al juicio. Según el artículo 304 LEC, ¿qué consecuencia puede tener su incomparecencia, además de la multa?",
+    "options": [
+      "El tribunal debe tener por ciertos todos los hechos afirmados en la demanda.",
+      "El tribunal lo declara en rebeldía y prescinde de practicar el interrogatorio.",
+      "El tribunal puede tener por ciertos los hechos personales que le perjudiquen.",
+      "El tribunal lo tiene por allanado y dicta sentencia conforme a lo pedido."
+    ],
+    "correct": 2,
+    "clave": "Ficta confessio (arts. 304 y 307 LEC): si la parte citada no comparece, el tribunal puede (no debe) tener por ciertos los hechos en que intervino personalmente y que le son perjudiciales, previo apercibimiento; además se le impone multa.",
+    "pagina": 61,
+    "cita": "si la parte citada no comparece, se niega a declarar o da respuestas evasivas o inconcluyentes, el tribunal puede tener por ciertos los hechos en que intervino personalmente y que le son perjudiciales"
+  },
+  {
+    "id": "p-k-3.11-02",
+    "apdo": "3.11",
+    "stem": "Con su contestación a la demanda, Pilar aporta un dictamen elaborado por un perito que es hermano suyo. Bruno, el demandante, quiere hacer valer esa circunstancia frente al perito. ¿Qué puede hacer?",
+    "options": [
+      "Tacharlo; no cabe recusarlo, pues solo son recusables los peritos designados judicialmente.",
+      "Recusarlo por las causas de la LOPJ, pues todo perito puede ser recusado por parentesco.",
+      "Pedir que el dictamen se tenga por no aportado, pues un pariente de la parte no puede ser perito.",
+      "Nada por ahora; la imparcialidad del perito de parte solo puede discutirse en la apelación."
+    ],
+    "correct": 0,
+    "clave": "Solo los peritos designados judicialmente pueden ser recusados; los peritos de parte solo pueden ser objeto de tacha (art. 343 LEC), entre otras causas por parentesco hasta el cuarto grado.",
+    "pagina": 64,
+    "cita": "Los peritos de parte solo pueden ser objeto de tacha (art. 343): parentesco hasta el 4.º grado, interés en el asunto, dependencia, amistad o enemistad, u otra causa que les haga desmerecer."
+  },
+  {
+    "id": "p-k-3.11-03",
+    "apdo": "3.11",
+    "stem": "En un juicio verbal, Leire anuncia en su demanda un dictamen pericial que no ha podido aportar con ella, justificando que la defensa de su derecho no le permitía esperar a tenerlo. Según el artículo 337 LEC, ¿cuál es el plazo máximo para aportarlo?",
+    "options": [
+      "Hasta cinco días antes de la celebración de la audiencia previa.",
+      "Hasta cinco días antes de la fecha señalada para la vista.",
+      "Hasta el propio acto de la vista, al proponer la prueba.",
+      "Treinta días desde la presentación de la demanda."
+    ],
+    "correct": 3,
+    "clave": "Los dictámenes de parte anunciados se aportan en cuanto se disponga de ellos y, como tarde, 5 días antes de la audiencia previa en el ordinario o en 30 días desde la demanda o la contestación en el verbal (art. 337 LEC).",
+    "pagina": 64,
+    "cita": "como tarde, 5 días antes de la audiencia previa (ordinario) o en 30 días desde la demanda o la contestación (verbal) (art. 337)"
+  },
+  {
+    "id": "p-k-3.11-04",
+    "apdo": "3.11",
+    "stem": "En un juicio ordinario, Íker propone como prueba testifical la declaración de una entidad bancaria que no es parte, sobre hechos relativos a su actividad y sin que sea necesario individualizar a ninguna persona física. Según el artículo 381 LEC, ¿cómo puede responder la entidad?",
+    "options": [
+      "Solo oralmente en el juicio, por medio de su representante legal, que jura decir verdad.",
+      "Por escrito, respondiendo sobre esos hechos en los diez días anteriores al juicio.",
+      "Por escrito, como diligencia final, en los veinte días siguientes a la celebración del juicio.",
+      "De ningún modo, porque las personas jurídicas no pueden ser llamadas a declarar como testigos."
+    ],
+    "correct": 1,
+    "clave": "Las personas jurídicas y entidades públicas, cuando los hechos se refieren a su actividad y no hace falta individualizar a una persona física, pueden responder por escrito en los 10 días anteriores al juicio (art. 381 LEC).",
+    "pagina": 66,
+    "cita": "cuando los hechos se refieran a su actividad y no sea necesario individualizar a una persona física, pueden responder por escrito en los 10 días anteriores al juicio"
+  },
+  {
+    "id": "p-k-3.11-05",
+    "apdo": "3.11",
+    "stem": "Claudia aporta copia simple de una escritura pública y la parte contraria impugna su autenticidad. Conforme al artículo 320 LEC, ¿quién practica el cotejo de la copia con el original?",
+    "options": [
+      "El notario autorizante, que remite al tribunal certificación del resultado.",
+      "Un perito calígrafo designado por el tribunal, a costa de quien impugna.",
+      "El juez, mediante reconocimiento judicial en el archivo de la matriz.",
+      "El letrado de la Administración de Justicia, dondequiera que esté el original."
+    ],
+    "correct": 3,
+    "clave": "Impugnado un documento público, el cotejo con el original lo practica el LAJ, dondequiera que esté (art. 320 LEC); si resulta auténtico, las costas del cotejo son para el impugnante.",
+    "pagina": 62,
+    "cita": "Impugnación y cotejo (art. 320): el LAJ coteja con el original, dondequiera que esté."
+  },
+  {
+    "id": "p-k-3.12-01",
+    "apdo": "3.12",
+    "stem": "Celebrada ya la audiencia previa de un juicio ordinario, Carla tiene noticia de un hecho anterior a la demanda, relevante para el pleito, que hasta entonces desconocía. Según el artículo 286 LEC, ¿cómo y hasta cuándo puede introducirlo en el proceso?",
+    "options": [
+      "Por escrito de ampliación de hechos, antes de que empiece a correr el plazo para dictar sentencia.",
+      "Por escrito de ampliación de hechos, en cualquier momento anterior a la firmeza de la sentencia.",
+      "No puede hacerlo en la primera instancia; solo cabe alegarlo al interponer el recurso de apelación.",
+      "No puede hacerlo, porque se lo impide la prohibición de modificar la demanda (mutatio libelli)."
+    ],
+    "correct": 0,
+    "clave": "Los hechos nuevos o de nueva noticia se introducen mediante escrito de ampliación de hechos, como máximo antes de que empiece a correr el plazo para dictar sentencia, con un principio de prueba (art. 286 LEC).",
+    "pagina": 67,
+    "cita": "Se introducen mediante un escrito de ampliación de hechos, como máximo antes de que empiece a correr el plazo para dictar sentencia, con un principio de prueba."
+  },
+  {
+    "id": "p-k-3.12-02",
+    "apdo": "3.12",
+    "stem": "En la audiencia previa de un juicio ordinario, el tribunal advirtió de una posible insuficiencia probatoria, pero Rubén no propuso entonces una pericial que tenía a su alcance. Celebrado el juicio, la solicita como diligencia final. ¿Procede acordarla?",
+    "options": [
+      "Sí, porque el aviso de insuficiencia probatoria le reabre la posibilidad de proponer prueba.",
+      "Sí, siempre que la solicite por escrito dentro de los cinco días siguientes al juicio.",
+      "No: no se practican como diligencias finales las pruebas que pudieron proponerse en tiempo y forma.",
+      "No, porque las diligencias finales solo puede acordarlas el tribunal de oficio, nunca a instancia de parte."
+    ],
+    "correct": 2,
+    "clave": "No se practican como diligencias finales las pruebas que pudieron proponerse en tiempo y forma, ni siquiera tras el aviso de insuficiencia probatoria (art. 435.1 LEC).",
+    "pagina": 68,
+    "cita": "No se practicarán como diligencias finales las pruebas que pudieron proponerse en tiempo y forma, ni siquiera tras el aviso de insuficiencia probatoria."
+  },
+  {
+    "id": "p-k-3.12-03",
+    "apdo": "3.12",
+    "stem": "Aitana, testigo citada en forma para el juicio, no comparece ni alega causa alguna que lo justifique. Según el artículo 292 LEC, ¿qué procede?",
+    "options": [
+      "Multa de 60 a 600 euros, previa audiencia, y se prescinde definitivamente de su declaración.",
+      "Multa de 180 a 600 euros, previa audiencia, y nueva citación bajo apercibimiento de desobediencia.",
+      "Multa de 120 a 600 euros, impuesta en el acto, y suspensión obligatoria del juicio o la vista.",
+      "Ninguna multa; su declaración se practica necesariamente después como diligencia final."
+    ],
+    "correct": 1,
+    "clave": "Al testigo citado que no comparece se le impone multa de 180 a 600 €, previa audiencia de 5 días, y se le cita de nuevo bajo apercibimiento de desobediencia; el tribunal decide por providencia si suspende (art. 292 LEC). La de 60 a 600 € es la del litigante del art. 288.",
+    "pagina": 68,
+    "cita": "A los testigos, peritos o partes citados que no comparecen se les impone una multa de 180 a 600 €, previa audiencia de 5 días, y se les cita de nuevo bajo apercibimiento de desobediencia."
+  },
+  {
+    "id": "p-k-3.13-01",
+    "apdo": "3.13",
+    "stem": "Marcos reclama 12.000 € a Olga. En su contestación, Olga reconoce deber 8.000 €. La sentencia la condena a pagar únicamente 5.000 €. ¿En qué clase de incongruencia incurre la sentencia?",
+    "options": [
+      "Incongruencia ultra petita, porque se aparta de la cantidad pedida en la demanda.",
+      "Incongruencia extra petita, porque resuelve sobre algo distinto de lo pedido.",
+      "En ninguna, porque conceder menos de lo pedido no constituye incongruencia.",
+      "Incongruencia infra petita, porque concede menos de lo admitido por la demandada."
+    ],
+    "correct": 3,
+    "clave": "La incongruencia infra o citra petita consiste en conceder menos de lo admitido por el demandado (art. 218.1 LEC). Conceder menos de lo pedido no es incongruencia, pero aquí se baja de lo reconocido por la demandada.",
+    "pagina": 69,
+    "cita": "El demandado reconoce deber 8.000 € y se le condena a 5.000 €"
+  },
+  {
+    "id": "p-k-3.13-02",
+    "apdo": "3.13",
+    "stem": "Un juicio ordinario permanece paralizado en primera instancia, sin actividad procesal alguna pese al impulso de oficio. Según el artículo 237 LEC, ¿cuánto tiempo debe transcurrir desde la última notificación para que la instancia se tenga por abandonada (caducidad de la instancia)?",
+    "options": [
+      "Seis meses.",
+      "Un año.",
+      "Dos años.",
+      "Cuatro años."
+    ],
+    "correct": 2,
+    "clave": "La instancia caduca si no hay actividad durante 2 años en primera instancia, o 1 año en segunda instancia o casación, contados desde la última notificación (art. 237 LEC).",
+    "pagina": 70,
+    "cita": "no hay actividad durante 2 años en primera instancia o 1 año en segunda instancia o casación, contados desde la última notificación"
+  },
+  {
+    "id": "p-k-3.13-03",
+    "apdo": "3.13",
+    "stem": "Las partes de un juicio ordinario, que están negociando un acuerdo, solicitan conjuntamente la suspensión del proceso. Según el artículo 19.4 LEC, ¿quién la acuerda y con qué límite temporal?",
+    "options": [
+      "El juez, mediante auto, por el tiempo que las partes estimen necesario.",
+      "El LAJ, mediante decreto, por un plazo máximo de sesenta días.",
+      "El LAJ, mediante diligencia de ordenación, por un máximo de veinte días.",
+      "El juez, mediante providencia, por un plazo máximo de seis meses."
+    ],
+    "correct": 1,
+    "clave": "La suspensión a petición de las partes la acuerda el LAJ por decreto, si no perjudica al interés general ni a terceros, por un máximo de 60 días (art. 19.4 LEC).",
+    "pagina": 70,
+    "cita": "Suspensión a petición de las partes (art. 19.4): la acuerda el LAJ por decreto si no perjudica al interés general ni a terceros, por un máximo de 60 días."
+  }
+]
