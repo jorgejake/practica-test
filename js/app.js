@@ -1,8 +1,9 @@
 // Pantallas y navegación.
 // La navegación es jerárquica, como en Ajustes de iOS: Inicio → asignatura → tema o examen.
 // La asignatura va siempre en la dirección (#/civil/temas), nunca en un estado oculto.
-import { state, save, exportData, importData, resetProgress, requestPersistence } from './store.js';
+import { state, save, today, exportData, importData, resetProgress, requestPersistence } from './store.js';
 import * as E from './engine.js';
+import { encode, decode, looksLikeCode } from './code.js';
 
 const $view = document.getElementById('view');
 const $toast = document.getElementById('toast');
@@ -164,7 +165,24 @@ async function loadData() {
     d.units = `${d.unit.toLowerCase()}s`;
     DATA[d.id] = d;
   }
+  noteNewQuestions();
 }
+
+/** Si una versión nueva trae más preguntas, avisa de que el porcentaje baja por eso y no por perder progreso. */
+function noteNewQuestions() {
+  const seen = state.settings.seen || {};
+  const hadProgress = Object.keys(state.prog).length > 0;
+  const grew = [];
+  for (const d of Object.values(DATA)) {
+    const n = E.inScope(d.questions).length;
+    if (hadProgress && seen[d.id] && n > seen[d.id]) grew.push(`${n - seen[d.id]} en ${d.short}`);
+    seen[d.id] = n;
+  }
+  state.settings.seen = seen;
+  save();
+  if (grew.length) newQuestionsNote = `Hay preguntas nuevas (${grew.join(' y ')}). Tu porcentaje baja un poco porque hay más preguntas, pero no has perdido nada.`;
+}
+let newQuestionsNote = '';
 
 const OUT = { id: 'x', title: 'Bloques que ya no entran en examen', apdos: [] };
 
@@ -286,16 +304,24 @@ function subjectCard(d) {
 function viewHome() {
   const exam = state.exam && !state.exam.done ? state.exam : null;
   const anyProgress = Object.keys(state.prog).length > 0;
-  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) && !navigator.standalone && !state.settings.hintOff;
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const installed = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+  const outside = ios && !installed && !state.settings.hintOff;
+  const nAnswered = Object.keys(state.prog).length;
+  const last = state.settings.lastBackup || 0;
+  const backupDue = nAnswered >= 20 && today() - last >= 7;
   return `${nav({ action: `<a class="nav-btn" href="#/ajustes" aria-label="Ajustes">${icon('settings')}</a>` })}
     <h1>Práctica</h1>
     <p class="sub">Elige asignatura y practica. Cada tanda son ${state.settings.size} preguntas.</p>
     ${exam ? `<a class="card banner" href="#/examen" data-subject="${exam.subject}">
       <span><strong>Examen a medias</strong><small>${esc(DATA[exam.subject].short)} · ${esc(exam.title)}</small></span>
       <span class="banner-go">Seguir</span></a>` : ''}
+    ${backupDue ? `<button class="card banner" data-act="export">
+      <span><strong>Guarda una copia de tu progreso</strong><small>${last ? `La última es de hace ${today() - last} días.` : 'Aún no has hecho ninguna.'} Elige «Guardar en Archivos».</small></span>
+      <span class="banner-go">Guardar</span></button>` : ''}
     ${Object.values(DATA).map(subjectCard).join('')}
     ${anyProgress ? '' : '<p class="foot">Una pregunta queda dominada cuando la aciertas dos días distintos. Las falladas vuelven solas hasta que salen bien.</p>'}
-    ${ios ? `<p class="foot">Para usarla sin conexión, pulsa Compartir en Safari y elige «Añadir a pantalla de inicio».
+    ${outside ? `<p class="foot"><strong>Estás en el navegador, no en la app.</strong> El progreso se guarda aparte en cada sitio: aquí no ves el de la app del icono, ni al revés. Usa siempre la app del icono (en Safari: Compartir → «Añadir a pantalla de inicio») y no abras el enlace desde WhatsApp.
       <button class="link" data-act="hint-off">Entendido</button></p>` : ''}`;
 }
 
@@ -696,10 +722,15 @@ function viewSettings() {
 
     <h3 class="group">Copia del progreso</h3>
     <ul class="card rows">
-      <li><button class="row" data-act="export"><span class="row-title tint">Exportar</span></button></li>
-      <li><button class="row" data-act="import"><span class="row-title tint">Importar</span></button></li>
+      <li><button class="row" data-act="export"><span class="row-title tint">Guardar copia en Archivos</span></button></li>
+      <li><button class="row" data-act="import"><span class="row-title tint">Recuperar desde un archivo</span></button></li>
     </ul>
-    <p class="foot">El progreso se guarda solo en este dispositivo. Exporta una copia para llevarlo a otro o por seguridad.</p>
+    <p class="foot">El progreso se guarda solo aquí, en este iPhone y en este sitio: la app del icono, Safari y WhatsApp guardan cada uno el suyo. Guarda una copia en Archivos (iCloud Drive) de vez en cuando${state.settings.lastBackup ? `; la última es de hace ${today() - state.settings.lastBackup} días` : ''}.</p>
+    <ul class="card rows">
+      <li><button class="row" data-act="copy-code"><span class="row-title tint">Copiar progreso</span></button></li>
+      <li><button class="row" data-act="paste-code"><span class="row-title tint">Pegar progreso</span></button></li>
+    </ul>
+    <p class="foot">Para pasarlo de un sitio a otro: copia aquí, abre la otra (por ejemplo, la app del icono) y pega en sus Ajustes. Al recuperar o pegar se junta con lo que ya hay: de cada pregunta se queda el avance mayor y nunca se pierde nada.</p>
     <input type="file" id="import-file" accept="application/json,.json" hidden>
 
     <ul class="card rows">
@@ -716,7 +747,8 @@ async function doExport() {
   const name = `practica-progreso-${new Date().toISOString().slice(0, 10)}.json`;
   const file = new File([exportData()], name, { type: 'application/json' });
   if (navigator.canShare && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file] }); } catch { /* compartir cancelado */ }
+    try { await navigator.share({ files: [file] }); } catch { return; /* compartir cancelado */ }
+    backedUp();
     return;
   }
   const a = document.createElement('a');
@@ -724,6 +756,61 @@ async function doExport() {
   a.download = name;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  backedUp();
+}
+
+function backedUp() {
+  state.settings.lastBackup = today();
+  save();
+  if (location.hash === '' || location.hash === '#/' || location.hash === '#/ajustes') render();
+}
+
+/* Progreso como texto para copiar y pegar. Se prepara al abrir Ajustes para copiarlo
+   en el mismo toque: Safari no deja escribir en el portapapeles si antes hay que esperar. */
+let codeReady = '';
+function prepareCode() {
+  codeReady = '';
+  encode(exportData()).then((c) => { codeReady = c; }).catch(() => {});
+}
+function merged(r) {
+  if (r.error) { toast(esc(r.error), 4000); return; }
+  applyText();
+  render();
+  const n = r.added + r.improved;
+  toast(n ? `Progreso juntado: ${plural(n, 'pregunta actualizada', 'preguntas actualizadas')}.` : 'Ya tenías todo ese progreso.', 3500);
+}
+function copyCode() {
+  const code = codeReady;
+  if (!code) { toast('Un momento, preparando la copia…', 1500); prepareCode(); return; }
+  const done = () => toast('Progreso copiado. Ahora abre la otra y pulsa «Pegar progreso» en sus Ajustes.', 4500);
+  try {
+    navigator.clipboard.writeText(code).then(done, () => showCode(code));
+  } catch {
+    showCode(code);
+  }
+}
+/** Si el portapapeles no deja, se enseña el texto para copiarlo a mano. */
+function showCode(code) {
+  const dlg = document.createElement('dialog');
+  dlg.className = 'code-dialog card';
+  dlg.innerHTML = `<p><strong>Copia este texto</strong><br>Mantén pulsado, «Seleccionar todo» y «Copiar».</p>
+    <textarea readonly rows="5"></textarea>
+    <form method="dialog"><button class="btn btn-tinted">Cerrar</button></form>`;
+  dlg.querySelector('textarea').value = code;
+  dlg.addEventListener('close', () => dlg.remove());
+  document.body.append(dlg);
+  dlg.showModal();
+  dlg.querySelector('textarea').select();
+}
+async function pasteCode() {
+  let text = '';
+  try { text = await navigator.clipboard.readText(); } catch { /* sin permiso: se pide a mano */ }
+  if (!text || !looksLikeCode(text)) text = prompt('Pega aquí el progreso copiado:') || '';
+  if (!text.trim()) return;
+  let json;
+  try { json = await decode(text); } catch { toast('Eso no es un progreso copiado de esta app.', 4000); return; }
+  merged(importData(json));
+  prepareCode();
 }
 
 /* ---------- navegación ---------- */
@@ -732,7 +819,7 @@ function route() {
   const [a, b, c] = location.hash.replace(/^#\/?/, '').split('/');
   if (a === 'tanda') return { depth: 3, run: true, subject: session?.scope.s, html: viewSession };
   if (a === 'examen') return { depth: 3, run: true, subject: state.exam?.subject, html: viewExam };
-  if (a === 'ajustes') return { depth: 1, html: viewSettings };
+  if (a === 'ajustes') { prepareCode(); return { depth: 1, html: viewSettings }; }
   const d = DATA[a];
   if (d && b === 'temas') return { depth: 1, subject: a, html: () => viewTopics(d) };
   if (d && b === 'tema') return { depth: 2, subject: a, html: () => viewTopic(d, c) };
@@ -873,6 +960,8 @@ const actions = {
     } else render();
   },
   export: doExport,
+  'copy-code': copyCode,
+  'paste-code': pasteCode,
   import: () => document.getElementById('import-file').click(),
   reset: () => {
     if (confirm('Se borran el progreso, las notas y las preguntas apartadas de las dos asignaturas. No se puede deshacer.')) {
@@ -908,13 +997,8 @@ document.addEventListener('click', (ev) => {
 
 document.addEventListener('change', (ev) => {
   if (ev.target.id !== 'import-file' || !ev.target.files[0]) return;
-  ev.target.files[0].text().then((text) => {
-    const err = importData(text);
-    if (err) { toast(esc(err), 4000); return; }
-    applyText();
-    render();
-    toast('Progreso importado.');
-  });
+  ev.target.files[0].text().then((text) => merged(importData(text)));
+  ev.target.value = '';
 });
 
 // Si el navegador ya ha animado el gesto de volver (deslizar en Safari), no se anima otra vez.
@@ -1030,6 +1114,7 @@ async function init() {
   if (state.exam && state.exam.done && location.hash !== '#/examen') { state.exam = null; save(); }
   render(true);
   booted = true;
+  if (newQuestionsNote) setTimeout(() => toast(esc(newQuestionsNote), 6500), 600);
   setInterval(tickExam, 1000);
   requestPersistence();
   registerSW();

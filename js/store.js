@@ -43,20 +43,41 @@ export function exportData() {
   return JSON.stringify({ app: 'practica', exported: new Date().toISOString(), data: state }, null, 1);
 }
 
-/** Sustituye el estado por una copia exportada. Devuelve un mensaje de error o null. */
+/** Progreso de una pregunta: gana el que va más avanzado; a igualdad, el más reciente. */
+function better(a, b) {
+  if (!a) return b;
+  if (!b) return a;
+  if (a.b !== b.b) return a.b > b.b ? a : b;
+  if ((a.d || 0) !== (b.d || 0)) return (a.d || 0) > (b.d || 0) ? a : b;
+  return (a.due || 0) >= (b.due || 0) ? a : b;
+}
+
+/**
+ * Junta una copia con el progreso de este dispositivo sin perder nada de ninguno de los dos:
+ * de cada pregunta se queda el avance mayor, de cada examen la mejor nota.
+ * Devuelve { error } o { added, improved }.
+ */
 export function importData(text) {
   let parsed;
   try {
     parsed = JSON.parse(text);
   } catch {
-    return 'El archivo no es una copia válida: no se puede leer.';
+    return { error: 'No es una copia válida: no se puede leer.' };
   }
   const data = parsed && parsed.app === 'practica' ? parsed.data : null;
-  if (!data || data.v !== 1 || typeof data.prog !== 'object') return 'El archivo no es una copia de esta app.';
-  const d = defaults();
-  Object.assign(state, d, data, { settings: { ...d.settings, ...data.settings } });
+  if (!data || data.v !== 1 || typeof data.prog !== 'object') return { error: 'No es una copia de esta app.' };
+  let added = 0;
+  let improved = 0;
+  for (const [id, p] of Object.entries(data.prog)) {
+    const mine = state.prog[id];
+    const win = better(mine, p);
+    if (win !== mine) { mine ? improved++ : added++; state.prog[id] = { ...p }; }
+  }
+  for (const [k, v] of Object.entries(data.best || {})) if (!(state.best[k] >= v)) state.best[k] = v;
+  Object.assign(state.flagged, data.flagged || {});
+  if (!state.exam && data.exam && !data.exam.done) state.exam = data.exam;
   save();
-  return null;
+  return { added, improved };
 }
 
 export function resetProgress() {
