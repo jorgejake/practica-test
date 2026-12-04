@@ -53,12 +53,16 @@ export function absorb(other) {
 
 for (const k of [SAFE]) try { absorb(JSON.parse(localStorage.getItem(k))); } catch { /* sin copia */ }
 
+/** Funciones que se avisan tras cada guardado (la sincronización con la nube). */
+export const onSave = new Set();
+
 export function save() {
   try {
     for (const k of [KEY, SAFE]) try { absorb(JSON.parse(localStorage.getItem(k))); } catch { /* ilegible: se sobrescribe */ }
     const text = JSON.stringify(state);
     localStorage.setItem(KEY, text);
     localStorage.setItem(SAFE, text);
+    for (const fn of onSave) fn();
     return true;
   } catch {
     return false;

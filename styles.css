@@ -456,3 +456,11 @@ a.row, button.row { --lift: 1.012; }
 .code-dialog p { margin: 0 0 0.75rem; font-size: 0.9375rem; line-height: 1.4; }
 .code-dialog textarea { width: 100%; box-sizing: border-box; padding: 0.625rem; border: 0; border-radius: 0.625rem; background: var(--fill); color: var(--label); font: 0.75rem/1.35 ui-monospace, monospace; word-break: break-all; resize: none; }
 .code-dialog form { margin-top: 0.75rem; display: flex; justify-content: flex-end; }
+
+/* Perfil: entrar con correo y contraseña */
+.login { display: grid; gap: 0.75rem; padding: 1rem; }
+.field { display: grid; gap: 0.3125rem; }
+.field span { color: var(--label-2); font-size: 0.8125rem; font-weight: 500; }
+.field input { width: 100%; box-sizing: border-box; min-height: 2.75rem; padding: 0 0.875rem; border: 0; border-radius: 0.75rem; background: var(--fill); color: var(--label); font: inherit; font-size: 1.0625rem; }
+.field input:focus { outline: 2px solid var(--tint); outline-offset: 0; }
+.login .btn { margin-top: 0.25rem; }

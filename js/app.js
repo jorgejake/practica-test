@@ -4,6 +4,7 @@
 import { state, save, absorb, SAFE, today, exportData, importData, resetProgress, requestPersistence } from './store.js';
 import * as E from './engine.js';
 import { encode, decode, looksLikeCode } from './code.js';
+import * as Cloud from './cloud.js';
 
 const $view = document.getElementById('view');
 const $toast = document.getElementById('toast');
@@ -306,16 +307,21 @@ function viewHome() {
   const anyProgress = Object.keys(state.prog).length > 0;
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
   const installed = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
-  const outside = ios && !installed && !state.settings.hintOff;
+  const signedIn = Cloud.isOn() && !!Cloud.user();
+  const outside = ios && !installed && !state.settings.hintOff && !signedIn;
   const nAnswered = Object.keys(state.prog).length;
   const last = state.settings.lastBackup || 0;
-  const backupDue = nAnswered >= 20 && today() - last >= 7;
+  const backupDue = !signedIn && nAnswered >= 20 && today() - last >= 7;
+  const askLogin = Cloud.isOn() && !signedIn;
   return `${nav({ action: `<a class="nav-btn" href="#/ajustes" aria-label="Ajustes">${icon('settings')}</a>` })}
     <h1>Práctica</h1>
     <p class="sub">Elige asignatura y practica. Cada tanda son ${state.settings.size} preguntas.</p>
     ${exam ? `<a class="card banner" href="#/examen" data-subject="${exam.subject}">
       <span><strong>Examen a medias</strong><small>${esc(DATA[exam.subject].short)} · ${esc(exam.title)}</small></span>
       <span class="banner-go">Seguir</span></a>` : ''}
+    ${askLogin ? `<a class="card banner" href="#/ajustes">
+      <span><strong>Entra en tu perfil</strong><small>Tu progreso se guardará en la nube y no se perderá.</small></span>
+      <span class="banner-go">Entrar</span></a>` : ''}
     ${backupDue ? `<button class="card banner" data-act="export">
       <span><strong>Guarda una copia de tu progreso</strong><small>${last ? `La última es de hace ${today() - last} días.` : 'Aún no has hecho ninguna.'} Elige «Guardar en Archivos».</small></span>
       <span class="banner-go">Guardar</span></button>` : ''}
@@ -703,6 +709,37 @@ function tickExam() {
 
 /* ---------- ajustes ---------- */
 
+function syncText() {
+  const s = Cloud.status;
+  if (s.state === 'syncing') return 'Sincronizando…';
+  if (s.state === 'offline') return 'Sin conexión: se sincroniza al volver la red.';
+  if (s.state === 'error') return 'No se ha podido sincronizar. Se reintentará solo.';
+  if (!s.at) return 'Pendiente de sincronizar.';
+  const min = Math.round((Date.now() - s.at) / 60000);
+  return `Sincronizado ${min < 1 ? 'ahora mismo' : min < 60 ? `hace ${min} min` : `a las ${new Date(s.at).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })}`}.`;
+}
+
+function profileSection() {
+  if (!Cloud.isOn()) return '';
+  const email = Cloud.user();
+  if (!email) {
+    return `<h3 class="group">Perfil</h3>
+    <form class="card login" data-form="sign-in" autocomplete="on">
+      <label class="field"><span>Correo</span><input type="email" name="email" autocomplete="username" inputmode="email" autocapitalize="off" spellcheck="false" required></label>
+      <label class="field"><span>Contraseña</span><input type="password" name="password" autocomplete="current-password" required></label>
+      <button class="btn btn-primary" type="submit">Entrar</button>
+    </form>
+    <p class="foot">Con tu perfil, el progreso se guarda en la nube: no se pierde aunque borres la app o cambies de iPhone, y da igual desde dónde la abras.</p>`;
+  }
+  return `<h3 class="group">Perfil</h3>
+    <ul class="card rows">
+      <li><div class="row"><span class="row-main"><span class="row-title">${esc(email)}</span><span class="row-sub" id="sync-text">${esc(syncText())}</span></span></div></li>
+      <li><button class="row" data-act="sync-now"><span class="row-title tint">Sincronizar ahora</span></button></li>
+      <li><button class="row" data-act="sign-out"><span class="row-title danger">Cerrar sesión</span></button></li>
+    </ul>
+    <p class="foot">Tu progreso se guarda en la nube solo, después de cada respuesta. Sin conexión sigue funcionando y se sube al volver la red.</p>`;
+}
+
 function viewSettings() {
   const st = state.settings;
   const nFlag = Object.keys(state.flagged).length;
@@ -710,6 +747,7 @@ function viewSettings() {
     `<button role="radio" aria-checked="${v === value}" data-act="set" data-key="${name}" data-val="${v}">${label}</button>`).join('')}</div>`;
   return `${nav({ back: '#/', backLabel: 'Inicio' })}
     <h1>Ajustes</h1>
+    ${profileSection()}
     <h3 class="group">Práctica</h3>
     <ul class="card rows">
       <li><div class="row row-control"><span class="row-title">Preguntas por tanda</span>${seg('size', st.size, [[5, '5'], [10, '10'], [20, '20']])}</div></li>
@@ -962,6 +1000,10 @@ const actions = {
   export: doExport,
   'copy-code': copyCode,
   'paste-code': pasteCode,
+  'sync-now': () => { Cloud.sync(); },
+  'sign-out': () => {
+    if (confirm('Se cierra la sesión en este dispositivo. Tu progreso sigue guardado aquí y en la nube.')) { Cloud.signOut(); render(); }
+  },
   import: () => document.getElementById('import-file').click(),
   reset: () => {
     if (confirm('Se borran el progreso, las notas y las preguntas apartadas de las dos asignaturas. No se puede deshacer.')) {
@@ -993,6 +1035,25 @@ document.addEventListener('click', (ev) => {
   if (!el || el.disabled) return;
   const fn = actions[el.dataset.act];
   if (fn) fn(el.dataset, ev);
+});
+
+document.addEventListener('submit', async (ev) => {
+  const form = ev.target.closest('[data-form="sign-in"]');
+  if (!form) return;
+  ev.preventDefault();
+  const btn = form.querySelector('button');
+  btn.disabled = true;
+  btn.textContent = 'Entrando…';
+  const err = await Cloud.signIn(form.email.value, form.password.value);
+  if (err) {
+    btn.disabled = false;
+    btn.textContent = 'Entrar';
+    toast(esc(err), 4000);
+    return;
+  }
+  applyText();
+  render();
+  toast('Dentro. Tu progreso ya se guarda en la nube.', 3500);
 });
 
 document.addEventListener('change', (ev) => {
@@ -1124,6 +1185,13 @@ async function init() {
   setInterval(tickExam, 1000);
   requestPersistence();
   registerSW();
+  Cloud.onStatus((s) => {
+    const el = document.getElementById('sync-text');
+    if (el) el.textContent = syncText();
+    // Si la nube trae progreso de otro sitio, se repintan los porcentajes (nunca a media tanda o examen).
+    if (((s.state === 'ok' && s.changed) || s.state === 'out') && !['#/tanda', '#/examen'].includes(location.hash) && !document.querySelector('.login :focus')) render();
+  });
+  Cloud.startCloud();
 }
 
 init();
