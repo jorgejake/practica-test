@@ -1,5 +1,7 @@
 // Estado guardado en el dispositivo: progreso por pregunta, ajustes, mejores notas y examen en curso.
 const KEY = 'practica.v1';
+// Segunda copia: las versiones antiguas de la app no la conocen y no pueden pisarla.
+export const SAFE = 'practica.v1.safe';
 
 const defaults = () => ({
   v: 1,
@@ -24,9 +26,39 @@ function load() {
 
 export const state = load();
 
+/**
+ * Junta en el estado en memoria lo que otra pestaña o ventana haya guardado.
+ * Cada respuesta lleva la hora (t): de cada pregunta gana la más reciente, así una pestaña
+ * antigua que siga abierta nunca pisa progreso más nuevo. Un «Borrar todo» (resetAt) se respeta.
+ */
+export function absorb(other) {
+  if (!other || other.v !== 1 || typeof other.prog !== 'object') return;
+  const mineReset = state.resetAt || 0;
+  const theirReset = other.resetAt || 0;
+  const R = Math.max(mineReset, theirReset);
+  const keep = (p) => !R || (p.t || 0) >= R;
+  if (theirReset > mineReset) {
+    for (const id of Object.keys(state.prog)) if (!keep(state.prog[id])) delete state.prog[id];
+    state.best = { ...other.best };
+    state.flagged = { ...other.flagged };
+  }
+  if (R) state.resetAt = R;
+  for (const [id, p] of Object.entries(other.prog)) {
+    if (!keep(p)) continue;
+    const mine = state.prog[id];
+    if (!mine || (p.t || 0) > (mine.t || 0)) state.prog[id] = p;
+  }
+  if (theirReset <= mineReset) for (const [k, v] of Object.entries(other.best || {})) if (!(state.best[k] >= v)) state.best[k] = v;
+}
+
+for (const k of [SAFE]) try { absorb(JSON.parse(localStorage.getItem(k))); } catch { /* sin copia */ }
+
 export function save() {
   try {
-    localStorage.setItem(KEY, JSON.stringify(state));
+    for (const k of [KEY, SAFE]) try { absorb(JSON.parse(localStorage.getItem(k))); } catch { /* ilegible: se sobrescribe */ }
+    const text = JSON.stringify(state);
+    localStorage.setItem(KEY, text);
+    localStorage.setItem(SAFE, text);
     return true;
   } catch {
     return false;
@@ -71,7 +103,7 @@ export function importData(text) {
   for (const [id, p] of Object.entries(data.prog)) {
     const mine = state.prog[id];
     const win = better(mine, p);
-    if (win !== mine) { mine ? improved++ : added++; state.prog[id] = { ...p }; }
+    if (win !== mine) { mine ? improved++ : added++; state.prog[id] = { ...p, t: Date.now() }; }
   }
   for (const [k, v] of Object.entries(data.best || {})) if (!(state.best[k] >= v)) state.best[k] = v;
   Object.assign(state.flagged, data.flagged || {});
@@ -81,6 +113,7 @@ export function importData(text) {
 }
 
 export function resetProgress() {
+  state.resetAt = Date.now();
   state.prog = {};
   state.best = {};
   state.flagged = {};

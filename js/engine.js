@@ -45,6 +45,7 @@ export function record(q, ok) {
   const t = today();
   const p = state.prog[q.id] || (state.prog[q.id] = { b: 0, d: 0, due: t, rv: false });
   const before = p.b;
+  p.t = Date.now();
   if (ok) {
     p.rv = false;
     if (p.d !== t) {

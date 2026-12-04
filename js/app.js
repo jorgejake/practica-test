@@ -1,7 +1,7 @@
 // Pantallas y navegación.
 // La navegación es jerárquica, como en Ajustes de iOS: Inicio → asignatura → tema o examen.
 // La asignatura va siempre en la dirección (#/civil/temas), nunca en un estado oculto.
-import { state, save, today, exportData, importData, resetProgress, requestPersistence } from './store.js';
+import { state, save, absorb, SAFE, today, exportData, importData, resetProgress, requestPersistence } from './store.js';
 import * as E from './engine.js';
 import { encode, decode, looksLikeCode } from './code.js';
 
@@ -1041,6 +1041,12 @@ document.addEventListener('scroll', releasePress, { passive: true, capture: true
 
 document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 window.addEventListener('pagehide', save);
+// Si otra pestaña guarda progreso, esta lo incorpora al momento en vez de quedarse con su copia vieja.
+window.addEventListener('storage', (ev) => {
+  if ((ev.key !== 'practica.v1' && ev.key !== SAFE) || !ev.newValue) return;
+  try { absorb(JSON.parse(ev.newValue)); } catch { return; }
+  if (DATA.civil && location.hash !== '#/tanda' && location.hash !== '#/examen') render();
+});
 
 /*
  * Actualizaciones. La app busca versión nueva al abrirse, al volver a primer plano y cada
