@@ -726,10 +726,11 @@ function profileSection() {
     return `<h3 class="group">Perfil</h3>
     <form class="card login" data-form="sign-in" autocomplete="on">
       <label class="field"><span>Correo</span><input type="email" name="email" autocomplete="username" inputmode="email" autocapitalize="off" spellcheck="false" required></label>
-      <label class="field"><span>Contraseña</span><input type="password" name="password" autocomplete="current-password" required></label>
-      <button class="btn btn-primary" type="submit">Entrar</button>
+      <label class="field"><span>Contraseña</span><input type="password" name="password" autocomplete="current-password" minlength="8" required></label>
+      <button class="btn btn-primary" type="submit" value="in">Entrar</button>
+      <button class="btn btn-tinted" type="submit" value="up">Crear cuenta</button>
     </form>
-    <p class="foot">Con tu perfil, el progreso se guarda en la nube: no se pierde aunque borres la app o cambies de iPhone, y da igual desde dónde la abras.</p>`;
+    <p class="foot">La primera vez, pulsa «Crear cuenta» con tu correo y una contraseña que elijas (8 caracteres o más). Con tu perfil, el progreso se guarda en la nube: no se pierde aunque borres la app o cambies de iPhone, y da igual desde dónde la abras.</p>`;
   }
   return `<h3 class="group">Perfil</h3>
     <ul class="card rows">
@@ -1041,19 +1042,22 @@ document.addEventListener('submit', async (ev) => {
   const form = ev.target.closest('[data-form="sign-in"]');
   if (!form) return;
   ev.preventDefault();
-  const btn = form.querySelector('button');
-  btn.disabled = true;
-  btn.textContent = 'Entrando…';
-  const err = await Cloud.signIn(form.email.value, form.password.value);
+  const up = ev.submitter?.value === 'up';
+  const btns = [...form.querySelectorAll('button')];
+  const btn = ev.submitter || btns[0];
+  const label = btn.textContent;
+  btns.forEach((b) => { b.disabled = true; });
+  btn.textContent = up ? 'Creando…' : 'Entrando…';
+  const err = await (up ? Cloud.signUp : Cloud.signIn)(form.email.value, form.password.value);
   if (err) {
-    btn.disabled = false;
-    btn.textContent = 'Entrar';
-    toast(esc(err), 4000);
+    btns.forEach((b) => { b.disabled = false; });
+    btn.textContent = label;
+    toast(esc(err), 4500);
     return;
   }
   applyText();
   render();
-  toast('Dentro. Tu progreso ya se guarda en la nube.', 3500);
+  toast(up ? 'Cuenta creada. Tu progreso ya se guarda en la nube.' : 'Dentro. Tu progreso ya se guarda en la nube.', 3500);
 });
 
 document.addEventListener('change', (ev) => {

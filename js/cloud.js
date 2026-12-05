@@ -30,7 +30,8 @@ function keep(s) {
 }
 
 async function authCall(grant, body) {
-  const r = await fetch(`${CLOUD.url}/auth/v1/token?grant_type=${grant}`, {
+  const path = grant === 'signup' ? 'signup' : `token?grant_type=${grant}`;
+  const r = await fetch(`${CLOUD.url}/auth/v1/${path}`, {
     method: 'POST',
     headers: { apikey: CLOUD.key, 'Content-Type': 'application/json' },
     body: JSON.stringify(body),
@@ -42,6 +43,7 @@ async function authCall(grant, body) {
     e.code = j.error_code || j.error || '';
     throw e;
   }
+  if (!j.access_token) { const e = new Error('confirmar correo'); e.code = 'needs_confirm'; throw e; }
   return { access: j.access_token, refresh: j.refresh_token, exp: Date.now() + (j.expires_in || 3600) * 1000, user: { id: j.user?.id, email: j.user?.email } };
 }
 
@@ -53,6 +55,24 @@ export async function signIn(email, password) {
   } catch (e) {
     if (e.status === 400 || e.status === 401) return 'Correo o contraseña incorrectos.';
     return navigator.onLine ? 'No se ha podido entrar. Prueba otra vez en un momento.' : 'Necesitas conexión para entrar la primera vez.';
+  }
+  await sync();
+  return null;
+}
+
+/** Crea la cuenta (solo mientras el registro esté abierto) y entra. Devuelve null o un mensaje de error. */
+export async function signUp(email, password) {
+  if (!enabled()) return 'El perfil todavía no está configurado.';
+  if (password.length < 8) return 'La contraseña debe tener al menos 8 caracteres.';
+  try {
+    keep(await authCall('signup', { email: email.trim(), password }));
+  } catch (e) {
+    if (e.code === 'signup_disabled' || /signups? not allowed/i.test(e.message)) return 'El registro está cerrado: usa «Entrar» con tu cuenta.';
+    if (e.code === 'user_already_exists' || /already registered/i.test(e.message)) return 'Ya hay una cuenta con ese correo: usa «Entrar».';
+    if (e.code === 'weak_password') return 'Esa contraseña es demasiado débil. Prueba con una más larga.';
+    if (e.code === 'needs_confirm') return 'Cuenta creada. Confirma el correo que te ha llegado y luego pulsa «Entrar».';
+    if (e.code === 'email_address_invalid' || e.code === 'validation_failed') return 'Revisa el correo: no parece válido.';
+    return navigator.onLine ? 'No se ha podido crear la cuenta. Prueba otra vez en un momento.' : 'Necesitas conexión para crear la cuenta.';
   }
   await sync();
   return null;
