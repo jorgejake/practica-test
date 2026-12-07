@@ -152,7 +152,7 @@ function toast(html, ms = 2600) {
 /* ---------- datos ---------- */
 
 async function loadData() {
-  const ids = ['civil', 'procesal'];
+  const ids = ['civil', 'procesal', 'pec'];
   const all = await Promise.all(ids.map((id) => fetch(`data/${id}.json`).then((r) => {
     if (!r.ok) throw new Error(r.status);
     return r.json();
@@ -162,7 +162,8 @@ async function loadData() {
     d.apdo = new Map();
     for (const t of d.topics) for (const a of t.apdos) d.apdo.set(a.id, { ...a, topic: t });
     d.examWeight = {};
-    for (const q of d.questions) if (q.k === 'r' && q.a) d.examWeight[q.a] = (d.examWeight[q.a] || 0) + q.src.length;
+    // Sin convocatorias propias (PEC) no hay pesos de examen: todos los apartados pesan igual.
+    if (d.exams.length) for (const q of d.questions) if (q.k === 'r' && q.a) d.examWeight[q.a] = (d.examWeight[q.a] || 0) + q.src.length;
     d.units = `${d.unit.toLowerCase()}s`;
     DATA[d.id] = d;
   }
@@ -297,7 +298,7 @@ function subjectCard(d) {
       ${m.review ? `<li><button class="row" data-act="start" data-s="${d.id}" data-kind="review">
         <span class="row-title">Repasar</span><span class="row-detail"><span class="badge">${m.review}</span></span>${CHEV}</button></li>` : ''}
       <li><a class="row" href="#/${d.id}/temas"><span class="row-title">Temas</span><span class="row-detail">${nTopics} ${d.units}</span>${CHEV}</a></li>
-      <li><a class="row" href="#/${d.id}/examenes"><span class="row-title">Exámenes</span><span class="row-detail">${d.exams.length} convocatorias</span>${CHEV}</a></li>
+      <li><a class="row" href="#/${d.id}/examenes"><span class="row-title">Exámenes</span><span class="row-detail">${d.exams.length ? `${d.exams.length} convocatorias` : 'Simulacro'}</span>${CHEV}</a></li>
     </ul>
   </section>`;
 }
@@ -532,7 +533,10 @@ function viewSummary() {
 
 /* ---------- exámenes ---------- */
 
-const ruleText = (e) => (e.penalty ? `+0,50 por acierto, −${nota(e.penalty)} por fallo` : '+0,50 por acierto, los fallos no restan');
+const ruleText = (e) => {
+  const pts = `+${nota(e.pts || 0.5)}${e.pts === 1 ? '' : '0'} por acierto`;
+  return e.penalty ? `${pts}, −${nota(e.penalty)} por fallo` : `${pts}, los fallos no restan`;
+};
 
 function viewExams(d) {
   const best = (id) => state.best[`${d.id}:${id}`];
@@ -542,24 +546,27 @@ function viewExams(d) {
     <p class="sub">${esc(d.name)}</p>
     <ul class="card rows">
       <li><a class="row row-tall" href="#/${d.id}/examen/sim">
-        <span class="row-main"><span class="row-title">Simulacro</span><span class="row-sub">20 preguntas mezcladas, con el reparto por ${d.units} del examen real</span></span>
+        <span class="row-main"><span class="row-title">Simulacro</span><span class="row-sub">${d.sim ? esc(d.sim.label) : `20 preguntas mezcladas, con el reparto por ${d.units} del examen real`}</span></span>
         ${mark('sim')}${CHEV}
       </a></li>
     </ul>
-    <h3 class="group">Convocatorias</h3>
+    ${d.exams.length ? `<h3 class="group">Convocatorias</h3>
     <ul class="card rows">
       ${d.exams.slice().reverse().map((e) => `<li><a class="row row-tall" href="#/${d.id}/examen/${e.id}">
         <span class="row-main"><span class="row-title">${esc(e.title)}</span><span class="row-sub">${esc(e.sub)}</span></span>
         ${mark(e.id)}${CHEV}
       </a></li>`).join('')}
-    </ul>
+    </ul>` : ''}
     <p class="foot">La cifra a la derecha es tu mejor nota.</p>`;
 }
 
 function examInfo(d, id) {
-  if (id === 'sim') return { id: 'sim', title: 'Simulacro', sub: 'Preguntas reales y nuevas', penalty: 0, main: 20, n: 20 };
+  if (id === 'sim') {
+    const n = d.sim?.n || 20;
+    return { id: 'sim', title: 'Simulacro', sub: d.sim ? 'Preguntas de todos los bloques' : 'Preguntas reales y nuevas', penalty: 0, main: n, n, min: d.sim?.min || 60, pts: d.sim?.pts || 0.5 };
+  }
   const e = d.exams.find((x) => x.id === id);
-  return e ? { ...e, n: e.q.length } : null;
+  return e ? { ...e, n: e.q.length, min: 60, pts: 0.5 } : null;
 }
 
 function viewExamIntro(d, id) {
@@ -574,7 +581,7 @@ function viewExamIntro(d, id) {
     <p class="sub">${esc(d.name)} · ${esc(e.sub)}</p>
     <ul class="card rows">
       ${kv('Preguntas', `${e.main}${reserve ? ` + ${reserve} de reserva` : ''}`)}
-      ${kv('Tiempo', '60 minutos')}
+      ${kv('Tiempo', `${e.min} minutos`)}
       ${kv('Corrección', 'Al entregar')}
       ${b !== undefined ? kv('Tu mejor nota', nota(b)) : ''}
     </ul>
@@ -592,7 +599,7 @@ function startExam(d, id) {
   else items = e.q.map((entry) => (Array.isArray(entry) ? { id: entry[0], perm: entry[1] } : { id: entry }));
   state.exam = {
     subject: d.id, id, title: id === 'sim' ? 'Simulacro' : `${e.title} · ${e.sub}`,
-    penalty: e.penalty, main: e.main, items, ans: items.map(() => null), i: 0, elapsed: 0, done: false,
+    penalty: e.penalty, main: e.main, min: e.min, pts: e.pts, items, ans: items.map(() => null), i: 0, elapsed: 0, done: false,
   };
   save();
   gridOpen = false;
@@ -602,7 +609,7 @@ function startExam(d, id) {
 const clock = (sec) => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
 
 function timerLabel(x) {
-  const left = Math.max(0, 3600 - x.elapsed);
+  const left = Math.max(0, (x.min || 60) * 60 - x.elapsed);
   if (state.settings.hideTimer) return 'Tiempo';
   return left ? clock(left) : 'Tiempo cumplido';
 }

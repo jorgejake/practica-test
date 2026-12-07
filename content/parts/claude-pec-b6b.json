@@ -1,0 +1,527 @@
+[
+  {
+    "id": "x-b6-6.7-01",
+    "apdo": "6.7",
+    "stem": "Según los apuntes, ¿qué diferencia a los procesos especiales de los procesos sumarios en cuanto al modo de acudir a ellos?",
+    "options": [
+      "Al sumario se acude obligatoriamente si se cumplen sus requisitos; al especial, de forma voluntaria.",
+      "Al especial se acude obligatoriamente cuando una norma lo impone; al sumario, voluntariamente.",
+      "A ambos se acude voluntariamente, pero solo el sumario impide luego el declarativo ordinario.",
+      "A ambos se acude obligatoriamente, y su inadecuación se denuncia mediante declinatoria."
+    ],
+    "correct": 1,
+    "clave": "El proceso especial es obligatorio cuando una norma lo impone para la relación jurídica (si no, cabe la excepción de procedimiento inadecuado); el sumario es voluntario: el actor puede optar por el declarativo ordinario con plenos efectos de cosa juzgada. Los distractores invierten la regla, niegan que el actor conserve el declarativo o confunden la inadecuación de procedimiento con la declinatoria.",
+    "pagina": 37,
+    "cita": "Al proceso especial se acude obligatoriamente cuando una norma lo impone para una relación jurídica"
+  },
+  {
+    "id": "x-b6-6.7-02",
+    "apdo": "6.7",
+    "stem": "Conforme a la clasificación de los procesos sumarios según el bien protegido que recogen los apuntes, ¿qué proceso tutela la propiedad?",
+    "options": [
+      "El interdicto de retener o recobrar la posesión.",
+      "El juicio de desahucio por falta de pago.",
+      "El juicio del art. 41 de la Ley Hipotecaria.",
+      "El juicio de venta a plazos de bienes muebles."
+    ],
+    "correct": 2,
+    "clave": "La propiedad se protege con el juicio del art. 41 LH. Los interdictos de retener, recobrar y contra okupas y el desahucio protegen la posesión; la venta a plazos, como el ejecutivo y el cambiario, protege derechos de crédito.",
+    "pagina": 38,
+    "cita": "La posesión se protege con los interdictos de retener, recobrar y contra okupas, y con el desahucio. La propiedad, con el juicio del art. 41 LH."
+  },
+  {
+    "id": "x-b6-6.8-01",
+    "apdo": "6.8",
+    "stem": "El arrendador de Carlos cambió la cerradura del local arrendado y le impidió el acceso. Diez meses después, Carlos presentó una papeleta de conciliación que terminó sin avenencia, y quiere ahora interponer el interdicto de recobrar. ¿Qué plazo rige?",
+    "options": [
+      "Un año de caducidad desde el despojo; la conciliación no lo interrumpe.",
+      "Un año de caducidad desde el despojo, interrumpido por la conciliación.",
+      "Un año de prescripción, que vuelve a correr tras la conciliación.",
+      "No hay plazo legal; basta con demandar mientras dure el despojo."
+    ],
+    "correct": 0,
+    "clave": "Art. 439.1 LEC: el interdicto de retener o recobrar caduca al año desde el acto de perturbación o despojo, y ni la conciliación ni un requerimiento lo interrumpen. No es prescripción, y sí hay plazo legal (lo que no tiene plazo fijado es el interdicto de obra nueva). El arrendatario está legitimado incluso frente al arrendador.",
+    "pagina": 38,
+    "cita": "1 año desde el acto de perturbación o despojo (art. 439.1). La conciliación o un requerimiento no lo interrumpen."
+  },
+  {
+    "id": "x-b6-6.8-02",
+    "apdo": "6.8",
+    "stem": "Lucía interpone un interdicto de obra nueva contra su vecino Andrés, que está levantando un muro que le quita el paso a su finca. Admitida la demanda, ¿qué ocurre con la obra según el art. 441.2 LEC?",
+    "options": [
+      "Sigue hasta la vista, salvo que Lucía preste caución para que se suspenda.",
+      "El tribunal ordena de inmediato su suspensión, incluso antes del traslado para contestar.",
+      "El tribunal ordena demoler lo construido, sin perjuicio de lo que se resuelva en la vista.",
+      "Solo la sentencia que ponga fin al verbal puede acordar la suspensión de la obra."
+    ],
+    "correct": 1,
+    "clave": "Art. 441.2 LEC (fase aseguradora): admitida la demanda, y antes incluso del traslado para contestar, el tribunal da orden inmediata de suspensión al dueño o encargado, que puede ofrecer caución para continuar. La demolición no se obtiene por esta vía, sino en el declarativo (art. 447.2). La caución la ofrece el dueño de la obra, no el actor.",
+    "pagina": 39,
+    "cita": "admitida la demanda, y antes incluso del traslado para contestar, el tribunal da orden inmediata de suspensión al dueño o encargado."
+  },
+  {
+    "id": "x-b6-6.8-03",
+    "apdo": "6.8",
+    "stem": "En el interdicto de adquirir la posesión hereditaria, el tribunal dicta auto que otorga la posesión a Elena, heredera testamentaria. Conforme al art. 441.1 LEC vigente, ¿cómo se da publicidad a ese auto?",
+    "options": [
+      "En el BOE de la provincia y en un periódico, con 40 días para alegar mejor derecho.",
+      "En el Tablón Edictal Judicial Único, con 20 días para alegar mejor derecho.",
+      "En el BOE de la provincia, con un año para alegar mejor derecho.",
+      "En el Tablón Edictal Judicial Único, con 40 días para alegar mejor derecho."
+    ],
+    "correct": 3,
+    "clave": "Art. 441.1 LEC: si el auto otorga la posesión, esta es provisional; el auto se publica en el Tablón Edictal Judicial Único y se abre un plazo de 40 días para que comparezcan quienes aleguen mejor derecho. La publicación en el «BOE de la provincia» y un periódico es un dato desfasado del Módulo 6; el plazo no es de 20 días ni de un año.",
+    "pagina": 40,
+    "cita": "el auto se publica en el Tablón Edictal Judicial Único y se abre un plazo de 40 días para que comparezcan quienes aleguen mejor derecho."
+  },
+  {
+    "id": "x-b6-6.9-01",
+    "apdo": "6.9",
+    "stem": "Varias viviendas han sido ocupadas sin título ni consentimiento. ¿Cuál de sus titulares puede acudir al cauce de recuperación inmediata de la posesión del art. 250.1.4.º, párrafo 2.º, LEC?",
+    "options": [
+      "Un banco propietario de la vivienda adjudicada en una subasta.",
+      "Un fondo de inversión propietario de un bloque de viviendas.",
+      "Una fundación sin ánimo de lucro con derecho a poseer la vivienda.",
+      "Una sociedad mercantil propietaria de la vivienda de su gerente."
+    ],
+    "correct": 2,
+    "clave": "Art. 250.1.4.º, párrafo 2.º: están legitimadas la persona física propietaria o poseedora legítima, las entidades sin ánimo de lucro con derecho a poseerla y las entidades públicas de vivienda social. Las demás personas jurídicas, como bancos, fondos o sociedades mercantiles, quedan excluidas (el Módulo 6 dice, erróneamente, que se excluyen todas).",
+    "pagina": 40,
+    "cita": "las entidades sin ánimo de lucro con derecho a poseerla y las entidades públicas propietarias o poseedoras legítimas de vivienda social."
+  },
+  {
+    "id": "x-b6-6.9-02",
+    "apdo": "6.9",
+    "stem": "Begoña, propietaria de una vivienda ocupada, pidió en su demanda la entrega inmediata. Requeridos en el decreto de admisión, los ocupantes no aportan en 5 días título que justifique su posesión, y el título de Begoña es bastante. ¿Qué resolución procede y qué recurso cabe?",
+    "options": [
+      "Auto que ordena el desalojo y la entrega, sin recurso alguno.",
+      "Auto que ordena el desalojo, apelable sin efecto suspensivo alguno.",
+      "Decreto del LAJ que ordena el desalojo, recurrible en revisión.",
+      "Sentencia de desalojo, apelable solo si la cuantía supera 3.000 €."
+    ],
+    "correct": 0,
+    "clave": "Art. 441.1 bis LEC: sin título suficiente de los ocupantes, el tribunal dicta auto que ordena el desalojo y la inmediata entrega; contra él no cabe recurso y se ejecuta contra cualquier ocupante. No es decreto ni sentencia, y el límite de 3.000 € del art. 455.1 solo rige en los verbales por razón de la cuantía.",
+    "pagina": 40,
+    "cita": "Contra este auto no cabe recurso y se ejecuta contra cualquier ocupante."
+  },
+  {
+    "id": "x-b6-6.9-03",
+    "apdo": "6.9",
+    "stem": "En el proceso para recuperar una vivienda ocupada ilegalmente, los ocupantes contestan a la demanda. Según el art. 444.1 bis LEC, ¿qué pueden alegar?",
+    "options": [
+      "Solo el pago de lo adeudado o la procedencia de la enervación.",
+      "Solo la falsedad de la certificación registral aportada por el actor.",
+      "Cualquier motivo de fondo, pues la contestación transforma el proceso en ordinario.",
+      "Solo su título suficiente para poseer o la falta de título del actor."
+    ],
+    "correct": 3,
+    "clave": "Art. 444.1 bis: la oposición está tasada; solo cabe alegar la existencia de título suficiente del demandado para poseer o la falta de título del actor. El pago o la enervación son las defensas del desahucio (art. 444.1); la falsedad de la certificación, del juicio del art. 41 LH (art. 444.2). Si contestan se sigue el verbal, no el ordinario.",
+    "pagina": 41,
+    "cita": "Solo cabe alegar la existencia de título suficiente del demandado para poseer o la falta de título del actor."
+  },
+  {
+    "id": "x-b6-6.10-01",
+    "apdo": "6.10",
+    "stem": "Rosa, arrendadora de una vivienda, requirió de pago a su inquilino Tomás mediante burofax 40 días antes de presentar la demanda de desahucio por falta de pago, sin que Tomás pagase. Es la primera vez que Tomás se retrasa. ¿Puede enervar la acción?",
+    "options": [
+      "Sí, porque nunca antes ha enervado y paga todo lo debido en plazo.",
+      "No, porque se le requirió de pago fehacientemente 30 días antes.",
+      "Sí, pero solo si consigna ante notario y no en el tribunal.",
+      "No, porque la enervación solo cabe en arrendamientos rústicos."
+    ],
+    "correct": 1,
+    "clave": "Art. 22.4 LEC: no cabe enervar si ya se enervó antes (salvo impago imputable al arrendador) ni si el arrendador requirió de pago fehacientemente con al menos 30 días de antelación a la demanda y no se pagó. Que sea la primera vez no basta. Se puede pagar, consignar en el tribunal o ante notario, y la enervación cabe en finca urbana o rústica.",
+    "pagina": 42,
+    "cita": "ni si el arrendador requirió de pago fehacientemente con al menos 30 días de antelación a la demanda y no se pagó."
+  },
+  {
+    "id": "x-b6-6.10-02",
+    "apdo": "6.10",
+    "stem": "Admitida una demanda de desahucio por falta de pago, tras la reforma de la LO 1/2025, ¿qué plazo da el LAJ al demandado en el requerimiento?",
+    "options": [
+      "20 días para pagar u oponerse de forma fundada.",
+      "5 días para personarse por medio de procurador y contestar.",
+      "10 días para desalojar, pagar o enervar, u oponerse.",
+      "3 días para desalojar o pedir asistencia jurídica gratuita."
+    ],
+    "correct": 2,
+    "clave": "Art. 438.5 y 6: el LAJ requiere al demandado para que en 10 días desaloje, pague (o pague o consigne para enervar) o se oponga sucintamente. Los 20 días son del requerimiento monitorio; los 5 días para personarse con procurador, de la venta a plazos; los 3 días se refieren solo a la solicitud de asistencia jurídica gratuita.",
+    "pagina": 42,
+    "cita": "Admitida la demanda, el LAJ requiere al demandado para que en 10 días:"
+  },
+  {
+    "id": "x-b6-6.10-03",
+    "apdo": "6.10",
+    "stem": "Inés, arrendadora de un piso, incluye en su demanda de desahucio el compromiso de condonar toda la deuda y las costas si el inquilino desaloja voluntariamente en 10 días desde la notificación. ¿Es correcto ese compromiso?",
+    "options": [
+      "Sí, y su aceptación por el inquilino equivale a un desistimiento de la actora.",
+      "Sí, pues el art. 437.3 solo exige concretar la cantidad que se condona.",
+      "No, porque el compromiso de condonación solo cabe en finca rústica.",
+      "No, porque el plazo de desalojo no puede ser inferior a 15 días."
+    ],
+    "correct": 3,
+    "clave": "Art. 437.3 LEC: solo en finca urbana, el actor puede comprometerse a condonar toda o parte de la deuda y las costas, con cantidad concreta, si el inquilino desaloja en el plazo que indique, que no puede ser inferior a 15 días desde la notificación. Aceptarlo equivale a un allanamiento (art. 21), no a un desistimiento.",
+    "pagina": 42,
+    "cita": "que no puede ser inferior a 15 días desde la notificación. Aceptarlo equivale a un allanamiento (art. 21)."
+  },
+  {
+    "id": "x-b6-6.10-04",
+    "apdo": "6.10",
+    "stem": "En un desahucio por falta de pago, el inquilino Óscar se opone en plazo, pero no comparece a la vista señalada. ¿Qué ocurre?",
+    "options": [
+      "Se declara el desahucio sin más trámites.",
+      "Se le declara en rebeldía y la vista sigue sin él.",
+      "Se suspende la vista y se le cita de nuevo.",
+      "Se le tiene por desistido y se archiva el proceso."
+    ],
+    "correct": 0,
+    "clave": "Si el demandado se opone, hay vista en la fecha señalada; si no comparece, se declara el desahucio sin más trámites. No se le declara en rebeldía (según el Módulo 6, se presume que se allana). No hay nueva citación, y el archivo favorecería al incompareciente.",
+    "pagina": 43,
+    "cita": "Vista en la fecha señalada. Si no comparece, se declara el desahucio sin más trámites."
+  },
+  {
+    "id": "x-b6-6.10-05",
+    "apdo": "6.10",
+    "stem": "Inmobiliaria Norte, S.L. demanda el desahucio de Marta de la que es su vivienda habitual. Los servicios sociales confirman la situación de vulnerabilidad. ¿Hasta cuándo puede el tribunal suspender el proceso (art. 441.5 a 7 LEC)?",
+    "options": [
+      "Hasta 2 meses, al tratarse de vivienda habitual.",
+      "Hasta 4 meses, por ser el actor persona jurídica.",
+      "Hasta 6 meses, por ser el actor persona jurídica.",
+      "Hasta 1 mes, prorrogable por otro mes más."
+    ],
+    "correct": 1,
+    "clave": "Art. 441.5 a 7 LEC: confirmada la vulnerabilidad, el tribunal puede suspender el proceso hasta 2 meses si el actor es persona física, o hasta 4 meses si es persona jurídica. La sociedad actora es persona jurídica, así que el límite es de 4 meses; los 2 meses se refieren al actor persona física.",
+    "pagina": 43,
+    "cita": "el tribunal puede suspender el proceso hasta 2 meses, si el actor es persona física, o 4 meses, si es persona jurídica."
+  },
+  {
+    "id": "x-b6-6.10-06",
+    "apdo": "6.10",
+    "stem": "Condenado en un desahucio por falta de pago con lanzamiento, Hugo quiere apelar la sentencia. ¿Qué exige el art. 449.1 LEC?",
+    "options": [
+      "Que consigne el importe de las costas en primera instancia.",
+      "Que preste caución por el valor de la renta de un año.",
+      "Que acredite por escrito tener pagadas las rentas vencidas y las adelantadas.",
+      "Ningún requisito especial, porque el desahucio es un verbal por razón de la materia."
+    ],
+    "correct": 2,
+    "clave": "Art. 449.1 LEC: en los procesos que llevan aparejado el lanzamiento, el demandado solo puede apelar o recurrir en casación si acredita por escrito tener pagadas las rentas vencidas y las que deba pagar por adelantado; si deja de pagar durante el recurso, se declara desierto. No se exige consignar costas ni caución.",
+    "pagina": 43,
+    "cita": "el demandado solo puede apelar o recurrir en casación si acredita por escrito tener pagadas las rentas vencidas y las que deba pagar por adelantado."
+  },
+  {
+    "id": "x-b6-6.11-01",
+    "apdo": "6.11",
+    "stem": "Fernando, titular de un usufructo inscrito, quiere ejercitar la acción del art. 41 LH frente a quien perturba su derecho sin título inscrito. Además de expresar las medidas de aseguramiento y la caución, ¿qué documento debe acompañar a la demanda para que se admita?",
+    "options": [
+      "Nota simple informativa del Registro sobre la titularidad de la finca.",
+      "Certificación de que han pasado 2 años desde la inmatriculación de la finca.",
+      "Copia autorizada de la escritura pública de constitución del usufructo.",
+      "Certificación literal del Registro que acredite la vigencia del asiento."
+    ],
+    "correct": 3,
+    "clave": "Art. 439.2 LEC: hay que acompañar certificación literal del Registro que acredite la vigencia del asiento; si falta, se inadmite por auto apelable. No basta una nota simple ni la escritura, y no hace falta esperar 2 años desde la inmatriculación (art. 207 LH).",
+    "pagina": 43,
+    "cita": "acompañar certificación literal del Registro que acredite la vigencia del asiento. Si faltan, se inadmite por auto, que es apelable."
+  },
+  {
+    "id": "x-b6-6.11-02",
+    "apdo": "6.11",
+    "stem": "En el juicio del art. 41 LH, el demandado contesta a la demanda en plazo, pero sin prestar la caución exigida. ¿Qué consecuencia prevé el art. 438.4 LEC?",
+    "options": [
+      "Se dicta sentencia con lo pedido por el actor.",
+      "Se le concede un nuevo plazo para prestarla.",
+      "Se sigue el verbal, pero sin admitirle prueba.",
+      "Se le declara en rebeldía procesal."
+    ],
+    "correct": 0,
+    "clave": "Art. 438.4 LEC: se apercibe al demandado de que, si no contesta o contesta sin prestar caución, se dictará sentencia con lo pedido por el actor. No hay nuevo plazo, ni continuación limitada del verbal, ni declaración de rebeldía: la falta de caución equivale a no contestar.",
+    "pagina": 43,
+    "cita": "si no contesta o contesta sin prestar caución, se dictará sentencia con lo pedido por el actor."
+  },
+  {
+    "id": "x-b6-6.11-03",
+    "apdo": "6.11",
+    "stem": "Demandada por el titular registral en el juicio del art. 41 LH, Pilar quiere oponerse. ¿Cuál de estas alegaciones es una de las cuatro causas de oposición del art. 444.2 LEC?",
+    "options": [
+      "Que no han pasado 2 años desde la inmatriculación de la finca.",
+      "Que la finca está inscrita a su favor, según certificación.",
+      "Que el actor no intentó antes un acto de conciliación.",
+      "Que el actor no le requirió de forma fehaciente antes de demandar."
+    ],
+    "correct": 1,
+    "clave": "Art. 444.2: una de las cuatro causas tasadas es que la finca o el derecho estén inscritos a favor del demandado (doble inmatriculación), acreditado con certificación. El plazo de 2 años del art. 207 LH no es exigible en este proceso, y ni la conciliación ni el requerimiento previo figuran entre las causas.",
+    "pagina": 44,
+    "cita": "(3) que la finca o el derecho estén inscritos a favor del demandado (doble inmatriculación), acreditado con certificación;"
+  },
+  {
+    "id": "x-b6-6.12-01",
+    "apdo": "6.12",
+    "stem": "Financiera Sur demanda a Raúl por el art. 250.1.10.º LEC para recuperar una moto comprada a plazos con contrato inscrito. ¿Cuál de estas alegaciones puede formular Raúl como oposición?",
+    "options": [
+      "Que la moto adolece de vicios ocultos desde la entrega.",
+      "Que está en paro y no puede atender los plazos.",
+      "Que la firma que figura en el contrato es falsa.",
+      "Que pagó las cuotas, según declararán dos testigos."
+    ],
+    "correct": 2,
+    "clave": "Art. 444.3: oposición tasada a (1) falta de jurisdicción o competencia, (2) pago acreditado documentalmente, (3) inexistencia o falta de validez del consentimiento, incluida la falsedad de la firma, y (4) falsedad del documento. Los vicios ocultos no figuran; el paro es una justa causa para la facultad moderadora (art. 11 LVPBM), no una causa de oposición; y el pago debe acreditarse documentalmente, no con testigos.",
+    "pagina": 45,
+    "cita": "(3) inexistencia o falta de validez del consentimiento, incluida la falsedad de la firma;"
+  },
+  {
+    "id": "x-b6-6.12-02",
+    "apdo": "6.12",
+    "stem": "En un proceso por incumplimiento de un leasing inscrito (art. 250.1.11.º LEC), el demandado contestó en plazo pero no asiste a la vista sin justa causa. ¿Qué consecuencia tiene?",
+    "options": [
+      "Sentencia estimatoria sin recurso y multa de hasta la quinta parte del valor reclamado, mínimo 180 €.",
+      "Sentencia estimatoria apelable y multa de hasta la tercera parte del valor reclamado, mínimo 180 €.",
+      "Sentencia estimatoria sin recurso y multa de hasta la quinta parte del valor reclamado, mínimo 600 €.",
+      "Se le tiene por desistido de la oposición y se despacha ejecución sobre el bien."
+    ],
+    "correct": 0,
+    "clave": "Art. 444.3: si el demandado no asiste a la vista sin justa causa, se dicta sentencia estimatoria sin más trámites y sin recurso y, en los supuestos de la vista, se le impone una multa de hasta la quinta parte del valor reclamado, con un mínimo de 180 €. Tenerle por desistido y despachar ejecución es la consecuencia del juicio cambiario (art. 826).",
+    "pagina": 45,
+    "cita": "se le impone una multa de hasta la quinta parte del valor reclamado, con un mínimo de 180 €."
+  },
+  {
+    "id": "x-b6-6.12-03",
+    "apdo": "6.12",
+    "stem": "Una entidad arrendadora financiera pide, con su demanda por el art. 250.1.11.º LEC, el depósito del vehículo cedido en leasing. ¿Qué régimen tiene esta medida según el art. 441.4 LEC?",
+    "options": [
+      "Se exige caución al actor y el demandado puede pedir sustituirla por caución.",
+      "No se exige caución al actor, pero el demandado puede oponerse en 5 días.",
+      "No se exige caución al actor, ni cabe oposición ni sustitución por caución.",
+      "Se exige caución al actor, aunque no cabe oposición ni sustitución por caución."
+    ],
+    "correct": 2,
+    "clave": "Art. 441.4 LEC: en el núm. 11.º la medida es el depósito del bien (en el 10.º, exhibición y embargo preventivo con depósito). No se exige caución al actor, no cabe oposición a las medidas ni se admite sustituirlas por caución. Los distractores introducen caución del actor u oposición del demandado, que la ley excluye.",
+    "pagina": 44,
+    "cita": "No se exige caución al actor, no cabe oposición a las medidas ni se admite sustituirlas por caución."
+  },
+  {
+    "id": "x-b6-6.13-01",
+    "apdo": "6.13",
+    "stem": "Marcos tiene dos pólizas mercantiles intervenidas por corredor colegiado, vencidas y líquidas, frente al mismo deudor: una de 180 € y otra de 160 €. ¿Puede despacharse ejecución sobre la base de ellas (art. 520 LEC)?",
+    "options": [
+      "No, porque cada título debe superar por sí solo la cifra de 300 €.",
+      "Sí, porque los 300 € pueden alcanzarse sumando títulos homogéneos.",
+      "No, porque la cuantía mínima de los títulos no judiciales es de 2.000 €.",
+      "Sí, porque los títulos no judiciales no están sujetos a cuantía mínima."
+    ],
+    "correct": 1,
+    "clave": "Art. 520 LEC: la obligación debe estar vencida, ser líquida o liquidable y de cuantía superior a 300 €, que puede alcanzarse sumando varios títulos homogéneos (180 + 160 = 340 €). No se exige que cada título supere esa cifra; la de 2.000 € corresponde a la postulación, no a la ejecución, y sí hay cuantía mínima.",
+    "pagina": 45,
+    "cita": "y de cuantía superior a 300 €, que puede alcanzarse sumando varios títulos homogéneos."
+  },
+  {
+    "id": "x-b6-6.13-02",
+    "apdo": "6.13",
+    "stem": "Un acreedor quiere despachar ejecución con una segunda copia de la escritura pública de préstamo. ¿Cuándo es título ejecutivo según el art. 517.2.4.º LEC?",
+    "options": [
+      "Siempre que la expida el notario autorizante a petición del acreedor ejecutante.",
+      "Solo si la primera copia se ha extraviado y el extravío se acredita por acta notarial.",
+      "Solo si la ordena el juez citando a los afectados, o con conformidad de las partes.",
+      "Nunca: solo la primera copia de la escritura lleva aparejada ejecución."
+    ],
+    "correct": 2,
+    "clave": "Art. 517.2.4.º: la escritura es título ejecutivo en su primera copia; la segunda, solo si se expide por mandamiento judicial con citación de los afectados o con conformidad de todas las partes, para evitar ejecuciones duplicadas. No basta la petición del acreedor ni un acta de extravío, y no está excluida en todo caso.",
+    "pagina": 45,
+    "cita": "la segunda, solo si se expide por mandamiento judicial con citación de los afectados o con conformidad de todas las partes"
+  },
+  {
+    "id": "x-b6-6.13-03",
+    "apdo": "6.13",
+    "stem": "El tribunal deniega el despacho de la ejecución que pidió Banco Ebro con base en una póliza. ¿Qué recurso tiene el acreedor?",
+    "options": [
+      "Revisión ante el juez, porque la denegación la acuerda el LAJ por decreto.",
+      "Solo reposición, sin ulterior recurso.",
+      "Ninguno; solo le queda acudir al proceso declarativo ordinario.",
+      "Apelación o, a su elección, reposición previa."
+    ],
+    "correct": 3,
+    "clave": "Contra el auto que deniega el despacho cabe apelación o, a elección del acreedor, reposición previa. Solo cuando el auto es firme queda el proceso ordinario. El despacho lo decide el tribunal por auto, no el LAJ por decreto, y la reposición no es el único recurso.",
+    "pagina": 46,
+    "cita": "Contra el auto que deniega el despacho cabe apelación o, a elección del acreedor, reposición previa."
+  },
+  {
+    "id": "x-b6-6.14-01",
+    "apdo": "6.14",
+    "stem": "La comunidad de propietarios de un edificio de Málaga quiere reclamar por el monitorio las cuotas impagadas a Ángel, propietario de un piso que reside en Madrid. Los estatutos contienen una sumisión expresa a los tribunales de Granada. ¿Qué tribunal es competente?",
+    "options": [
+      "Solo el de Granada, por la sumisión expresa de los estatutos.",
+      "El de Madrid o el de Málaga, a elección de la comunidad.",
+      "Solo el de Madrid, domicilio del deudor, sin excepción alguna.",
+      "Solo el de Málaga, por ser el lugar donde radica la finca."
+    ],
+    "correct": 1,
+    "clave": "Art. 813 LEC: es competente exclusivamente el tribunal del domicilio o residencia del deudor; en las deudas de comunidad de propietarios, también el del lugar de la finca. No cabe sumisión, por lo que Granada queda descartada. Ni el domicilio del deudor ni el lugar de la finca son fueros exclusivos en este caso.",
+    "pagina": 47,
+    "cita": "exclusivamente el tribunal del domicilio o residencia del deudor; en las deudas de comunidad de propietarios, también el del lugar de la finca."
+  },
+  {
+    "id": "x-b6-6.14-02",
+    "apdo": "6.14",
+    "stem": "Suministros Levante, S.L. quiere reclamar por el monitorio 40.000 € de facturas impagadas. ¿Necesita abogado y procurador para presentar la petición inicial?",
+    "options": [
+      "Sí, ambos, porque la cuantía reclamada supera los 2.000 €.",
+      "Solo procurador, porque la cuantía supera los 15.000 €.",
+      "No, la petición inicial no los exige, sea cual sea la cuantía.",
+      "No, salvo que el deudor tenga su domicilio en otro partido judicial."
+    ],
+    "correct": 2,
+    "clave": "Art. 814 LEC: la petición inicial puede hacerse en impreso normalizado y sin abogado ni procurador, sea cual sea la cuantía. Solo la oposición del deudor exige su firma si lo requiere la cuantía (art. 818). Si el deudor está en otro partido, lo que procede es el auto de terminación, no un cambio en la postulación.",
+    "pagina": 47,
+    "cita": "puede hacerse en impreso normalizado y sin abogado ni procurador, sea cual sea la cuantía."
+  },
+  {
+    "id": "x-b6-6.14-03",
+    "apdo": "6.14",
+    "stem": "En un monitorio por una deuda entre particulares, el deudor no es hallado en el domicilio indicado por el acreedor. ¿Qué procede?",
+    "options": [
+      "Requerirle por edictos en el Tablón Edictal Judicial Único.",
+      "Suspender el monitorio hasta que se localice al deudor.",
+      "Transformar el monitorio en juicio verbal y emplazarle por edictos.",
+      "Dictar auto de terminación, con reserva de acción al acreedor."
+    ],
+    "correct": 3,
+    "clave": "Art. 813 y 815 LEC: no cabe requerir por edictos, salvo en las deudas de comunidades de propietarios; si el deudor no es hallado o está en otro partido judicial, se dicta auto de terminación con reserva de acción. No se suspende ni se transforma en verbal.",
+    "pagina": 47,
+    "cita": "Si el deudor no es hallado o está en otro partido judicial, auto de terminación con reserva de acción."
+  },
+  {
+    "id": "x-b6-6.14-04",
+    "apdo": "6.14",
+    "stem": "En un monitorio por 25.000 €, la deudora Silvia se opone en plazo. ¿Qué debe hacer el acreedor?",
+    "options": [
+      "Presentar demanda de juicio ordinario en 1 mes, o se sobresee con costas.",
+      "Impugnar la oposición en 10 días, y se sigue el juicio verbal.",
+      "Presentar demanda de juicio ordinario en 20 días, o se archiva sin costas.",
+      "Pedir la ejecución por simple solicitud, sin esperar 20 días."
+    ],
+    "correct": 0,
+    "clave": "Art. 818 LEC: si la cuantía supera la del verbal (15.000 €), el actor debe presentar demanda de juicio ordinario en 1 mes; si no, sobreseimiento con costas para el acreedor. La impugnación en 10 días es para cuantías de hasta 15.000 €; la ejecución por simple solicitud procede cuando el deudor ni paga ni se opone.",
+    "pagina": 47,
+    "cita": "Si es mayor, el actor debe presentar demanda de juicio ordinario en 1 mes;"
+  },
+  {
+    "id": "x-b6-6.14-05",
+    "apdo": "6.14",
+    "stem": "Requerido en un monitorio, Gonzalo no pagó ni se opuso, y se despachó ejecución. Meses después sostiene que no debía la cantidad y quiere reclamar su devolución en un juicio ordinario. ¿Puede hacerlo?",
+    "options": [
+      "Sí, porque el decreto que pone fin al monitorio no produce cosa juzgada.",
+      "Sí, siempre que demande dentro del mes siguiente al decreto.",
+      "No, porque después ninguna de las partes puede reclamar en un ordinario.",
+      "Solo si acredita un pago anterior al requerimiento de pago."
+    ],
+    "correct": 2,
+    "clave": "Art. 816 LEC: si el deudor ni paga ni se opone, decreto que pone fin al monitorio y ejecución por simple solicitud; después ninguna de las partes puede reclamar en un ordinario la cantidad ni su devolución. No hay plazo de un mes ni excepción por pago anterior.",
+    "pagina": 47,
+    "cita": "Después ninguna de las partes puede reclamar en un ordinario la cantidad ni su devolución."
+  },
+  {
+    "id": "x-b6-6.15-01",
+    "apdo": "6.15",
+    "stem": "Un pagaré impagado fue firmado por Jaime, librador domiciliado en Sevilla, y avalado por Lorena, domiciliada en Bilbao. El pagaré incluye una cláusula de sumisión a los tribunales de Madrid. El tenedor quiere demandar a ambos en juicio cambiario. ¿Ante qué tribunal?",
+    "options": [
+      "El de Madrid, por la sumisión expresa pactada en el pagaré.",
+      "El de Sevilla o el de Bilbao, a elección del tenedor.",
+      "El del lugar de pago del pagaré, como fuero imperativo.",
+      "El de Sevilla, por ser el del librador, primer obligado."
+    ],
+    "correct": 1,
+    "clave": "Art. 820 LEC: la competencia es imperativa, del tribunal del domicilio del demandado; si se demanda a varios obligados del mismo título, el de cualquiera de ellos. No cabe sumisión. No rige el lugar de pago ni una preferencia por el orden de firma.",
+    "pagina": 47,
+    "cita": "imperativa, el tribunal del domicilio del demandado; si se demanda a varios obligados del mismo título, el de cualquiera de ellos. No cabe sumisión."
+  },
+  {
+    "id": "x-b6-6.15-02",
+    "apdo": "6.15",
+    "stem": "Admitida una demanda de juicio cambiario basada en una letra de cambio, ¿qué acuerda el tribunal en el auto del art. 821.2 LEC?",
+    "options": [
+      "Requerir al deudor para que pague o se oponga en 20 días, sin embargo previo.",
+      "Requerir al deudor para que pague en 5 días y, si no paga, despachar ejecución.",
+      "Requerir al deudor para que pague en 10 días y el embargo preventivo inmediato.",
+      "Requerir al deudor para que pague en 10 días y el embargo si el actor presta caución."
+    ],
+    "correct": 2,
+    "clave": "Art. 821.2: el auto requiere al deudor para que pague en 10 días y acuerda el embargo preventivo inmediato por el importe del título más intereses, gastos y costas, por si no paga. Los 20 días sin embargo son del monitorio; no hay plazo de 5 días para pagar ni se exige caución al actor.",
+    "pagina": 47,
+    "cita": "requerimiento al deudor para que pague en 10 días, y embargo preventivo inmediato por el importe del título"
+  },
+  {
+    "id": "x-b6-6.15-03",
+    "apdo": "6.15",
+    "stem": "Requerido en un juicio cambiario, Joaquín niega categóricamente en 5 días la autenticidad de su firma como aceptante de la letra. La aceptación se formalizó ante notario. ¿Se alzará el embargo?",
+    "options": [
+      "Sí, porque la negación categórica de la firma en 5 días obliga a alzarlo.",
+      "Sí, pero solo si Joaquín presta caución por el importe de la letra.",
+      "No, porque la negación de la firma solo cabe en el escrito de oposición.",
+      "No, porque intervino fedatario público en la aceptación."
+    ],
+    "correct": 3,
+    "clave": "Art. 823 LEC: el embargo puede alzarse si en 5 días el deudor niega categóricamente su firma o alega falta absoluta de representación, pero no se alza si intervino fedatario público en el libramiento, la aceptación, el aval o el endoso. El alzamiento, además, no es automático: el tribunal puede acordarlo, con caución si lo cree conveniente.",
+    "pagina": 47,
+    "cita": "No se alza si intervino fedatario público en el libramiento, la aceptación, el aval o el endoso;"
+  },
+  {
+    "id": "x-b6-6.15-04",
+    "apdo": "6.15",
+    "stem": "Beatriz, demandada en un juicio cambiario, quiere oponer la falta de legitimación del tenedor del cheque. ¿Cómo y en qué plazo debe hacerlo?",
+    "options": [
+      "Mediante demanda de oposición en 10 días desde el requerimiento.",
+      "Mediante escrito de oposición fundada en 20 días desde el requerimiento.",
+      "Mediante contestación a la demanda en 5 días desde el emplazamiento.",
+      "Mediante declinatoria en los 5 días siguientes al embargo."
+    ],
+    "correct": 0,
+    "clave": "Art. 824 LEC: el deudor se opone mediante demanda de oposición en 10 días desde el requerimiento, con las causas del art. 67 LCCH, entre ellas la falta de legitimación del tenedor. La oposición en 20 días es la del monitorio; los 5 días son del alzamiento del embargo (art. 823) y la declinatoria no es cauce para el fondo.",
+    "pagina": 48,
+    "cita": "Demanda de oposición en 10 días desde el requerimiento, con las causas del art. 67 LCCH:"
+  },
+  {
+    "id": "x-b6-6.15-05",
+    "apdo": "6.15",
+    "stem": "En un juicio cambiario, el deudor formula oposición, el tribunal acuerda celebrar vista y el deudor no comparece. ¿Qué consecuencia prevé el art. 826 LEC?",
+    "options": [
+      "Se le declara en rebeldía y la vista continúa sin él.",
+      "Se le tiene por desistido y se despacha ejecución.",
+      "Se resuelve sin oírle, pero la oposición sigue viva.",
+      "Se le impone una multa y se dicta sentencia sin recurso."
+    ],
+    "correct": 1,
+    "clave": "Art. 826 LEC: si el deudor no comparece a la vista, se le tiene por desistido y se despacha ejecución; si es el acreedor quien no comparece, se resuelve sin oírle. La multa con sentencia sin recurso es propia de la venta a plazos y el leasing (art. 444.3).",
+    "pagina": 48,
+    "cita": "Si el deudor no comparece a la vista, se le tiene por desistido y se despacha ejecución;"
+  },
+  {
+    "id": "x-b6-6.16-01",
+    "apdo": "6.16",
+    "stem": "Demandado en un proceso del art. 250.1.10.º LEC por la venta a plazos de una embarcación, Íñigo recibe el emplazamiento del LAJ. ¿Cómo y en qué plazo debe personarse?",
+    "options": [
+      "Por sí mismo, en 10 días, si la cuantía no supera 2.000 €.",
+      "Por medio de procurador, en 20 días.",
+      "Por medio de procurador, en 5 días.",
+      "Por medio de abogado con poder, en 10 días."
+    ],
+    "correct": 2,
+    "clave": "Art. 441.4 LEC: en la venta a plazos, el LAJ emplaza al demandado por 5 días para personarse, por medio de procurador, y contestar. No rige la dispensa de los 2.000 € ni los plazos de 10 o 20 días; y la representación procesal corresponde al procurador, no al abogado.",
+    "pagina": 48,
+    "cita": "En la venta a plazos, el demandado debe personarse por medio de procurador en 5 días (art. 441.4)."
+  },
+  {
+    "id": "x-b6-6.16-02",
+    "apdo": "6.16",
+    "stem": "De las tareas que el Módulo 6 atribuye al procurador en los procesos especiales y sumarios, ¿cuál corresponde en realidad al abogado según el reparto de funciones de la LOPJ y la LEC?",
+    "options": [
+      "Recibir y practicar actos de comunicación.",
+      "Llevar el calendario procesal y evitar preclusiones.",
+      "Presentar escritos y recursos en nombre del cliente.",
+      "Interrogar y contrainterrogar a los testigos."
+    ],
+    "correct": 3,
+    "clave": "Según los apuntes, el Módulo 6 atribuye al procurador tareas que en España son del abogado: argumentar oralmente, interrogar y contrainterrogar a testigos o asesorar jurídicamente. El procurador representa a la parte (art. 543 LOPJ y arts. 23 a 30 LEC), recibe y practica actos de comunicación, presenta escritos y cuida de los plazos.",
+    "pagina": 48,
+    "cita": "El Módulo 6 atribuye al procurador tareas que en España corresponden al abogado: argumentar oralmente, interrogar y contrainterrogar a testigos o asesorar jurídicamente."
+  }
+]

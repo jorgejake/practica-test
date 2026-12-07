@@ -6,11 +6,11 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 const HY = '‐';
 const clean = (t) => t.replace(new RegExp(HY + '\s*\n\s*', 'g'), '').replace(new RegExp(HY + ' ', 'g'), '').replaceAll(HY, '-');
 const norm = (t) => t.toLowerCase().replace(/[«»"“”'’‘]/g, '').replace(/[‐-―-]/g, '-').replace(/\s+/g, ' ').trim();
-const FILES = { civil: 'raw/ap-civil.txt', procesal: 'raw/ap-proc.txt' };
+const FILES = { civil: 'raw/ap-civil.txt', procesal: 'raw/ap-proc.txt', pec: 'raw/ap-pec.txt' };
 const DROP = existsSync('content/descartadas.json') ? new Set(JSON.parse(readFileSync('content/descartadas.json', 'utf8'))) : new Set();
 
 let problems = 0;
-for (const subj of ['civil', 'procesal']) {
+for (const subj of Object.keys(FILES).filter((s) => process.argv.length < 3 || process.argv.includes(s))) {
   const pages = readFileSync(FILES[subj], 'utf8').split('\f').map((p) => norm(clean(p)));
   const parts = readdirSync('content/parts').filter((f) => f.startsWith(`claude-${subj}-`) && f.endsWith('.json')).sort();
   const all = [];

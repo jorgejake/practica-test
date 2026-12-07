@@ -1,0 +1,527 @@
+[
+ {
+  "id": "x-b7-7.8-01",
+  "apdo": "7.8",
+  "stem": "Bernardo presenta demanda ejecutiva contra Celia por un principal de 20.000 euros y solicita, además, 9.000 euros como provisión para intereses y costas futuras, sin aportar justificación especial alguna. Según el artículo 575.1 LEC, ¿qué ocurrirá con esa provisión?",
+  "options": [
+   "Se despachará por la cantidad pedida, porque la ley no fija ningún límite a la provisión.",
+   "No podrá exceder del 30 % de lo reclamado, salvo que excepcionalmente el ejecutante lo justifique.",
+   "No podrá exceder del 20 % de lo reclamado, sin excepción posible aunque el ejecutante la justifique.",
+   "Solo podrá incluir los intereses, porque las costas futuras se reclaman siempre por separado."
+  ],
+  "correct": 1,
+  "clave": "Art. 575.1 LEC: la cantidad líquida incluye principal, intereses vencidos y una provisión para intereses y costas futuras que no puede exceder del 30 % de lo reclamado, salvo que excepcionalmente el ejecutante lo justifique. Hay límite (no es libre), es del 30 % (no del 20 %) y admite excepción; y la provisión cubre también las costas.",
+  "pagina": 56,
+  "cita": "que no puede exceder del 30 % de lo reclamado, salvo excepcionalmente si el ejecutante lo justifica (art. 575.1)"
+ },
+ {
+  "id": "x-b7-7.8-02",
+  "apdo": "7.8",
+  "stem": "El Tribunal de Instancia condena a Dámaso a pagar 15.000 euros a Elvira. La sentencia nada dice sobre intereses procesales. Conforme al artículo 576 LEC, ¿devengará intereses la cantidad de la condena?",
+  "options": [
+   "No, porque los intereses procesales solo se devengan si la sentencia los impone expresamente.",
+   "Sí, el interés legal del dinero, desde que la sentencia adquiera firmeza.",
+   "Sí, el interés legal incrementado en 2 puntos, desde la sentencia de primera instancia y de oficio.",
+   "Sí, el interés legal incrementado en 2 puntos, pero solo si Elvira lo pide en la demanda ejecutiva."
+  ],
+  "correct": 2,
+  "clave": "Art. 576 LEC: desde la sentencia de primera instancia que condene a cantidad líquida se devenga el interés legal incrementado en 2 puntos, de oficio (ope legis). No requiere pronunciamiento expreso ni petición de parte, y corre desde la sentencia de primera instancia, no desde la firmeza.",
+  "pagina": 56,
+  "cita": "desde la sentencia de primera instancia que condene a cantidad líquida, interés legal incrementado en 2 puntos, de oficio (ope legis)"
+ },
+ {
+  "id": "x-b7-7.8-03",
+  "apdo": "7.8",
+  "stem": "Fermín reclamó en su demanda los intereses moratorios de una deuda vencida y obtuvo sentencia de condena en primera instancia. ¿Cómo se relacionan esos intereses moratorios con los intereses procesales?",
+  "options": [
+   "Los moratorios corren desde la mora hasta la primera sentencia y luego los procesales; nunca coinciden.",
+   "Ambos se devengan a la vez desde la sentencia de primera instancia hasta el completo pago de la deuda.",
+   "Los moratorios sustituyen a los procesales durante toda la ejecución, siempre que se pidieran en la demanda.",
+   "Los procesales corren desde la mora y los moratorios solo desde la firmeza de la sentencia."
+  ],
+  "correct": 0,
+  "clave": "Arts. 1108 y 1109 CC y 576 LEC: los moratorios se piden en la demanda y corren desde la mora hasta la primera sentencia; desde ahí corren los procesales. Nunca se devengan a la vez, por lo que no se acumulan ni se sustituyen durante la ejecución.",
+  "pagina": 56,
+  "cita": "los moratorios se piden en la demanda y corren desde la mora hasta la primera sentencia; desde ahí corren los procesales. Nunca se devengan a la vez."
+ },
+ {
+  "id": "x-b7-7.9-01",
+  "apdo": "7.9",
+  "stem": "Gonzalo obtiene sentencia firme que condena a Herminia a pagarle 12.000 euros y pide el despacho de ejecución. Su procurador pregunta si, antes de embargar, hay que requerir de pago a Herminia. Señale la respuesta correcta:",
+  "options": [
+   "Sí, el requerimiento de pago es siempre previo al embargo en toda ejecución dineraria.",
+   "Sí, salvo que Gonzalo acompañe acta notarial de requerimiento con 10 días de antelación.",
+   "No, el requerimiento de pago solo procede en la ejecución de títulos extrajudiciales.",
+   "No, el requerimiento solo procede si la condena supera el importe de 6.000 euros."
+  ],
+  "correct": 2,
+  "clave": "Arts. 580 a 583 LEC: el requerimiento de pago solo procede con títulos extrajudiciales; no con resoluciones judiciales, del LAJ o arbitrales, ni con acuerdos de mediación. Por eso no es un trámite general, la excepción del acta notarial se refiere a los títulos extrajudiciales y no existe umbral por cuantía.",
+  "pagina": 56,
+  "cita": "Solo con títulos extrajudiciales (no con resoluciones judiciales, del LAJ o arbitrales, ni con acuerdos de mediación)."
+ },
+ {
+  "id": "x-b7-7.9-02",
+  "apdo": "7.9",
+  "stem": "Una entidad financiera insta ejecución contra Isidro con base en una póliza intervenida. Acompaña a la demanda un acta notarial en la que consta que requirió de pago a Isidro doce días antes. ¿Será necesario un nuevo requerimiento de pago judicial?",
+  "options": [
+   "Sí, porque el requerimiento notarial no sustituye nunca al que debe practicar el propio tribunal.",
+   "No, porque basta un acta notarial de requerimiento hecho con al menos 10 días de antelación.",
+   "Sí, porque el requerimiento notarial debió hacerse con al menos 20 días de antelación.",
+   "No, porque en las pólizas intervenidas el requerimiento nunca es necesario."
+  ],
+  "correct": 1,
+  "clave": "Art. 581 LEC: no es necesario el requerimiento de pago si se acompaña acta notarial de requerimiento hecho con al menos 10 días de antelación. Aquí se hizo con 12, por lo que basta; el plazo no es de 20 días y, sin el acta, el requerimiento sí sería necesario en un título extrajudicial.",
+  "pagina": 57,
+  "cita": "No es necesario si se acompaña acta notarial de requerimiento hecho con al menos 10 días de antelación (art. 581)."
+ },
+ {
+  "id": "x-b7-7.9-03",
+  "apdo": "7.9",
+  "stem": "En la ejecución seguida contra Jacinta se embarga su salario. Jacinta acredita que tiene a su cargo a tres hijos menores. ¿Qué puede hacer el LAJ según el artículo 607 LEC?",
+  "options": [
+   "Declarar inembargable todo el salario mientras persistan las cargas familiares.",
+   "Rebajar un 10 a 15 % los porcentajes de los tramos 1.º a 4.º de la escala.",
+   "Rebajar un 10 a 15 % los porcentajes de todos los tramos, incluido el último.",
+   "Nada, porque solo el juez puede modificar la escala de embargo del salario."
+  ],
+  "correct": 1,
+  "clave": "Art. 607.4 a 6 LEC: por cargas familiares, el LAJ puede rebajar un 10 a 15 % los porcentajes en los tramos 1.º a 4.º. No alcanza al tramo que excede del quíntuple del SMI, no convierte el salario en inembargable y la decisión corresponde al LAJ.",
+  "pagina": 57,
+  "cita": "Por cargas familiares, el LAJ puede rebajar un 10 a 15 % en los tramos 1.º a 4.º (art. 607.4 a 6)."
+ },
+ {
+  "id": "x-b7-7.9-04",
+  "apdo": "7.9",
+  "stem": "Lucía ejecuta la sentencia de divorcio que fijó una pensión de alimentos para su hijo, impagada por Marcos. Se embarga el sueldo de Marcos. ¿Cómo se determina la parte embargable?",
+  "options": [
+   "Se aplica la escala ordinaria del art. 607, con la rebaja por cargas familiares.",
+   "Se embarga íntegramente el sueldo, sin límite alguno, por tratarse de alimentos.",
+   "No se aplica la escala del art. 607: el tribunal fija la cantidad embargable.",
+   "Se aplica la escala del art. 607, pero el tramo hasta el SMI pasa a ser embargable al 30 %."
+  ],
+  "correct": 2,
+  "clave": "Art. 608 LEC: la escala del art. 607 no se aplica cuando se ejecuta por alimentos legales o fijados en nulidad, separación o divorcio (o por pensión compensatoria si el ejecutante acredita necesidad); es el tribunal quien fija la cantidad embargable. No rige la escala ordinaria ni una variante de ella, pero tampoco se embarga sin límite.",
+  "pagina": 57,
+  "cita": "no se aplica la escala si se ejecuta por alimentos legales o fijados en nulidad, separación o divorcio"
+ },
+ {
+  "id": "x-b7-7.9-05",
+  "apdo": "7.9",
+  "stem": "En la ejecución contra Nicanor, la comisión judicial reseña en el acta diversos bienes de su domicilio. ¿Cuál de ellos es absolutamente inembargable conforme al artículo 605 LEC?",
+  "options": [
+   "Los libros e instrumentos de su profesión, aunque su valor guarde proporción con la deuda.",
+   "Su perro, como animal de compañía, aunque no las rentas que pueda generar.",
+   "Las joyas familiares que conserva en una caja de seguridad de su vivienda.",
+   "El mobiliario y el menaje de la casa, sean o no superfluos."
+  ],
+  "correct": 1,
+  "clave": "Art. 605 LEC: son absolutamente inembargables, entre otros, los animales de compañía (no sus rentas). Los libros e instrumentos profesionales y el mobiliario y menaje son inembargables por razones sociales (art. 606) solo si su valor no guarda proporción con la deuda o no son superfluos; las joyas son embargables (3.º del orden legal).",
+  "pagina": 57,
+  "cita": "bienes sin contenido patrimonial; los declarados así por ley; animales de compañía (no sus rentas)."
+ },
+ {
+  "id": "x-b7-7.9-06",
+  "apdo": "7.9",
+  "stem": "En la ejecución que Olga sigue contra Pascual se embarga una furgoneta. Ramiro sostiene que la furgoneta es suya y no de Pascual, y quiere que se libere. ¿Qué cauce debe seguir y cómo se resolverá?",
+  "options": [
+   "Tercería de mejor derecho, por los cauces del verbal, que termina por sentencia.",
+   "Tercería de dominio, que no suspende la ejecución y termina por sentencia.",
+   "Tercería de mejor derecho, que suspende la ejecución sobre el bien y termina por auto.",
+   "Tercería de dominio, que suspende la ejecución sobre el bien y termina por auto."
+  ],
+  "correct": 3,
+  "clave": "Arts. 595 a 604 LEC: el propietario que pide el alzamiento ejercita la tercería de dominio; su admisión suspende la ejecución sobre ese bien y se resuelve por auto, sin cosa juzgada sobre la titularidad. La de mejor derecho la ejerce un acreedor que quiere cobrar antes, no suspende, se tramita como verbal y acaba en sentencia.",
+  "pagina": 58,
+  "cita": "la de dominio la ejerce un propietario, pide el alzamiento, suspende la ejecución sobre el bien y acaba en auto."
+ },
+ {
+  "id": "x-b7-7.9-07",
+  "apdo": "7.9",
+  "stem": "Sara, acreedora con crédito preferente, obtiene sentencia estimatoria de su tercería de mejor derecho en la ejecución que Tomás sigue contra Ulises. ¿Cuándo podrá Sara percibir lo obtenido en la ejecución?",
+  "options": [
+   "No antes de que se paguen a Tomás las tres quintas partes de las costas de la ejecución.",
+   "De inmediato, con preferencia absoluta sobre cualquier cantidad debida a Tomás.",
+   "Solo después de que Tomás haya cobrado íntegramente su crédito, los intereses y las costas.",
+   "No antes de que se paguen a Tomás la mitad de las costas de la ejecución."
+  ],
+  "correct": 0,
+  "clave": "Art. 620 LEC: aunque se estime la tercería de mejor derecho, no se entrega nada al tercerista hasta pagar al ejecutante las tres quintas partes de las costas de la ejecución. No cobra de inmediato, ni la proporción es la mitad, ni debe esperar al pago íntegro del crédito del ejecutante (eso negaría su preferencia).",
+  "pagina": 58,
+  "cita": "al ejecutante las tres quintas partes de las costas de la ejecución (art. 620)."
+ },
+ {
+  "id": "x-b7-7.9-08",
+  "apdo": "7.9",
+  "stem": "Las partes no han pactado el orden de embargo y no es posible aplicar los criterios de facilidad de enajenación y menor onerosidad. El ejecutado Valentín tiene un inmueble, su sueldo, unas joyas y participaciones sociales. Según el orden legal del artículo 592 LEC, ¿qué se embargará primero?",
+  "options": [
+   "El inmueble.",
+   "Las joyas.",
+   "Las participaciones sociales.",
+   "El sueldo."
+  ],
+  "correct": 1,
+  "clave": "Art. 592 LEC, orden legal subsidiario: 1.º dinero o cuentas; 2.º créditos realizables a corto plazo y valores cotizados; 3.º joyas y objetos de arte; ... 6.º muebles, acciones no cotizadas y participaciones sociales; 7.º inmuebles; 8.º sueldos, salarios y pensiones. De los bienes de Valentín, las joyas (3.º) van primero.",
+  "pagina": 58,
+  "cita": "3.º joyas y objetos de arte; 4.º rentas en dinero; 5.º intereses, rentas y frutos"
+ },
+ {
+  "id": "x-b7-7.10-01",
+  "apdo": "7.10",
+  "stem": "Waldo quiere pujar en la subasta electrónica de un local comercial embargado, valorado en 80.000 euros. Salvo decisión distinta del LAJ, ¿qué depósito debe consignar para participar?",
+  "options": [
+   "El 10 % del valor del local, es decir, 8.000 euros.",
+   "El 20 % del valor del local, es decir, 16.000 euros.",
+   "El 5 % del valor del local, con un mínimo de 1.000 euros.",
+   "Ninguno, porque la consignación solo se exige al ejecutante."
+  ],
+  "correct": 1,
+  "clave": "Arts. 647.1 y 669.1 LEC: para pujar hay que consignar el 10 % del valor en muebles o el 20 % en inmuebles, con un mínimo de 1.000 euros, y el LAJ puede elevar o reducir el porcentaje. El local es inmueble: 20 %. Es precisamente el ejecutante quien puede pujar sin consignar.",
+  "pagina": 59,
+  "cita": "10 % del valor (muebles, art. 647.1) o 20 % (inmuebles, art. 669.1), con un mínimo de 1.000 €."
+ },
+ {
+  "id": "x-b7-7.10-02",
+  "apdo": "7.10",
+  "stem": "Concluida sin ninguna puja la subasta de un camión embargado, el ejecutante Xavier pide que se le adjudique el vehículo. ¿Es posible?",
+  "options": [
+   "Sí, por el 30 % del valor de tasación, al no haber otros postores.",
+   "Sí, por la cantidad que se le deba por todos los conceptos.",
+   "No: si quería adjudicárselo debía pujar, y no puede pedir la adjudicación si no hubo pujas.",
+   "No, salvo que consigne previamente el 10 % del valor del camión, como cualquier otro licitador."
+  ],
+  "correct": 2,
+  "clave": "Art. 647.2 LEC: el ejecutante puede pujar sin consignar, aunque no haya otros licitadores, y debe pujar si quiere adjudicarse los bienes; no puede pedir la adjudicación si no hubo pujas. No hay adjudicación posterior por un porcentaje ni por lo debido, y la consignación no le es exigible.",
+  "pagina": 60,
+  "cita": "No puede pedir la adjudicación si no hubo pujas ni mejorar el precio del mejor postor una vez finalizada (art. 647.2)."
+ },
+ {
+  "id": "x-b7-7.10-03",
+  "apdo": "7.10",
+  "stem": "El LAJ va a convocar una subasta electrónica y calcula que, con los 20 días naturales de pujas, la fecha de cierre caería en un día laborable de agosto. ¿Puede terminar ese día?",
+  "options": [
+   "Sí, porque agosto solo es inhábil para las actuaciones con intervención de las partes.",
+   "Sí, porque los plazos de la subasta se computan por días naturales.",
+   "No, salvo que el ejecutante preste su conformidad expresa.",
+   "No, porque la subasta no puede terminar en agosto."
+  ],
+  "correct": 3,
+  "clave": "Art. 649.1 LEC: la subasta no puede terminar en sábado, domingo, festivo nacional, entre el 24 de diciembre y el 6 de enero ni en agosto. Es una prohibición sin excepción por conformidad de parte, que no depende de que el plazo de pujas sea de días naturales.",
+  "pagina": 60,
+  "cita": "No puede terminar en sábado, domingo, festivo nacional, entre el 24 de diciembre y el 6 de enero ni en agosto (art. 649.1)."
+ },
+ {
+  "id": "x-b7-7.10-04",
+  "apdo": "7.10",
+  "stem": "En la subasta de una nave industrial, Yolanda ofrece una postura del 75 % del valor de subasta y el LAJ aprueba el remate. Según el artículo 670.1 LEC vigente, ¿en qué plazo debe consignar la diferencia?",
+  "options": [
+   "En los 10 días siguientes al cierre de la subasta.",
+   "En los 40 días siguientes a la aprobación del remate.",
+   "En los 20 días siguientes a la aprobación del remate.",
+   "En los 20 días siguientes al cierre de la subasta."
+  ],
+  "correct": 3,
+  "clave": "Art. 670.1 LEC vigente: si la mejor postura de un inmueble es igual o superior al 70 %, se aprueba el remate y el postor consigna la diferencia en los 20 días siguientes al cierre de la subasta. Los 10 días son el plazo para muebles (art. 650.1); los 40 días desde la aprobación es la cifra divergente que recoge el manual.",
+  "pagina": 60,
+  "cita": "El art. 670.1 LEC vigente (última modificación: 30-9-2026) dice 20 días siguientes al cierre de la subasta."
+ },
+ {
+  "id": "x-b7-7.10-05",
+  "apdo": "7.10",
+  "stem": "En la subasta de un local (que no es vivienda habitual) valorado en 200.000 euros, la mejor postura de un tercero es de 110.000 euros. En los 10 días siguientes el ejecutado no presenta a nadie que mejore la oferta. ¿Qué ocurrirá?",
+  "options": [
+   "Se aprobará el remate, porque la postura alcanza el 50 % del valor de subasta.",
+   "No se aprobará, porque en inmuebles toda postura inferior al 70 % debe rechazarse.",
+   "Decidirá el LAJ oídas las partes, porque la postura no llega al 60 %.",
+   "Se aprobará solo si el ejecutante consiente expresamente la postura."
+  ],
+  "correct": 0,
+  "clave": "Art. 670 LEC: si la postura es inferior al 70 % y el ejecutado no presenta un tercero que mejore, se aprueba si es igual o superior al 50 % (o por lo suficiente para pagar al ejecutante sin bajar del 40 %). La postura es del 55 %: se aprueba. Solo por debajo de esos umbrales decide el LAJ con los criterios legales; no se exige el consentimiento del ejecutante.",
+  "pagina": 60,
+  "cita": "Se aprueba si es ≥ 50 %, o por lo suficiente para satisfacer al ejecutante sin bajar del 40 %"
+ },
+ {
+  "id": "x-b7-7.10-06",
+  "apdo": "7.10",
+  "stem": "En la subasta de una embarcación de recreo no inscribible valorada en 10.000 euros, la mejor postura es de 3.500 euros y el ejecutado no presenta en plazo a ningún tercero que la mejore. ¿Qué sucede con el remate?",
+  "options": [
+   "No se aprueba, porque en muebles la postura nunca puede ser inferior al 50 %.",
+   "Se aprueba, porque la postura alcanza el 30 % del valor de subasta.",
+   "Decide el LAJ, oídas las partes, porque la postura no llega al 40 %.",
+   "Se declara desierta la subasta y se alza el embargo de oficio."
+  ],
+  "correct": 1,
+  "clave": "Art. 650 LEC: en muebles, si la postura es inferior al 50 % y el ejecutado no presenta mejora en 10 días, se aprueba si es igual o superior al 30 % o basta para satisfacer al ejecutante; solo por debajo decide el LAJ. La postura es del 35 %, por lo que se aprueba. El umbral del 40 % es propio de inmuebles y no hay subasta desierta, pues hubo pujas.",
+  "pagina": 60,
+  "cita": "Se aprueba si la postura es ≥ 30 % o basta para satisfacer al ejecutante."
+ },
+ {
+  "id": "x-b7-7.10-07",
+  "apdo": "7.10",
+  "stem": "Se subasta la vivienda habitual de Zoe y la mejor postura es del 62 % del valor de subasta, cantidad que no cubre toda la deuda. ¿Puede aprobarse el remate?",
+  "options": [
+   "Sí, porque en la vivienda habitual basta con superar el 60 %.",
+   "Sí, porque en inmuebles basta con que la postura alcance el 50 %.",
+   "No, porque no llega al 70 % ni cubre toda la deuda.",
+   "No, porque la vivienda habitual nunca puede adjudicarse por debajo del 80 %."
+  ],
+  "correct": 2,
+  "clave": "Art. 670 LEC: tratándose de vivienda habitual, el remate no se aprueba por menos del 70 %, salvo que cubra toda la deuda, y nunca por menos del 60 %. El 60 % es un suelo absoluto para el supuesto en que la postura cubre la deuda, no el umbral general; aquí no se cubre, por lo que el mínimo es el 70 %.",
+  "pagina": 60,
+  "cita": "No se aprueba por menos del 70 %, salvo que cubra toda la deuda"
+ },
+ {
+  "id": "x-b7-7.10-08",
+  "apdo": "7.10",
+  "stem": "Lo obtenido en la subasta de los bienes de Abel no alcanza para cubrir toda la cantidad despachada. ¿En qué orden se imputa el pago según el artículo 654.3 LEC?",
+  "options": [
+   "Principal, intereses remuneratorios, intereses moratorios y costas.",
+   "Costas, intereses moratorios, intereses remuneratorios y principal.",
+   "Intereses remuneratorios, principal, intereses moratorios y costas.",
+   "Intereses moratorios, intereses remuneratorios, principal y costas."
+  ],
+  "correct": 2,
+  "clave": "Art. 654.3 LEC: si lo obtenido no alcanza, se imputa a intereses remuneratorios, luego al principal, después a intereses moratorios y por último a las costas, y se expide certificación de lo pendiente. Los demás órdenes alteran esa secuencia.",
+  "pagina": 61,
+  "cita": "Si no alcanza, imputación de pagos: intereses remuneratorios → principal → intereses moratorios → costas."
+ },
+ {
+  "id": "x-b7-7.11-01",
+  "apdo": "7.11",
+  "stem": "Un banco quiere acudir al procedimiento especial de ejecución hipotecaria. En la escritura se pactó un valor de tasación para subasta equivalente al 70 % de la tasación realizada conforme al art. 18 RDL 24/2021. ¿Es válido ese valor para seguir este procedimiento?",
+  "options": [
+   "Sí, porque el valor de tasación lo fijan libremente las partes en la escritura.",
+   "Sí, porque basta con que no sea inferior al 50 % de la tasación.",
+   "No, porque debe coincidir exactamente con la tasación oficial.",
+   "No, porque no puede ser inferior al 75 % de esa tasación."
+  ],
+  "correct": 3,
+  "clave": "Art. 682 LEC: en la escritura debe constar el valor de tasación pactado, que nunca puede ser inferior al 75 % de la tasación del art. 18 RDL 24/2021. No es libre, no exige coincidencia exacta y el umbral no es el 50 %; un 70 % no lo alcanza.",
+  "pagina": 61,
+  "cita": "nunca inferior al 75 % de la tasación del art. 18 RDL 24/2021"
+ },
+ {
+  "id": "x-b7-7.11-02",
+  "apdo": "7.11",
+  "stem": "Una hipoteca grava dos fincas de Bruno, una en Ávila y otra en Segovia. En la escritura se pactó la sumisión a los tribunales de Madrid. ¿Ante qué tribunal debe presentarse la demanda de ejecución hipotecaria?",
+  "options": [
+   "Ante el de Madrid, porque prevalece la sumisión expresa pactada por las partes en la escritura.",
+   "Ante el de Ávila o el de Segovia, a elección del acreedor, sin que valga la sumisión.",
+   "Ante el del domicilio de Bruno, como fuero general del demandado.",
+   "Ante el de la finca de mayor valor, que determina el tribunal competente."
+  ],
+  "correct": 1,
+  "clave": "Art. 684 LEC: para inmuebles es competente el Tribunal de Instancia del lugar donde radique la finca; si hay varias, a elección del acreedor, y sin sumisión. La sumisión solo opera en la hipoteca mobiliaria; ni el domicilio del deudor ni el valor de la finca determinan la competencia.",
+  "pagina": 61,
+  "cita": "inmuebles, Tribunal de Instancia del lugar donde radique la finca (si hay varias, a elección del acreedor), sin sumisión."
+ },
+ {
+  "id": "x-b7-7.11-03",
+  "apdo": "7.11",
+  "stem": "En una ejecución hipotecaria sobre un edificio de oficinas arrendado, el acreedor obtiene la administración interina de la finca para percibir las rentas. ¿Cuál es la duración máxima de esa administración?",
+  "options": [
+   "1 año, y después debe rendir cuentas.",
+   "2 años, y después debe rendir cuentas.",
+   "Hasta la celebración de la subasta, sin límite temporal.",
+   "6 meses, prorrogables por otros 6."
+  ],
+  "correct": 1,
+  "clave": "Art. 690 LEC: pasados 10 días desde el requerimiento, el acreedor puede pedir la administración o posesión interina y percibir frutos y rentas, por un máximo de 2 años en inmuebles o 1 año en muebles; después, rendición de cuentas. Se trata de un inmueble.",
+  "pagina": 62,
+  "cita": "Máximo 2 años (inmuebles) o 1 año (muebles); después, rendición de cuentas."
+ },
+ {
+  "id": "x-b7-7.11-04",
+  "apdo": "7.11",
+  "stem": "En la ejecución hipotecaria contra Carmela se le requirió de pago y no ha pagado. ¿Desde cuándo y a instancia de quién puede pedirse la subasta del bien hipotecado?",
+  "options": [
+   "Pasados 10 días desde el requerimiento, solo a instancia del acreedor.",
+   "Pasados 20 días desde el requerimiento, a instancia de acreedor, deudor o tercer poseedor.",
+   "Pasados 20 días desde el despacho de la ejecución, solo a instancia del acreedor hipotecario.",
+   "Pasado 1 mes desde el requerimiento de pago, a instancia de cualquier interesado en la ejecución."
+  ],
+  "correct": 1,
+  "clave": "Art. 691 LEC: la subasta puede pedirse pasados 20 días desde el requerimiento sin pago, a instancia del acreedor, del deudor o del tercer poseedor. Los 10 días son los de la administración interina (art. 690); el cómputo es desde el requerimiento y la legitimación no es exclusiva del acreedor.",
+  "pagina": 62,
+  "cita": "pasados 20 días desde el requerimiento sin pago, a instancia del acreedor, del deudor o del tercer poseedor (art. 691)."
+ },
+ {
+  "id": "x-b7-7.11-05",
+  "apdo": "7.11",
+  "stem": "En una ejecución hipotecaria, Daniel se opone alegando varios motivos y el juez resuelve por auto. ¿Contra cuál de estos autos cabe recurso de apelación?",
+  "options": [
+   "El que estima la pluspetición y fija la cantidad por la que debe seguir la ejecución.",
+   "El que desestima la oposición fundada en la extinción de la obligación.",
+   "El que desestima la oposición fundada en el carácter abusivo de una cláusula.",
+   "El que desestima la oposición fundada en un embargo anterior sobre el bien mueble."
+  ],
+  "correct": 2,
+  "clave": "Art. 695 LEC: cabe apelación solo contra el auto que sobresee, el que inaplica una cláusula o el que desestima la oposición por abusividad. Los autos que fijan la cantidad por pluspetición o desestiman la oposición por otros motivos (extinción, garantía o embargo anterior) no son apelables.",
+  "pagina": 62,
+  "cita": "Cabe apelación solo contra el auto que sobresee, inaplica una cláusula o desestima la oposición por abusividad."
+ },
+ {
+  "id": "x-b7-7.11-06",
+  "apdo": "7.11",
+  "stem": "En la ejecución hipotecaria de una finca, Elisa interpone tercería de dominio alegando que la finca es suya. ¿Qué debe acreditar para que se suspenda la ejecución?",
+  "options": [
+   "Un título de propiedad anterior a la constitución de la hipoteca e inscrito antes que esta, si es inscribible.",
+   "Un principio de prueba por escrito de su propiedad, cualquiera que sea su fecha.",
+   "Un título de propiedad anterior a la presentación de la demanda ejecutiva, aunque no esté inscrito en el Registro.",
+   "La posesión pacífica de la finca durante al menos los 2 años anteriores."
+  ],
+  "correct": 0,
+  "clave": "Art. 696 LEC: la tercería de dominio solo suspende la ejecución hipotecaria si se presenta título de propiedad anterior a la constitución de la hipoteca y, si es inscribible, inscrito antes que esta. No basta el principio de prueba de la tercería ordinaria, ni la anterioridad respecto de la demanda, ni la posesión.",
+  "pagina": 62,
+  "cita": "Con título de propiedad anterior a la constitución de la hipoteca y, si es inscribible, inscrito antes que esta."
+ },
+ {
+  "id": "x-b7-7.12-01",
+  "apdo": "7.12",
+  "stem": "Un pintor de prestigio, Félix, fue condenado a realizar un retrato por encargo y no cumple. La ejecutante Gloria opta por el equivalente pecuniario. Según el artículo 709 LEC, ¿qué consecuencia adicional puede imponerse a Félix?",
+  "options": [
+   "Multas mensuales de hasta el 20 % de la contraprestación, sin límite temporal.",
+   "Una única multa de hasta el 50 % de la contraprestación.",
+   "Una única multa de hasta el 20 % de la contraprestación.",
+   "Ninguna, porque optar por el equivalente excluye cualquier multa."
+  ],
+  "correct": 1,
+  "clave": "Art. 709 LEC (hacer personalísimo): si se opta por el equivalente pecuniario, se impone además una única multa de hasta el 50 % de la contraprestación (art. 711). Las multas mensuales de hasta el 20 % son la alternativa al equivalente, no un añadido a él.",
+  "pagina": 63,
+  "cita": "Si se opta por el equivalente, se impone además una única multa de hasta el 50 % de la contraprestación."
+ },
+ {
+  "id": "x-b7-7.12-02",
+  "apdo": "7.12",
+  "stem": "Horacio fue condenado a otorgar escritura pública de compraventa de un piso, con todos los elementos esenciales determinados en la sentencia. Pasados 20 días desde la firmeza, no la otorga. ¿Qué hará el tribunal?",
+  "options": [
+   "Convertir la condena en indemnización de daños y perjuicios.",
+   "Imponer a Horacio multas coercitivas mensuales hasta que la otorgue.",
+   "Tener por emitida la declaración de voluntad por auto, con posible mandamiento al Registro.",
+   "Encomendar el otorgamiento de la escritura a un tercero, a costa del patrimonio de Horacio."
+  ],
+  "correct": 2,
+  "clave": "Art. 708 LEC: pasados los 20 días del art. 548, si los elementos esenciales están determinados, el tribunal tiene por emitida la declaración por auto, y cabe mandamiento al Registro. Los daños y perjuicios solo proceden si faltan elementos esenciales; las multas y la ejecución por tercero son propias de otras condenas de hacer.",
+  "pagina": 63,
+  "cita": "con elementos esenciales determinados, el tribunal la tiene por emitida por auto (y cabe mandamiento al Registro)."
+ },
+ {
+  "id": "x-b7-7.12-03",
+  "apdo": "7.12",
+  "stem": "Inés presenta relación detallada y valorada de los daños y perjuicios derivados del incumplimiento de Julián. Dado traslado por 10 días, Julián se limita a negar genéricamente que deba esa cantidad. ¿Qué ocurrirá?",
+  "options": [
+   "Se aprobará la liquidación y se ejecutará como una ejecución dineraria.",
+   "Se seguirá el juicio verbal, con prueba pericial y vista, como en cualquier impugnación.",
+   "Se archivará la liquidación hasta que Inés presente prueba pericial.",
+   "Se dictará auto apelable fijando la cantidad tras oír a las partes."
+  ],
+  "correct": 0,
+  "clave": "Arts. 713 a 716 LEC: si el ejecutado se conforma, no contesta o niega genéricamente, la liquidación se aprueba y se ejecuta como dineraria. Solo la impugnación razonada lleva al juicio verbal (perito, vista) y a un auto apelable.",
+  "pagina": 63,
+  "cita": "Si se conforma, no contesta o niega genéricamente, se aprueba y se ejecuta como dineraria"
+ },
+ {
+  "id": "x-b7-7.13-01",
+  "apdo": "7.13",
+  "stem": "Recurrida en apelación una sentencia que condena a Lorenzo a pagar 30.000 euros, el tribunal dicta auto despachando ejecución provisional. Lorenzo quiere recurrir ese auto. ¿Es posible?",
+  "options": [
+   "Sí, mediante recurso de apelación, sin efecto suspensivo.",
+   "Sí, mediante recurso de reposición ante el mismo tribunal.",
+   "No, porque solo el auto que deniega el despacho es recurrible, en reposición.",
+   "No, el auto que despacha no es recurrible, sin perjuicio de la oposición."
+  ],
+  "correct": 3,
+  "clave": "Art. 527.4 LEC: el auto que deniega la ejecución provisional es apelable; el que la despacha no es recurrible, sin perjuicio de la oposición del ejecutado. El recurso contra la denegación es la apelación, no la reposición.",
+  "pagina": 64,
+  "cita": "El auto que deniega es apelable; el que despacha no es recurrible, sin perjuicio de la oposición (art. 527.4)."
+ },
+ {
+  "id": "x-b7-7.13-02",
+  "apdo": "7.13",
+  "stem": "En una ejecución provisional por una condena de 40.000 euros, Manuela, ejecutada, se opone al embargo de su vehículo profesional alegando que le causa un perjuicio irreparable, pero no indica ninguna medida alternativa ni ofrece caución. ¿Qué sucederá con su oposición?",
+  "options": [
+   "Se tendrá por no formulada.",
+   "Se resolverá por auto apelable.",
+   "Suspenderá el despacho entero.",
+   "Se convertirá en oposición al despacho."
+  ],
+  "correct": 0,
+  "clave": "Art. 528.3 LEC: en condenas dinerarias no cabe oponerse al despacho, sino solo a actos ejecutivos concretos que causen perjuicio irreparable, indicando medidas alternativas y ofreciendo caución; si no se indican alternativas ni se presta caución, la oposición se tiene por no formulada. El auto de oposición es, además, irrecurrible (art. 530).",
+  "pagina": 64,
+  "cita": "si no indica alternativas ni presta caución, la oposición se tiene por no formulada (art. 528.3)."
+ },
+ {
+  "id": "x-b7-7.13-03",
+  "apdo": "7.13",
+  "stem": "Nuria, abogada del ejecutado provisionalmente, compara la oposición en la ejecución provisional con la de la ejecución definitiva. ¿Qué afirmación es correcta?",
+  "options": [
+   "En ambas el plazo es de 10 días y el auto que resuelve es apelable.",
+   "En la provisional el plazo es de 5 días y el auto que resuelve es irrecurrible.",
+   "En la provisional el plazo es de 10 días y el auto que resuelve es irrecurrible.",
+   "En la provisional el plazo es de 5 días y el auto que resuelve es apelable."
+  ],
+  "correct": 1,
+  "clave": "Arts. 529 y 530 LEC: en la ejecución provisional la oposición se formula en 5 días y el auto que la resuelve es irrecurrible; en la definitiva, 10 días y auto apelable. Los demás enunciados mezclan ambos regímenes.",
+  "pagina": 64,
+  "cita": "oposición en 5 días (definitiva: 10); el auto que la resuelve es irrecurrible (definitiva: apelable)"
+ },
+ {
+  "id": "x-b7-7.13-04",
+  "apdo": "7.13",
+  "stem": "Óscar obtiene en primera instancia una sentencia que condena a Pilar a emitir la declaración de voluntad necesaria para otorgar una escritura. Pilar apela. ¿Puede Óscar pedir la ejecución provisional?",
+  "options": [
+   "Sí, prestando caución suficiente para responder de los daños y perjuicios si la sentencia se revoca.",
+   "Sí, porque es una sentencia de condena y se pide sin necesidad de caución.",
+   "No, porque las condenas a emitir una declaración de voluntad no se ejecutan provisionalmente.",
+   "No, porque solo se ejecutan provisionalmente las condenas al pago de dinero."
+  ],
+  "correct": 2,
+  "clave": "Art. 525 LEC: no son ejecutables provisionalmente, entre otras, las sentencias que condenan a emitir una declaración de voluntad. La caución no se exige en la provisional (art. 526), pero aquí la exclusión es legal; y no es cierto que solo las condenas dinerarias se ejecuten provisionalmente.",
+  "pagina": 63,
+  "cita": "Las que condenan a emitir una declaración de voluntad. • Las que declaran la nulidad o caducidad de títulos de propiedad industrial."
+ },
+ {
+  "id": "x-b7-7.13-05",
+  "apdo": "7.13",
+  "stem": "Ramón cobró en ejecución provisional 50.000 euros, pero la Audiencia revoca parcialmente la condena y la reduce a 35.000 euros. ¿Qué debe hacer Ramón?",
+  "options": [
+   "Devolver los 50.000 euros, reintegrar costas e indemnizar los daños causados.",
+   "Devolver los 15.000 euros de diferencia, sin intereses, porque cobró de buena fe en virtud de una resolución judicial.",
+   "Nada, hasta que la sentencia de apelación adquiera firmeza.",
+   "Devolver los 15.000 euros de diferencia con el interés legal desde que los percibió."
+  ],
+  "correct": 3,
+  "clave": "Art. 533 LEC: en la revocación parcial de una condena dineraria, el ejecutante devuelve la diferencia con el interés legal desde la percepción. La devolución íntegra con costas y daños corresponde a la revocación total; y aunque la revocatoria no sea firme, el ejecutado puede pedir la devolución por vía de apremio.",
+  "pagina": 64,
+  "cita": "parcial, devuelve la diferencia con el interés legal desde la percepción."
+ },
+ {
+  "id": "x-b7-7.14-01",
+  "apdo": "7.14",
+  "stem": "Se sigue ejecución dineraria contra dos codeudores solidarios, Sergio y Teresa. Durante la ejecución se declara a Sergio en concurso de acreedores. ¿Qué ocurre con la ejecución?",
+  "options": [
+   "Se suspende respecto de Sergio y sigue contra Teresa.",
+   "Se suspende en su totalidad, también respecto de Teresa.",
+   "Sigue contra ambos hasta que el juez del concurso la suspenda.",
+   "Se archiva y el ejecutante debe acudir al concurso."
+  ],
+  "correct": 0,
+  "clave": "Art. 568.2 y 3 LEC y art. 143 TRLC: las ejecuciones en curso contra el concursado quedan en suspenso y el LAJ decreta la suspensión en cuanto consta el concurso; si hay varios ejecutados, la ejecución sigue contra los demás. No se suspende entera, no espera a decisión del juez del concurso y no se archiva.",
+  "pagina": 67,
+  "cita": "El LAJ decreta la suspensión en cuanto consta el concurso (art. 568.2 LEC). Si hay varios ejecutados, sigue contra los demás (art. 568.3)."
+ },
+ {
+  "id": "x-b7-7.14-02",
+  "apdo": "7.14",
+  "stem": "La sociedad Umbría, S.L. ha comunicado la apertura de negociaciones con sus acreedores (preconcurso). Un proveedor quiere iniciar ejecución sobre una máquina necesaria para la actividad de la empresa. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque la comunicación de negociaciones no afecta a las ejecuciones singulares.",
+   "No, durante 3 meses no pueden iniciarse ejecuciones sobre bienes necesarios para la actividad.",
+   "No, durante 1 año no pueden iniciarse ejecuciones sobre ningún bien del deudor, sea o no necesario.",
+   "Sí, siempre que preste caución para responder de los daños a la empresa."
+  ],
+  "correct": 1,
+  "clave": "Arts. 585, 600 y 607 TRLC: comunicada la apertura de negociaciones, durante 3 meses (prorrogables hasta 3 más) no pueden iniciarse ejecuciones sobre bienes necesarios para la actividad. La prohibición se limita a esos bienes y no se salva con caución; el plazo de 1 año es el de la reanudación de las ejecuciones de garantías reales en el concurso (art. 148).",
+  "pagina": 67,
+  "cita": "durante 3 meses no pueden iniciarse ejecuciones sobre bienes necesarios para la actividad (art. 600)"
+ }
+]

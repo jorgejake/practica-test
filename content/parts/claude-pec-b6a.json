@@ -1,0 +1,452 @@
+[
+  {
+    "id": "x-b6-6.1-01",
+    "apdo": "6.1",
+    "stem": "Ramón presenta una demanda de reclamación que el tribunal inadmite por haberla encauzado por un procedimiento distinto del legalmente previsto. ¿Qué efecto tiene esa inadmisión?",
+    "options": [
+      "Produce cosa juzgada material y Ramón solo puede impugnarla mediante apelación.",
+      "No produce cosa juzgada material: puede replantearla por el cauce correcto si no ha caducado.",
+      "Obliga al tribunal a reconducir de oficio la demanda hacia el procedimiento que resulte adecuado.",
+      "Produce cosa juzgada material salvo que Ramón subsane el defecto en el plazo de 10 días."
+    ],
+    "correct": 1,
+    "clave": "La inadmisión por inadecuación de procedimiento resuelve un óbice procesal: no produce cosa juzgada material y la pretensión puede volver a plantearse por el cauce correcto si no ha caducado. No hay reconducción de oficio ni cosa juzgada material.",
+    "pagina": 28,
+    "cita": "esa inadmisión no produce cosa juzgada material, y la pretensión puede volver a plantearse por el cauce correcto si no ha caducado."
+  },
+  {
+    "id": "x-b6-6.1-02",
+    "apdo": "6.1",
+    "stem": "De los siguientes procesos, ¿cuál es un proceso sumario, cuya sentencia no produce cosa juzgada material y es revisable en el declarativo posterior?",
+    "options": [
+      "La acción de retracto.",
+      "La división de cosa común.",
+      "La suspensión de obra nueva.",
+      "La reclamación de alimentos."
+    ],
+    "correct": 2,
+    "clave": "La suspensión de obra nueva es un proceso sumario (por los cauces del verbal), con alegación y prueba limitadas y sentencia sin cosa juzgada material. El retracto es especial por remisión al ordinario (art. 249.1) y la división de cosa común y los alimentos lo son por remisión al verbal (art. 250.1), sin carácter sumario.",
+    "pagina": 29,
+    "cita": "Precario, posesión hereditaria y tutela sumaria de la posesión (despojo o perturbación); suspensión de obra nueva; demolición de obra ruinosa"
+  },
+  {
+    "id": "x-b6-6.1-03",
+    "apdo": "6.1",
+    "stem": "Una cantante demanda a una revista por una intromisión ilegítima en su derecho a la propia imagen (no se trata de una rectificación). ¿Por qué cauce se tramita?",
+    "options": [
+      "Juicio verbal, con tramitación preferente y sin intervención del Fiscal.",
+      "Juicio ordinario, con el Fiscal siempre parte y tramitación preferente.",
+      "Juicio ordinario o verbal según la cuantía, con el Fiscal como parte.",
+      "Juicio verbal, con el Fiscal siempre parte y sin tramitación preferente."
+    ],
+    "correct": 1,
+    "clave": "Art. 249.1 LEC: los procesos sobre honor, intimidad y propia imagen y demás derechos fundamentales (salvo la rectificación, que va por el verbal) se tramitan por el ordinario por razón de la materia, con el Fiscal siempre parte y tramitación preferente. No depende de la cuantía.",
+    "pagina": 29,
+    "cita": "honor, intimidad y propia imagen y demás derechos fundamentales, salvo rectificación (Fiscal siempre parte, tramitación preferente)"
+  },
+  {
+    "id": "x-b6-6.2-01",
+    "apdo": "6.2",
+    "stem": "Según el artículo 749 LEC, ¿en cuál de los siguientes procesos es el Ministerio Fiscal siempre parte, aunque no lo haya promovido y aunque no haya menores ni personas con discapacidad interesadas?",
+    "options": [
+      "En el divorcio contencioso entre cónyuges sin hijos.",
+      "En la separación de mutuo acuerdo sin hijos.",
+      "En la modificación de medidas definitivas de un divorcio.",
+      "En la nulidad matrimonial."
+    ],
+    "correct": 3,
+    "clave": "Art. 749 LEC: el Fiscal es siempre parte en los procesos de apoyos, nulidad matrimonial, sustracción internacional de menores y determinación e impugnación de la filiación. En los demás del título (separación, divorcio, modificación de medidas) su intervención solo es preceptiva si algún interesado es menor, persona con discapacidad o ausente.",
+    "pagina": 30,
+    "cita": "Siempre parte, aunque no haya promovido el proceso, en los de apoyos, nulidad matrimonial, sustracción internacional de menores y determinación e impugnación de la filiación."
+  },
+  {
+    "id": "x-b6-6.2-02",
+    "apdo": "6.2",
+    "stem": "¿En cuál de los siguientes casos necesita el actor la conformidad del Ministerio Fiscal para desistir (art. 751 LEC)?",
+    "options": [
+      "Acción de filiación en la que hay un hijo menor interesado.",
+      "Demanda de divorcio contencioso con hijos mayores de edad.",
+      "Nulidad por coacción, ejercitada por el cónyuge que la sufrió.",
+      "Nulidad por minoría de edad, ejercitada por el cónyuge ya mayor."
+    ],
+    "correct": 0,
+    "clave": "Art. 751 LEC: el desistimiento requiere la conformidad del Fiscal salvo en cuatro casos: filiación sin menores, personas con apoyo representativo ni ausentes interesados; nulidad por minoría ejercitada por el cónyuge ya mayor; nulidad por error, coacción o miedo grave; y separación y divorcio. Si en la filiación hay un menor interesado, no opera la excepción.",
+    "pagina": 30,
+    "cita": "El desistimiento necesita la conformidad del Fiscal, salvo en cuatro casos: (1) filiación, si no hay menores, personas con apoyo representativo ni ausentes interesados"
+  },
+  {
+    "id": "x-b6-6.2-03",
+    "apdo": "6.2",
+    "stem": "Demandado por Sonia en un proceso de nulidad matrimonial, Pablo presenta un escrito allanándose a la pretensión de nulidad. ¿Qué efecto tiene el allanamiento?",
+    "options": [
+      "El tribunal dicta sentencia conforme a lo pedido sin más trámites.",
+      "Surte efecto solo si el Ministerio Fiscal presta su conformidad.",
+      "No surte efecto y el proceso continúa hasta sentencia.",
+      "Surte efecto, pero la sentencia no tiene cosa juzgada material."
+    ],
+    "correct": 2,
+    "clave": "Art. 751 LEC: en los procesos sobre personas no surten efecto la renuncia, el allanamiento ni la transacción sobre lo indisponible (la nulidad lo es). La conformidad del Fiscal solo se prevé para el desistimiento. Solo las pretensiones sobre materias disponibles, como las patrimoniales, admiten allanamiento.",
+    "pagina": 30,
+    "cita": "No surten efecto la renuncia, el allanamiento ni la transacción."
+  },
+  {
+    "id": "x-b6-6.2-04",
+    "apdo": "6.2",
+    "stem": "En un proceso de filiación, ambas partes muestran su conformidad sobre un hecho relevante. Conforme al artículo 752 LEC, ¿qué valor tiene esa conformidad?",
+    "options": [
+      "Vincula al tribunal, que debe tener el hecho por cierto sin más prueba.",
+      "No vincula al tribunal, que además puede acordar prueba de oficio.",
+      "Vincula al tribunal solo si el Fiscal también se muestra conforme con él.",
+      "Vincula al tribunal en primera instancia, pero no en segunda."
+    ],
+    "correct": 1,
+    "clave": "Art. 752 LEC: la conformidad de las partes sobre los hechos no vincula al tribunal, que puede acordar prueba de oficio; tampoco le vinculan las reglas legales de valoración del interrogatorio y de ciertos documentos. La regla se aplica también en segunda instancia, por lo que no hay distinción entre instancias.",
+    "pagina": 30,
+    "cita": "La conformidad de las partes sobre los hechos no le vincula, ni tampoco las reglas legales de valoración del interrogatorio de las partes"
+  },
+  {
+    "id": "x-b6-6.2-05",
+    "apdo": "6.2",
+    "stem": "¿Cómo se tramitan, con carácter general, los procesos sobre las personas del Título I del Libro IV LEC (art. 753)?",
+    "options": [
+      "Por el juicio ordinario, con 20 días para contestar por escrito.",
+      "Por el juicio verbal, con 10 días para contestar por escrito.",
+      "Por el juicio verbal, con contestación oral en la vista.",
+      "Por el juicio verbal, con 20 días para contestar por escrito."
+    ],
+    "correct": 3,
+    "clave": "Art. 753 LEC: se sigue el juicio verbal, pero con contestación escrita en 20 días (no 10 ni oral en la vista); no es un juicio ordinario. Es preferente si algún interesado es menor, persona con discapacidad con apoyos o ausente.",
+    "pagina": 30,
+    "cita": "Juicio verbal, pero con 20 días para contestar por escrito."
+  },
+  {
+    "id": "x-b6-6.3-01",
+    "apdo": "6.3",
+    "stem": "En un proceso de provisión de medidas de apoyo para Ernesto, el juez, tras entrevistarse con él y oír a sus hijos, considera clara la situación y quiere dictar sentencia sin dictamen pericial. ¿Puede hacerlo?",
+    "options": [
+      "Sí, si Ernesto da expresamente su conformidad a prescindir de la pericial.",
+      "No: sin dictamen pericial acordado por el tribunal no puede decidir.",
+      "Sí, si las partes han aportado un informe de su médico de cabecera.",
+      "Sí, porque la pericial solo es preceptiva en la segunda instancia."
+    ],
+    "correct": 1,
+    "clave": "Art. 759 LEC: son pruebas preceptivas, en primera y segunda instancia, la entrevista, las audiencias y el dictamen pericial acordado por el tribunal con profesionales de los ámbitos social y sanitario; sin dictamen no puede decidirse. Lo único que la persona puede pedir que se excluya son las audiencias, no la pericial.",
+    "pagina": 31,
+    "cita": "dictamen pericial acordado por el tribunal, con profesionales especializados de los ámbitos social y sanitario. Sin dictamen no puede decidirse sobre las medidas."
+  },
+  {
+    "id": "x-b6-6.3-02",
+    "apdo": "6.3",
+    "stem": "Lucía presenta ella misma la demanda de provisión de medidas de apoyo y pide que no se oiga a sus parientes para preservar su intimidad. ¿Qué puede hacer el tribunal?",
+    "options": [
+      "Excepcionalmente, prescindir de las audiencias a petición suya.",
+      "Prescindir de la entrevista con Lucía, pero no de las audiencias.",
+      "Nada: las audiencias son siempre preceptivas e irrenunciables.",
+      "Prescindir de las audiencias solo si el Fiscal lo solicita."
+    ],
+    "correct": 0,
+    "clave": "Art. 759.2 LEC: si la demanda la presentó la propia persona, el tribunal puede, a petición suya y excepcionalmente, prescindir de las audiencias para preservar su intimidad. La entrevista con la persona y el dictamen pericial siguen siendo preceptivos, y no se exige petición del Fiscal.",
+    "pagina": 31,
+    "cita": "Si la demanda la presentó la propia persona, el tribunal puede, a petición suya y excepcionalmente, prescindir de las audiencias para preservar su intimidad"
+  },
+  {
+    "id": "x-b6-6.3-03",
+    "apdo": "6.3",
+    "stem": "Una sentencia establece una curatela para Germán. ¿En qué plazo deben revisarse las medidas?",
+    "options": [
+      "En un plazo máximo de 5 años, ampliable motivadamente hasta 10.",
+      "En un plazo máximo de 1 año, ampliable motivadamente hasta 3.",
+      "En un plazo máximo de 3 años, ampliable motivadamente hasta 6.",
+      "Solo cuando varíen las circunstancias, sin plazo legal."
+    ],
+    "correct": 2,
+    "clave": "Las medidas se revisan en un plazo máximo de 3 años, salvo que el juez, excepcional y motivadamente, fije otro mayor que no puede exceder de 6 años. La revisión es periódica, no solo por cambio de circunstancias.",
+    "pagina": 31,
+    "cita": "Las medidas se revisan en un plazo máximo de 3 años, salvo que el juez, excepcional y motivadamente, fije otro mayor, que no puede exceder de 6 años."
+  },
+  {
+    "id": "x-b6-6.3-04",
+    "apdo": "6.3",
+    "stem": "En un proceso contencioso de medidas de apoyo promovido por su hermana, Andrés no comparece con su propia defensa y representación en el plazo de contestación. No tiene defensor judicial. ¿Qué ocurre?",
+    "options": [
+      "El juez lo declara en rebeldía y el proceso continúa sin su intervención.",
+      "El LAJ le nombra defensor judicial, que tiene 20 días para contestar.",
+      "El LAJ le nombra defensor judicial, que tiene 10 días para contestar.",
+      "El juez le nombra abogado de oficio, que contesta oralmente en la vista."
+    ],
+    "correct": 1,
+    "clave": "Art. 758 LEC: si la persona no comparece con su propia defensa y representación en el plazo de contestación, el LAJ le nombra defensor judicial (salvo que ya lo tenga o la defienda el Fiscal por no ser promotor), que dispone de 20 días para contestar. No hay rebeldía ni nombramiento judicial de abogado de oficio.",
+    "pagina": 31,
+    "cita": "el LAJ le nombra defensor judicial (salvo que ya lo tenga o la defienda el Fiscal por no ser promotor), que tiene 20 días para contestar."
+  },
+  {
+    "id": "x-b6-6.3-05",
+    "apdo": "6.3",
+    "stem": "Por razones de urgencia, Tomás es internado en un centro psiquiátrico sin autorización judicial previa. Según el artículo 763 LEC, ¿qué plazos rigen?",
+    "options": [
+      "El centro da cuenta en 72 horas y el tribunal ratifica en 24 horas.",
+      "El centro da cuenta en 24 horas y el tribunal ratifica en 48 horas.",
+      "El centro da cuenta en 48 horas y el tribunal ratifica en 72 horas.",
+      "El centro da cuenta en 24 horas y el tribunal ratifica en 72 horas."
+    ],
+    "correct": 3,
+    "clave": "Art. 763 LEC: en el internamiento urgente, el responsable del centro da cuenta al tribunal en 24 horas, y el tribunal debe ratificar en el plazo máximo de 72 horas desde que tenga conocimiento. Los demás distractores invierten o alteran esos plazos.",
+    "pagina": 31,
+    "cita": "el responsable del centro da cuenta al tribunal en 24 horas; el tribunal debe ratificar en el plazo máximo de 72 horas desde que tenga conocimiento."
+  },
+  {
+    "id": "x-b6-6.3-06",
+    "apdo": "6.3",
+    "stem": "Inés, que reside en Segovia, sufre una crisis durante un viaje y es internada de urgencia en un centro de Salamanca. ¿Qué tribunal es competente para ratificar el internamiento?",
+    "options": [
+      "El del lugar del centro, Salamanca.",
+      "El del lugar de residencia, Segovia.",
+      "El que elija el responsable del centro.",
+      "El de la capital de la comunidad autónoma."
+    ],
+    "correct": 0,
+    "clave": "Art. 763 LEC: la regla general atribuye la autorización al tribunal del lugar de residencia de la persona, pero en los internamientos urgentes es competente el tribunal del lugar del centro. No hay elección del centro ni fuero de capital autonómica.",
+    "pagina": 31,
+    "cita": "En los urgentes es competente el tribunal del lugar del centro."
+  },
+  {
+    "id": "x-b6-6.4-01",
+    "apdo": "6.4",
+    "stem": "Marina presenta una demanda de reclamación de paternidad sin acompañar ningún indicio de los hechos en que la funda. ¿Qué hará el tribunal (art. 767 LEC)?",
+    "options": [
+      "Admitirla y ordenar de oficio la prueba biológica.",
+      "No admitirla, por falta de un principio de prueba.",
+      "Admitirla y requerirle para que aporte prueba en la vista.",
+      "Admitirla, porque en filiación rige la prueba de oficio."
+    ],
+    "correct": 1,
+    "clave": "Art. 767.1 LEC: no se admite la demanda de filiación sin un principio de prueba de los hechos en que se funda. La prueba de oficio y la biológica operan una vez admitida la demanda; no suplen este requisito de admisión.",
+    "pagina": 32,
+    "cita": "No se admite la demanda sin un principio de prueba de los hechos en que se funda."
+  },
+  {
+    "id": "x-b6-6.4-02",
+    "apdo": "6.4",
+    "stem": "Iniciado un proceso para determinar la paternidad de Hugo, se acredita que ya existe una sentencia firme que estableció una filiación contradictoria con la reclamada. ¿Qué procede?",
+    "options": [
+      "Dictar sentencia desestimatoria por cosa juzgada.",
+      "Suspender el proceso hasta que se revise la sentencia anterior.",
+      "Archivar el proceso.",
+      "Continuar, porque la demanda ya fue admitida."
+    ],
+    "correct": 2,
+    "clave": "Art. 764 LEC: se inadmite la demanda que pretenda determinar una filiación contradictoria con otra establecida por sentencia firme; y si esa sentencia se acredita una vez iniciado el proceso, se archiva. No se sigue hasta sentencia ni se suspende.",
+    "pagina": 32,
+    "cita": "Si esa sentencia se acredita una vez iniciado el proceso, se archiva."
+  },
+  {
+    "id": "x-b6-6.4-03",
+    "apdo": "6.4",
+    "stem": "Se quiere ejercitar una acción de reclamación de filiación que corresponde a Nora, de 9 años. ¿Quién puede ejercerla en su nombre (art. 765 LEC)?",
+    "options": [
+      "Solo su representante legal, con autorización judicial.",
+      "Solo el Ministerio Fiscal, por ser menor de edad.",
+      "Su representante legal o, subsidiariamente, un defensor judicial.",
+      "Indistintamente su representante legal o el Ministerio Fiscal."
+    ],
+    "correct": 3,
+    "clave": "Art. 765 LEC: si el hijo es menor, la acción la ejercen indistintamente su representante legal o el Ministerio Fiscal. No hay exclusividad de uno de ellos, ni se exige autorización judicial, ni se prevé el defensor judicial como subsidiario.",
+    "pagina": 32,
+    "cita": "si es menor, la ejercen indistintamente su representante legal o el Ministerio Fiscal."
+  },
+  {
+    "id": "x-b6-6.4-04",
+    "apdo": "6.4",
+    "stem": "En un proceso de reclamación de filiación, la actora pide alimentos provisionales a cargo del demandado y alega urgencia. Si el tribunal los acuerda sin más trámites, ¿qué sucede después (art. 768 LEC)?",
+    "options": [
+      "El LAJ cita a una comparecencia en los 10 días siguientes y el tribunal resuelve por auto.",
+      "El LAJ cita a una comparecencia en los 5 días siguientes y el tribunal resuelve por sentencia.",
+      "La medida queda firme y solo puede revisarse en la sentencia definitiva.",
+      "El LAJ da traslado escrito al demandado por 20 días y resuelve por decreto."
+    ],
+    "correct": 0,
+    "clave": "Art. 768 LEC: las medidas se adoptan por regla con audiencia; si hay urgencia, sin más trámites, y el LAJ cita a una comparecencia en los 10 días siguientes, tras la cual el tribunal resuelve por auto (no sentencia ni decreto). Puede no exigirse caución.",
+    "pagina": 32,
+    "cita": "si hay urgencia, sin más trámites, y el LAJ cita a una comparecencia en los 10 días siguientes, tras la cual el tribunal resuelve por auto."
+  },
+  {
+    "id": "x-b6-6.5-01",
+    "apdo": "6.5",
+    "stem": "Clara y Rubén tuvieron su último domicilio conyugal en Valencia. Ahora Clara vive en Madrid y Rubén en Sevilla. Clara quiere demandar el divorcio contencioso (no hay violencia sobre la mujer). ¿Qué tribunal es competente?",
+    "options": [
+      "A elección de Clara, el de Madrid o el de Sevilla.",
+      "A elección de Clara, el de Valencia o el de Sevilla.",
+      "Únicamente el de Valencia, último domicilio conyugal.",
+      "El que pacten los cónyuges entre los de Valencia, Madrid o Sevilla."
+    ],
+    "correct": 1,
+    "clave": "Art. 769 LEC: si los cónyuges residen en partidos distintos, el demandante elige entre el último domicilio del matrimonio y la residencia del demandado. El domicilio del actor solo opera en defecto de los anteriores, y la competencia territorial es imperativa: son nulos los pactos en contrario.",
+    "pagina": 33,
+    "cita": "Si residen en partidos distintos, a elección del demandante, el del último domicilio del matrimonio o el de residencia del demandado."
+  },
+  {
+    "id": "x-b6-6.5-02",
+    "apdo": "6.5",
+    "stem": "Marta y Jorge, casados hace dos años y con una hija de 8 años, quieren divorciarse de mutuo acuerdo ante notario. ¿Es posible?",
+    "options": [
+      "Sí, si la hija presta su consentimiento a las medidas que le afecten.",
+      "Sí, siempre que el convenio cuente con el informe favorable del Fiscal.",
+      "No: con una hija menor deben acudir al proceso judicial de la LEC.",
+      "No ante notario, pero sí mediante convenio regulador ante el LAJ."
+    ],
+    "correct": 2,
+    "clave": "Arts. 82 y 87 CC: la separación o el divorcio ante notario o LAJ solo caben sin hijos menores ni mayores con discapacidad con apoyos a cargo de los cónyuges y pasados 3 meses desde la boda. Con hijos menores, siempre por la LEC, también descartando la vía del LAJ. El consentimiento de los hijos se refiere a los mayores o emancipados sin ingresos propios.",
+    "pagina": 33,
+    "cita": "Sin hijos menores ni mayores con discapacidad con apoyos a su cargo, y pasados 3 meses desde la boda, los cónyuges pueden elegir"
+  },
+  {
+    "id": "x-b6-6.5-03",
+    "apdo": "6.5",
+    "stem": "En una separación de mutuo acuerdo tramitada ante el LAJ, este considera que uno de los acuerdos del convenio es gravemente perjudicial para uno de los cónyuges. ¿Qué hace?",
+    "options": [
+      "Lo advierte y da por terminado el procedimiento; solo queda acudir al tribunal.",
+      "Dicta decreto aprobando el resto del convenio y excluyendo solo ese acuerdo.",
+      "Remite las actuaciones al juez para que decida él sobre la validez de ese acuerdo.",
+      "Concede 10 días a los cónyuges para proponer un nuevo convenio."
+    ],
+    "correct": 0,
+    "clave": "Si el LAJ considera que algún acuerdo es dañoso o gravemente perjudicial, lo advierte y da por terminado el procedimiento; solo queda acudir al tribunal. No aprueba parcialmente ni remite al juez. Los 10 días para proponer otro convenio son propios del proceso consensual judicial (art. 777).",
+    "pagina": 34,
+    "cita": "Si el LAJ considera que algún acuerdo es dañoso o gravemente perjudicial, lo advierte y da por terminado el procedimiento: solo queda acudir al tribunal."
+  },
+  {
+    "id": "x-b6-6.5-04",
+    "apdo": "6.5",
+    "stem": "Admitida una petición de divorcio de mutuo acuerdo por el art. 777 LEC, Daniel no acude a ratificarse en el plazo previsto. ¿Qué ocurre?",
+    "options": [
+      "Se le cita de nuevo en 10 días, bajo apercibimiento de archivo.",
+      "Se archiva el procedimiento; queda abierta la vía contenciosa.",
+      "El proceso se transforma de oficio en contencioso.",
+      "Se tiene por ratificado tácitamente y se dicta sentencia."
+    ],
+    "correct": 1,
+    "clave": "Art. 777 LEC: la ratificación se hace por separado en los 3 días siguientes a la admisión; si alguno no se ratifica, se archiva y queda la vía contenciosa. No hay transformación de oficio ni ratificación tácita; los 10 días son para completar documentación insuficiente.",
+    "pagina": 34,
+    "cita": "Ratificación por separado en los 3 días siguientes a la admisión. Si alguno no se ratifica, archivo (queda la vía contenciosa)."
+  },
+  {
+    "id": "x-b6-6.5-05",
+    "apdo": "6.5",
+    "stem": "La sentencia de un divorcio de mutuo acuerdo con hijos menores aprueba íntegramente el convenio regulador presentado. ¿Quién puede recurrirla?",
+    "options": [
+      "Cualquiera de los cónyuges, en apelación sin efecto suspensivo.",
+      "Ninguna de las partes, porque es una sentencia de conformidad.",
+      "Los cónyuges y el Fiscal, en apelación con efecto suspensivo.",
+      "Solo el Ministerio Fiscal, en interés de los hijos."
+    ],
+    "correct": 3,
+    "clave": "Art. 777 LEC: cabe apelación, sin efecto suspensivo, contra la sentencia y contra el auto que se aparten del convenio; pero la sentencia o el auto que lo aprueben íntegramente solo puede recurrirlos el Ministerio Fiscal en interés de los hijos.",
+    "pagina": 34,
+    "cita": "La sentencia o el auto que aprueben íntegramente el convenio solo puede recurrirlos el Ministerio Fiscal en interés de los hijos."
+  },
+  {
+    "id": "x-b6-6.5-06",
+    "apdo": "6.5",
+    "stem": "Elena contrajo matrimonio con Víctor bajo miedo grave. ¿Quién está legitimado para pedir la nulidad por esa causa?",
+    "options": [
+      "Cualquiera de los cónyuges y el Ministerio Fiscal.",
+      "Cualquier tercero con interés legítimo y el Fiscal.",
+      "Solo Elena, como cónyuge que sufrió el vicio.",
+      "Elena y, tras su fallecimiento, sus herederos."
+    ],
+    "correct": 2,
+    "clave": "Art. 76 CC: en la nulidad por error, coacción o miedo grave solo está legitimado el cónyuge que sufrió el vicio. La legitimación amplia de los cónyuges, el Fiscal y los terceros con interés (art. 74 CC) es la regla general, que aquí no se aplica.",
+    "pagina": 34,
+    "cita": "por error, coacción o miedo grave, solo el cónyuge que sufrió el vicio (art. 76 CC)."
+  },
+  {
+    "id": "x-b6-6.5-07",
+    "apdo": "6.5",
+    "stem": "En un divorcio contencioso se discute la guarda de dos hijos de 10 y 13 años. ¿Cuándo deben ser oídos?",
+    "options": [
+      "El de 13, siempre; el de 10, si se estima necesario.",
+      "Ambos siempre, por tratarse de un proceso indisponible.",
+      "Solo si lo pide alguno de los progenitores o el Fiscal.",
+      "El de 13, si se estima necesario; el de 10, nunca."
+    ],
+    "correct": 0,
+    "clave": "Art. 770 LEC: los hijos menores de 12 años son oídos si se estima necesario y, a partir de 12 años, siempre. No depende de petición de parte, y el menor de 12 sí puede ser oído.",
+    "pagina": 34,
+    "cita": "Los menores de 12 años, si se estima necesario; a partir de 12 años, siempre."
+  },
+  {
+    "id": "x-b6-6.5-08",
+    "apdo": "6.5",
+    "stem": "El tribunal adoptó medidas provisionales previas a la demanda de separación que pidió Alicia. ¿Qué plazo tiene ella para presentar la demanda si quiere que las medidas subsistan?",
+    "options": [
+      "10 días desde la comparecencia.",
+      "20 días desde la notificación del auto.",
+      "2 meses desde su adopción.",
+      "30 días desde su adopción."
+    ],
+    "correct": 3,
+    "clave": "Art. 771 LEC: las medidas previas solo subsisten si se presenta la demanda en los 30 días siguientes a su adopción. Los 10 días son el plazo para la comparecencia (y para la prueba pendiente); el auto se dicta en 3 días y es irrecurrible.",
+    "pagina": 35,
+    "cita": "Las medidas solo subsisten si se presenta la demanda en los 30 días siguientes a su adopción."
+  },
+  {
+    "id": "x-b6-6.6-01",
+    "apdo": "6.6",
+    "stem": "El padre de Leo, trasladado ilícitamente a España por su madre, insta la restitución del menor por el cauce de los arts. 778 quáter y siguientes LEC. ¿En qué plazo deben resolverse ambas instancias?",
+    "options": [
+      "En un máximo de 3 meses desde la solicitud.",
+      "En un máximo de 6 semanas desde la solicitud.",
+      "En un máximo de 6 semanas por cada una de las instancias.",
+      "En un máximo de 20 días hábiles desde la admisión."
+    ],
+    "correct": 1,
+    "clave": "El proceso de restitución es urgente y preferente: ambas instancias en un máximo de 6 semanas desde la solicitud (no por instancia). Los 3 meses son el plazo de los procedimientos del art. 779 y los 20 días, el de resolución de la apelación.",
+    "pagina": 36,
+    "cita": "urgente y preferente; ambas instancias en un máximo de 6 semanas desde la solicitud."
+  },
+  {
+    "id": "x-b6-6.6-02",
+    "apdo": "6.6",
+    "stem": "Una menor retenida ilícitamente en España se encuentra en Ponferrada (provincia de León). ¿Qué tribunal es competente para el proceso de restitución?",
+    "options": [
+      "El de Ponferrada, partido judicial donde se halla la menor.",
+      "El del domicilio del presunto sustractor.",
+      "El de León, capital de provincia, con competencia en familia.",
+      "El de Madrid, por ser la sede de la Autoridad Central española."
+    ],
+    "correct": 2,
+    "clave": "Art. 778 quáter LEC: es competente el tribunal de la capital de provincia (o Ceuta o Melilla) con competencia en familia en cuya circunscripción se halle el menor; la competencia se examina de oficio. No el del lugar concreto ni el del sustractor ni el de la Autoridad Central.",
+    "pagina": 36,
+    "cita": "el tribunal de la capital de provincia, Ceuta o Melilla, con competencia en familia, en cuya circunscripción se halle el menor"
+  },
+  {
+    "id": "x-b6-6.6-03",
+    "apdo": "6.6",
+    "stem": "Admitida la demanda de restitución de un menor sustraído, ¿qué plazo se da al presunto sustractor para que comparezca con el menor y diga si accede o se opone?",
+    "options": [
+      "3 días.",
+      "5 días.",
+      "10 días.",
+      "24 horas."
+    ],
+    "correct": 0,
+    "clave": "Art. 778 quinquies LEC: se requiere al presunto sustractor para que en 3 días comparezca con el menor y diga si accede a la restitución o se opone. Las 24 horas son para resolver sobre la admisión y los 5 días, para celebrar la vista si hay oposición o rebeldía.",
+    "pagina": 36,
+    "cita": "Al presunto sustractor, para que en 3 días comparezca con el menor y diga si accede a la restitución o se opone."
+  },
+  {
+    "id": "x-b6-6.6-04",
+    "apdo": "6.6",
+    "stem": "La sentencia acuerda la restitución de Mateo a Francia. La madre, condenada, quiere recurrirla. ¿Qué recurso cabe?",
+    "options": [
+      "Reposición ante el mismo juez, que resuelve en 3 días.",
+      "Apelación sin efectos suspensivos, que se resuelve en 30 días.",
+      "Ninguno, dada la urgencia y preferencia del procedimiento.",
+      "Apelación con efectos suspensivos, resuelta en 20 días."
+    ],
+    "correct": 3,
+    "clave": "Art. 778 quinquies LEC: contra la sentencia solo cabe apelación, con efectos suspensivos y tramitación preferente, que debe resolverse en 20 días. No cabe reposición y sí hay recurso pese a la urgencia.",
+    "pagina": 36,
+    "cita": "Solo apelación, con efectos suspensivos y tramitación preferente; se resuelve en 20 días."
+  }
+]

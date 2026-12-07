@@ -1,0 +1,452 @@
+[
+  {
+    "id": "x-b7-7.1-01",
+    "apdo": "7.1",
+    "stem": "Lucía ha obtenido una sentencia firme que declara que es la propietaria de una finca rústica, sin condenar a la demandada a ninguna prestación. Su procurador le pregunta si debe presentar demanda ejecutiva. Según el artículo 521 LEC, ¿qué le contestará?",
+    "options": [
+      "Sí, toda sentencia firme estimatoria se ejecuta forzosamente a instancia de la parte vencedora.",
+      "No, la sentencia meramente declarativa no necesita ejecución; a lo sumo, inscripción registral.",
+      "Sí, pero solo cuando hayan transcurrido los 20 días del plazo de espera previsto en el art. 548.",
+      "No, porque el juez ordenará de oficio su ejecución al declararse firme la sentencia."
+    ],
+    "correct": 1,
+    "clave": "Art. 521 LEC: solo las sentencias de condena se ejecutan forzosamente; las meramente declarativas y las constitutivas no necesitan ejecución, a lo sumo inscripción registral. No toda sentencia estimatoria es de condena, el plazo de espera del art. 548 solo afecta a resoluciones de condena, y la ejecución nunca se inicia de oficio.",
+    "pagina": 50,
+    "cita": "Las meramente declarativas y las constitutivas no necesitan ejecución (art. 521 LEC); a lo sumo, inscripción registral."
+  },
+  {
+    "id": "x-b7-7.1-02",
+    "apdo": "7.1",
+    "stem": "Transcurridos dos meses desde la firmeza de la sentencia que condenó a Ramiro a pagar 12.000 €, el juez observa en otro asunto que Ramiro sigue sin pagar. ¿Puede el tribunal iniciar la ejecución?",
+    "options": [
+      "Sí, de oficio, porque la potestad jurisdiccional comprende hacer ejecutar lo juzgado.",
+      "Sí, de oficio, una vez que ha transcurrido el plazo de espera de 20 días.",
+      "No, la ejecución es rogada y solo se inicia por demanda ejecutiva del acreedor.",
+      "No, hasta que el LAJ requiera de pago a Ramiro y este no atienda el requerimiento."
+    ],
+    "correct": 2,
+    "clave": "Art. 549 LEC: por los principios dispositivo y de oportunidad, la ejecución es rogada; nunca se inicia de oficio, sino por demanda ejecutiva del acreedor. Que la potestad jurisdiccional incluya hacer ejecutar lo juzgado (art. 117.3 CE) o que haya pasado el plazo de espera no permite actuar de oficio, y no existe un requerimiento previo del LAJ que la sustituya.",
+    "pagina": 50,
+    "cita": "Consecuencia clave: la ejecución es rogada; nunca se inicia de oficio, sino por demanda ejecutiva del acreedor (art. 549)."
+  },
+  {
+    "id": "x-b7-7.2-01",
+    "apdo": "7.2",
+    "stem": "Una empresa de suministros quiere despachar ejecución directamente contra un cliente moroso. ¿Cuál de estos documentos NO es título ejecutivo según el artículo 517.2 LEC?",
+    "options": [
+      "La póliza intervenida, acompañada de la certificación de liquidación prevista en el art. 572.2.",
+      "La copia de la escritura pública matriz expedida con carácter ejecutivo.",
+      "Los títulos valor de obligaciones vencidas, confrontados con el libro talonario.",
+      "El documento privado de reconocimiento de deuda firmado por el cliente ante testigos."
+    ],
+    "correct": 3,
+    "clave": "Art. 517.2 LEC: rige el principio nulla executio sine titulo y la lista es taxativa. Póliza intervenida con certificación de liquidación (5.º), copia de escritura con carácter ejecutivo (4.º) y títulos valor de obligaciones vencidas confrontados (6.º) figuran en ella; un documento privado de reconocimiento de deuda, aunque haya testigos, no.",
+    "pagina": 50,
+    "cita": "Nulla executio sine titulo: el título es el fundamento de la ejecución. La lista del art. 517.2 es taxativa."
+  },
+  {
+    "id": "x-b7-7.2-02",
+    "apdo": "7.2",
+    "stem": "Una entidad financiera tiene frente a Gonzalo dos pólizas intervenidas vencidas, de 170 € y 190 € respectivamente. ¿Puede pedir el despacho de ejecución con base en ellas?",
+    "options": [
+      "No, porque cada póliza debe superar por sí sola el límite de 300 €.",
+      "Sí, porque el límite de 300 € puede alcanzarse sumando varios títulos.",
+      "No, porque los títulos extrajudiciales exigen una cantidad superior a 3.000 €.",
+      "Sí, porque los títulos extrajudiciales no están sujetos a límite de cuantía."
+    ],
+    "correct": 1,
+    "clave": "Art. 520 LEC: los títulos extrajudiciales (4.º a 7.º) solo permiten ejecución por cantidad determinada superior a 300 €, pero el límite puede alcanzarse sumando varios títulos (170 + 190 = 360 €). No se exige que cada título lo supere por separado, el límite no es de 3.000 € y sí existe un mínimo.",
+    "pagina": 51,
+    "cita": "en dinero, moneda extranjera convertible o cosa computable en dinero; el límite puede alcanzarse sumando varios títulos (art. 520)"
+  },
+  {
+    "id": "x-b7-7.2-03",
+    "apdo": "7.2",
+    "stem": "Tras un proceso de negociación previo a la vía judicial (MASC), Elvira y Fermín firman un acuerdo por el que él se compromete a pagarle 8.000 €. Según el artículo 13.2 de la LO 1/2025, ¿qué basta para que ese acuerdo tenga fuerza ejecutiva?",
+    "options": [
+      "Que lo firmen también los abogados de ambas partes y se protocolice ante el LAJ.",
+      "Que se eleve a escritura pública, o se homologue judicialmente cuando proceda.",
+      "Que se eleve a escritura pública y, además, se homologue por el tribunal competente.",
+      "Que el acuerdo se presente ante el juzgado dentro de los 20 días siguientes a su firma."
+    ],
+    "correct": 1,
+    "clave": "Art. 13.2 LO 1/2025: el acuerdo MASC tiene fuerza ejecutiva si cumple al menos uno de estos requisitos: elevado a escritura pública, homologado judicialmente cuando proceda o que conste en la certificación del art. 103 bis LH. Los requisitos son alternativos, no acumulativos; la firma de los abogados y la presentación en plazo no se mencionan.",
+    "pagina": 51,
+    "cita": "da fuerza ejecutiva al acuerdo MASC que cumpla al menos uno de estos requisitos: a) elevado a escritura pública; b) homologado judicialmente, cuando proceda"
+  },
+  {
+    "id": "x-b7-7.2-04",
+    "apdo": "7.2",
+    "stem": "Contra Leandro se despachó ejecución en 2020, dentro de plazo, por una sentencia firme de 2018. En 2026, con la ejecución aún en curso porque no se le han encontrado bienes, Leandro alega que la acción ejecutiva ha caducado al haber pasado más de cinco años. ¿Tiene razón?",
+    "options": [
+      "No, la caducidad de cinco años afecta al plazo para pedir el despacho, no a la ejecución iniciada.",
+      "Sí, salvo que el ejecutante haya pedido la averiguación patrimonial del deudor durante el último año.",
+      "Sí, la caducidad de cinco años extingue la ejecución, aunque esté ya iniciada.",
+      "No, porque la acción ejecutiva derivada de sentencia firme no está sujeta a caducidad."
+    ],
+    "correct": 0,
+    "clave": "Art. 518 LEC: la acción ejecutiva caduca a los 5 años, pero ese plazo afecta al plazo para pedir el despacho y no extingue la ejecución ya iniciada. Por eso no se extingue la ejecución en curso, no existe una excepción ligada a la averiguación patrimonial y sí hay plazo de caducidad para las sentencias.",
+    "pagina": 51,
+    "cita": "Caducidad de la acción ejecutiva: 5 años (art. 518). Afecta al plazo para pedir el despacho, no extingue la ejecución ya iniciada."
+  },
+  {
+    "id": "x-b7-7.3-01",
+    "apdo": "7.3",
+    "stem": "Un laudo arbitral dictado en Valencia condena a Teresa, domiciliada en Sevilla y con bienes en Córdoba, a pagar 40.000 €. ¿Qué tribunal es competente para la ejecución?",
+    "options": [
+      "La sección civil o única del Tribunal de Instancia de Valencia, lugar en que se dictó el laudo.",
+      "La sección civil o única del Tribunal de Instancia de Sevilla, domicilio de la ejecutada.",
+      "A elección del ejecutante, el de Sevilla, domicilio de la ejecutada, o el de Córdoba, donde hay bienes.",
+      "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de la Comunidad Valenciana."
+    ],
+    "correct": 0,
+    "clave": "Art. 545.2 LEC: para el laudo o el acuerdo de mediación es competente la sección civil o única del Tribunal de Instancia del lugar en que se dictó el laudo. Los fueros del domicilio del ejecutado y del lugar de los bienes son los de los demás títulos (art. 545.3), y el TSJ no ejecuta laudos.",
+    "pagina": 51,
+    "cita": "Sección civil o única del Tribunal de Instancia del lugar en que se dictó el laudo o se firmó el acuerdo (art. 545.2)."
+  },
+  {
+    "id": "x-b7-7.3-02",
+    "apdo": "7.3",
+    "stem": "En una póliza intervenida, Bruno, domiciliado en Burgos, pactó someterse a los tribunales de Madrid. La obligación debía cumplirse en León y Bruno tiene bienes embargables en Santander. ¿Ante qué tribunal NO podrá el banco pedir la ejecución?",
+    "options": [
+      "Ante el Tribunal de Instancia de Burgos, por ser el lugar del domicilio del ejecutado.",
+      "Ante el Tribunal de Instancia de León, lugar de cumplimiento de la obligación.",
+      "Ante el Tribunal de Instancia de Madrid, por la sumisión pactada en la póliza.",
+      "Ante el Tribunal de Instancia de Santander, donde hay bienes embargables."
+    ],
+    "correct": 2,
+    "clave": "Art. 545.3 LEC: para los demás títulos es competente el del domicilio del ejecutado y, a elección del ejecutante, el del lugar de cumplimiento o cualquier lugar donde haya bienes embargables; pero no cabe sumisión expresa ni tácita, por lo que el pacto a favor de Madrid no vale.",
+    "pagina": 51,
+    "cita": "No cabe sumisión expresa ni tácita (art. 545.3)."
+  },
+  {
+    "id": "x-b7-7.3-03",
+    "apdo": "7.3",
+    "stem": "Ya despachada la ejecución, Rosario, ejecutada, considera que el tribunal carece de competencia territorial. ¿Cómo puede hacerlo valer?",
+    "options": [
+      "Pidiendo al tribunal que examine de oficio su competencia antes de seguir adelante.",
+      "Mediante declinatoria en 5 días desde la primera notificación, tramitada por el art. 65.",
+      "Mediante recurso de apelación contra el auto de despacho, en 20 días desde su notificación.",
+      "Como motivo procesal de oposición, dentro de los 10 días del art. 559."
+    ],
+    "correct": 1,
+    "clave": "Arts. 546.2 y 547 LEC: despachada la ejecución ya no cabe control de oficio de la competencia; el ejecutado puede plantear declinatoria en 5 días desde la primera notificación, que se tramita por el art. 65. El auto de despacho no es recurrible (art. 551.4) y la falta de competencia no figura entre los motivos procesales de oposición del art. 559.",
+    "pagina": 51,
+    "cita": "en 5 días desde la primera notificación, que se tramita por el art. 65 (art. 547)."
+  },
+  {
+    "id": "x-b7-7.3-04",
+    "apdo": "7.3",
+    "stem": "Despachada ejecución dineraria contra Iñaki, hay que concretar los bienes a los que se extiende el despacho y ordenar su embargo. Según el reparto de funciones del artículo 545 LEC, ¿quién lo hace y en qué forma?",
+    "options": [
+      "El juez, mediante auto, porque forma parte de la orden general de ejecución.",
+      "El juez, mediante providencia, al no tratarse de una orden general de ejecución.",
+      "El LAJ, mediante diligencia de ordenación, por ser un acto de mero impulso procesal.",
+      "El LAJ, mediante decreto, porque se trata de determinar los bienes afectados."
+    ],
+    "correct": 3,
+    "clave": "Art. 545.4 a 7 LEC: el LAJ concreta los bienes a los que se extiende el despacho y adopta las medidas ejecutivas concretas; resuelve por decreto cuando determina los bienes o lo prevé la ley, y en lo demás por diligencia de ordenación. Al juez le corresponde por auto la orden general y despacho, la oposición a la ejecución definitiva y las tercerías de dominio.",
+    "pagina": 51,
+    "cita": "Resuelve por decreto cuando determina los bienes o lo prevé la ley"
+  },
+  {
+    "id": "x-b7-7.3-05",
+    "apdo": "7.3",
+    "stem": "Una sentencia firme condenó a Rubén a pagar 15.000 € a Celia. Celia descubre después que Sergio, que no fue parte en el pleito, era deudor solidario de esa misma deuda. ¿Puede dirigir contra Sergio la ejecución de la sentencia?",
+    "options": [
+      "Sí, porque los deudores solidarios responden de toda la deuda frente al acreedor común.",
+      "No, salvo que Rubén resulte insolvente y así lo declare el LAJ por decreto.",
+      "Sí, si aporta un documento fehaciente que acredite la solidaridad con Rubén.",
+      "No, con título judicial la ejecución solo puede dirigirse contra quienes fueron parte."
+    ],
+    "correct": 3,
+    "clave": "Art. 542 LEC: con título judicial o arbitral, la ejecución solo se despacha contra los deudores solidarios que fueron parte. La acreditación documental de la solidaridad solo sirve con títulos extrajudiciales, y la insolvencia de Rubén no cambia la regla.",
+    "pagina": 52,
+    "cita": "con título judicial o arbitral, solo contra los que fueron parte; con título extrajudicial, contra los que figuren en el título"
+  },
+  {
+    "id": "x-b7-7.4-01",
+    "apdo": "7.4",
+    "stem": "Tras un proceso monitorio en el que Hugo no formuló oposición, su acreedora quiere pedir ejecución por 1.800 €. ¿Necesita abogado y procurador para la ejecución?",
+    "options": [
+      "Sí, ambos, porque en la ejecución son siempre preceptivos para el ejecutante.",
+      "Solo procurador, porque la ejecución exige representación técnica en todo caso.",
+      "No, porque solo son preceptivos si la ejecución se despacha por más de 2.000 €.",
+      "No, porque en la ejecución nunca son preceptivos si el título no es una sentencia."
+    ],
+    "correct": 2,
+    "clave": "Art. 539.1 LEC: la regla general es que ejecutante y ejecutado actúan con abogado y procurador, pero en la ejecución de monitorio sin oposición, acuerdo de mediación o laudo solo son necesarios si la cantidad por la que se despacha ejecución supera 2.000 €. Con 1.800 € no son preceptivos.",
+    "pagina": 52,
+    "cita": "abogado y procurador solo si la cantidad por la que se despacha ejecución es superior a 2.000 €."
+  },
+  {
+    "id": "x-b7-7.4-02",
+    "apdo": "7.4",
+    "stem": "Fabiola, ejecutante, quiere que su procurador practique determinadas actuaciones materiales de la ejecución. Según el artículo 539.1 LEC, en su redacción por la LO 1/2025, ¿cómo se acuerda esa habilitación?",
+    "options": [
+      "A solicitud del ejecutante y a su costa, la acuerda el juez en el auto de despacho.",
+      "De oficio, la acuerda el LAJ en el decreto de concreción, a costa del ejecutado.",
+      "A solicitud del procurador, la acuerda el LAJ por diligencia de ordenación.",
+      "A solicitud del ejecutante, la acuerda el juez por providencia, con cargo a las costas."
+    ],
+    "correct": 0,
+    "clave": "Art. 539.1 y 551.2.6.º LEC: la delegación la pide el ejecutante y es a su costa; la acuerda el juez y se hace constar en el auto de despacho. No es de oficio ni del LAJ (que autoriza después cada acto concreto), ni se carga al ejecutado.",
+    "pagina": 53,
+    "cita": "(1) la delegación la pide el ejecutante y es a su costa; (2) la acuerda el juez en el auto de despacho"
+  },
+  {
+    "id": "x-b7-7.4-03",
+    "apdo": "7.4",
+    "stem": "El juez ha habilitado en el auto de despacho a Óscar, procurador del ejecutante, para practicar actuaciones materiales. Óscar quiere ahora requerir al deudor para que cumpla la condena de hacer. ¿Qué necesita además?",
+    "options": [
+      "Nada más: la habilitación del auto de despacho le permite actuar sin otro control.",
+      "La conformidad escrita del ejecutado, prestada ante el LAJ antes del requerimiento.",
+      "Una nueva providencia del juez que autorice expresamente ese requerimiento.",
+      "La autorización del LAJ para esa actuación concreta, porque hay un doble control."
+    ],
+    "correct": 3,
+    "clave": "Art. 539.1 LEC (LO 1/2025): además del acuerdo del juez en el auto de despacho, para cada actuación concreta se exige la autorización del LAJ (doble control); el manual advierte del riesgo de que el LAJ la deniegue después. No hace falta nueva resolución del juez ni conformidad del ejecutado.",
+    "pagina": 52,
+    "cita": "Para cada actuación concreta se exige además autorización del LAJ: hay doble control."
+  },
+  {
+    "id": "x-b7-7.4-04",
+    "apdo": "7.4",
+    "stem": "El ejecutado Matías considera que el procurador habilitado del ejecutante practicó incorrectamente la notificación del embargo de unas participaciones. ¿Cómo puede impugnar ese acto?",
+    "options": [
+      "Mediante recurso de reposición ante el juez y, después, recurso de apelación.",
+      "Mediante queja ante el Colegio de Procuradores, que resuelve por vía disciplinaria.",
+      "Mediante reposición ante el LAJ y, contra el decreto que la resuelve, revisión.",
+      "Mediante recurso directo de revisión ante el juez, con efectos suspensivos."
+    ],
+    "correct": 2,
+    "clave": "Art. 539.1 LEC: los actos del procurador habilitado se impugnan ante el LAJ por reposición (arts. 452 y 453) y, contra el decreto que la resuelve, cabe revisión. No se acude primero al juez ni a la vía colegial, y no hay revisión directa.",
+    "pagina": 53,
+    "cita": "los actos del procurador se impugnan ante el LAJ (reposición) y luego por revisión."
+  },
+  {
+    "id": "x-b7-7.4-05",
+    "apdo": "7.4",
+    "stem": "Noelia, procuradora habilitada del ejecutante, ha diligenciado el mandamiento de anotación preventiva de embargo. El registrador le comunica que hay un defecto. ¿Qué debe hacer Noelia?",
+    "options": [
+      "Informar al juzgado en 2 días hábiles.",
+      "Subsanar el defecto ante el registrador en 5 días.",
+      "Informar al juzgado en 10 días hábiles.",
+      "Pedir al LAJ un nuevo mandamiento en 3 días."
+    ],
+    "correct": 0,
+    "clave": "Art. 629.1 LEC: el procurador habilitado diligencia el mandamiento de anotación preventiva; el registrador le comunica la práctica o los defectos y él informa al juzgado en 2 días hábiles. Los demás plazos y actuaciones no los prevé la norma.",
+    "pagina": 53,
+    "cita": "el registrador le comunica la práctica o los defectos y él informa al juzgado en 2 días hábiles (art. 629.1)."
+  },
+  {
+    "id": "x-b7-7.4-06",
+    "apdo": "7.4",
+    "stem": "En una ejecución se han embargado varios bienes muebles. Según la LEC vigente, ¿qué función puede asumir el Colegio de Procuradores del lugar de la ejecución?",
+    "options": [
+      "Ser designado entidad especializada para la realización de los bienes (art. 641).",
+      "Ser nombrado depositario por el LAJ, si tiene un servicio adecuado (art. 626.4).",
+      "Autorizar cada actuación concreta del procurador habilitado por el juez.",
+      "Resolver la reposición contra los actos del procurador habilitado."
+    ],
+    "correct": 1,
+    "clave": "Art. 626.4 LEC: el LAJ puede nombrar depositario a los Colegios de Procuradores del lugar de la ejecución con servicio adecuado. Error frecuente: el art. 641 está hoy sin contenido, de modo que la realización por entidad especializada ya no es modalidad autónoma. Autorizar los actos del procurador y resolver la reposición contra ellos corresponde al LAJ.",
+    "pagina": 53,
+    "cita": "el LAJ puede nombrar depositario a los Colegios de Procuradores del lugar de la ejecución que tengan un servicio adecuado."
+  },
+  {
+    "id": "x-b7-7.5-01",
+    "apdo": "7.5",
+    "stem": "La sentencia firme condena a Damián a pagar 23.000 €, pero la demanda ejecutiva pide que se despache ejecución por 30.000 € de principal. ¿Qué hará el tribunal?",
+    "options": [
+      "Despachará por 30.000 €, y Damián podrá alegar la pluspetición en su escrito de oposición.",
+      "Controlará de oficio la congruencia entre lo pedido y el título antes de despachar.",
+      "Dará traslado a Damián por 15 días para que alegue lo que estime oportuno.",
+      "Remitirá a las partes al proceso declarativo para fijar la cantidad debida."
+    ],
+    "correct": 1,
+    "clave": "Arts. 551 y 552 LEC: el tribunal despacha por auto solo si concurre, entre otros presupuestos, la congruencia entre lo pedido y el título, que controla de oficio: no se puede pedir 30.000 € si el título condena a 23.000 €. El despacho es sin audiencia del deudor (el traslado de 15 días es solo para cláusulas abusivas) y no hay remisión al declarativo.",
+    "pagina": 54,
+    "cita": "congruencia entre lo pedido y el título (no se puede pedir 30.000 € si el título condena a 23.000 €)"
+  },
+  {
+    "id": "x-b7-7.5-02",
+    "apdo": "7.5",
+    "stem": "Un banco pide ejecución contra Amparo, consumidora, con base en una escritura de préstamo. Antes de despachar, el tribunal advierte una posible cláusula abusiva. ¿Qué debe hacer?",
+    "options": [
+      "Despachar la ejecución sin oír a nadie y dejar la cuestión para la oposición.",
+      "Denegar el despacho y remitir al banco al proceso declarativo que corresponda por la cuantía.",
+      "Dar 10 días solo a Amparo para que formule oposición por cláusulas abusivas.",
+      "Dar 15 días a las partes y, si aprecia la abusividad, resolver en consecuencia."
+    ],
+    "correct": 3,
+    "clave": "Arts. 552.1 y 561.2 LEC: el despacho es sin audiencia del deudor, salvo que el tribunal aprecie posibles cláusulas abusivas en contratos con consumidores: da 15 días a las partes y, si las aprecia, declara improcedente la ejecución o la despacha sin aplicarlas. El traslado es a ambas partes, no solo a la ejecutada, y no se remite automáticamente al declarativo.",
+    "pagina": 54,
+    "cita": "da 15 días a las partes y, si las aprecia, declara improcedente la ejecución o la despacha sin aplicarlas"
+  },
+  {
+    "id": "x-b7-7.5-03",
+    "apdo": "7.5",
+    "stem": "El tribunal ha denegado por auto el despacho de la ejecución pedida por Ignacio, y el auto ha devenido firme. ¿Qué puede hacer Ignacio para cobrar?",
+    "options": [
+      "Presentar una nueva demanda ejecutiva con el mismo título, corrigiendo los defectos.",
+      "Pedir al LAJ que revise la denegación mediante recurso directo de revisión.",
+      "Acudir al proceso declarativo, salvo que lo impida la cosa juzgada.",
+      "Nada, porque la denegación firme extingue definitivamente su crédito."
+    ],
+    "correct": 2,
+    "clave": "Art. 552.3 LEC: la denegación se recurre por apelación directa (reposición previa potestativa); firme, no cabe nueva ejecución con el mismo título, pero queda el proceso declarativo, salvo cosa juzgada. El crédito no se extingue y la revisión es para decretos del LAJ.",
+    "pagina": 54,
+    "cita": "Firme la denegación, no cabe nueva ejecución con el mismo título; queda el proceso declarativo, salvo cosa juzgada (art. 552.3)."
+  },
+  {
+    "id": "x-b7-7.5-04",
+    "apdo": "7.5",
+    "stem": "Tres días después de la firmeza de una sentencia que condena a Pablo al desahucio por falta de pago de la renta, el arrendador presenta demanda ejecutiva. ¿Debe el tribunal esperar al transcurso del plazo de 20 días del artículo 548 LEC?",
+    "options": [
+      "Sí, porque el plazo de espera vincula al tribunal en toda ejecución de resoluciones procesales.",
+      "Sí, y además la demanda presentada antes de ese plazo debe inadmitirse por prematura.",
+      "No, porque el plazo de espera solo rige para la ejecución de laudos arbitrales y acuerdos de mediación.",
+      "No, porque el plazo de espera no rige en la ejecución de condenas de desahucio por falta de pago."
+    ],
+    "correct": 3,
+    "clave": "Arts. 548 y 549.4 LEC: el plazo de espera de 20 días vincula al tribunal (no al acreedor, que puede presentar la demanda antes), pero no rige en la ejecución de condenas de desahucio por falta de pago o por expiración del plazo. Tampoco es cierto que solo afecte a laudos y mediación: también a resoluciones procesales.",
+    "pagina": 54,
+    "cita": "No rige en la ejecución de condenas de desahucio por falta de pago o por expiración del plazo (art. 549.4)."
+  },
+  {
+    "id": "x-b7-7.5-05",
+    "apdo": "7.5",
+    "stem": "A Victoria le notifican el auto que despacha ejecución contra ella y el decreto del LAJ que acuerda el embargo de su cuenta corriente. ¿Qué medios de impugnación tiene frente a cada resolución?",
+    "options": [
+      "Contra el auto, ningún recurso, sin perjuicio de la oposición; contra el decreto, revisión directa sin efectos suspensivos.",
+      "Contra el auto, apelación directa con reposición previa potestativa; contra el decreto, reposición ante el LAJ con efectos suspensivos.",
+      "Contra el auto, reposición ante el juez que lo dictó; contra el decreto, revisión directa ante el juez con efectos suspensivos.",
+      "Contra el auto, ningún recurso ni oposición; contra el decreto, reposición y después apelación."
+    ],
+    "correct": 0,
+    "clave": "Art. 551.4 y 5 LEC: contra el auto de despacho no cabe recurso, sin perjuicio de la oposición a la ejecución; contra el decreto de concreción del LAJ (dictado el mismo día o el siguiente hábil) cabe recurso directo de revisión, sin efectos suspensivos. La apelación directa es para el auto que deniega el despacho.",
+    "pagina": 54,
+    "cita": "Cabe recurso directo de revisión, sin efectos suspensivos (art. 551.5)."
+  },
+  {
+    "id": "x-b7-7.6-01",
+    "apdo": "7.6",
+    "stem": "A Joaquín le notificaron el lunes el auto que despacha ejecución contra él por una sentencia firme. ¿De qué plazo dispone para formular oposición?",
+    "options": [
+      "5 días desde la notificación del auto de despacho.",
+      "10 días desde la notificación del auto de despacho.",
+      "20 días desde la notificación del auto de despacho.",
+      "10 días desde la notificación del decreto de embargo."
+    ],
+    "correct": 1,
+    "clave": "Arts. 556.1 y 557.1 LEC: la oposición se formula en 10 días desde la notificación del auto que despacha ejecución. Los 5 días son de la declinatoria, del traslado por defectos procesales o de la impugnación de la oposición de fondo; el cómputo no parte del decreto.",
+    "pagina": 54,
+    "cita": "Plazo: 10 días desde la notificación del auto que despacha ejecución (arts. 556.1 y 557.1)."
+  },
+  {
+    "id": "x-b7-7.6-02",
+    "apdo": "7.6",
+    "stem": "Se ha despachado ejecución contra Marisa con base en una sentencia firme de condena dineraria. ¿Cuál de estos motivos de fondo puede alegar en su oposición?",
+    "options": [
+      "La compensación con un crédito líquido que tiene frente al ejecutante.",
+      "La prescripción de la deuda reconocida en la sentencia.",
+      "Un pacto para evitar la ejecución que conste en documento público.",
+      "La quita o espera concedida por el ejecutante en documento privado."
+    ],
+    "correct": 2,
+    "clave": "Art. 556 LEC: frente a títulos judiciales, arbitrales y de mediación solo cabe alegar pago o cumplimiento documentalmente justificado, caducidad de la acción ejecutiva y pactos y transacciones para evitar la ejecución que consten en documento público. Compensación, prescripción y quita o espera son motivos propios de los títulos extrajudiciales (art. 557).",
+    "pagina": 55,
+    "cita": "Pago o cumplimiento documentalmente justificado; caducidad de la acción ejecutiva (5 años); pactos y transacciones para evitar la ejecución que consten en documento público."
+  },
+  {
+    "id": "x-b7-7.6-03",
+    "apdo": "7.6",
+    "stem": "Ernesto se opone, alegando pago documentado, a la ejecución despachada contra él con base en una escritura pública de préstamo. ¿Qué efecto tiene su oposición sobre la ejecución?",
+    "options": [
+      "No la suspende, como ocurre con toda oposición a la ejecución.",
+      "La suspende, y lo acuerda el juez por auto.",
+      "La suspende, y lo acuerda el LAJ por diligencia de ordenación.",
+      "La suspende solo si Ernesto presta caución suficiente para responder de los daños."
+    ],
+    "correct": 2,
+    "clave": "Art. 557.2 LEC: la oposición frente a títulos extrajudiciales suspende la ejecución, y lo acuerda el LAJ por diligencia de ordenación, sin necesidad de caución. La que no suspende es la oposición frente a títulos judiciales, arbitrales y de mediación (art. 556.2).",
+    "pagina": 55,
+    "cita": "Suspende la ejecución: lo acuerda el LAJ — por diligencia de ordenación (art. 557.2)."
+  },
+  {
+    "id": "x-b7-7.6-04",
+    "apdo": "7.6",
+    "stem": "La ejecutada Pilar se opone alegando que el ejecutante no ha acreditado la representación con que demanda, defecto que es subsanable. ¿Cómo se tramita?",
+    "options": [
+      "Traslado al ejecutante por 5 días y, si el defecto es subsanable, 10 días para subsanar.",
+      "Traslado al ejecutante por 10 días y, si el defecto es subsanable, otros 5 días para que lo subsane.",
+      "Se resuelve junto con el fondo, previa vista, en el auto que pone fin a la oposición.",
+      "Auto inmediato que deja sin efecto la ejecución, con costas al ejecutante."
+    ],
+    "correct": 0,
+    "clave": "Arts. 559 y 560 LEC: primero se resuelven los defectos procesales con traslado al ejecutante por 5 días; si el defecto es subsanable, se dan 10 días para subsanar, y solo si no es subsanable o no se subsana se dicta auto que deja sin efecto la ejecución con costas al ejecutante. No se difiere al fondo.",
+    "pagina": 55,
+    "cita": "Primero los defectos procesales: traslado al ejecutante por 5 días. Si el defecto es subsanable, se dan 10 días para subsanar"
+  },
+  {
+    "id": "x-b7-7.6-05",
+    "apdo": "7.6",
+    "stem": "En la oposición de fondo formulada por Rodrigo, ejecutado, la cuestión no puede resolverse con documentos y se ha convocado vista. Rodrigo no comparece. ¿Qué consecuencia tiene?",
+    "options": [
+      "Se le tiene por desistido de la oposición.",
+      "Se celebra la vista y el tribunal resuelve con lo que conste en autos.",
+      "Se suspende la vista y se le cita de nuevo por una sola vez.",
+      "Se estima la oposición si el ejecutante no la impugnó en plazo."
+    ],
+    "correct": 0,
+    "clave": "Art. 560 LEC: impugnada la oposición de fondo (5 días), si la cuestión no puede resolverse con documentos cabe vista; si el ejecutado no comparece, se le tiene por desistido. No se resuelve con lo actuado ni se le vuelve a citar.",
+    "pagina": 55,
+    "cita": "Si la cuestión no puede resolverse con documentos, cabe vista; si el ejecutado no comparece, se le tiene por desistido (art. 560)."
+  },
+  {
+    "id": "x-b7-7.6-06",
+    "apdo": "7.6",
+    "stem": "El auto que resuelve la oposición estima la de Encarna, declara que no procede la ejecución y alza los embargos. El ejecutante apela. ¿Qué puede pedir para no perder la garantía de los bienes embargados?",
+    "options": [
+      "Que se mantengan los embargos, prestando caución.",
+      "Que se suspenda la ejecución del auto, sin necesidad de caución, por haber apelado.",
+      "Nada, porque el alzamiento de embargos es inmediato y no admite excepción.",
+      "Que se mantengan los embargos, siempre que la ejecutada consienta."
+    ],
+    "correct": 0,
+    "clave": "Art. 561.4 LEC: la apelación no suspende si el auto es desestimatorio; si es estimatorio, el ejecutante puede pedir que se mantengan los embargos prestando caución. No es automático ni depende del consentimiento de la ejecutada.",
+    "pagina": 55,
+    "cita": "Si es estimatorio, el ejecutante puede pedir que se mantengan los embargos prestando caución (art. 561.4)."
+  },
+  {
+    "id": "x-b7-7.7-01",
+    "apdo": "7.7",
+    "stem": "En una ejecución por sentencia firme, el LAJ dicta un decreto que, según el ejecutado Anselmo, contradice lo dispuesto en el título ejecutivo. ¿Qué recursos tiene Anselmo?",
+    "options": [
+      "Reposición ante el LAJ y, desestimada, revisión ante el juez.",
+      "Nulidad de actuaciones, en todo caso.",
+      "Solo revisión, sin ulterior recurso.",
+      "Revisión y, si se desestima, apelación."
+    ],
+    "correct": 3,
+    "clave": "Art. 563 LEC: por infracción del título, contra resolución del tribunal cabe reposición y apelación, y contra resolución del LAJ, revisión y, desestimada, apelación (con posible suspensión del acto prestando caución). La reposición ante el LAJ es para diligencias de ordenación por infracción procesal (art. 562), y la nulidad solo si se trata de una nulidad.",
+    "pagina": 55,
+    "cita": "contra resolución del tribunal, reposición y apelación; contra resolución del LAJ, revisión y, desestimada, apelación."
+  },
+  {
+    "id": "x-b7-7.7-02",
+    "apdo": "7.7",
+    "stem": "Ejecutante y ejecutado, que están negociando un aplazamiento del pago, solicitan de común acuerdo la suspensión de la ejecución en la que ya hay bienes embargados. ¿Qué ocurrirá?",
+    "options": [
+      "Se suspende, pero se alzan los embargos para facilitar el pago voluntario.",
+      "No puede suspenderse, porque solo cabe en los casos previstos en la ley.",
+      "Se suspende solo si el ejecutado presta caución por el importe de lo reclamado.",
+      "Se suspende y se mantienen los embargos y medidas de garantía."
+    ],
+    "correct": 3,
+    "clave": "Arts. 565 a 569 LEC: la ejecución solo se suspende en los casos previstos en la ley o si lo acuerdan todas las partes, y en la suspensión se mantienen los embargos y medidas de garantía. La caución se exige en supuestos legales concretos (p. ej., revisión o rescisión de sentencia dictada en rebeldía, art. 566), no cuando la suspensión es acordada por todas las partes.",
+    "pagina": 55,
+    "cita": "Solo en los casos previstos en la ley o si lo acuerdan todas las partes. Se mantienen los embargos y medidas de garantía."
+  }
+]

@@ -1,0 +1,2537 @@
+[
+ {
+  "id": "x-b4-4.1-01",
+  "apdo": "4.1",
+  "stem": "Marta presenta una solicitud de jurisdicción voluntaria en una materia que podía plantear tanto por esta vía como por la contenciosa. Días después, su abogado le aconseja que el asunto se tramite como proceso contencioso. ¿Qué puede hacer Marta?",
+  "options": [
+   "Pedir al LAJ que transforme el expediente en proceso contencioso, conservando lo actuado.",
+   "No puede pedir la transformación: la elección entre ambas vías se hace al principio.",
+   "Pedir la transformación al Juez, que la acordará si no ha habido aún comparecencia.",
+   "Formular ella misma oposición, lo que convierte siempre el expediente en contencioso."
+  ],
+  "correct": 1,
+  "clave": "En las materias que admiten ambas vías, el interesado elige al principio; una vez presentada la solicitud no puede pedir la transformación de una en otra. Ni el LAJ ni el Juez pueden acordarla a petición suya, y la oposición, como regla, no hace contencioso el expediente (art. 17.3 LJV).",
+  "pagina": 14,
+  "cita": "una vez presentada la solicitud no puede pedir la transformación de una en otra."
+ },
+ {
+  "id": "x-b4-4.1-02",
+  "apdo": "4.1",
+  "stem": "¿Qué reforma introdujo en la Ley de Jurisdicción Voluntaria el capítulo de declaraciones judiciales sobre hechos pasados (arts. 80 bis a 80 quinquies)?",
+  "options": [
+   "La Ley 8/2021, de apoyo a las personas con discapacidad.",
+   "La Ley 4/2023, para la igualdad de las personas trans.",
+   "La Ley 20/2022, de Memoria Democrática.",
+   "La LO 8/2021, de protección de la infancia frente a la violencia."
+  ],
+  "correct": 2,
+  "clave": "La Ley 20/2022 (Memoria Democrática) añadió los arts. 80 bis a 80 quinquies LJV. La Ley 8/2021 introdujo el expediente de medidas de apoyo (art. 42 bis); la Ley 4/2023, los expedientes sobre la mención registral del sexo; la LO 8/2021, el derecho del menor a ser escuchado.",
+  "pagina": 14,
+  "cita": "Ley 20/2022 (Memoria Democrática): nuevo capítulo de declaraciones judiciales sobre hechos pasados (arts. 80 bis a 80 quinquies)."
+ },
+ {
+  "id": "x-b4-4.2-01",
+  "apdo": "4.2",
+  "stem": "Se tramita ante el Tribunal de Instancia un expediente de jurisdicción voluntaria que afecta al estado civil de una persona, y el precepto que lo regula no indica quién debe resolverlo. Según el artículo 2 LJV, ¿a quién corresponde la decisión de fondo?",
+  "options": [
+   "Al LAJ, a quien corresponden siempre el impulso y la dirección del expediente.",
+   "Al Juez, por tratarse de un expediente que afecta al estado civil.",
+   "Al LAJ, salvo que algún interesado formule oposición, en cuyo caso al Juez.",
+   "Al Juez o al LAJ, según elija el solicitante en su escrito inicial."
+  ],
+  "correct": 1,
+  "clave": "Art. 2 LJV: si la ley no dice quién resuelve, decide el Juez los expedientes que afecten al interés público, al estado civil, a la tutela de normas sustantivas, a actos de disposición de derechos o a menores y personas con discapacidad; el resto, el LAJ. El impulso es siempre del LAJ, pero no la decisión; ni la oposición ni la elección del solicitante determinan el órgano.",
+  "pagina": 15,
+  "cita": "Si la ley no dice quién resuelve, decide el Juez los expedientes que afecten: a) al interés público; b) al estado civil"
+ },
+ {
+  "id": "x-b4-4.2-02",
+  "apdo": "4.2",
+  "stem": "Ernesto y Clara pactan por escrito que cualquier expediente de jurisdicción voluntaria entre ellos se tramitará ante el Tribunal de Instancia de Segovia, distinto del que fija la LJV para ese expediente. ¿Qué valor tiene ese pacto?",
+  "options": [
+   "Ninguno: en jurisdicción voluntaria no cabe sumisión expresa ni tácita.",
+   "Es válido como sumisión expresa, igual que en el juicio ordinario.",
+   "Es válido solo si el expediente no afecta a menores ni al estado civil.",
+   "Es válido si el LAJ lo acepta al examinar de oficio su competencia."
+  ],
+  "correct": 0,
+  "clave": "Art. 2 LJV: la competencia territorial es la que fija el precepto de cada expediente y no cabe sumisión expresa ni tácita. No hay excepciones por materia, y el control de oficio del LAJ (art. 16) sirve precisamente para remitir el expediente al órgano territorialmente competente.",
+  "pagina": 14,
+  "cita": "Territorial: la que fija el precepto de cada expediente. No cabe sumisión expresa ni tácita."
+ },
+ {
+  "id": "x-b4-4.2-03",
+  "apdo": "4.2",
+  "stem": "Mientras se tramita un expediente de jurisdicción voluntaria promovido por Andrés, otra interesada acredita que ya ha presentado una demanda contenciosa con idéntico objeto. Según el artículo 6 LJV, ¿qué sucede con el expediente?",
+  "options": [
+   "Se suspende hasta que recaiga sentencia firme en el proceso contencioso.",
+   "Continúa, porque fue el primero en iniciarse, y se archiva la demanda.",
+   "Se acumula al proceso contencioso y ambos se resuelven en una sola sentencia.",
+   "Se archiva y se remiten las actuaciones al tribunal del proceso contencioso."
+  ],
+  "correct": 3,
+  "clave": "Art. 6 LJV: no puede iniciarse ni continuarse el expediente si sobre el mismo objeto se sigue un proceso jurisdiccional; acreditada la demanda, se archiva y se remiten las actuaciones (prevalece el proceso contencioso). La suspensión se reserva al proceso que solo puede afectar al expediente; la prioridad temporal rige entre expedientes, y los expedientes no son acumulables a procesos contenciosos.",
+  "pagina": 15,
+  "cita": "acreditada la demanda, se archiva y se remiten las actuaciones al tribunal del proceso. Prevalece el proceso contencioso."
+ },
+ {
+  "id": "x-b4-4.2-04",
+  "apdo": "4.2",
+  "stem": "En un expediente de jurisdicción voluntaria promovido por Nuria, uno de los interesados propone y obtiene la declaración de un perito. Salvo que la ley disponga otra cosa, ¿quién soporta los gastos de esa pericial?",
+  "options": [
+   "Nuria, porque todos los gastos del expediente corren a cargo del solicitante.",
+   "El interesado que propuso la prueba pericial.",
+   "Nuria y los interesados por partes iguales, al no haber condena en costas.",
+   "El interesado cuya posición resulte desestimada en la resolución final."
+  ],
+  "correct": 1,
+  "clave": "Art. 7 LJV: los gastos del expediente son a cargo del solicitante, salvo que la ley disponga otra cosa, pero los de testigos y peritos corren a cargo de quien los propuso. No hay reparto por mitad ni criterio de vencimiento.",
+  "pagina": 15,
+  "cita": "Gastos: a cargo del solicitante, salvo que la ley disponga otra cosa; los de testigos y peritos, a cargo de quien los propuso."
+ },
+ {
+  "id": "x-b4-4.3-01",
+  "apdo": "4.3",
+  "stem": "Al examinar la solicitud de un expediente de jurisdicción voluntaria presentada por Gonzalo, el LAJ advierte que falta la identificación de varios interesados. Según el artículo 16 LJV, ¿cómo debe actuar?",
+  "options": [
+   "Dar a Gonzalo 10 días para subsanar; si no lo hace, dar cuenta al Juez para que inadmita.",
+   "Admitir la solicitud y requerir la identificación en la comparecencia.",
+   "Dar a Gonzalo 5 días para subsanar; si no lo hace, tener por no presentada la solicitud y archivar.",
+   "Archivar de inmediato la solicitud, sin perjuicio de que Gonzalo pueda presentarla de nuevo."
+  ],
+  "correct": 2,
+  "clave": "Art. 16 LJV: ante defectos u omisiones se concede un plazo de 5 días para subsanar; si no se subsana, se tiene por no presentada la solicitud y se archiva. No son 10 días, no se difiere a la comparecencia y no cabe el archivo sin trámite de subsanación.",
+  "pagina": 16,
+  "cita": "Defectos u omisiones: plazo de 5 días para subsanar; si no se subsana, se tiene por no presentada la solicitud y se archiva."
+ },
+ {
+  "id": "x-b4-4.3-02",
+  "apdo": "4.3",
+  "stem": "Admitida la solicitud de Irene, el LAJ cita a comparecencia a los demás interesados porque deben ser oídos y hay prueba que practicar. Según el artículo 17 LJV, ¿con qué antelación mínima debe hacerse la citación?",
+  "options": [
+   "Al menos 15 días, advirtiendo que acudan con sus medios de prueba.",
+   "Al menos 5 días, advirtiendo que acudan con sus medios de prueba.",
+   "Al menos 10 días, que es también el plazo del informe escrito del Fiscal.",
+   "Al menos 30 días, que es el plazo máximo para celebrar la comparecencia."
+  ],
+  "correct": 0,
+  "clave": "Art. 17 LJV: la citación se hace con al menos 15 días de antelación. Los 5 días son el plazo de oposición desde la citación, los 10 días el del informe escrito del Fiscal y los 30 días el plazo para celebrar la comparecencia desde la admisión.",
+  "pagina": 16,
+  "cita": "La citación se hace con al menos 15 días de antelación, advirtiendo que acudan con sus medios de prueba."
+ },
+ {
+  "id": "x-b4-4.3-03",
+  "apdo": "4.3",
+  "stem": "Citado a comparecencia en un expediente cuya regulación específica no prevé nada sobre la oposición, Rubén quiere oponerse a lo solicitado por su hermana. ¿En qué plazo debe hacerlo y qué efecto tiene su oposición?",
+  "options": [
+   "En 10 días desde la citación; el expediente se archiva y queda abierta la vía contenciosa.",
+   "En 5 días desde la citación; el expediente se transforma en un juicio verbal.",
+   "En la propia comparecencia; el Juez decide si el expediente pasa a ser contencioso.",
+   "En 5 días desde la citación; no hace contencioso el expediente ni impide que continúe."
+  ],
+  "correct": 3,
+  "clave": "Art. 17.3 LJV: la oposición se formula en los 5 días siguientes a la citación y no hace contencioso el expediente ni impide que continúe, salvo que la ley lo prevea (adopción, remoción de tutor o curador, inventario controvertido, fijación de plazo...). El archivo es propio del expediente de medidas de apoyo, no la regla general.",
+  "pagina": 17,
+  "cita": "Oposición: en los 5 días siguientes a la citación. No hace contencioso el expediente ni impide que continúe, salvo que la ley lo prevea."
+ },
+ {
+  "id": "x-b4-4.3-04",
+  "apdo": "4.3",
+  "stem": "El día de la comparecencia de un expediente de jurisdicción voluntaria acude uno de los interesados citados, pero no comparece Begoña, la solicitante. Según el artículo 18 LJV, ¿qué ocurre?",
+  "options": [
+   "Se celebra el acto y el expediente continúa, porque el impulso es de oficio.",
+   "Se suspende el acto y se cita de nuevo a Begoña dentro de los 5 días siguientes.",
+   "Se archiva el expediente, teniendo a Begoña por desistida.",
+   "Se tiene el expediente por intentado sin efecto y queda abierta la vía contenciosa."
+  ],
+  "correct": 2,
+  "clave": "Art. 18 LJV: la incomparecencia del solicitante produce el archivo, teniéndolo por desistido; si falta otro citado, el acto se celebra y el expediente continúa. Tener el acto por intentado es el efecto de la incomparecencia del requerido en la conciliación, no aplicable aquí.",
+  "pagina": 17,
+  "cita": "Incomparecencia del solicitante: archivo, teniéndolo por desistido. Si falta otro citado, el acto se celebra y el expediente continúa."
+ },
+ {
+  "id": "x-b4-4.3-05",
+  "apdo": "4.3",
+  "stem": "En un expediente de jurisdicción voluntaria, pese al impulso de oficio, ninguno de los interesados realiza actividad alguna desde la última notificación. Según el artículo 21.1 LJV en su texto vigente, ¿cuándo se tiene por abandonado y quién lo declara?",
+  "options": [
+   "A los 3 meses; lo declara el Juez por auto, recurrible en apelación.",
+   "A los 6 meses; lo declara el LAJ por decreto, recurrible solo en revisión.",
+   "A los 2 años; lo declara el LAJ por decreto, recurrible en reposición.",
+   "A los 6 meses; lo declara el Juez por auto, recurrible en reposición."
+  ],
+  "correct": 1,
+  "clave": "Art. 21 LJV: el expediente caduca si no hay actividad de los interesados en 6 meses desde la última notificación; lo declara el LAJ y contra el decreto solo cabe revisión. Los 3 meses son un error del Módulo 4 que los apuntes señalan expresamente; el plazo legal vigente es de 6 meses.",
+  "pagina": 17,
+  "cita": "no hay actividad de los interesados en 6 meses desde la última notificación. La declara el LAJ; contra el decreto, solo revisión."
+ },
+ {
+  "id": "x-b4-4.3-06",
+  "apdo": "4.3",
+  "stem": "El Juez dicta auto que resuelve definitivamente un expediente de jurisdicción voluntaria. Héctor, interesado que se considera perjudicado, quiere recurrirlo; la ley especial no dice nada sobre los efectos del recurso. ¿Qué recurso procede y con qué efecto?",
+  "options": [
+   "Apelación, sin efecto suspensivo.",
+   "Revisión ante el mismo Juez, con efecto suspensivo.",
+   "Apelación, con efecto suspensivo.",
+   "Reposición ante el mismo Juez, sin efecto suspensivo."
+  ],
+  "correct": 0,
+  "clave": "Art. 20 LJV: contra las resoluciones definitivas del Juez cabe apelación por cualquier interesado perjudicado, sin efecto suspensivo salvo que la ley disponga otra cosa. La revisión procede contra las definitivas del LAJ y la reposición contra las interlocutorias.",
+  "pagina": 17,
+  "cita": "Apelación, por cualquier interesado que se considere perjudicado. Sin efecto suspensivo, salvo que la ley disponga otra cosa"
+ },
+ {
+  "id": "x-b4-4.4-01",
+  "apdo": "4.4",
+  "stem": "Samuel, de 17 años, no puede casarse por razón de edad y quiere reconocer como hijo suyo a un bebé, cuyo reconocimiento necesita aprobación judicial. El niño vive en Cáceres y Samuel en Badajoz. ¿Qué tribunal es competente y es necesaria postulación?",
+  "options": [
+   "El de Badajoz, domicilio del progenitor que reconoce, con abogado y procurador.",
+   "El de Cáceres, domicilio del reconocido, con abogado pero sin procurador.",
+   "El de Badajoz, domicilio del progenitor que reconoce, sin abogado ni procurador.",
+   "El de Cáceres, domicilio del reconocido, sin abogado ni procurador."
+  ],
+  "correct": 3,
+  "clave": "Arts. 23 y ss. LJV: es competente el tribunal del domicilio del reconocido (o su residencia en España); solo si no lo hay, el del progenitor que reconoce. El expediente no requiere abogado ni procurador.",
+  "pagina": 18,
+  "cita": "Competencia: tribunal del domicilio del reconocido (o residencia en España); si no, el del progenitor que reconoce."
+ },
+ {
+  "id": "x-b4-4.4-02",
+  "apdo": "4.4",
+  "stem": "Leo, de 15 años, que vive con su madre en Logroño, necesita ejercitar una acción contra su padre, con quien tiene intereses contrapuestos; la madre tiene también interés opuesto al suyo. Según los artículos 27 y ss. LJV, ¿quién nombra al defensor judicial?",
+  "options": [
+   "El Juez del domicilio del padre, previa habilitación de Leo para comparecer en juicio.",
+   "El LAJ del tribunal del domicilio o residencia de Leo, sin abogado ni procurador.",
+   "El Juez del domicilio de Leo, con intervención preceptiva de abogado y procurador.",
+   "El Ministerio Fiscal, que asume definitivamente la representación de Leo."
+  ],
+  "correct": 1,
+  "clave": "Arts. 27 a 32 LJV: el defensor judicial lo nombra el LAJ del tribunal del domicilio o residencia del menor (o del que conozca del asunto), sin abogado ni procurador y sin habilitación previa para litigar contra los progenitores. El Fiscal solo asume la representación hasta el nombramiento.",
+  "pagina": 19,
+  "cita": "Competencia: el LAJ del tribunal del domicilio o residencia del menor o persona con discapacidad, o del que conozca del asunto."
+ },
+ {
+  "id": "x-b4-4.4-03",
+  "apdo": "4.4",
+  "stem": "En un expediente de adopción, los progenitores biológicos del menor sostienen que su asentimiento es necesario y no prestarlo debe impedir la adopción. Según la LJV, ¿qué deben hacer?",
+  "options": [
+   "Formular oposición en los 5 días siguientes a la citación, y el Juez resolverá en la comparecencia.",
+   "Recurrir en apelación el auto de adopción, con efecto suspensivo.",
+   "Presentar demanda en 15 días; el LAJ declarará contencioso el expediente (art. 781 LEC).",
+   "Presentar demanda en 20 días; el Juez suspenderá el expediente hasta la sentencia."
+  ],
+  "correct": 2,
+  "clave": "Arts. 33 a 42 LJV: si los progenitores pretenden que su asentimiento es necesario deben presentar demanda en 15 días; el LAJ declara contencioso el expediente, que sigue por el art. 781 LEC. Sin demanda en plazo, el LAJ da por terminado el trámite y no cabe reclamación posterior. La apelación contra el auto de adopción no tiene efecto suspensivo.",
+  "pagina": 19,
+  "cita": "Si los progenitores pretenden que su asentimiento es necesario, deben presentar demanda en 15 días"
+ },
+ {
+  "id": "x-b4-4.4-04",
+  "apdo": "4.4",
+  "stem": "En el expediente de provisión de medidas judiciales de apoyo promovido para Aurelio, este se opone a recibir cualquier tipo de apoyo. Según el artículo 42 bis LJV, ¿qué ocurre?",
+  "options": [
+   "Se pone fin al expediente; el juez puede adoptar medidas provisionales hasta 30 días si no se presenta antes la demanda.",
+   "El expediente continúa, porque la oposición no lo convierte en contencioso, y el juez resuelve por auto en los 5 días siguientes a la comparecencia.",
+   "El LAJ declara contencioso el expediente, que continúa por los trámites del juicio verbal.",
+   "Se pone fin al expediente; el juez puede adoptar medidas provisionales por un máximo de 3 meses mientras se prepara la demanda contenciosa."
+  ],
+  "correct": 0,
+  "clave": "Art. 42 bis LJV: la oposición de la persona a cualquier apoyo (o del Fiscal o de un interesado) pone fin al expediente; el juez puede adoptar medidas provisionales durante un máximo de 30 días si no se presenta antes la demanda contenciosa. Es una excepción a la regla de que la oposición no impide continuar, y no hay conversión en juicio verbal.",
+  "pagina": 20,
+  "cita": "pone fin al expediente; el juez puede adoptar medidas provisionales durante un máximo de 30 días si no se presenta antes la demanda contenciosa."
+ },
+ {
+  "id": "x-b4-4.4-05",
+  "apdo": "4.4",
+  "stem": "Gregorio cree que su tío Fermín, viudo y sin hijos ni hermanos, necesita una medida judicial de apoyo estable. ¿Puede Gregorio promover el expediente de provisión de medidas de apoyo del artículo 42 bis LJV?",
+  "options": [
+   "Sí, como pariente colateral en tercer grado, con abogado y procurador.",
+   "Sí, porque cualquier persona está legitimada para iniciar este expediente ante el tribunal de la residencia.",
+   "No; solo puede instarlo el Ministerio Fiscal, sin que nadie más pueda siquiera poner los hechos en su conocimiento.",
+   "No está legitimado, pero puede comunicar los hechos al Fiscal, que iniciará el expediente."
+  ],
+  "correct": 3,
+  "clave": "Art. 42 bis LJV: están legitimados el Fiscal, la propia persona, su cónyuge no separado o pareja asimilable, descendientes, ascendientes o hermanos. El sobrino no lo está, pero cualquier persona puede comunicar los hechos al Fiscal, que inicia el expediente. La legitimación no es exclusiva del Fiscal.",
+  "pagina": 20,
+  "cita": "Cualquier persona puede comunicar los hechos al Fiscal, y las autoridades y funcionarios deben hacerlo; en ambos casos el Fiscal inicia el expediente."
+ },
+ {
+  "id": "x-b4-4.4-06",
+  "apdo": "4.4",
+  "stem": "Tomás ha sido nombrado tutor de su sobrina menor y quiere excusarse alegando una causa que ya existía cuando fue designado. Según el artículo 50 LJV, ¿en qué plazo debe hacerlo?",
+  "options": [
+   "En cualquier momento, siempre que exista una persona que pueda sustituirle.",
+   "Dentro de 10 días desde la firmeza de la resolución que le nombra.",
+   "Dentro de 15 días desde que conoce el nombramiento.",
+   "Dentro de 30 días desde que acepta el cargo ante el LAJ."
+  ],
+  "correct": 2,
+  "clave": "Art. 50 LJV: la excusa se presenta dentro de 15 días desde que se conoce el nombramiento. Solo si la causa es sobrevenida puede alegarse en cualquier momento (salvo personas jurídicas) si hay sustituto. Mientras se tramita, sigue obligado a ejercer el cargo.",
+  "pagina": 20,
+  "cita": "Excusa (art. 50): dentro de 15 días desde que conoce el nombramiento"
+ },
+ {
+  "id": "x-b4-4.4-07",
+  "apdo": "4.4",
+  "stem": "Una aeronave desaparece sin que se encuentren restos identificables. La hermana de uno de los pasajeros quiere instar la declaración de fallecimiento por siniestro conforme al artículo 194.2 CC. ¿Quién está legitimado para instarla?",
+  "options": [
+   "Solo el Ministerio Fiscal.",
+   "La hermana, como pariente consanguínea hasta el cuarto grado.",
+   "Cualquier interesado, con abogado y procurador.",
+   "El cónyuge no separado o, en su defecto, los herederos."
+  ],
+  "correct": 0,
+  "clave": "Arts. 67 y ss. LJV: en general están legitimados el Fiscal, el cónyuge o pareja, los parientes consanguíneos hasta el cuarto grado y quien tenga derechos sobre los bienes; pero la declaración de fallecimiento por siniestro de nave o aeronave (art. 194.2 y 3 CC) solo puede instarla el Fiscal. Además, no se exige abogado ni procurador.",
+  "pagina": 21,
+  "cita": "La declaración de fallecimiento por siniestro de nave o aeronave (art. 194.2 y 3 CC) solo a instancia del Fiscal."
+ },
+ {
+  "id": "x-b4-4.5-01",
+  "apdo": "4.5",
+  "stem": "Alberto, domiciliado en Soria, quiere casarse con su sobrina Elena, que reside en Zamora. ¿Cómo puede obtener la dispensa del impedimento de parentesco?",
+  "options": [
+   "Ante el LAJ del domicilio de Alberto, que resuelve por decreto, con abogado.",
+   "Ante el Juez del domicilio o residencia de cualquiera de los dos, sin abogado ni procurador.",
+   "Ante el encargado del Registro Civil, porque el parentesco de tercer grado no es dispensable judicialmente.",
+   "Ante el Juez de Zamora, residencia de la contrayente, con intervención preceptiva del Fiscal."
+  ],
+  "correct": 1,
+  "clave": "Arts. 81 a 84 LJV: son dispensables la muerte dolosa del cónyuge o pareja y el parentesco de tercer grado entre colaterales (tío y sobrina). Es competente el tribunal del domicilio o residencia de cualquiera de los contrayentes, sin abogado ni procurador; resuelve el Juez (el LAJ solo expide testimonio) y el Fiscal interviene en la dispensa de muerte dolosa.",
+  "pagina": 22,
+  "cita": "Dispensa de los impedimentos de muerte dolosa del cónyuge o pareja y de parentesco de tercer grado entre colaterales (art. 48 CC)."
+ },
+ {
+  "id": "x-b4-4.5-02",
+  "apdo": "4.5",
+  "stem": "Los padres de Lucas, que ejercen conjuntamente la patria potestad por así haberlo fijado la sentencia de divorcio dictada en Valladolid, discrepan sobre su colegio. Lucas vive ahora con su madre en Palencia. ¿Qué tribunal es competente para el expediente de desacuerdo?",
+  "options": [
+   "El de Palencia, domicilio actual del hijo.",
+   "El del domicilio del progenitor que inicie el expediente, a su elección.",
+   "El de Valladolid, que fijó judicialmente el ejercicio conjunto.",
+   "El de Palencia o el de Valladolid, a elección del progenitor solicitante."
+  ],
+  "correct": 2,
+  "clave": "Arts. 85 y ss. LJV: es competente el tribunal del domicilio o residencia del hijo; pero si el ejercicio conjunto se fijó judicialmente, el que lo fijó. No hay fuero electivo ni fuero del progenitor solicitante.",
+  "pagina": 23,
+  "cita": "Tribunal del domicilio o residencia del hijo; si el ejercicio conjunto se fijó judicialmente, el que lo fijó."
+ },
+ {
+  "id": "x-b4-4.5-03",
+  "apdo": "4.5",
+  "stem": "Paloma quiere promover un expediente de jurisdicción voluntaria porque su marido se niega injustificadamente a autorizar un acto de disposición onerosa sobre un bien ganancial. Tras la LO 1/2025, ¿debe acreditar algo antes de presentar la solicitud?",
+  "options": [
+   "No, porque la jurisdicción voluntaria nunca está sujeta al requisito de procedibilidad de los MASC.",
+   "Solo si el acto supera 6.000 €, en cuyo caso debe acreditar también la intervención de abogado.",
+   "Sí, que ha intentado un MASC, pues en este expediente es requisito de procedibilidad.",
+   "Sí, el informe previo del Ministerio Fiscal, porque afecta a bienes comunes."
+  ],
+  "correct": 2,
+  "clave": "LO 1/2025: la jurisdicción voluntaria no está sujeta, como regla, a los MASC, pero el expediente de desacuerdo conyugal y administración de gananciales es la excepción: hay que acreditar haber intentado un MASC. El umbral de 6.000 € afecta a la postulación, no al MASC, y el Fiscal solo interviene si hay menores o personas con discapacidad.",
+  "pagina": 23,
+  "cita": "En este expediente sí se exige, como requisito de procedibilidad, acreditar haber intentado un MASC antes de la solicitud."
+ },
+ {
+  "id": "x-b4-4.6-01",
+  "apdo": "4.6",
+  "stem": "Los herederos de Ricardo solicitan la remoción del albacea que este designó en testamento, por mala gestión. En el expediente de albaceazgo de la LJV, ¿quién resuelve esta petición?",
+  "options": [
+   "El LAJ, que resuelve todas las cuestiones del albaceazgo, incluida la remoción.",
+   "El notario del último domicilio del causante.",
+   "El LAJ, salvo que algún heredero se oponga a la remoción, en cuyo caso el Juez.",
+   "El Juez, porque solo la renuncia y la prórroga corresponden al LAJ."
+  ],
+  "correct": 3,
+  "clave": "Arts. 91 y ss. LJV: en el albaceazgo (renuncia, prórroga, remoción, rendición de cuentas y autorización de actos de disposición) decide el Juez, salvo la renuncia y la prórroga del plazo, que resuelve el LAJ. La remoción, por tanto, es del Juez.",
+  "pagina": 23,
+  "cita": "Decide el Juez, salvo la renuncia y la prórroga, que resuelve el LAJ"
+ },
+ {
+  "id": "x-b4-4.6-02",
+  "apdo": "4.6",
+  "stem": "Varios herederos y legatarios de Pilar quieren pedir judicialmente el nombramiento de un contador-partidor dativo conforme al artículo 1057 CC. ¿Qué requisito de legitimación deben cumplir y quién decide?",
+  "options": [
+   "Representar al menos el 50 % del haber hereditario; tramita y decide el LAJ.",
+   "Representar al menos dos tercios del haber hereditario; decide el Juez.",
+   "Representar al menos el 50 % del haber hereditario; decide el Juez por auto.",
+   "Basta que lo pida cualquier heredero; tramita y decide el LAJ."
+  ],
+  "correct": 0,
+  "clave": "Art. 1057 CC y arts. 91 y ss. LJV: la designación del contador-partidor dativo se pide por herederos y legatarios que representen al menos el 50 % del haber; la tramita y decide el LAJ (también puede designarlo el notario). La disconformidad de un interesado no cierra el expediente.",
+  "pagina": 23,
+  "cita": "Designación (art. 1057 CC: a petición de herederos y legatarios que representen al menos el 50 % del haber)"
+ },
+ {
+  "id": "x-b4-4.6-03",
+  "apdo": "4.6",
+  "stem": "Fallece en Sevilla, donde tenía su último domicilio, el abuelo de Iker, de 10 años, que vive con sus padres en Bilbao. Los padres quieren repudiar la herencia en nombre de Iker. Tras la LO 1/2025, ¿ante qué tribunal deben solicitar la autorización?",
+  "options": [
+   "Ante el de Sevilla, último domicilio del causante.",
+   "Ante el de Bilbao, lugar de residencia del menor.",
+   "Ante un notario de Sevilla, pues la repudiación es competencia notarial.",
+   "Ante el de Sevilla o el de Bilbao, a elección de los padres."
+  ],
+  "correct": 1,
+  "clave": "Arts. 91 a 95 LJV: los progenitores necesitan autorización para repudiar en nombre de hijos menores de 16 años. La regla general es el tribunal del último domicilio del causante, pero tras la LO 1/2025, si el llamado es un menor o persona con discapacidad, es competente el tribunal del lugar donde residan estos. Lo que es notarial es la declaración de herederos abintestato, no esta autorización.",
+  "pagina": 24,
+  "cita": "LO 1/2025: si el llamado es un menor o persona con discapacidad, el tribunal del lugar donde residan estos."
+ },
+ {
+  "id": "x-b4-4.7-01",
+  "apdo": "4.7",
+  "stem": "Pablo, consumidor domiciliado en Valencia, contrató una reforma con una empresa domiciliada en Madrid, dejando el plazo de ejecución a voluntad de esta. Quiere que se fije judicialmente el plazo (art. 1128 CC). ¿Ante qué tribunal puede promover el expediente?",
+  "options": [
+   "Solo ante el de Madrid, domicilio del deudor.",
+   "Solo ante el de Valencia, domicilio del acreedor consumidor.",
+   "Ante el de Madrid o, a su elección, el de Valencia.",
+   "Ante el del lugar donde deba ejecutarse la reforma."
+  ],
+  "correct": 2,
+  "clave": "Art. 96 LJV: es competente el tribunal del domicilio del deudor; si el acreedor es consumidor y el deudor un empresario, también el del domicilio del acreedor, a su elección. El lugar de cumplimiento es el fuero del ofrecimiento de pago y consignación.",
+  "pagina": 24,
+  "cita": "si el acreedor es consumidor y el deudor un empresario, también el del domicilio del acreedor, a su elección."
+ },
+ {
+  "id": "x-b4-4.7-02",
+  "apdo": "4.7",
+  "stem": "Tras acreditar el ofrecimiento de pago rechazado y el anuncio de la consignación, Daniel consigna judicialmente la cantidad adeudada a su acreedora. ¿Qué plazo concede el LAJ a los interesados para retirar la cosa o alegar?",
+  "options": [
+   "5 días.",
+   "15 días.",
+   "20 días.",
+   "10 días."
+  ],
+  "correct": 3,
+  "clave": "Arts. 98 y 99 LJV: el LAJ notifica a los interesados para que en 10 días retiren la cosa o aleguen. Los 5 días son el plazo que tiene después el promotor para instar la devolución o el mantenimiento (y el acreedor para pronunciarse sobre la devolución).",
+  "pagina": 24,
+  "cita": "El LAJ notifica a los interesados para que en 10 días retiren la cosa o aleguen."
+ },
+ {
+  "id": "x-b4-4.7-03",
+  "apdo": "4.7",
+  "stem": "En un expediente de consignación, la acreedora no retira la cosa; el promotor, Óscar, pide que se mantenga y el Tribunal declara que la consignación está bien hecha. ¿Qué consecuencias tiene?",
+  "options": [
+   "Se entrega la cosa a la acreedora, se cancela la obligación y los gastos son de la acreedora.",
+   "Se entrega la cosa a la acreedora, se cancela la obligación y los gastos son de Óscar.",
+   "La obligación subsiste hasta que la acreedora retire la cosa, y los gastos se reparten.",
+   "Se devuelve lo consignado a Óscar y la acreedora pierde su preferencia."
+  ],
+  "correct": 0,
+  "clave": "Arts. 98 y 99 LJV: si la consignación se declara bien hecha, se entrega la cosa y se cancela la obligación; los gastos son del acreedor si se acepta o se declara bien hecha, y del promotor si es improcedente o la retira. La pérdida de preferencia del acreedor se produce cuando autoriza la devolución.",
+  "pagina": 24,
+  "cita": "Gastos: del acreedor si se acepta o se declara bien hecha; del promotor si es improcedente o la retira."
+ },
+ {
+  "id": "x-b4-4.8-01",
+  "apdo": "4.8",
+  "stem": "En un expediente de deslinde de una finca no inscrita promovido por Jacinta, de los tres colindantes citados uno no comparece y otro se opone al acto. ¿Cómo afecta esto al deslinde?",
+  "options": [
+   "Se archiva todo el expediente, porque cualquier oposición pone fin al deslinde.",
+   "Se suspende hasta que comparezca el colindante ausente y el opositor presente su demanda contenciosa.",
+   "Se archiva solo respecto del lindero del opositor; la incomparecencia no suspende el deslinde.",
+   "El expediente se hace contencioso y continúa por el juicio verbal respecto de todos."
+  ],
+  "correct": 2,
+  "clave": "Arts. 100 a 107 LJV: la incomparecencia de un colindante no suspende el deslinde; si uno se opone, se archiva el expediente solo respecto de su lindero. No hay archivo total ni conversión en juicio verbal.",
+  "pagina": 24,
+  "cita": "La incomparecencia de un colindante no suspende el deslinde; si uno se opone, se archiva solo respecto de su lindero."
+ },
+ {
+  "id": "x-b4-4.8-02",
+  "apdo": "4.8",
+  "stem": "Elena, usufructuaria dispensada de fianza y sin autorización del nudo propietario, quiere reclamar y cobrar un crédito vencido que forma parte del usufructo. ¿Ante quién debe solicitar la autorización y con qué postulación?",
+  "options": [
+   "Ante el tribunal del domicilio del deudor del crédito, con abogado.",
+   "Ante el tribunal de su último domicilio o residencia, sin abogado ni procurador.",
+   "Ante el registrador de la propiedad, si el crédito está garantizado con hipoteca.",
+   "Ante el tribunal del domicilio del nudo propietario, con abogado y procurador."
+  ],
+  "correct": 1,
+  "clave": "Arts. 100 y ss. LJV: la autorización al usufructuario para reclamar y cobrar créditos vencidos se pide al tribunal del último domicilio o residencia del solicitante, sin abogado ni procurador. Si se autoriza el cobro, debe informar periódicamente.",
+  "pagina": 24,
+  "cita": "Tribunal del último domicilio o residencia del solicitante; sin abogado ni procurador."
+ },
+ {
+  "id": "x-b4-4.9-01",
+  "apdo": "4.9",
+  "stem": "Rosario, domiciliada en Granada, quiere vender en subasta voluntaria un local de su propiedad situado en Almería, fuera de cualquier procedimiento de apremio. ¿Qué tribunal es competente y necesita abogado y procurador?",
+  "options": [
+   "El de Granada, su domicilio, con abogado y procurador.",
+   "El de Almería, lugar del inmueble, con abogado pero sin procurador.",
+   "El de Granada o el de Almería, a su elección, sin abogado ni procurador.",
+   "El de Almería, lugar del inmueble, sin abogado ni procurador."
+  ],
+  "correct": 3,
+  "clave": "Arts. 108 y ss. LJV: es competente el tribunal del domicilio del titular, pero para inmuebles el del lugar donde radiquen. No se exige abogado ni procurador.",
+  "pagina": 25,
+  "cita": "Tribunal del domicilio del titular (si son varios, cualquiera); para inmuebles, el del lugar donde radiquen."
+ },
+ {
+  "id": "x-b4-4.9-02",
+  "apdo": "4.9",
+  "stem": "En una subasta voluntaria electrónica, la mejor postura cubre el tipo mínimo fijado y el solicitante no se reservó la facultad de aprobar el remate. ¿Quién aprueba el remate y en qué forma?",
+  "options": [
+   "El Juez, por auto, previa audiencia del solicitante por 3 días.",
+   "El LAJ, por decreto, a favor del mejor postor.",
+   "El notario, mediante acta de adjudicación inscribible.",
+   "El LAJ, por diligencia de ordenación, recurrible en reposición."
+  ],
+  "correct": 1,
+  "clave": "Arts. 108 a 111 LJV: la subasta se celebra en el Portal de Subastas del BOE bajo la responsabilidad del LAJ, que aprueba el remate por decreto a favor del mejor postor si cubre el tipo mínimo, salvo que el solicitante se reservara aprobarlo (vista por 3 días). El testimonio del decreto es título inscribible.",
+  "pagina": 25,
+  "cita": "El LAJ aprueba el remate por decreto a favor del mejor postor si cubre el tipo mínimo"
+ },
+ {
+  "id": "x-b4-4.10-01",
+  "apdo": "4.10",
+  "stem": "Fermín, socio de una sociedad limitada, quiere que se convoque la junta general que los administradores se niegan a convocar. ¿Quién es competente para tramitar el expediente de convocatoria?",
+  "options": [
+   "El LAJ, con competencia compartida con el registrador mercantil.",
+   "Exclusivamente el Juez de la Sección de lo Mercantil.",
+   "Exclusivamente el registrador mercantil del domicilio social de la sociedad.",
+   "El notario del domicilio social, en exclusiva."
+  ],
+  "correct": 0,
+  "clave": "Arts. 112 y ss. LJV: la convocatoria de juntas generales (como la de la asamblea de obligacionistas o los títulos valores sustraídos o extraviados) está a cargo del LAJ, con competencia compartida con los registradores mercantiles. Otros expedientes, como la disolución judicial de sociedades, sí corresponden al Juez de la Sección de lo Mercantil.",
+  "pagina": 25,
+  "cita": "A cargo del LAJ, con competencia compartida con los registradores mercantiles: convocatoria de juntas generales o de la asamblea de obligacionistas"
+ },
+ {
+  "id": "x-b4-4.10-02",
+  "apdo": "4.10",
+  "stem": "ALFA, S.A. quiere promover un expediente de jurisdicción voluntaria para obtener la disolución judicial de una sociedad de la que es socia. Nadie ha anunciado oposición. ¿Necesita abogado y procurador?",
+  "options": [
+   "No, salvo que algún interesado formule oposición en el plazo de 5 días.",
+   "Solo abogado, porque el procurador no es preceptivo en jurisdicción voluntaria.",
+   "Sí, abogado y procurador en todo caso, como en los siete expedientes mercantiles.",
+   "Solo si el capital social de la sociedad cuya disolución se pide supera 6.000 €."
+  ],
+  "correct": 2,
+  "clave": "Arts. 112 y ss. LJV: en los expedientes mercantiles de exhibición de libros, convocatoria de juntas, nombramiento de liquidador, auditor o interventor, reducción de capital, disolución judicial, asamblea de obligacionistas y títulos valores, son siempre preceptivos abogado y procurador, haya o no oposición y sin umbral económico.",
+  "pagina": 27,
+  "cita": "fijación de plazo con oposición de más de 2.000 €; y los siete expedientes mercantiles."
+ },
+ {
+  "id": "x-b4-4.11-01",
+  "apdo": "4.11",
+  "stem": "Ramiro, domiciliado en Cuenca, quiere intentar una conciliación con una sociedad domiciliada en Madrid que tiene una sucursal abierta en Cuenca. La cuantía supera 6.000 €. ¿Ante quién puede presentar la solicitud?",
+  "options": [
+   "Solo ante el LAJ del Tribunal de Instancia de Madrid, domicilio del requerido.",
+   "Ante el Juez de Paz de Cuenca, por tener allí su domicilio Ramiro.",
+   "Ante el notario de Cuenca, en exclusiva, por ser el requerido persona jurídica.",
+   "Ante el LAJ del Tribunal de Instancia de Madrid o, también, el de Cuenca."
+  ],
+  "correct": 3,
+  "clave": "Arts. 139 y ss. LJV: es competente el LAJ del Tribunal de Instancia del domicilio del requerido; si este es persona jurídica, también el del domicilio del solicitante si allí tiene delegación, sucursal u oficina. Los Jueces de Paz solo conocen, en su caso, de cuantías inferiores a 6.000 € no mercantiles.",
+  "pagina": 25,
+  "cita": "Si el requerido es persona jurídica, también el del domicilio del solicitante si allí tiene delegación, sucursal u oficina."
+ },
+ {
+  "id": "x-b4-4.11-02",
+  "apdo": "4.11",
+  "stem": "Celia promueve un acto de conciliación contra su antiguo socio, pero el día señalado no comparece ni alega justa causa, mientras que el requerido sí acude. ¿Qué consecuencia tiene su incomparecencia?",
+  "options": [
+   "La conciliación se tiene por intentada sin efecto, a efectos de la demanda posterior.",
+   "Se la tiene por desistida y puede ser condenada a indemnizar al requerido.",
+   "Se celebra el acto con el requerido y se levanta acta sin avenencia.",
+   "Se señala nuevo acto dentro de los 5 días siguientes."
+  ],
+  "correct": 1,
+  "clave": "Arts. 139 y ss. LJV: si no comparece el solicitante sin justa causa, se le tiene por desistido y puede ser condenado a indemnizar al requerido. Tener la conciliación por intentada es el efecto de la incomparecencia del requerido, y el nuevo señalamiento en 5 días solo procede si se acredita justa causa.",
+  "pagina": 25,
+  "cita": "Si no comparece el solicitante sin justa causa: se le tiene por desistido y puede ser condenado a indemnizar al requerido"
+ },
+ {
+  "id": "x-b4-4.11-03",
+  "apdo": "4.11",
+  "stem": "Tras alcanzar una avenencia en un acto de conciliación, Valeria considera que dio su consentimiento por error. ¿Qué puede hacer contra lo convenido?",
+  "options": [
+   "Ejercitar la acción de nulidad por las causas que invalidan los contratos, en 15 días desde la conciliación.",
+   "Recurrir en revisión el decreto del LAJ que aprobó la avenencia, en 5 días.",
+   "Ejercitar la acción de nulidad en 20 días desde la conciliación, cuyo ejercicio no suspende la ejecución de lo convenido.",
+   "Oponerse en la ejecución alegando el error, dentro de los 10 días siguientes al despacho."
+  ],
+  "correct": 0,
+  "clave": "Arts. 139 y ss. LJV: contra lo convenido solo cabe la acción de nulidad por las causas que invalidan los contratos, en 15 días desde la conciliación, y su ejercicio suspende la ejecución. No cabe recurso contra la avenencia ni el plazo es de 20 días.",
+  "pagina": 26,
+  "cita": "Contra lo convenido solo cabe la acción de nulidad por las causas que invalidan los contratos, en 15 días desde la conciliación"
+ },
+ {
+  "id": "x-b4-4.11-04",
+  "apdo": "4.11",
+  "stem": "Sergio quiere intentar un acto de conciliación ante el LAJ antes de reclamar a su Ayuntamiento una cantidad por unas obras. ¿Es admisible la conciliación?",
+  "options": [
+   "Sí, siempre que la cuantía reclamada al Ayuntamiento no supere los 6.000 €.",
+   "Sí, pero solo ante el Juez de Paz del término municipal.",
+   "No, porque no se admite la conciliación en asuntos de las Administraciones públicas.",
+   "Sí, aunque la incomparecencia del Ayuntamiento no producirá efecto alguno sobre la reclamación."
+  ],
+  "correct": 2,
+  "clave": "Arts. 139 y ss. LJV: no se admite la conciliación en asuntos de menores o personas con discapacidad con medidas de apoyo, del Estado y demás Administraciones públicas, de responsabilidad civil de jueces y magistrados, ni en materias no susceptibles de transacción, cualquiera que sea la cuantía o el órgano.",
+  "pagina": 25,
+  "cita": "No se admite en asuntos de menores o personas con discapacidad con medidas de apoyo, del Estado y demás Administraciones públicas"
+ },
+ {
+  "id": "x-b4-4.12-01",
+  "apdo": "4.12",
+  "stem": "Inés, madre de un menor, necesita autorización judicial para vender un piso de su hijo valorado en 90.000 €. ¿Qué regla de postulación se aplica a su solicitud?",
+  "options": [
+   "Abogado y procurador son siempre preceptivos desde la solicitud, por superar el acto 6.000 €.",
+   "Solo es preceptivo el abogado, por superar el acto 6.000 €.",
+   "Nunca son preceptivos, porque los expedientes sobre bienes de menores no requieren postulación en ningún caso.",
+   "Puede presentarla sin ellos, aunque el tribunal puede exigirlos por complejidad o intereses enfrentados."
+  ],
+  "correct": 3,
+  "clave": "Arts. 61 a 66 LJV: no se requiere abogado ni procurador si el acto no supera 6.000 €; si lo supera, la solicitud puede presentarse sin ellos, pero el tribunal puede exigirlos por la complejidad del asunto o por intereses enfrentados. No hay, pues, exigencia automática ni exclusión absoluta.",
+  "pagina": 21,
+  "cita": "si lo supera, la solicitud puede presentarse sin ellos, pero el tribunal puede exigirlos por la complejidad o intereses enfrentados."
+ },
+ {
+  "id": "x-b4-4.12-02",
+  "apdo": "4.12",
+  "stem": "Joaquín promueve ante el LAJ el deslinde de una finca no inscrita valorada en 40.000 €. Según el artículo 105.3 LJV, ¿qué postulación necesita?",
+  "options": [
+   "Abogado y procurador, por superar la finca 6.000 €.",
+   "Ninguna, porque el deslinde se tramita ante el LAJ.",
+   "Solo abogado, por superar la finca 6.000 €.",
+   "Solo procurador, con independencia del valor de la finca."
+  ],
+  "correct": 2,
+  "clave": "Art. 105.3 LJV: en el deslinde de fincas no inscritas se exige abogado si la finca vale más de 6.000 €, pero no procurador. El Módulo 4 lo incluye por error entre los que exigen abogado y procurador; que lo tramite el LAJ no excluye la postulación.",
+  "pagina": 26,
+  "cita": "Abogado si la finca vale más de 6.000 €"
+ },
+ {
+  "id": "x-b6-6.1-01",
+  "apdo": "6.1",
+  "stem": "Ramón presenta una demanda de reclamación que el tribunal inadmite por haberla encauzado por un procedimiento distinto del legalmente previsto. ¿Qué efecto tiene esa inadmisión?",
+  "options": [
+   "Produce cosa juzgada material y Ramón solo puede impugnarla mediante apelación.",
+   "No produce cosa juzgada material: puede replantearla por el cauce correcto si no ha caducado.",
+   "Obliga al tribunal a reconducir de oficio la demanda hacia el procedimiento que resulte adecuado.",
+   "Produce cosa juzgada material salvo que Ramón subsane el defecto en el plazo de 10 días."
+  ],
+  "correct": 1,
+  "clave": "La inadmisión por inadecuación de procedimiento resuelve un óbice procesal: no produce cosa juzgada material y la pretensión puede volver a plantearse por el cauce correcto si no ha caducado. No hay reconducción de oficio ni cosa juzgada material.",
+  "pagina": 28,
+  "cita": "esa inadmisión no produce cosa juzgada material, y la pretensión puede volver a plantearse por el cauce correcto si no ha caducado."
+ },
+ {
+  "id": "x-b6-6.1-02",
+  "apdo": "6.1",
+  "stem": "De los siguientes procesos, ¿cuál es un proceso sumario, cuya sentencia no produce cosa juzgada material y es revisable en el declarativo posterior?",
+  "options": [
+   "La acción de retracto.",
+   "La división de cosa común.",
+   "La suspensión de obra nueva.",
+   "La reclamación de alimentos."
+  ],
+  "correct": 2,
+  "clave": "La suspensión de obra nueva es un proceso sumario (por los cauces del verbal), con alegación y prueba limitadas y sentencia sin cosa juzgada material. El retracto es especial por remisión al ordinario (art. 249.1) y la división de cosa común y los alimentos lo son por remisión al verbal (art. 250.1), sin carácter sumario.",
+  "pagina": 29,
+  "cita": "Precario, posesión hereditaria y tutela sumaria de la posesión (despojo o perturbación); suspensión de obra nueva; demolición de obra ruinosa"
+ },
+ {
+  "id": "x-b6-6.1-03",
+  "apdo": "6.1",
+  "stem": "Una cantante demanda a una revista por una intromisión ilegítima en su derecho a la propia imagen (no se trata de una rectificación). ¿Por qué cauce se tramita?",
+  "options": [
+   "Juicio verbal, con tramitación preferente y sin intervención del Fiscal.",
+   "Juicio ordinario, con el Fiscal siempre parte y tramitación preferente.",
+   "Juicio ordinario o verbal según la cuantía, con el Fiscal como parte.",
+   "Juicio verbal, con el Fiscal siempre parte y sin tramitación preferente."
+  ],
+  "correct": 1,
+  "clave": "Art. 249.1 LEC: los procesos sobre honor, intimidad y propia imagen y demás derechos fundamentales (salvo la rectificación, que va por el verbal) se tramitan por el ordinario por razón de la materia, con el Fiscal siempre parte y tramitación preferente. No depende de la cuantía.",
+  "pagina": 29,
+  "cita": "honor, intimidad y propia imagen y demás derechos fundamentales, salvo rectificación (Fiscal siempre parte, tramitación preferente)"
+ },
+ {
+  "id": "x-b6-6.2-01",
+  "apdo": "6.2",
+  "stem": "Según el artículo 749 LEC, ¿en cuál de los siguientes procesos es el Ministerio Fiscal siempre parte, aunque no lo haya promovido y aunque no haya menores ni personas con discapacidad interesadas?",
+  "options": [
+   "En el divorcio contencioso entre cónyuges sin hijos.",
+   "En la separación de mutuo acuerdo sin hijos.",
+   "En la modificación de medidas definitivas de un divorcio.",
+   "En la nulidad matrimonial."
+  ],
+  "correct": 3,
+  "clave": "Art. 749 LEC: el Fiscal es siempre parte en los procesos de apoyos, nulidad matrimonial, sustracción internacional de menores y determinación e impugnación de la filiación. En los demás del título (separación, divorcio, modificación de medidas) su intervención solo es preceptiva si algún interesado es menor, persona con discapacidad o ausente.",
+  "pagina": 30,
+  "cita": "Siempre parte, aunque no haya promovido el proceso, en los de apoyos, nulidad matrimonial, sustracción internacional de menores y determinación e impugnación de la filiación."
+ },
+ {
+  "id": "x-b6-6.2-02",
+  "apdo": "6.2",
+  "stem": "¿En cuál de los siguientes casos necesita el actor la conformidad del Ministerio Fiscal para desistir (art. 751 LEC)?",
+  "options": [
+   "Acción de filiación en la que hay un hijo menor interesado.",
+   "Demanda de divorcio contencioso con hijos mayores de edad.",
+   "Nulidad por coacción, ejercitada por el cónyuge que la sufrió.",
+   "Nulidad por minoría de edad, ejercitada por el cónyuge ya mayor."
+  ],
+  "correct": 0,
+  "clave": "Art. 751 LEC: el desistimiento requiere la conformidad del Fiscal salvo en cuatro casos: filiación sin menores, personas con apoyo representativo ni ausentes interesados; nulidad por minoría ejercitada por el cónyuge ya mayor; nulidad por error, coacción o miedo grave; y separación y divorcio. Si en la filiación hay un menor interesado, no opera la excepción.",
+  "pagina": 30,
+  "cita": "El desistimiento necesita la conformidad del Fiscal, salvo en cuatro casos: (1) filiación, si no hay menores, personas con apoyo representativo ni ausentes interesados"
+ },
+ {
+  "id": "x-b6-6.2-03",
+  "apdo": "6.2",
+  "stem": "Demandado por Sonia en un proceso de nulidad matrimonial, Pablo presenta un escrito allanándose a la pretensión de nulidad. ¿Qué efecto tiene el allanamiento?",
+  "options": [
+   "El tribunal dicta sentencia conforme a lo pedido sin más trámites.",
+   "Surte efecto solo si el Ministerio Fiscal presta su conformidad.",
+   "No surte efecto y el proceso continúa hasta sentencia.",
+   "Surte efecto, pero la sentencia no tiene cosa juzgada material."
+  ],
+  "correct": 2,
+  "clave": "Art. 751 LEC: en los procesos sobre personas no surten efecto la renuncia, el allanamiento ni la transacción sobre lo indisponible (la nulidad lo es). La conformidad del Fiscal solo se prevé para el desistimiento. Solo las pretensiones sobre materias disponibles, como las patrimoniales, admiten allanamiento.",
+  "pagina": 30,
+  "cita": "No surten efecto la renuncia, el allanamiento ni la transacción."
+ },
+ {
+  "id": "x-b6-6.2-04",
+  "apdo": "6.2",
+  "stem": "En un proceso de filiación, ambas partes muestran su conformidad sobre un hecho relevante. Conforme al artículo 752 LEC, ¿qué valor tiene esa conformidad?",
+  "options": [
+   "Vincula al tribunal, que debe tener el hecho por cierto sin más prueba.",
+   "No vincula al tribunal, que además puede acordar prueba de oficio.",
+   "Vincula al tribunal solo si el Fiscal también se muestra conforme con él.",
+   "Vincula al tribunal en primera instancia, pero no en segunda."
+  ],
+  "correct": 1,
+  "clave": "Art. 752 LEC: la conformidad de las partes sobre los hechos no vincula al tribunal, que puede acordar prueba de oficio; tampoco le vinculan las reglas legales de valoración del interrogatorio y de ciertos documentos. La regla se aplica también en segunda instancia, por lo que no hay distinción entre instancias.",
+  "pagina": 30,
+  "cita": "La conformidad de las partes sobre los hechos no le vincula, ni tampoco las reglas legales de valoración del interrogatorio de las partes"
+ },
+ {
+  "id": "x-b6-6.2-05",
+  "apdo": "6.2",
+  "stem": "¿Cómo se tramitan, con carácter general, los procesos sobre las personas del Título I del Libro IV LEC (art. 753)?",
+  "options": [
+   "Por el juicio ordinario, con 20 días para contestar por escrito.",
+   "Por el juicio verbal, con 10 días para contestar por escrito.",
+   "Por el juicio verbal, con contestación oral en la vista.",
+   "Por el juicio verbal, con 20 días para contestar por escrito."
+  ],
+  "correct": 3,
+  "clave": "Art. 753 LEC: se sigue el juicio verbal, pero con contestación escrita en 20 días (no 10 ni oral en la vista); no es un juicio ordinario. Es preferente si algún interesado es menor, persona con discapacidad con apoyos o ausente.",
+  "pagina": 30,
+  "cita": "Juicio verbal, pero con 20 días para contestar por escrito."
+ },
+ {
+  "id": "x-b6-6.3-01",
+  "apdo": "6.3",
+  "stem": "En un proceso de provisión de medidas de apoyo para Ernesto, el juez, tras entrevistarse con él y oír a sus hijos, considera clara la situación y quiere dictar sentencia sin dictamen pericial. ¿Puede hacerlo?",
+  "options": [
+   "Sí, si Ernesto da expresamente su conformidad a prescindir de la pericial.",
+   "No: sin dictamen pericial acordado por el tribunal no puede decidir.",
+   "Sí, si las partes han aportado un informe de su médico de cabecera.",
+   "Sí, porque la pericial solo es preceptiva en la segunda instancia."
+  ],
+  "correct": 1,
+  "clave": "Art. 759 LEC: son pruebas preceptivas, en primera y segunda instancia, la entrevista, las audiencias y el dictamen pericial acordado por el tribunal con profesionales de los ámbitos social y sanitario; sin dictamen no puede decidirse. Lo único que la persona puede pedir que se excluya son las audiencias, no la pericial.",
+  "pagina": 31,
+  "cita": "dictamen pericial acordado por el tribunal, con profesionales especializados de los ámbitos social y sanitario. Sin dictamen no puede decidirse sobre las medidas."
+ },
+ {
+  "id": "x-b6-6.3-02",
+  "apdo": "6.3",
+  "stem": "Lucía presenta ella misma la demanda de provisión de medidas de apoyo y pide que no se oiga a sus parientes para preservar su intimidad. ¿Qué puede hacer el tribunal?",
+  "options": [
+   "Excepcionalmente, prescindir de las audiencias a petición suya.",
+   "Prescindir de la entrevista con Lucía, pero no de las audiencias.",
+   "Nada: las audiencias son siempre preceptivas e irrenunciables.",
+   "Prescindir de las audiencias solo si el Fiscal lo solicita."
+  ],
+  "correct": 0,
+  "clave": "Art. 759.2 LEC: si la demanda la presentó la propia persona, el tribunal puede, a petición suya y excepcionalmente, prescindir de las audiencias para preservar su intimidad. La entrevista con la persona y el dictamen pericial siguen siendo preceptivos, y no se exige petición del Fiscal.",
+  "pagina": 31,
+  "cita": "Si la demanda la presentó la propia persona, el tribunal puede, a petición suya y excepcionalmente, prescindir de las audiencias para preservar su intimidad"
+ },
+ {
+  "id": "x-b6-6.3-03",
+  "apdo": "6.3",
+  "stem": "Una sentencia establece una curatela para Germán. ¿En qué plazo deben revisarse las medidas?",
+  "options": [
+   "En un plazo máximo de 5 años, ampliable motivadamente hasta 10.",
+   "En un plazo máximo de 1 año, ampliable motivadamente hasta 3.",
+   "En un plazo máximo de 3 años, ampliable motivadamente hasta 6.",
+   "Solo cuando varíen las circunstancias, sin plazo legal."
+  ],
+  "correct": 2,
+  "clave": "Las medidas se revisan en un plazo máximo de 3 años, salvo que el juez, excepcional y motivadamente, fije otro mayor que no puede exceder de 6 años. La revisión es periódica, no solo por cambio de circunstancias.",
+  "pagina": 31,
+  "cita": "Las medidas se revisan en un plazo máximo de 3 años, salvo que el juez, excepcional y motivadamente, fije otro mayor, que no puede exceder de 6 años."
+ },
+ {
+  "id": "x-b6-6.3-04",
+  "apdo": "6.3",
+  "stem": "En un proceso contencioso de medidas de apoyo promovido por su hermana, Andrés no comparece con su propia defensa y representación en el plazo de contestación. No tiene defensor judicial. ¿Qué ocurre?",
+  "options": [
+   "El juez lo declara en rebeldía y el proceso continúa sin su intervención.",
+   "El LAJ le nombra defensor judicial, que tiene 20 días para contestar.",
+   "El LAJ le nombra defensor judicial, que tiene 10 días para contestar.",
+   "El juez le nombra abogado de oficio, que contesta oralmente en la vista."
+  ],
+  "correct": 1,
+  "clave": "Art. 758 LEC: si la persona no comparece con su propia defensa y representación en el plazo de contestación, el LAJ le nombra defensor judicial (salvo que ya lo tenga o la defienda el Fiscal por no ser promotor), que dispone de 20 días para contestar. No hay rebeldía ni nombramiento judicial de abogado de oficio.",
+  "pagina": 31,
+  "cita": "el LAJ le nombra defensor judicial (salvo que ya lo tenga o la defienda el Fiscal por no ser promotor), que tiene 20 días para contestar."
+ },
+ {
+  "id": "x-b6-6.3-05",
+  "apdo": "6.3",
+  "stem": "Por razones de urgencia, Tomás es internado en un centro psiquiátrico sin autorización judicial previa. Según el artículo 763 LEC, ¿qué plazos rigen?",
+  "options": [
+   "El centro da cuenta en 72 horas y el tribunal ratifica en 24 horas.",
+   "El centro da cuenta en 24 horas y el tribunal ratifica en 48 horas.",
+   "El centro da cuenta en 48 horas y el tribunal ratifica en 72 horas.",
+   "El centro da cuenta en 24 horas y el tribunal ratifica en 72 horas."
+  ],
+  "correct": 3,
+  "clave": "Art. 763 LEC: en el internamiento urgente, el responsable del centro da cuenta al tribunal en 24 horas, y el tribunal debe ratificar en el plazo máximo de 72 horas desde que tenga conocimiento. Los demás distractores invierten o alteran esos plazos.",
+  "pagina": 31,
+  "cita": "el responsable del centro da cuenta al tribunal en 24 horas; el tribunal debe ratificar en el plazo máximo de 72 horas desde que tenga conocimiento."
+ },
+ {
+  "id": "x-b6-6.3-06",
+  "apdo": "6.3",
+  "stem": "Inés, que reside en Segovia, sufre una crisis durante un viaje y es internada de urgencia en un centro de Salamanca. ¿Qué tribunal es competente para ratificar el internamiento?",
+  "options": [
+   "El del lugar del centro, Salamanca.",
+   "El del lugar de residencia, Segovia.",
+   "El que elija el responsable del centro.",
+   "El de la capital de la comunidad autónoma."
+  ],
+  "correct": 0,
+  "clave": "Art. 763 LEC: la regla general atribuye la autorización al tribunal del lugar de residencia de la persona, pero en los internamientos urgentes es competente el tribunal del lugar del centro. No hay elección del centro ni fuero de capital autonómica.",
+  "pagina": 31,
+  "cita": "En los urgentes es competente el tribunal del lugar del centro."
+ },
+ {
+  "id": "x-b6-6.4-01",
+  "apdo": "6.4",
+  "stem": "Marina presenta una demanda de reclamación de paternidad sin acompañar ningún indicio de los hechos en que la funda. ¿Qué hará el tribunal (art. 767 LEC)?",
+  "options": [
+   "Admitirla y ordenar de oficio la prueba biológica.",
+   "No admitirla, por falta de un principio de prueba.",
+   "Admitirla y requerirle para que aporte prueba en la vista.",
+   "Admitirla, porque en filiación rige la prueba de oficio."
+  ],
+  "correct": 1,
+  "clave": "Art. 767.1 LEC: no se admite la demanda de filiación sin un principio de prueba de los hechos en que se funda. La prueba de oficio y la biológica operan una vez admitida la demanda; no suplen este requisito de admisión.",
+  "pagina": 32,
+  "cita": "No se admite la demanda sin un principio de prueba de los hechos en que se funda."
+ },
+ {
+  "id": "x-b6-6.4-02",
+  "apdo": "6.4",
+  "stem": "Iniciado un proceso para determinar la paternidad de Hugo, se acredita que ya existe una sentencia firme que estableció una filiación contradictoria con la reclamada. ¿Qué procede?",
+  "options": [
+   "Dictar sentencia desestimatoria por cosa juzgada.",
+   "Suspender el proceso hasta que se revise la sentencia anterior.",
+   "Archivar el proceso.",
+   "Continuar, porque la demanda ya fue admitida."
+  ],
+  "correct": 2,
+  "clave": "Art. 764 LEC: se inadmite la demanda que pretenda determinar una filiación contradictoria con otra establecida por sentencia firme; y si esa sentencia se acredita una vez iniciado el proceso, se archiva. No se sigue hasta sentencia ni se suspende.",
+  "pagina": 32,
+  "cita": "Si esa sentencia se acredita una vez iniciado el proceso, se archiva."
+ },
+ {
+  "id": "x-b6-6.4-03",
+  "apdo": "6.4",
+  "stem": "Se quiere ejercitar una acción de reclamación de filiación que corresponde a Nora, de 9 años. ¿Quién puede ejercerla en su nombre (art. 765 LEC)?",
+  "options": [
+   "Solo su representante legal, con autorización judicial.",
+   "Solo el Ministerio Fiscal, por ser menor de edad.",
+   "Su representante legal o, subsidiariamente, un defensor judicial.",
+   "Indistintamente su representante legal o el Ministerio Fiscal."
+  ],
+  "correct": 3,
+  "clave": "Art. 765 LEC: si el hijo es menor, la acción la ejercen indistintamente su representante legal o el Ministerio Fiscal. No hay exclusividad de uno de ellos, ni se exige autorización judicial, ni se prevé el defensor judicial como subsidiario.",
+  "pagina": 32,
+  "cita": "si es menor, la ejercen indistintamente su representante legal o el Ministerio Fiscal."
+ },
+ {
+  "id": "x-b6-6.4-04",
+  "apdo": "6.4",
+  "stem": "En un proceso de reclamación de filiación, la actora pide alimentos provisionales a cargo del demandado y alega urgencia. Si el tribunal los acuerda sin más trámites, ¿qué sucede después (art. 768 LEC)?",
+  "options": [
+   "El LAJ cita a una comparecencia en los 10 días siguientes y el tribunal resuelve por auto.",
+   "El LAJ cita a una comparecencia en los 5 días siguientes y el tribunal resuelve por sentencia.",
+   "La medida queda firme y solo puede revisarse en la sentencia definitiva.",
+   "El LAJ da traslado escrito al demandado por 20 días y resuelve por decreto."
+  ],
+  "correct": 0,
+  "clave": "Art. 768 LEC: las medidas se adoptan por regla con audiencia; si hay urgencia, sin más trámites, y el LAJ cita a una comparecencia en los 10 días siguientes, tras la cual el tribunal resuelve por auto (no sentencia ni decreto). Puede no exigirse caución.",
+  "pagina": 32,
+  "cita": "si hay urgencia, sin más trámites, y el LAJ cita a una comparecencia en los 10 días siguientes, tras la cual el tribunal resuelve por auto."
+ },
+ {
+  "id": "x-b6-6.5-01",
+  "apdo": "6.5",
+  "stem": "Clara y Rubén tuvieron su último domicilio conyugal en Valencia. Ahora Clara vive en Madrid y Rubén en Sevilla. Clara quiere demandar el divorcio contencioso (no hay violencia sobre la mujer). ¿Qué tribunal es competente?",
+  "options": [
+   "A elección de Clara, el de Madrid o el de Sevilla.",
+   "A elección de Clara, el de Valencia o el de Sevilla.",
+   "Únicamente el de Valencia, último domicilio conyugal.",
+   "El que pacten los cónyuges entre los de Valencia, Madrid o Sevilla."
+  ],
+  "correct": 1,
+  "clave": "Art. 769 LEC: si los cónyuges residen en partidos distintos, el demandante elige entre el último domicilio del matrimonio y la residencia del demandado. El domicilio del actor solo opera en defecto de los anteriores, y la competencia territorial es imperativa: son nulos los pactos en contrario.",
+  "pagina": 33,
+  "cita": "Si residen en partidos distintos, a elección del demandante, el del último domicilio del matrimonio o el de residencia del demandado."
+ },
+ {
+  "id": "x-b6-6.5-02",
+  "apdo": "6.5",
+  "stem": "Marta y Jorge, casados hace dos años y con una hija de 8 años, quieren divorciarse de mutuo acuerdo ante notario. ¿Es posible?",
+  "options": [
+   "Sí, si la hija presta su consentimiento a las medidas que le afecten.",
+   "Sí, siempre que el convenio cuente con el informe favorable del Fiscal.",
+   "No: con una hija menor deben acudir al proceso judicial de la LEC.",
+   "No ante notario, pero sí mediante convenio regulador ante el LAJ."
+  ],
+  "correct": 2,
+  "clave": "Arts. 82 y 87 CC: la separación o el divorcio ante notario o LAJ solo caben sin hijos menores ni mayores con discapacidad con apoyos a cargo de los cónyuges y pasados 3 meses desde la boda. Con hijos menores, siempre por la LEC, también descartando la vía del LAJ. El consentimiento de los hijos se refiere a los mayores o emancipados sin ingresos propios.",
+  "pagina": 33,
+  "cita": "Sin hijos menores ni mayores con discapacidad con apoyos a su cargo, y pasados 3 meses desde la boda, los cónyuges pueden elegir"
+ },
+ {
+  "id": "x-b6-6.5-03",
+  "apdo": "6.5",
+  "stem": "En una separación de mutuo acuerdo tramitada ante el LAJ, este considera que uno de los acuerdos del convenio es gravemente perjudicial para uno de los cónyuges. ¿Qué hace?",
+  "options": [
+   "Lo advierte y da por terminado el procedimiento; solo queda acudir al tribunal.",
+   "Dicta decreto aprobando el resto del convenio y excluyendo solo ese acuerdo.",
+   "Remite las actuaciones al juez para que decida él sobre la validez de ese acuerdo.",
+   "Concede 10 días a los cónyuges para proponer un nuevo convenio."
+  ],
+  "correct": 0,
+  "clave": "Si el LAJ considera que algún acuerdo es dañoso o gravemente perjudicial, lo advierte y da por terminado el procedimiento; solo queda acudir al tribunal. No aprueba parcialmente ni remite al juez. Los 10 días para proponer otro convenio son propios del proceso consensual judicial (art. 777).",
+  "pagina": 34,
+  "cita": "Si el LAJ considera que algún acuerdo es dañoso o gravemente perjudicial, lo advierte y da por terminado el procedimiento: solo queda acudir al tribunal."
+ },
+ {
+  "id": "x-b6-6.5-04",
+  "apdo": "6.5",
+  "stem": "Admitida una petición de divorcio de mutuo acuerdo por el art. 777 LEC, Daniel no acude a ratificarse en el plazo previsto. ¿Qué ocurre?",
+  "options": [
+   "Se le cita de nuevo en 10 días, bajo apercibimiento de archivo.",
+   "Se archiva el procedimiento; queda abierta la vía contenciosa.",
+   "El proceso se transforma de oficio en contencioso.",
+   "Se tiene por ratificado tácitamente y se dicta sentencia."
+  ],
+  "correct": 1,
+  "clave": "Art. 777 LEC: la ratificación se hace por separado en los 3 días siguientes a la admisión; si alguno no se ratifica, se archiva y queda la vía contenciosa. No hay transformación de oficio ni ratificación tácita; los 10 días son para completar documentación insuficiente.",
+  "pagina": 34,
+  "cita": "Ratificación por separado en los 3 días siguientes a la admisión. Si alguno no se ratifica, archivo (queda la vía contenciosa)."
+ },
+ {
+  "id": "x-b6-6.5-05",
+  "apdo": "6.5",
+  "stem": "La sentencia de un divorcio de mutuo acuerdo con hijos menores aprueba íntegramente el convenio regulador presentado. ¿Quién puede recurrirla?",
+  "options": [
+   "Cualquiera de los cónyuges, en apelación sin efecto suspensivo.",
+   "Ninguna de las partes, porque es una sentencia de conformidad.",
+   "Los cónyuges y el Fiscal, en apelación con efecto suspensivo.",
+   "Solo el Ministerio Fiscal, en interés de los hijos."
+  ],
+  "correct": 3,
+  "clave": "Art. 777 LEC: cabe apelación, sin efecto suspensivo, contra la sentencia y contra el auto que se aparten del convenio; pero la sentencia o el auto que lo aprueben íntegramente solo puede recurrirlos el Ministerio Fiscal en interés de los hijos.",
+  "pagina": 34,
+  "cita": "La sentencia o el auto que aprueben íntegramente el convenio solo puede recurrirlos el Ministerio Fiscal en interés de los hijos."
+ },
+ {
+  "id": "x-b6-6.5-06",
+  "apdo": "6.5",
+  "stem": "Elena contrajo matrimonio con Víctor bajo miedo grave. ¿Quién está legitimado para pedir la nulidad por esa causa?",
+  "options": [
+   "Cualquiera de los cónyuges y el Ministerio Fiscal.",
+   "Cualquier tercero con interés legítimo y el Fiscal.",
+   "Solo Elena, como cónyuge que sufrió el vicio.",
+   "Elena y, tras su fallecimiento, sus herederos."
+  ],
+  "correct": 2,
+  "clave": "Art. 76 CC: en la nulidad por error, coacción o miedo grave solo está legitimado el cónyuge que sufrió el vicio. La legitimación amplia de los cónyuges, el Fiscal y los terceros con interés (art. 74 CC) es la regla general, que aquí no se aplica.",
+  "pagina": 34,
+  "cita": "por error, coacción o miedo grave, solo el cónyuge que sufrió el vicio (art. 76 CC)."
+ },
+ {
+  "id": "x-b6-6.5-07",
+  "apdo": "6.5",
+  "stem": "En un divorcio contencioso se discute la guarda de dos hijos de 10 y 13 años. ¿Cuándo deben ser oídos?",
+  "options": [
+   "El de 13, siempre; el de 10, si se estima necesario.",
+   "Ambos siempre, por tratarse de un proceso indisponible.",
+   "Solo si lo pide alguno de los progenitores o el Fiscal.",
+   "El de 13, si se estima necesario; el de 10, nunca."
+  ],
+  "correct": 0,
+  "clave": "Art. 770 LEC: los hijos menores de 12 años son oídos si se estima necesario y, a partir de 12 años, siempre. No depende de petición de parte, y el menor de 12 sí puede ser oído.",
+  "pagina": 34,
+  "cita": "Los menores de 12 años, si se estima necesario; a partir de 12 años, siempre."
+ },
+ {
+  "id": "x-b6-6.5-08",
+  "apdo": "6.5",
+  "stem": "El tribunal adoptó medidas provisionales previas a la demanda de separación que pidió Alicia. ¿Qué plazo tiene ella para presentar la demanda si quiere que las medidas subsistan?",
+  "options": [
+   "10 días desde la comparecencia.",
+   "20 días desde la notificación del auto.",
+   "2 meses desde su adopción.",
+   "30 días desde su adopción."
+  ],
+  "correct": 3,
+  "clave": "Art. 771 LEC: las medidas previas solo subsisten si se presenta la demanda en los 30 días siguientes a su adopción. Los 10 días son el plazo para la comparecencia (y para la prueba pendiente); el auto se dicta en 3 días y es irrecurrible.",
+  "pagina": 35,
+  "cita": "Las medidas solo subsisten si se presenta la demanda en los 30 días siguientes a su adopción."
+ },
+ {
+  "id": "x-b6-6.6-01",
+  "apdo": "6.6",
+  "stem": "El padre de Leo, trasladado ilícitamente a España por su madre, insta la restitución del menor por el cauce de los arts. 778 quáter y siguientes LEC. ¿En qué plazo deben resolverse ambas instancias?",
+  "options": [
+   "En un máximo de 3 meses desde la solicitud.",
+   "En un máximo de 6 semanas desde la solicitud.",
+   "En un máximo de 6 semanas por cada una de las instancias.",
+   "En un máximo de 20 días hábiles desde la admisión."
+  ],
+  "correct": 1,
+  "clave": "El proceso de restitución es urgente y preferente: ambas instancias en un máximo de 6 semanas desde la solicitud (no por instancia). Los 3 meses son el plazo de los procedimientos del art. 779 y los 20 días, el de resolución de la apelación.",
+  "pagina": 36,
+  "cita": "urgente y preferente; ambas instancias en un máximo de 6 semanas desde la solicitud."
+ },
+ {
+  "id": "x-b6-6.6-02",
+  "apdo": "6.6",
+  "stem": "Una menor retenida ilícitamente en España se encuentra en Ponferrada (provincia de León). ¿Qué tribunal es competente para el proceso de restitución?",
+  "options": [
+   "El de Ponferrada, partido judicial donde se halla la menor.",
+   "El del domicilio del presunto sustractor.",
+   "El de León, capital de provincia, con competencia en familia.",
+   "El de Madrid, por ser la sede de la Autoridad Central española."
+  ],
+  "correct": 2,
+  "clave": "Art. 778 quáter LEC: es competente el tribunal de la capital de provincia (o Ceuta o Melilla) con competencia en familia en cuya circunscripción se halle el menor; la competencia se examina de oficio. No el del lugar concreto ni el del sustractor ni el de la Autoridad Central.",
+  "pagina": 36,
+  "cita": "el tribunal de la capital de provincia, Ceuta o Melilla, con competencia en familia, en cuya circunscripción se halle el menor"
+ },
+ {
+  "id": "x-b6-6.6-03",
+  "apdo": "6.6",
+  "stem": "Admitida la demanda de restitución de un menor sustraído, ¿qué plazo se da al presunto sustractor para que comparezca con el menor y diga si accede o se opone?",
+  "options": [
+   "3 días.",
+   "5 días.",
+   "10 días.",
+   "24 horas."
+  ],
+  "correct": 0,
+  "clave": "Art. 778 quinquies LEC: se requiere al presunto sustractor para que en 3 días comparezca con el menor y diga si accede a la restitución o se opone. Las 24 horas son para resolver sobre la admisión y los 5 días, para celebrar la vista si hay oposición o rebeldía.",
+  "pagina": 36,
+  "cita": "Al presunto sustractor, para que en 3 días comparezca con el menor y diga si accede a la restitución o se opone."
+ },
+ {
+  "id": "x-b6-6.6-04",
+  "apdo": "6.6",
+  "stem": "La sentencia acuerda la restitución de Mateo a Francia. La madre, condenada, quiere recurrirla. ¿Qué recurso cabe?",
+  "options": [
+   "Reposición ante el mismo juez, que resuelve en 3 días.",
+   "Apelación sin efectos suspensivos, que se resuelve en 30 días.",
+   "Ninguno, dada la urgencia y preferencia del procedimiento.",
+   "Apelación con efectos suspensivos, resuelta en 20 días."
+  ],
+  "correct": 3,
+  "clave": "Art. 778 quinquies LEC: contra la sentencia solo cabe apelación, con efectos suspensivos y tramitación preferente, que debe resolverse en 20 días. No cabe reposición y sí hay recurso pese a la urgencia.",
+  "pagina": 36,
+  "cita": "Solo apelación, con efectos suspensivos y tramitación preferente; se resuelve en 20 días."
+ },
+ {
+  "id": "x-b6-6.7-01",
+  "apdo": "6.7",
+  "stem": "Según los apuntes, ¿qué diferencia a los procesos especiales de los procesos sumarios en cuanto al modo de acudir a ellos?",
+  "options": [
+   "Al sumario se acude obligatoriamente si se cumplen sus requisitos; al especial, de forma voluntaria.",
+   "Al especial se acude obligatoriamente cuando una norma lo impone; al sumario, voluntariamente.",
+   "A ambos se acude voluntariamente, pero solo el sumario impide luego el declarativo ordinario.",
+   "A ambos se acude obligatoriamente, y su inadecuación se denuncia mediante declinatoria."
+  ],
+  "correct": 1,
+  "clave": "El proceso especial es obligatorio cuando una norma lo impone para la relación jurídica (si no, cabe la excepción de procedimiento inadecuado); el sumario es voluntario: el actor puede optar por el declarativo ordinario con plenos efectos de cosa juzgada. Los distractores invierten la regla, niegan que el actor conserve el declarativo o confunden la inadecuación de procedimiento con la declinatoria.",
+  "pagina": 37,
+  "cita": "Al proceso especial se acude obligatoriamente cuando una norma lo impone para una relación jurídica"
+ },
+ {
+  "id": "x-b6-6.7-02",
+  "apdo": "6.7",
+  "stem": "Conforme a la clasificación de los procesos sumarios según el bien protegido que recogen los apuntes, ¿qué proceso tutela la propiedad?",
+  "options": [
+   "El interdicto de retener o recobrar la posesión.",
+   "El juicio de desahucio por falta de pago.",
+   "El juicio del art. 41 de la Ley Hipotecaria.",
+   "El juicio de venta a plazos de bienes muebles."
+  ],
+  "correct": 2,
+  "clave": "La propiedad se protege con el juicio del art. 41 LH. Los interdictos de retener, recobrar y contra okupas y el desahucio protegen la posesión; la venta a plazos, como el ejecutivo y el cambiario, protege derechos de crédito.",
+  "pagina": 38,
+  "cita": "La posesión se protege con los interdictos de retener, recobrar y contra okupas, y con el desahucio. La propiedad, con el juicio del art. 41 LH."
+ },
+ {
+  "id": "x-b6-6.8-01",
+  "apdo": "6.8",
+  "stem": "El arrendador de Carlos cambió la cerradura del local arrendado y le impidió el acceso. Diez meses después, Carlos presentó una papeleta de conciliación que terminó sin avenencia, y quiere ahora interponer el interdicto de recobrar. ¿Qué plazo rige?",
+  "options": [
+   "Un año de caducidad desde el despojo; la conciliación no lo interrumpe.",
+   "Un año de caducidad desde el despojo, interrumpido por la conciliación.",
+   "Un año de prescripción, que vuelve a correr tras la conciliación.",
+   "No hay plazo legal; basta con demandar mientras dure el despojo."
+  ],
+  "correct": 0,
+  "clave": "Art. 439.1 LEC: el interdicto de retener o recobrar caduca al año desde el acto de perturbación o despojo, y ni la conciliación ni un requerimiento lo interrumpen. No es prescripción, y sí hay plazo legal (lo que no tiene plazo fijado es el interdicto de obra nueva). El arrendatario está legitimado incluso frente al arrendador.",
+  "pagina": 38,
+  "cita": "1 año desde el acto de perturbación o despojo (art. 439.1). La conciliación o un requerimiento no lo interrumpen."
+ },
+ {
+  "id": "x-b6-6.8-02",
+  "apdo": "6.8",
+  "stem": "Lucía interpone un interdicto de obra nueva contra su vecino Andrés, que está levantando un muro que le quita el paso a su finca. Admitida la demanda, ¿qué ocurre con la obra según el art. 441.2 LEC?",
+  "options": [
+   "Sigue hasta la vista, salvo que Lucía preste caución para que se suspenda.",
+   "El tribunal ordena de inmediato su suspensión, incluso antes del traslado para contestar.",
+   "El tribunal ordena demoler lo construido, sin perjuicio de lo que se resuelva en la vista.",
+   "Solo la sentencia que ponga fin al verbal puede acordar la suspensión de la obra."
+  ],
+  "correct": 1,
+  "clave": "Art. 441.2 LEC (fase aseguradora): admitida la demanda, y antes incluso del traslado para contestar, el tribunal da orden inmediata de suspensión al dueño o encargado, que puede ofrecer caución para continuar. La demolición no se obtiene por esta vía, sino en el declarativo (art. 447.2). La caución la ofrece el dueño de la obra, no el actor.",
+  "pagina": 39,
+  "cita": "admitida la demanda, y antes incluso del traslado para contestar, el tribunal da orden inmediata de suspensión al dueño o encargado."
+ },
+ {
+  "id": "x-b6-6.8-03",
+  "apdo": "6.8",
+  "stem": "En el interdicto de adquirir la posesión hereditaria, el tribunal dicta auto que otorga la posesión a Elena, heredera testamentaria. Conforme al art. 441.1 LEC vigente, ¿cómo se da publicidad a ese auto?",
+  "options": [
+   "En el BOE de la provincia y en un periódico, con 40 días para alegar mejor derecho.",
+   "En el Tablón Edictal Judicial Único, con 20 días para alegar mejor derecho.",
+   "En el BOE de la provincia, con un año para alegar mejor derecho.",
+   "En el Tablón Edictal Judicial Único, con 40 días para alegar mejor derecho."
+  ],
+  "correct": 3,
+  "clave": "Art. 441.1 LEC: si el auto otorga la posesión, esta es provisional; el auto se publica en el Tablón Edictal Judicial Único y se abre un plazo de 40 días para que comparezcan quienes aleguen mejor derecho. La publicación en el «BOE de la provincia» y un periódico es un dato desfasado del Módulo 6; el plazo no es de 20 días ni de un año.",
+  "pagina": 40,
+  "cita": "el auto se publica en el Tablón Edictal Judicial Único y se abre un plazo de 40 días para que comparezcan quienes aleguen mejor derecho."
+ },
+ {
+  "id": "x-b6-6.9-01",
+  "apdo": "6.9",
+  "stem": "Varias viviendas han sido ocupadas sin título ni consentimiento. ¿Cuál de sus titulares puede acudir al cauce de recuperación inmediata de la posesión del art. 250.1.4.º, párrafo 2.º, LEC?",
+  "options": [
+   "Un banco propietario de la vivienda adjudicada en una subasta.",
+   "Un fondo de inversión propietario de un bloque de viviendas.",
+   "Una fundación sin ánimo de lucro con derecho a poseer la vivienda.",
+   "Una sociedad mercantil propietaria de la vivienda de su gerente."
+  ],
+  "correct": 2,
+  "clave": "Art. 250.1.4.º, párrafo 2.º: están legitimadas la persona física propietaria o poseedora legítima, las entidades sin ánimo de lucro con derecho a poseerla y las entidades públicas de vivienda social. Las demás personas jurídicas, como bancos, fondos o sociedades mercantiles, quedan excluidas (el Módulo 6 dice, erróneamente, que se excluyen todas).",
+  "pagina": 40,
+  "cita": "las entidades sin ánimo de lucro con derecho a poseerla y las entidades públicas propietarias o poseedoras legítimas de vivienda social."
+ },
+ {
+  "id": "x-b6-6.9-02",
+  "apdo": "6.9",
+  "stem": "Begoña, propietaria de una vivienda ocupada, pidió en su demanda la entrega inmediata. Requeridos en el decreto de admisión, los ocupantes no aportan en 5 días título que justifique su posesión, y el título de Begoña es bastante. ¿Qué resolución procede y qué recurso cabe?",
+  "options": [
+   "Auto que ordena el desalojo y la entrega, sin recurso alguno.",
+   "Auto que ordena el desalojo, apelable sin efecto suspensivo alguno.",
+   "Decreto del LAJ que ordena el desalojo, recurrible en revisión.",
+   "Sentencia de desalojo, apelable solo si la cuantía supera 3.000 €."
+  ],
+  "correct": 0,
+  "clave": "Art. 441.1 bis LEC: sin título suficiente de los ocupantes, el tribunal dicta auto que ordena el desalojo y la inmediata entrega; contra él no cabe recurso y se ejecuta contra cualquier ocupante. No es decreto ni sentencia, y el límite de 3.000 € del art. 455.1 solo rige en los verbales por razón de la cuantía.",
+  "pagina": 40,
+  "cita": "Contra este auto no cabe recurso y se ejecuta contra cualquier ocupante."
+ },
+ {
+  "id": "x-b6-6.9-03",
+  "apdo": "6.9",
+  "stem": "En el proceso para recuperar una vivienda ocupada ilegalmente, los ocupantes contestan a la demanda. Según el art. 444.1 bis LEC, ¿qué pueden alegar?",
+  "options": [
+   "Solo el pago de lo adeudado o la procedencia de la enervación.",
+   "Solo la falsedad de la certificación registral aportada por el actor.",
+   "Cualquier motivo de fondo, pues la contestación transforma el proceso en ordinario.",
+   "Solo su título suficiente para poseer o la falta de título del actor."
+  ],
+  "correct": 3,
+  "clave": "Art. 444.1 bis: la oposición está tasada; solo cabe alegar la existencia de título suficiente del demandado para poseer o la falta de título del actor. El pago o la enervación son las defensas del desahucio (art. 444.1); la falsedad de la certificación, del juicio del art. 41 LH (art. 444.2). Si contestan se sigue el verbal, no el ordinario.",
+  "pagina": 41,
+  "cita": "Solo cabe alegar la existencia de título suficiente del demandado para poseer o la falta de título del actor."
+ },
+ {
+  "id": "x-b6-6.10-01",
+  "apdo": "6.10",
+  "stem": "Rosa, arrendadora de una vivienda, requirió de pago a su inquilino Tomás mediante burofax 40 días antes de presentar la demanda de desahucio por falta de pago, sin que Tomás pagase. Es la primera vez que Tomás se retrasa. ¿Puede enervar la acción?",
+  "options": [
+   "Sí, porque nunca antes ha enervado y paga todo lo debido en plazo.",
+   "No, porque se le requirió de pago fehacientemente 30 días antes.",
+   "Sí, pero solo si consigna ante notario y no en el tribunal.",
+   "No, porque la enervación solo cabe en arrendamientos rústicos."
+  ],
+  "correct": 1,
+  "clave": "Art. 22.4 LEC: no cabe enervar si ya se enervó antes (salvo impago imputable al arrendador) ni si el arrendador requirió de pago fehacientemente con al menos 30 días de antelación a la demanda y no se pagó. Que sea la primera vez no basta. Se puede pagar, consignar en el tribunal o ante notario, y la enervación cabe en finca urbana o rústica.",
+  "pagina": 42,
+  "cita": "ni si el arrendador requirió de pago fehacientemente con al menos 30 días de antelación a la demanda y no se pagó."
+ },
+ {
+  "id": "x-b6-6.10-02",
+  "apdo": "6.10",
+  "stem": "Admitida una demanda de desahucio por falta de pago, tras la reforma de la LO 1/2025, ¿qué plazo da el LAJ al demandado en el requerimiento?",
+  "options": [
+   "20 días para pagar u oponerse de forma fundada.",
+   "5 días para personarse por medio de procurador y contestar.",
+   "10 días para desalojar, pagar o enervar, u oponerse.",
+   "3 días para desalojar o pedir asistencia jurídica gratuita."
+  ],
+  "correct": 2,
+  "clave": "Art. 438.5 y 6: el LAJ requiere al demandado para que en 10 días desaloje, pague (o pague o consigne para enervar) o se oponga sucintamente. Los 20 días son del requerimiento monitorio; los 5 días para personarse con procurador, de la venta a plazos; los 3 días se refieren solo a la solicitud de asistencia jurídica gratuita.",
+  "pagina": 42,
+  "cita": "Admitida la demanda, el LAJ requiere al demandado para que en 10 días:"
+ },
+ {
+  "id": "x-b6-6.10-03",
+  "apdo": "6.10",
+  "stem": "Inés, arrendadora de un piso, incluye en su demanda de desahucio el compromiso de condonar toda la deuda y las costas si el inquilino desaloja voluntariamente en 10 días desde la notificación. ¿Es correcto ese compromiso?",
+  "options": [
+   "Sí, y su aceptación por el inquilino equivale a un desistimiento de la actora.",
+   "Sí, pues el art. 437.3 solo exige concretar la cantidad que se condona.",
+   "No, porque el compromiso de condonación solo cabe en finca rústica.",
+   "No, porque el plazo de desalojo no puede ser inferior a 15 días."
+  ],
+  "correct": 3,
+  "clave": "Art. 437.3 LEC: solo en finca urbana, el actor puede comprometerse a condonar toda o parte de la deuda y las costas, con cantidad concreta, si el inquilino desaloja en el plazo que indique, que no puede ser inferior a 15 días desde la notificación. Aceptarlo equivale a un allanamiento (art. 21), no a un desistimiento.",
+  "pagina": 42,
+  "cita": "que no puede ser inferior a 15 días desde la notificación. Aceptarlo equivale a un allanamiento (art. 21)."
+ },
+ {
+  "id": "x-b6-6.10-04",
+  "apdo": "6.10",
+  "stem": "En un desahucio por falta de pago, el inquilino Óscar se opone en plazo, pero no comparece a la vista señalada. ¿Qué ocurre?",
+  "options": [
+   "Se declara el desahucio sin más trámites.",
+   "Se le declara en rebeldía y la vista sigue sin él.",
+   "Se suspende la vista y se le cita de nuevo.",
+   "Se le tiene por desistido y se archiva el proceso."
+  ],
+  "correct": 0,
+  "clave": "Si el demandado se opone, hay vista en la fecha señalada; si no comparece, se declara el desahucio sin más trámites. No se le declara en rebeldía (según el Módulo 6, se presume que se allana). No hay nueva citación, y el archivo favorecería al incompareciente.",
+  "pagina": 43,
+  "cita": "Vista en la fecha señalada. Si no comparece, se declara el desahucio sin más trámites."
+ },
+ {
+  "id": "x-b6-6.10-05",
+  "apdo": "6.10",
+  "stem": "Inmobiliaria Norte, S.L. demanda el desahucio de Marta de la que es su vivienda habitual. Los servicios sociales confirman la situación de vulnerabilidad. ¿Hasta cuándo puede el tribunal suspender el proceso (art. 441.5 a 7 LEC)?",
+  "options": [
+   "Hasta 2 meses, al tratarse de vivienda habitual.",
+   "Hasta 4 meses, por ser el actor persona jurídica.",
+   "Hasta 6 meses, por ser el actor persona jurídica.",
+   "Hasta 1 mes, prorrogable por otro mes más."
+  ],
+  "correct": 1,
+  "clave": "Art. 441.5 a 7 LEC: confirmada la vulnerabilidad, el tribunal puede suspender el proceso hasta 2 meses si el actor es persona física, o hasta 4 meses si es persona jurídica. La sociedad actora es persona jurídica, así que el límite es de 4 meses; los 2 meses se refieren al actor persona física.",
+  "pagina": 43,
+  "cita": "el tribunal puede suspender el proceso hasta 2 meses, si el actor es persona física, o 4 meses, si es persona jurídica."
+ },
+ {
+  "id": "x-b6-6.10-06",
+  "apdo": "6.10",
+  "stem": "Condenado en un desahucio por falta de pago con lanzamiento, Hugo quiere apelar la sentencia. ¿Qué exige el art. 449.1 LEC?",
+  "options": [
+   "Que consigne el importe de las costas en primera instancia.",
+   "Que preste caución por el valor de la renta de un año.",
+   "Que acredite por escrito tener pagadas las rentas vencidas y las adelantadas.",
+   "Ningún requisito especial, porque el desahucio es un verbal por razón de la materia."
+  ],
+  "correct": 2,
+  "clave": "Art. 449.1 LEC: en los procesos que llevan aparejado el lanzamiento, el demandado solo puede apelar o recurrir en casación si acredita por escrito tener pagadas las rentas vencidas y las que deba pagar por adelantado; si deja de pagar durante el recurso, se declara desierto. No se exige consignar costas ni caución.",
+  "pagina": 43,
+  "cita": "el demandado solo puede apelar o recurrir en casación si acredita por escrito tener pagadas las rentas vencidas y las que deba pagar por adelantado."
+ },
+ {
+  "id": "x-b6-6.11-01",
+  "apdo": "6.11",
+  "stem": "Fernando, titular de un usufructo inscrito, quiere ejercitar la acción del art. 41 LH frente a quien perturba su derecho sin título inscrito. Además de expresar las medidas de aseguramiento y la caución, ¿qué documento debe acompañar a la demanda para que se admita?",
+  "options": [
+   "Nota simple informativa del Registro sobre la titularidad de la finca.",
+   "Certificación de que han pasado 2 años desde la inmatriculación de la finca.",
+   "Copia autorizada de la escritura pública de constitución del usufructo.",
+   "Certificación literal del Registro que acredite la vigencia del asiento."
+  ],
+  "correct": 3,
+  "clave": "Art. 439.2 LEC: hay que acompañar certificación literal del Registro que acredite la vigencia del asiento; si falta, se inadmite por auto apelable. No basta una nota simple ni la escritura, y no hace falta esperar 2 años desde la inmatriculación (art. 207 LH).",
+  "pagina": 43,
+  "cita": "acompañar certificación literal del Registro que acredite la vigencia del asiento. Si faltan, se inadmite por auto, que es apelable."
+ },
+ {
+  "id": "x-b6-6.11-02",
+  "apdo": "6.11",
+  "stem": "En el juicio del art. 41 LH, el demandado contesta a la demanda en plazo, pero sin prestar la caución exigida. ¿Qué consecuencia prevé el art. 438.4 LEC?",
+  "options": [
+   "Se dicta sentencia con lo pedido por el actor.",
+   "Se le concede un nuevo plazo para prestarla.",
+   "Se sigue el verbal, pero sin admitirle prueba.",
+   "Se le declara en rebeldía procesal."
+  ],
+  "correct": 0,
+  "clave": "Art. 438.4 LEC: se apercibe al demandado de que, si no contesta o contesta sin prestar caución, se dictará sentencia con lo pedido por el actor. No hay nuevo plazo, ni continuación limitada del verbal, ni declaración de rebeldía: la falta de caución equivale a no contestar.",
+  "pagina": 43,
+  "cita": "si no contesta o contesta sin prestar caución, se dictará sentencia con lo pedido por el actor."
+ },
+ {
+  "id": "x-b6-6.11-03",
+  "apdo": "6.11",
+  "stem": "Demandada por el titular registral en el juicio del art. 41 LH, Pilar quiere oponerse. ¿Cuál de estas alegaciones es una de las cuatro causas de oposición del art. 444.2 LEC?",
+  "options": [
+   "Que no han pasado 2 años desde la inmatriculación de la finca.",
+   "Que la finca está inscrita a su favor, según certificación.",
+   "Que el actor no intentó antes un acto de conciliación.",
+   "Que el actor no le requirió de forma fehaciente antes de demandar."
+  ],
+  "correct": 1,
+  "clave": "Art. 444.2: una de las cuatro causas tasadas es que la finca o el derecho estén inscritos a favor del demandado (doble inmatriculación), acreditado con certificación. El plazo de 2 años del art. 207 LH no es exigible en este proceso, y ni la conciliación ni el requerimiento previo figuran entre las causas.",
+  "pagina": 44,
+  "cita": "(3) que la finca o el derecho estén inscritos a favor del demandado (doble inmatriculación), acreditado con certificación;"
+ },
+ {
+  "id": "x-b6-6.12-01",
+  "apdo": "6.12",
+  "stem": "Financiera Sur demanda a Raúl por el art. 250.1.10.º LEC para recuperar una moto comprada a plazos con contrato inscrito. ¿Cuál de estas alegaciones puede formular Raúl como oposición?",
+  "options": [
+   "Que la moto adolece de vicios ocultos desde la entrega.",
+   "Que está en paro y no puede atender los plazos.",
+   "Que la firma que figura en el contrato es falsa.",
+   "Que pagó las cuotas, según declararán dos testigos."
+  ],
+  "correct": 2,
+  "clave": "Art. 444.3: oposición tasada a (1) falta de jurisdicción o competencia, (2) pago acreditado documentalmente, (3) inexistencia o falta de validez del consentimiento, incluida la falsedad de la firma, y (4) falsedad del documento. Los vicios ocultos no figuran; el paro es una justa causa para la facultad moderadora (art. 11 LVPBM), no una causa de oposición; y el pago debe acreditarse documentalmente, no con testigos.",
+  "pagina": 45,
+  "cita": "(3) inexistencia o falta de validez del consentimiento, incluida la falsedad de la firma;"
+ },
+ {
+  "id": "x-b6-6.12-02",
+  "apdo": "6.12",
+  "stem": "En un proceso por incumplimiento de un leasing inscrito (art. 250.1.11.º LEC), el demandado contestó en plazo pero no asiste a la vista sin justa causa. ¿Qué consecuencia tiene?",
+  "options": [
+   "Sentencia estimatoria sin recurso y multa de hasta la quinta parte del valor reclamado, mínimo 180 €.",
+   "Sentencia estimatoria apelable y multa de hasta la tercera parte del valor reclamado, mínimo 180 €.",
+   "Sentencia estimatoria sin recurso y multa de hasta la quinta parte del valor reclamado, mínimo 600 €.",
+   "Se le tiene por desistido de la oposición y se despacha ejecución sobre el bien."
+  ],
+  "correct": 0,
+  "clave": "Art. 444.3: si el demandado no asiste a la vista sin justa causa, se dicta sentencia estimatoria sin más trámites y sin recurso y, en los supuestos de la vista, se le impone una multa de hasta la quinta parte del valor reclamado, con un mínimo de 180 €. Tenerle por desistido y despachar ejecución es la consecuencia del juicio cambiario (art. 826).",
+  "pagina": 45,
+  "cita": "se le impone una multa de hasta la quinta parte del valor reclamado, con un mínimo de 180 €."
+ },
+ {
+  "id": "x-b6-6.12-03",
+  "apdo": "6.12",
+  "stem": "Una entidad arrendadora financiera pide, con su demanda por el art. 250.1.11.º LEC, el depósito del vehículo cedido en leasing. ¿Qué régimen tiene esta medida según el art. 441.4 LEC?",
+  "options": [
+   "Se exige caución al actor y el demandado puede pedir sustituirla por caución.",
+   "No se exige caución al actor, pero el demandado puede oponerse en 5 días.",
+   "No se exige caución al actor, ni cabe oposición ni sustitución por caución.",
+   "Se exige caución al actor, aunque no cabe oposición ni sustitución por caución."
+  ],
+  "correct": 2,
+  "clave": "Art. 441.4 LEC: en el núm. 11.º la medida es el depósito del bien (en el 10.º, exhibición y embargo preventivo con depósito). No se exige caución al actor, no cabe oposición a las medidas ni se admite sustituirlas por caución. Los distractores introducen caución del actor u oposición del demandado, que la ley excluye.",
+  "pagina": 44,
+  "cita": "No se exige caución al actor, no cabe oposición a las medidas ni se admite sustituirlas por caución."
+ },
+ {
+  "id": "x-b6-6.13-01",
+  "apdo": "6.13",
+  "stem": "Marcos tiene dos pólizas mercantiles intervenidas por corredor colegiado, vencidas y líquidas, frente al mismo deudor: una de 180 € y otra de 160 €. ¿Puede despacharse ejecución sobre la base de ellas (art. 520 LEC)?",
+  "options": [
+   "No, porque cada título debe superar por sí solo la cifra de 300 €.",
+   "Sí, porque los 300 € pueden alcanzarse sumando títulos homogéneos.",
+   "No, porque la cuantía mínima de los títulos no judiciales es de 2.000 €.",
+   "Sí, porque los títulos no judiciales no están sujetos a cuantía mínima."
+  ],
+  "correct": 1,
+  "clave": "Art. 520 LEC: la obligación debe estar vencida, ser líquida o liquidable y de cuantía superior a 300 €, que puede alcanzarse sumando varios títulos homogéneos (180 + 160 = 340 €). No se exige que cada título supere esa cifra; la de 2.000 € corresponde a la postulación, no a la ejecución, y sí hay cuantía mínima.",
+  "pagina": 45,
+  "cita": "y de cuantía superior a 300 €, que puede alcanzarse sumando varios títulos homogéneos."
+ },
+ {
+  "id": "x-b6-6.13-02",
+  "apdo": "6.13",
+  "stem": "Un acreedor quiere despachar ejecución con una segunda copia de la escritura pública de préstamo. ¿Cuándo es título ejecutivo según el art. 517.2.4.º LEC?",
+  "options": [
+   "Siempre que la expida el notario autorizante a petición del acreedor ejecutante.",
+   "Solo si la primera copia se ha extraviado y el extravío se acredita por acta notarial.",
+   "Solo si la ordena el juez citando a los afectados, o con conformidad de las partes.",
+   "Nunca: solo la primera copia de la escritura lleva aparejada ejecución."
+  ],
+  "correct": 2,
+  "clave": "Art. 517.2.4.º: la escritura es título ejecutivo en su primera copia; la segunda, solo si se expide por mandamiento judicial con citación de los afectados o con conformidad de todas las partes, para evitar ejecuciones duplicadas. No basta la petición del acreedor ni un acta de extravío, y no está excluida en todo caso.",
+  "pagina": 45,
+  "cita": "la segunda, solo si se expide por mandamiento judicial con citación de los afectados o con conformidad de todas las partes"
+ },
+ {
+  "id": "x-b6-6.13-03",
+  "apdo": "6.13",
+  "stem": "El tribunal deniega el despacho de la ejecución que pidió Banco Ebro con base en una póliza. ¿Qué recurso tiene el acreedor?",
+  "options": [
+   "Revisión ante el juez, porque la denegación la acuerda el LAJ por decreto.",
+   "Solo reposición, sin ulterior recurso.",
+   "Ninguno; solo le queda acudir al proceso declarativo ordinario.",
+   "Apelación o, a su elección, reposición previa."
+  ],
+  "correct": 3,
+  "clave": "Contra el auto que deniega el despacho cabe apelación o, a elección del acreedor, reposición previa. Solo cuando el auto es firme queda el proceso ordinario. El despacho lo decide el tribunal por auto, no el LAJ por decreto, y la reposición no es el único recurso.",
+  "pagina": 46,
+  "cita": "Contra el auto que deniega el despacho cabe apelación o, a elección del acreedor, reposición previa."
+ },
+ {
+  "id": "x-b6-6.14-01",
+  "apdo": "6.14",
+  "stem": "La comunidad de propietarios de un edificio de Málaga quiere reclamar por el monitorio las cuotas impagadas a Ángel, propietario de un piso que reside en Madrid. Los estatutos contienen una sumisión expresa a los tribunales de Granada. ¿Qué tribunal es competente?",
+  "options": [
+   "Solo el de Granada, por la sumisión expresa de los estatutos.",
+   "El de Madrid o el de Málaga, a elección de la comunidad.",
+   "Solo el de Madrid, domicilio del deudor, sin excepción alguna.",
+   "Solo el de Málaga, por ser el lugar donde radica la finca."
+  ],
+  "correct": 1,
+  "clave": "Art. 813 LEC: es competente exclusivamente el tribunal del domicilio o residencia del deudor; en las deudas de comunidad de propietarios, también el del lugar de la finca. No cabe sumisión, por lo que Granada queda descartada. Ni el domicilio del deudor ni el lugar de la finca son fueros exclusivos en este caso.",
+  "pagina": 47,
+  "cita": "exclusivamente el tribunal del domicilio o residencia del deudor; en las deudas de comunidad de propietarios, también el del lugar de la finca."
+ },
+ {
+  "id": "x-b6-6.14-02",
+  "apdo": "6.14",
+  "stem": "Suministros Levante, S.L. quiere reclamar por el monitorio 40.000 € de facturas impagadas. ¿Necesita abogado y procurador para presentar la petición inicial?",
+  "options": [
+   "Sí, ambos, porque la cuantía reclamada supera los 2.000 €.",
+   "Solo procurador, porque la cuantía supera los 15.000 €.",
+   "No, la petición inicial no los exige, sea cual sea la cuantía.",
+   "No, salvo que el deudor tenga su domicilio en otro partido judicial."
+  ],
+  "correct": 2,
+  "clave": "Art. 814 LEC: la petición inicial puede hacerse en impreso normalizado y sin abogado ni procurador, sea cual sea la cuantía. Solo la oposición del deudor exige su firma si lo requiere la cuantía (art. 818). Si el deudor está en otro partido, lo que procede es el auto de terminación, no un cambio en la postulación.",
+  "pagina": 47,
+  "cita": "puede hacerse en impreso normalizado y sin abogado ni procurador, sea cual sea la cuantía."
+ },
+ {
+  "id": "x-b6-6.14-03",
+  "apdo": "6.14",
+  "stem": "En un monitorio por una deuda entre particulares, el deudor no es hallado en el domicilio indicado por el acreedor. ¿Qué procede?",
+  "options": [
+   "Requerirle por edictos en el Tablón Edictal Judicial Único.",
+   "Suspender el monitorio hasta que se localice al deudor.",
+   "Transformar el monitorio en juicio verbal y emplazarle por edictos.",
+   "Dictar auto de terminación, con reserva de acción al acreedor."
+  ],
+  "correct": 3,
+  "clave": "Art. 813 y 815 LEC: no cabe requerir por edictos, salvo en las deudas de comunidades de propietarios; si el deudor no es hallado o está en otro partido judicial, se dicta auto de terminación con reserva de acción. No se suspende ni se transforma en verbal.",
+  "pagina": 47,
+  "cita": "Si el deudor no es hallado o está en otro partido judicial, auto de terminación con reserva de acción."
+ },
+ {
+  "id": "x-b6-6.14-04",
+  "apdo": "6.14",
+  "stem": "En un monitorio por 25.000 €, la deudora Silvia se opone en plazo. ¿Qué debe hacer el acreedor?",
+  "options": [
+   "Presentar demanda de juicio ordinario en 1 mes, o se sobresee con costas.",
+   "Impugnar la oposición en 10 días, y se sigue el juicio verbal.",
+   "Presentar demanda de juicio ordinario en 20 días, o se archiva sin costas.",
+   "Pedir la ejecución por simple solicitud, sin esperar 20 días."
+  ],
+  "correct": 0,
+  "clave": "Art. 818 LEC: si la cuantía supera la del verbal (15.000 €), el actor debe presentar demanda de juicio ordinario en 1 mes; si no, sobreseimiento con costas para el acreedor. La impugnación en 10 días es para cuantías de hasta 15.000 €; la ejecución por simple solicitud procede cuando el deudor ni paga ni se opone.",
+  "pagina": 47,
+  "cita": "Si es mayor, el actor debe presentar demanda de juicio ordinario en 1 mes;"
+ },
+ {
+  "id": "x-b6-6.14-05",
+  "apdo": "6.14",
+  "stem": "Requerido en un monitorio, Gonzalo no pagó ni se opuso, y se despachó ejecución. Meses después sostiene que no debía la cantidad y quiere reclamar su devolución en un juicio ordinario. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque el decreto que pone fin al monitorio no produce cosa juzgada.",
+   "Sí, siempre que demande dentro del mes siguiente al decreto.",
+   "No, porque después ninguna de las partes puede reclamar en un ordinario.",
+   "Solo si acredita un pago anterior al requerimiento de pago."
+  ],
+  "correct": 2,
+  "clave": "Art. 816 LEC: si el deudor ni paga ni se opone, decreto que pone fin al monitorio y ejecución por simple solicitud; después ninguna de las partes puede reclamar en un ordinario la cantidad ni su devolución. No hay plazo de un mes ni excepción por pago anterior.",
+  "pagina": 47,
+  "cita": "Después ninguna de las partes puede reclamar en un ordinario la cantidad ni su devolución."
+ },
+ {
+  "id": "x-b6-6.15-01",
+  "apdo": "6.15",
+  "stem": "Un pagaré impagado fue firmado por Jaime, librador domiciliado en Sevilla, y avalado por Lorena, domiciliada en Bilbao. El pagaré incluye una cláusula de sumisión a los tribunales de Madrid. El tenedor quiere demandar a ambos en juicio cambiario. ¿Ante qué tribunal?",
+  "options": [
+   "El de Madrid, por la sumisión expresa pactada en el pagaré.",
+   "El de Sevilla o el de Bilbao, a elección del tenedor.",
+   "El del lugar de pago del pagaré, como fuero imperativo.",
+   "El de Sevilla, por ser el del librador, primer obligado."
+  ],
+  "correct": 1,
+  "clave": "Art. 820 LEC: la competencia es imperativa, del tribunal del domicilio del demandado; si se demanda a varios obligados del mismo título, el de cualquiera de ellos. No cabe sumisión. No rige el lugar de pago ni una preferencia por el orden de firma.",
+  "pagina": 47,
+  "cita": "imperativa, el tribunal del domicilio del demandado; si se demanda a varios obligados del mismo título, el de cualquiera de ellos. No cabe sumisión."
+ },
+ {
+  "id": "x-b6-6.15-02",
+  "apdo": "6.15",
+  "stem": "Admitida una demanda de juicio cambiario basada en una letra de cambio, ¿qué acuerda el tribunal en el auto del art. 821.2 LEC?",
+  "options": [
+   "Requerir al deudor para que pague o se oponga en 20 días, sin embargo previo.",
+   "Requerir al deudor para que pague en 5 días y, si no paga, despachar ejecución.",
+   "Requerir al deudor para que pague en 10 días y el embargo preventivo inmediato.",
+   "Requerir al deudor para que pague en 10 días y el embargo si el actor presta caución."
+  ],
+  "correct": 2,
+  "clave": "Art. 821.2: el auto requiere al deudor para que pague en 10 días y acuerda el embargo preventivo inmediato por el importe del título más intereses, gastos y costas, por si no paga. Los 20 días sin embargo son del monitorio; no hay plazo de 5 días para pagar ni se exige caución al actor.",
+  "pagina": 47,
+  "cita": "requerimiento al deudor para que pague en 10 días, y embargo preventivo inmediato por el importe del título"
+ },
+ {
+  "id": "x-b6-6.15-03",
+  "apdo": "6.15",
+  "stem": "Requerido en un juicio cambiario, Joaquín niega categóricamente en 5 días la autenticidad de su firma como aceptante de la letra. La aceptación se formalizó ante notario. ¿Se alzará el embargo?",
+  "options": [
+   "Sí, porque la negación categórica de la firma en 5 días obliga a alzarlo.",
+   "Sí, pero solo si Joaquín presta caución por el importe de la letra.",
+   "No, porque la negación de la firma solo cabe en el escrito de oposición.",
+   "No, porque intervino fedatario público en la aceptación."
+  ],
+  "correct": 3,
+  "clave": "Art. 823 LEC: el embargo puede alzarse si en 5 días el deudor niega categóricamente su firma o alega falta absoluta de representación, pero no se alza si intervino fedatario público en el libramiento, la aceptación, el aval o el endoso. El alzamiento, además, no es automático: el tribunal puede acordarlo, con caución si lo cree conveniente.",
+  "pagina": 47,
+  "cita": "No se alza si intervino fedatario público en el libramiento, la aceptación, el aval o el endoso;"
+ },
+ {
+  "id": "x-b6-6.15-04",
+  "apdo": "6.15",
+  "stem": "Beatriz, demandada en un juicio cambiario, quiere oponer la falta de legitimación del tenedor del cheque. ¿Cómo y en qué plazo debe hacerlo?",
+  "options": [
+   "Mediante demanda de oposición en 10 días desde el requerimiento.",
+   "Mediante escrito de oposición fundada en 20 días desde el requerimiento.",
+   "Mediante contestación a la demanda en 5 días desde el emplazamiento.",
+   "Mediante declinatoria en los 5 días siguientes al embargo."
+  ],
+  "correct": 0,
+  "clave": "Art. 824 LEC: el deudor se opone mediante demanda de oposición en 10 días desde el requerimiento, con las causas del art. 67 LCCH, entre ellas la falta de legitimación del tenedor. La oposición en 20 días es la del monitorio; los 5 días son del alzamiento del embargo (art. 823) y la declinatoria no es cauce para el fondo.",
+  "pagina": 48,
+  "cita": "Demanda de oposición en 10 días desde el requerimiento, con las causas del art. 67 LCCH:"
+ },
+ {
+  "id": "x-b6-6.15-05",
+  "apdo": "6.15",
+  "stem": "En un juicio cambiario, el deudor formula oposición, el tribunal acuerda celebrar vista y el deudor no comparece. ¿Qué consecuencia prevé el art. 826 LEC?",
+  "options": [
+   "Se le declara en rebeldía y la vista continúa sin él.",
+   "Se le tiene por desistido y se despacha ejecución.",
+   "Se resuelve sin oírle, pero la oposición sigue viva.",
+   "Se le impone una multa y se dicta sentencia sin recurso."
+  ],
+  "correct": 1,
+  "clave": "Art. 826 LEC: si el deudor no comparece a la vista, se le tiene por desistido y se despacha ejecución; si es el acreedor quien no comparece, se resuelve sin oírle. La multa con sentencia sin recurso es propia de la venta a plazos y el leasing (art. 444.3).",
+  "pagina": 48,
+  "cita": "Si el deudor no comparece a la vista, se le tiene por desistido y se despacha ejecución;"
+ },
+ {
+  "id": "x-b6-6.16-01",
+  "apdo": "6.16",
+  "stem": "Demandado en un proceso del art. 250.1.10.º LEC por la venta a plazos de una embarcación, Íñigo recibe el emplazamiento del LAJ. ¿Cómo y en qué plazo debe personarse?",
+  "options": [
+   "Por sí mismo, en 10 días, si la cuantía no supera 2.000 €.",
+   "Por medio de procurador, en 20 días.",
+   "Por medio de procurador, en 5 días.",
+   "Por medio de abogado con poder, en 10 días."
+  ],
+  "correct": 2,
+  "clave": "Art. 441.4 LEC: en la venta a plazos, el LAJ emplaza al demandado por 5 días para personarse, por medio de procurador, y contestar. No rige la dispensa de los 2.000 € ni los plazos de 10 o 20 días; y la representación procesal corresponde al procurador, no al abogado.",
+  "pagina": 48,
+  "cita": "En la venta a plazos, el demandado debe personarse por medio de procurador en 5 días (art. 441.4)."
+ },
+ {
+  "id": "x-b6-6.16-02",
+  "apdo": "6.16",
+  "stem": "De las tareas que el Módulo 6 atribuye al procurador en los procesos especiales y sumarios, ¿cuál corresponde en realidad al abogado según el reparto de funciones de la LOPJ y la LEC?",
+  "options": [
+   "Recibir y practicar actos de comunicación.",
+   "Llevar el calendario procesal y evitar preclusiones.",
+   "Presentar escritos y recursos en nombre del cliente.",
+   "Interrogar y contrainterrogar a los testigos."
+  ],
+  "correct": 3,
+  "clave": "Según los apuntes, el Módulo 6 atribuye al procurador tareas que en España son del abogado: argumentar oralmente, interrogar y contrainterrogar a testigos o asesorar jurídicamente. El procurador representa a la parte (art. 543 LOPJ y arts. 23 a 30 LEC), recibe y practica actos de comunicación, presenta escritos y cuida de los plazos.",
+  "pagina": 48,
+  "cita": "El Módulo 6 atribuye al procurador tareas que en España corresponden al abogado: argumentar oralmente, interrogar y contrainterrogar a testigos o asesorar jurídicamente."
+ },
+ {
+  "id": "x-b7-7.1-01",
+  "apdo": "7.1",
+  "stem": "Lucía ha obtenido una sentencia firme que declara que es la propietaria de una finca rústica, sin condenar a la demandada a ninguna prestación. Su procurador le pregunta si debe presentar demanda ejecutiva. Según el artículo 521 LEC, ¿qué le contestará?",
+  "options": [
+   "Sí, toda sentencia firme estimatoria se ejecuta forzosamente a instancia de la parte vencedora.",
+   "No, la sentencia meramente declarativa no necesita ejecución; a lo sumo, inscripción registral.",
+   "Sí, pero solo cuando hayan transcurrido los 20 días del plazo de espera previsto en el art. 548.",
+   "No, porque el juez ordenará de oficio su ejecución al declararse firme la sentencia."
+  ],
+  "correct": 1,
+  "clave": "Art. 521 LEC: solo las sentencias de condena se ejecutan forzosamente; las meramente declarativas y las constitutivas no necesitan ejecución, a lo sumo inscripción registral. No toda sentencia estimatoria es de condena, el plazo de espera del art. 548 solo afecta a resoluciones de condena, y la ejecución nunca se inicia de oficio.",
+  "pagina": 50,
+  "cita": "Las meramente declarativas y las constitutivas no necesitan ejecución (art. 521 LEC); a lo sumo, inscripción registral."
+ },
+ {
+  "id": "x-b7-7.1-02",
+  "apdo": "7.1",
+  "stem": "Transcurridos dos meses desde la firmeza de la sentencia que condenó a Ramiro a pagar 12.000 €, el juez observa en otro asunto que Ramiro sigue sin pagar. ¿Puede el tribunal iniciar la ejecución?",
+  "options": [
+   "Sí, de oficio, porque la potestad jurisdiccional comprende hacer ejecutar lo juzgado.",
+   "Sí, de oficio, una vez que ha transcurrido el plazo de espera de 20 días.",
+   "No, la ejecución es rogada y solo se inicia por demanda ejecutiva del acreedor.",
+   "No, hasta que el LAJ requiera de pago a Ramiro y este no atienda el requerimiento."
+  ],
+  "correct": 2,
+  "clave": "Art. 549 LEC: por los principios dispositivo y de oportunidad, la ejecución es rogada; nunca se inicia de oficio, sino por demanda ejecutiva del acreedor. Que la potestad jurisdiccional incluya hacer ejecutar lo juzgado (art. 117.3 CE) o que haya pasado el plazo de espera no permite actuar de oficio, y no existe un requerimiento previo del LAJ que la sustituya.",
+  "pagina": 50,
+  "cita": "Consecuencia clave: la ejecución es rogada; nunca se inicia de oficio, sino por demanda ejecutiva del acreedor (art. 549)."
+ },
+ {
+  "id": "x-b7-7.2-01",
+  "apdo": "7.2",
+  "stem": "Una empresa de suministros quiere despachar ejecución directamente contra un cliente moroso. ¿Cuál de estos documentos NO es título ejecutivo según el artículo 517.2 LEC?",
+  "options": [
+   "La póliza intervenida, acompañada de la certificación de liquidación prevista en el art. 572.2.",
+   "La copia de la escritura pública matriz expedida con carácter ejecutivo.",
+   "Los títulos valor de obligaciones vencidas, confrontados con el libro talonario.",
+   "El documento privado de reconocimiento de deuda firmado por el cliente ante testigos."
+  ],
+  "correct": 3,
+  "clave": "Art. 517.2 LEC: rige el principio nulla executio sine titulo y la lista es taxativa. Póliza intervenida con certificación de liquidación (5.º), copia de escritura con carácter ejecutivo (4.º) y títulos valor de obligaciones vencidas confrontados (6.º) figuran en ella; un documento privado de reconocimiento de deuda, aunque haya testigos, no.",
+  "pagina": 50,
+  "cita": "Nulla executio sine titulo: el título es el fundamento de la ejecución. La lista del art. 517.2 es taxativa."
+ },
+ {
+  "id": "x-b7-7.2-02",
+  "apdo": "7.2",
+  "stem": "Una entidad financiera tiene frente a Gonzalo dos pólizas intervenidas vencidas, de 170 € y 190 € respectivamente. ¿Puede pedir el despacho de ejecución con base en ellas?",
+  "options": [
+   "No, porque cada póliza debe superar por sí sola el límite de 300 €.",
+   "Sí, porque el límite de 300 € puede alcanzarse sumando varios títulos.",
+   "No, porque los títulos extrajudiciales exigen una cantidad superior a 3.000 €.",
+   "Sí, porque los títulos extrajudiciales no están sujetos a límite de cuantía."
+  ],
+  "correct": 1,
+  "clave": "Art. 520 LEC: los títulos extrajudiciales (4.º a 7.º) solo permiten ejecución por cantidad determinada superior a 300 €, pero el límite puede alcanzarse sumando varios títulos (170 + 190 = 360 €). No se exige que cada título lo supere por separado, el límite no es de 3.000 € y sí existe un mínimo.",
+  "pagina": 51,
+  "cita": "en dinero, moneda extranjera convertible o cosa computable en dinero; el límite puede alcanzarse sumando varios títulos (art. 520)"
+ },
+ {
+  "id": "x-b7-7.2-03",
+  "apdo": "7.2",
+  "stem": "Tras un proceso de negociación previo a la vía judicial (MASC), Elvira y Fermín firman un acuerdo por el que él se compromete a pagarle 8.000 €. Según el artículo 13.2 de la LO 1/2025, ¿qué basta para que ese acuerdo tenga fuerza ejecutiva?",
+  "options": [
+   "Que lo firmen también los abogados de ambas partes y se protocolice ante el LAJ.",
+   "Que se eleve a escritura pública, o se homologue judicialmente cuando proceda.",
+   "Que se eleve a escritura pública y, además, se homologue por el tribunal competente.",
+   "Que el acuerdo se presente ante el juzgado dentro de los 20 días siguientes a su firma."
+  ],
+  "correct": 1,
+  "clave": "Art. 13.2 LO 1/2025: el acuerdo MASC tiene fuerza ejecutiva si cumple al menos uno de estos requisitos: elevado a escritura pública, homologado judicialmente cuando proceda o que conste en la certificación del art. 103 bis LH. Los requisitos son alternativos, no acumulativos; la firma de los abogados y la presentación en plazo no se mencionan.",
+  "pagina": 51,
+  "cita": "da fuerza ejecutiva al acuerdo MASC que cumpla al menos uno de estos requisitos: a) elevado a escritura pública; b) homologado judicialmente, cuando proceda"
+ },
+ {
+  "id": "x-b7-7.2-04",
+  "apdo": "7.2",
+  "stem": "Contra Leandro se despachó ejecución en 2020, dentro de plazo, por una sentencia firme de 2018. En 2026, con la ejecución aún en curso porque no se le han encontrado bienes, Leandro alega que la acción ejecutiva ha caducado al haber pasado más de cinco años. ¿Tiene razón?",
+  "options": [
+   "No, la caducidad de cinco años afecta al plazo para pedir el despacho, no a la ejecución iniciada.",
+   "Sí, salvo que el ejecutante haya pedido la averiguación patrimonial del deudor durante el último año.",
+   "Sí, la caducidad de cinco años extingue la ejecución, aunque esté ya iniciada.",
+   "No, porque la acción ejecutiva derivada de sentencia firme no está sujeta a caducidad."
+  ],
+  "correct": 0,
+  "clave": "Art. 518 LEC: la acción ejecutiva caduca a los 5 años, pero ese plazo afecta al plazo para pedir el despacho y no extingue la ejecución ya iniciada. Por eso no se extingue la ejecución en curso, no existe una excepción ligada a la averiguación patrimonial y sí hay plazo de caducidad para las sentencias.",
+  "pagina": 51,
+  "cita": "Caducidad de la acción ejecutiva: 5 años (art. 518). Afecta al plazo para pedir el despacho, no extingue la ejecución ya iniciada."
+ },
+ {
+  "id": "x-b7-7.3-01",
+  "apdo": "7.3",
+  "stem": "Un laudo arbitral dictado en Valencia condena a Teresa, domiciliada en Sevilla y con bienes en Córdoba, a pagar 40.000 €. ¿Qué tribunal es competente para la ejecución?",
+  "options": [
+   "La sección civil o única del Tribunal de Instancia de Valencia, lugar en que se dictó el laudo.",
+   "La sección civil o única del Tribunal de Instancia de Sevilla, domicilio de la ejecutada.",
+   "A elección del ejecutante, el de Sevilla, domicilio de la ejecutada, o el de Córdoba, donde hay bienes.",
+   "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de la Comunidad Valenciana."
+  ],
+  "correct": 0,
+  "clave": "Art. 545.2 LEC: para el laudo o el acuerdo de mediación es competente la sección civil o única del Tribunal de Instancia del lugar en que se dictó el laudo. Los fueros del domicilio del ejecutado y del lugar de los bienes son los de los demás títulos (art. 545.3), y el TSJ no ejecuta laudos.",
+  "pagina": 51,
+  "cita": "Sección civil o única del Tribunal de Instancia del lugar en que se dictó el laudo o se firmó el acuerdo (art. 545.2)."
+ },
+ {
+  "id": "x-b7-7.3-02",
+  "apdo": "7.3",
+  "stem": "En una póliza intervenida, Bruno, domiciliado en Burgos, pactó someterse a los tribunales de Madrid. La obligación debía cumplirse en León y Bruno tiene bienes embargables en Santander. ¿Ante qué tribunal NO podrá el banco pedir la ejecución?",
+  "options": [
+   "Ante el Tribunal de Instancia de Burgos, por ser el lugar del domicilio del ejecutado.",
+   "Ante el Tribunal de Instancia de León, lugar de cumplimiento de la obligación.",
+   "Ante el Tribunal de Instancia de Madrid, por la sumisión pactada en la póliza.",
+   "Ante el Tribunal de Instancia de Santander, donde hay bienes embargables."
+  ],
+  "correct": 2,
+  "clave": "Art. 545.3 LEC: para los demás títulos es competente el del domicilio del ejecutado y, a elección del ejecutante, el del lugar de cumplimiento o cualquier lugar donde haya bienes embargables; pero no cabe sumisión expresa ni tácita, por lo que el pacto a favor de Madrid no vale.",
+  "pagina": 51,
+  "cita": "No cabe sumisión expresa ni tácita (art. 545.3)."
+ },
+ {
+  "id": "x-b7-7.3-03",
+  "apdo": "7.3",
+  "stem": "Ya despachada la ejecución, Rosario, ejecutada, considera que el tribunal carece de competencia territorial. ¿Cómo puede hacerlo valer?",
+  "options": [
+   "Pidiendo al tribunal que examine de oficio su competencia antes de seguir adelante.",
+   "Mediante declinatoria en 5 días desde la primera notificación, tramitada por el art. 65.",
+   "Mediante recurso de apelación contra el auto de despacho, en 20 días desde su notificación.",
+   "Como motivo procesal de oposición, dentro de los 10 días del art. 559."
+  ],
+  "correct": 1,
+  "clave": "Arts. 546.2 y 547 LEC: despachada la ejecución ya no cabe control de oficio de la competencia; el ejecutado puede plantear declinatoria en 5 días desde la primera notificación, que se tramita por el art. 65. El auto de despacho no es recurrible (art. 551.4) y la falta de competencia no figura entre los motivos procesales de oposición del art. 559.",
+  "pagina": 51,
+  "cita": "en 5 días desde la primera notificación, que se tramita por el art. 65 (art. 547)."
+ },
+ {
+  "id": "x-b7-7.3-04",
+  "apdo": "7.3",
+  "stem": "Despachada ejecución dineraria contra Iñaki, hay que concretar los bienes a los que se extiende el despacho y ordenar su embargo. Según el reparto de funciones del artículo 545 LEC, ¿quién lo hace y en qué forma?",
+  "options": [
+   "El juez, mediante auto, porque forma parte de la orden general de ejecución.",
+   "El juez, mediante providencia, al no tratarse de una orden general de ejecución.",
+   "El LAJ, mediante diligencia de ordenación, por ser un acto de mero impulso procesal.",
+   "El LAJ, mediante decreto, porque se trata de determinar los bienes afectados."
+  ],
+  "correct": 3,
+  "clave": "Art. 545.4 a 7 LEC: el LAJ concreta los bienes a los que se extiende el despacho y adopta las medidas ejecutivas concretas; resuelve por decreto cuando determina los bienes o lo prevé la ley, y en lo demás por diligencia de ordenación. Al juez le corresponde por auto la orden general y despacho, la oposición a la ejecución definitiva y las tercerías de dominio.",
+  "pagina": 51,
+  "cita": "Resuelve por decreto cuando determina los bienes o lo prevé la ley"
+ },
+ {
+  "id": "x-b7-7.3-05",
+  "apdo": "7.3",
+  "stem": "Una sentencia firme condenó a Rubén a pagar 15.000 € a Celia. Celia descubre después que Sergio, que no fue parte en el pleito, era deudor solidario de esa misma deuda. ¿Puede dirigir contra Sergio la ejecución de la sentencia?",
+  "options": [
+   "Sí, porque los deudores solidarios responden de toda la deuda frente al acreedor común.",
+   "No, salvo que Rubén resulte insolvente y así lo declare el LAJ por decreto.",
+   "Sí, si aporta un documento fehaciente que acredite la solidaridad con Rubén.",
+   "No, con título judicial la ejecución solo puede dirigirse contra quienes fueron parte."
+  ],
+  "correct": 3,
+  "clave": "Art. 542 LEC: con título judicial o arbitral, la ejecución solo se despacha contra los deudores solidarios que fueron parte. La acreditación documental de la solidaridad solo sirve con títulos extrajudiciales, y la insolvencia de Rubén no cambia la regla.",
+  "pagina": 52,
+  "cita": "con título judicial o arbitral, solo contra los que fueron parte; con título extrajudicial, contra los que figuren en el título"
+ },
+ {
+  "id": "x-b7-7.4-01",
+  "apdo": "7.4",
+  "stem": "Tras un proceso monitorio en el que Hugo no formuló oposición, su acreedora quiere pedir ejecución por 1.800 €. ¿Necesita abogado y procurador para la ejecución?",
+  "options": [
+   "Sí, ambos, porque en la ejecución son siempre preceptivos para el ejecutante.",
+   "Solo procurador, porque la ejecución exige representación técnica en todo caso.",
+   "No, porque solo son preceptivos si la ejecución se despacha por más de 2.000 €.",
+   "No, porque en la ejecución nunca son preceptivos si el título no es una sentencia."
+  ],
+  "correct": 2,
+  "clave": "Art. 539.1 LEC: la regla general es que ejecutante y ejecutado actúan con abogado y procurador, pero en la ejecución de monitorio sin oposición, acuerdo de mediación o laudo solo son necesarios si la cantidad por la que se despacha ejecución supera 2.000 €. Con 1.800 € no son preceptivos.",
+  "pagina": 52,
+  "cita": "abogado y procurador solo si la cantidad por la que se despacha ejecución es superior a 2.000 €."
+ },
+ {
+  "id": "x-b7-7.4-02",
+  "apdo": "7.4",
+  "stem": "Fabiola, ejecutante, quiere que su procurador practique determinadas actuaciones materiales de la ejecución. Según el artículo 539.1 LEC, en su redacción por la LO 1/2025, ¿cómo se acuerda esa habilitación?",
+  "options": [
+   "A solicitud del ejecutante y a su costa, la acuerda el juez en el auto de despacho.",
+   "De oficio, la acuerda el LAJ en el decreto de concreción, a costa del ejecutado.",
+   "A solicitud del procurador, la acuerda el LAJ por diligencia de ordenación.",
+   "A solicitud del ejecutante, la acuerda el juez por providencia, con cargo a las costas."
+  ],
+  "correct": 0,
+  "clave": "Art. 539.1 y 551.2.6.º LEC: la delegación la pide el ejecutante y es a su costa; la acuerda el juez y se hace constar en el auto de despacho. No es de oficio ni del LAJ (que autoriza después cada acto concreto), ni se carga al ejecutado.",
+  "pagina": 53,
+  "cita": "(1) la delegación la pide el ejecutante y es a su costa; (2) la acuerda el juez en el auto de despacho"
+ },
+ {
+  "id": "x-b7-7.4-03",
+  "apdo": "7.4",
+  "stem": "El juez ha habilitado en el auto de despacho a Óscar, procurador del ejecutante, para practicar actuaciones materiales. Óscar quiere ahora requerir al deudor para que cumpla la condena de hacer. ¿Qué necesita además?",
+  "options": [
+   "Nada más: la habilitación del auto de despacho le permite actuar sin otro control.",
+   "La conformidad escrita del ejecutado, prestada ante el LAJ antes del requerimiento.",
+   "Una nueva providencia del juez que autorice expresamente ese requerimiento.",
+   "La autorización del LAJ para esa actuación concreta, porque hay un doble control."
+  ],
+  "correct": 3,
+  "clave": "Art. 539.1 LEC (LO 1/2025): además del acuerdo del juez en el auto de despacho, para cada actuación concreta se exige la autorización del LAJ (doble control); el manual advierte del riesgo de que el LAJ la deniegue después. No hace falta nueva resolución del juez ni conformidad del ejecutado.",
+  "pagina": 52,
+  "cita": "Para cada actuación concreta se exige además autorización del LAJ: hay doble control."
+ },
+ {
+  "id": "x-b7-7.4-04",
+  "apdo": "7.4",
+  "stem": "El ejecutado Matías considera que el procurador habilitado del ejecutante practicó incorrectamente la notificación del embargo de unas participaciones. ¿Cómo puede impugnar ese acto?",
+  "options": [
+   "Mediante recurso de reposición ante el juez y, después, recurso de apelación.",
+   "Mediante queja ante el Colegio de Procuradores, que resuelve por vía disciplinaria.",
+   "Mediante reposición ante el LAJ y, contra el decreto que la resuelve, revisión.",
+   "Mediante recurso directo de revisión ante el juez, con efectos suspensivos."
+  ],
+  "correct": 2,
+  "clave": "Art. 539.1 LEC: los actos del procurador habilitado se impugnan ante el LAJ por reposición (arts. 452 y 453) y, contra el decreto que la resuelve, cabe revisión. No se acude primero al juez ni a la vía colegial, y no hay revisión directa.",
+  "pagina": 53,
+  "cita": "los actos del procurador se impugnan ante el LAJ (reposición) y luego por revisión."
+ },
+ {
+  "id": "x-b7-7.4-05",
+  "apdo": "7.4",
+  "stem": "Noelia, procuradora habilitada del ejecutante, ha diligenciado el mandamiento de anotación preventiva de embargo. El registrador le comunica que hay un defecto. ¿Qué debe hacer Noelia?",
+  "options": [
+   "Informar al juzgado en 2 días hábiles.",
+   "Subsanar el defecto ante el registrador en 5 días.",
+   "Informar al juzgado en 10 días hábiles.",
+   "Pedir al LAJ un nuevo mandamiento en 3 días."
+  ],
+  "correct": 0,
+  "clave": "Art. 629.1 LEC: el procurador habilitado diligencia el mandamiento de anotación preventiva; el registrador le comunica la práctica o los defectos y él informa al juzgado en 2 días hábiles. Los demás plazos y actuaciones no los prevé la norma.",
+  "pagina": 53,
+  "cita": "el registrador le comunica la práctica o los defectos y él informa al juzgado en 2 días hábiles (art. 629.1)."
+ },
+ {
+  "id": "x-b7-7.4-06",
+  "apdo": "7.4",
+  "stem": "En una ejecución se han embargado varios bienes muebles. Según la LEC vigente, ¿qué función puede asumir el Colegio de Procuradores del lugar de la ejecución?",
+  "options": [
+   "Ser designado entidad especializada para la realización de los bienes (art. 641).",
+   "Ser nombrado depositario por el LAJ, si tiene un servicio adecuado (art. 626.4).",
+   "Autorizar cada actuación concreta del procurador habilitado por el juez.",
+   "Resolver la reposición contra los actos del procurador habilitado."
+  ],
+  "correct": 1,
+  "clave": "Art. 626.4 LEC: el LAJ puede nombrar depositario a los Colegios de Procuradores del lugar de la ejecución con servicio adecuado. Error frecuente: el art. 641 está hoy sin contenido, de modo que la realización por entidad especializada ya no es modalidad autónoma. Autorizar los actos del procurador y resolver la reposición contra ellos corresponde al LAJ.",
+  "pagina": 53,
+  "cita": "el LAJ puede nombrar depositario a los Colegios de Procuradores del lugar de la ejecución que tengan un servicio adecuado."
+ },
+ {
+  "id": "x-b7-7.5-01",
+  "apdo": "7.5",
+  "stem": "La sentencia firme condena a Damián a pagar 23.000 €, pero la demanda ejecutiva pide que se despache ejecución por 30.000 € de principal. ¿Qué hará el tribunal?",
+  "options": [
+   "Despachará por 30.000 €, y Damián podrá alegar la pluspetición en su escrito de oposición.",
+   "Controlará de oficio la congruencia entre lo pedido y el título antes de despachar.",
+   "Dará traslado a Damián por 15 días para que alegue lo que estime oportuno.",
+   "Remitirá a las partes al proceso declarativo para fijar la cantidad debida."
+  ],
+  "correct": 1,
+  "clave": "Arts. 551 y 552 LEC: el tribunal despacha por auto solo si concurre, entre otros presupuestos, la congruencia entre lo pedido y el título, que controla de oficio: no se puede pedir 30.000 € si el título condena a 23.000 €. El despacho es sin audiencia del deudor (el traslado de 15 días es solo para cláusulas abusivas) y no hay remisión al declarativo.",
+  "pagina": 54,
+  "cita": "congruencia entre lo pedido y el título (no se puede pedir 30.000 € si el título condena a 23.000 €)"
+ },
+ {
+  "id": "x-b7-7.5-02",
+  "apdo": "7.5",
+  "stem": "Un banco pide ejecución contra Amparo, consumidora, con base en una escritura de préstamo. Antes de despachar, el tribunal advierte una posible cláusula abusiva. ¿Qué debe hacer?",
+  "options": [
+   "Despachar la ejecución sin oír a nadie y dejar la cuestión para la oposición.",
+   "Denegar el despacho y remitir al banco al proceso declarativo que corresponda por la cuantía.",
+   "Dar 10 días solo a Amparo para que formule oposición por cláusulas abusivas.",
+   "Dar 15 días a las partes y, si aprecia la abusividad, resolver en consecuencia."
+  ],
+  "correct": 3,
+  "clave": "Arts. 552.1 y 561.2 LEC: el despacho es sin audiencia del deudor, salvo que el tribunal aprecie posibles cláusulas abusivas en contratos con consumidores: da 15 días a las partes y, si las aprecia, declara improcedente la ejecución o la despacha sin aplicarlas. El traslado es a ambas partes, no solo a la ejecutada, y no se remite automáticamente al declarativo.",
+  "pagina": 54,
+  "cita": "da 15 días a las partes y, si las aprecia, declara improcedente la ejecución o la despacha sin aplicarlas"
+ },
+ {
+  "id": "x-b7-7.5-03",
+  "apdo": "7.5",
+  "stem": "El tribunal ha denegado por auto el despacho de la ejecución pedida por Ignacio, y el auto ha devenido firme. ¿Qué puede hacer Ignacio para cobrar?",
+  "options": [
+   "Presentar una nueva demanda ejecutiva con el mismo título, corrigiendo los defectos.",
+   "Pedir al LAJ que revise la denegación mediante recurso directo de revisión.",
+   "Acudir al proceso declarativo, salvo que lo impida la cosa juzgada.",
+   "Nada, porque la denegación firme extingue definitivamente su crédito."
+  ],
+  "correct": 2,
+  "clave": "Art. 552.3 LEC: la denegación se recurre por apelación directa (reposición previa potestativa); firme, no cabe nueva ejecución con el mismo título, pero queda el proceso declarativo, salvo cosa juzgada. El crédito no se extingue y la revisión es para decretos del LAJ.",
+  "pagina": 54,
+  "cita": "Firme la denegación, no cabe nueva ejecución con el mismo título; queda el proceso declarativo, salvo cosa juzgada (art. 552.3)."
+ },
+ {
+  "id": "x-b7-7.5-04",
+  "apdo": "7.5",
+  "stem": "Tres días después de la firmeza de una sentencia que condena a Pablo al desahucio por falta de pago de la renta, el arrendador presenta demanda ejecutiva. ¿Debe el tribunal esperar al transcurso del plazo de 20 días del artículo 548 LEC?",
+  "options": [
+   "Sí, porque el plazo de espera vincula al tribunal en toda ejecución de resoluciones procesales.",
+   "Sí, y además la demanda presentada antes de ese plazo debe inadmitirse por prematura.",
+   "No, porque el plazo de espera solo rige para la ejecución de laudos arbitrales y acuerdos de mediación.",
+   "No, porque el plazo de espera no rige en la ejecución de condenas de desahucio por falta de pago."
+  ],
+  "correct": 3,
+  "clave": "Arts. 548 y 549.4 LEC: el plazo de espera de 20 días vincula al tribunal (no al acreedor, que puede presentar la demanda antes), pero no rige en la ejecución de condenas de desahucio por falta de pago o por expiración del plazo. Tampoco es cierto que solo afecte a laudos y mediación: también a resoluciones procesales.",
+  "pagina": 54,
+  "cita": "No rige en la ejecución de condenas de desahucio por falta de pago o por expiración del plazo (art. 549.4)."
+ },
+ {
+  "id": "x-b7-7.5-05",
+  "apdo": "7.5",
+  "stem": "A Victoria le notifican el auto que despacha ejecución contra ella y el decreto del LAJ que acuerda el embargo de su cuenta corriente. ¿Qué medios de impugnación tiene frente a cada resolución?",
+  "options": [
+   "Contra el auto, ningún recurso, sin perjuicio de la oposición; contra el decreto, revisión directa sin efectos suspensivos.",
+   "Contra el auto, apelación directa con reposición previa potestativa; contra el decreto, reposición ante el LAJ con efectos suspensivos.",
+   "Contra el auto, reposición ante el juez que lo dictó; contra el decreto, revisión directa ante el juez con efectos suspensivos.",
+   "Contra el auto, ningún recurso ni oposición; contra el decreto, reposición y después apelación."
+  ],
+  "correct": 0,
+  "clave": "Art. 551.4 y 5 LEC: contra el auto de despacho no cabe recurso, sin perjuicio de la oposición a la ejecución; contra el decreto de concreción del LAJ (dictado el mismo día o el siguiente hábil) cabe recurso directo de revisión, sin efectos suspensivos. La apelación directa es para el auto que deniega el despacho.",
+  "pagina": 54,
+  "cita": "Cabe recurso directo de revisión, sin efectos suspensivos (art. 551.5)."
+ },
+ {
+  "id": "x-b7-7.6-01",
+  "apdo": "7.6",
+  "stem": "A Joaquín le notificaron el lunes el auto que despacha ejecución contra él por una sentencia firme. ¿De qué plazo dispone para formular oposición?",
+  "options": [
+   "5 días desde la notificación del auto de despacho.",
+   "10 días desde la notificación del auto de despacho.",
+   "20 días desde la notificación del auto de despacho.",
+   "10 días desde la notificación del decreto de embargo."
+  ],
+  "correct": 1,
+  "clave": "Arts. 556.1 y 557.1 LEC: la oposición se formula en 10 días desde la notificación del auto que despacha ejecución. Los 5 días son de la declinatoria, del traslado por defectos procesales o de la impugnación de la oposición de fondo; el cómputo no parte del decreto.",
+  "pagina": 54,
+  "cita": "Plazo: 10 días desde la notificación del auto que despacha ejecución (arts. 556.1 y 557.1)."
+ },
+ {
+  "id": "x-b7-7.6-02",
+  "apdo": "7.6",
+  "stem": "Se ha despachado ejecución contra Marisa con base en una sentencia firme de condena dineraria. ¿Cuál de estos motivos de fondo puede alegar en su oposición?",
+  "options": [
+   "La compensación con un crédito líquido que tiene frente al ejecutante.",
+   "La prescripción de la deuda reconocida en la sentencia.",
+   "Un pacto para evitar la ejecución que conste en documento público.",
+   "La quita o espera concedida por el ejecutante en documento privado."
+  ],
+  "correct": 2,
+  "clave": "Art. 556 LEC: frente a títulos judiciales, arbitrales y de mediación solo cabe alegar pago o cumplimiento documentalmente justificado, caducidad de la acción ejecutiva y pactos y transacciones para evitar la ejecución que consten en documento público. Compensación, prescripción y quita o espera son motivos propios de los títulos extrajudiciales (art. 557).",
+  "pagina": 55,
+  "cita": "Pago o cumplimiento documentalmente justificado; caducidad de la acción ejecutiva (5 años); pactos y transacciones para evitar la ejecución que consten en documento público."
+ },
+ {
+  "id": "x-b7-7.6-03",
+  "apdo": "7.6",
+  "stem": "Ernesto se opone, alegando pago documentado, a la ejecución despachada contra él con base en una escritura pública de préstamo. ¿Qué efecto tiene su oposición sobre la ejecución?",
+  "options": [
+   "No la suspende, como ocurre con toda oposición a la ejecución.",
+   "La suspende, y lo acuerda el juez por auto.",
+   "La suspende, y lo acuerda el LAJ por diligencia de ordenación.",
+   "La suspende solo si Ernesto presta caución suficiente para responder de los daños."
+  ],
+  "correct": 2,
+  "clave": "Art. 557.2 LEC: la oposición frente a títulos extrajudiciales suspende la ejecución, y lo acuerda el LAJ por diligencia de ordenación, sin necesidad de caución. La que no suspende es la oposición frente a títulos judiciales, arbitrales y de mediación (art. 556.2).",
+  "pagina": 55,
+  "cita": "Suspende la ejecución: lo acuerda el LAJ — por diligencia de ordenación (art. 557.2)."
+ },
+ {
+  "id": "x-b7-7.6-04",
+  "apdo": "7.6",
+  "stem": "La ejecutada Pilar se opone alegando que el ejecutante no ha acreditado la representación con que demanda, defecto que es subsanable. ¿Cómo se tramita?",
+  "options": [
+   "Traslado al ejecutante por 5 días y, si el defecto es subsanable, 10 días para subsanar.",
+   "Traslado al ejecutante por 10 días y, si el defecto es subsanable, otros 5 días para que lo subsane.",
+   "Se resuelve junto con el fondo, previa vista, en el auto que pone fin a la oposición.",
+   "Auto inmediato que deja sin efecto la ejecución, con costas al ejecutante."
+  ],
+  "correct": 0,
+  "clave": "Arts. 559 y 560 LEC: primero se resuelven los defectos procesales con traslado al ejecutante por 5 días; si el defecto es subsanable, se dan 10 días para subsanar, y solo si no es subsanable o no se subsana se dicta auto que deja sin efecto la ejecución con costas al ejecutante. No se difiere al fondo.",
+  "pagina": 55,
+  "cita": "Primero los defectos procesales: traslado al ejecutante por 5 días. Si el defecto es subsanable, se dan 10 días para subsanar"
+ },
+ {
+  "id": "x-b7-7.6-05",
+  "apdo": "7.6",
+  "stem": "En la oposición de fondo formulada por Rodrigo, ejecutado, la cuestión no puede resolverse con documentos y se ha convocado vista. Rodrigo no comparece. ¿Qué consecuencia tiene?",
+  "options": [
+   "Se le tiene por desistido de la oposición.",
+   "Se celebra la vista y el tribunal resuelve con lo que conste en autos.",
+   "Se suspende la vista y se le cita de nuevo por una sola vez.",
+   "Se estima la oposición si el ejecutante no la impugnó en plazo."
+  ],
+  "correct": 0,
+  "clave": "Art. 560 LEC: impugnada la oposición de fondo (5 días), si la cuestión no puede resolverse con documentos cabe vista; si el ejecutado no comparece, se le tiene por desistido. No se resuelve con lo actuado ni se le vuelve a citar.",
+  "pagina": 55,
+  "cita": "Si la cuestión no puede resolverse con documentos, cabe vista; si el ejecutado no comparece, se le tiene por desistido (art. 560)."
+ },
+ {
+  "id": "x-b7-7.6-06",
+  "apdo": "7.6",
+  "stem": "El auto que resuelve la oposición estima la de Encarna, declara que no procede la ejecución y alza los embargos. El ejecutante apela. ¿Qué puede pedir para no perder la garantía de los bienes embargados?",
+  "options": [
+   "Que se mantengan los embargos, prestando caución.",
+   "Que se suspenda la ejecución del auto, sin necesidad de caución, por haber apelado.",
+   "Nada, porque el alzamiento de embargos es inmediato y no admite excepción.",
+   "Que se mantengan los embargos, siempre que la ejecutada consienta."
+  ],
+  "correct": 0,
+  "clave": "Art. 561.4 LEC: la apelación no suspende si el auto es desestimatorio; si es estimatorio, el ejecutante puede pedir que se mantengan los embargos prestando caución. No es automático ni depende del consentimiento de la ejecutada.",
+  "pagina": 55,
+  "cita": "Si es estimatorio, el ejecutante puede pedir que se mantengan los embargos prestando caución (art. 561.4)."
+ },
+ {
+  "id": "x-b7-7.7-01",
+  "apdo": "7.7",
+  "stem": "En una ejecución por sentencia firme, el LAJ dicta un decreto que, según el ejecutado Anselmo, contradice lo dispuesto en el título ejecutivo. ¿Qué recursos tiene Anselmo?",
+  "options": [
+   "Reposición ante el LAJ y, desestimada, revisión ante el juez.",
+   "Nulidad de actuaciones, en todo caso.",
+   "Solo revisión, sin ulterior recurso.",
+   "Revisión y, si se desestima, apelación."
+  ],
+  "correct": 3,
+  "clave": "Art. 563 LEC: por infracción del título, contra resolución del tribunal cabe reposición y apelación, y contra resolución del LAJ, revisión y, desestimada, apelación (con posible suspensión del acto prestando caución). La reposición ante el LAJ es para diligencias de ordenación por infracción procesal (art. 562), y la nulidad solo si se trata de una nulidad.",
+  "pagina": 55,
+  "cita": "contra resolución del tribunal, reposición y apelación; contra resolución del LAJ, revisión y, desestimada, apelación."
+ },
+ {
+  "id": "x-b7-7.7-02",
+  "apdo": "7.7",
+  "stem": "Ejecutante y ejecutado, que están negociando un aplazamiento del pago, solicitan de común acuerdo la suspensión de la ejecución en la que ya hay bienes embargados. ¿Qué ocurrirá?",
+  "options": [
+   "Se suspende, pero se alzan los embargos para facilitar el pago voluntario.",
+   "No puede suspenderse, porque solo cabe en los casos previstos en la ley.",
+   "Se suspende solo si el ejecutado presta caución por el importe de lo reclamado.",
+   "Se suspende y se mantienen los embargos y medidas de garantía."
+  ],
+  "correct": 3,
+  "clave": "Arts. 565 a 569 LEC: la ejecución solo se suspende en los casos previstos en la ley o si lo acuerdan todas las partes, y en la suspensión se mantienen los embargos y medidas de garantía. La caución se exige en supuestos legales concretos (p. ej., revisión o rescisión de sentencia dictada en rebeldía, art. 566), no cuando la suspensión es acordada por todas las partes.",
+  "pagina": 55,
+  "cita": "Solo en los casos previstos en la ley o si lo acuerdan todas las partes. Se mantienen los embargos y medidas de garantía."
+ },
+ {
+  "id": "x-b7-7.8-01",
+  "apdo": "7.8",
+  "stem": "Bernardo presenta demanda ejecutiva contra Celia por un principal de 20.000 euros y solicita, además, 9.000 euros como provisión para intereses y costas futuras, sin aportar justificación especial alguna. Según el artículo 575.1 LEC, ¿qué ocurrirá con esa provisión?",
+  "options": [
+   "Se despachará por la cantidad pedida, porque la ley no fija ningún límite a la provisión.",
+   "No podrá exceder del 30 % de lo reclamado, salvo que excepcionalmente el ejecutante lo justifique.",
+   "No podrá exceder del 20 % de lo reclamado, sin excepción posible aunque el ejecutante la justifique.",
+   "Solo podrá incluir los intereses, porque las costas futuras se reclaman siempre por separado."
+  ],
+  "correct": 1,
+  "clave": "Art. 575.1 LEC: la cantidad líquida incluye principal, intereses vencidos y una provisión para intereses y costas futuras que no puede exceder del 30 % de lo reclamado, salvo que excepcionalmente el ejecutante lo justifique. Hay límite (no es libre), es del 30 % (no del 20 %) y admite excepción; y la provisión cubre también las costas.",
+  "pagina": 56,
+  "cita": "que no puede exceder del 30 % de lo reclamado, salvo excepcionalmente si el ejecutante lo justifica (art. 575.1)"
+ },
+ {
+  "id": "x-b7-7.8-02",
+  "apdo": "7.8",
+  "stem": "El Tribunal de Instancia condena a Dámaso a pagar 15.000 euros a Elvira. La sentencia nada dice sobre intereses procesales. Conforme al artículo 576 LEC, ¿devengará intereses la cantidad de la condena?",
+  "options": [
+   "No, porque los intereses procesales solo se devengan si la sentencia los impone expresamente.",
+   "Sí, el interés legal del dinero, desde que la sentencia adquiera firmeza.",
+   "Sí, el interés legal incrementado en 2 puntos, desde la sentencia de primera instancia y de oficio.",
+   "Sí, el interés legal incrementado en 2 puntos, pero solo si Elvira lo pide en la demanda ejecutiva."
+  ],
+  "correct": 2,
+  "clave": "Art. 576 LEC: desde la sentencia de primera instancia que condene a cantidad líquida se devenga el interés legal incrementado en 2 puntos, de oficio (ope legis). No requiere pronunciamiento expreso ni petición de parte, y corre desde la sentencia de primera instancia, no desde la firmeza.",
+  "pagina": 56,
+  "cita": "desde la sentencia de primera instancia que condene a cantidad líquida, interés legal incrementado en 2 puntos, de oficio (ope legis)"
+ },
+ {
+  "id": "x-b7-7.8-03",
+  "apdo": "7.8",
+  "stem": "Fermín reclamó en su demanda los intereses moratorios de una deuda vencida y obtuvo sentencia de condena en primera instancia. ¿Cómo se relacionan esos intereses moratorios con los intereses procesales?",
+  "options": [
+   "Los moratorios corren desde la mora hasta la primera sentencia y luego los procesales; nunca coinciden.",
+   "Ambos se devengan a la vez desde la sentencia de primera instancia hasta el completo pago de la deuda.",
+   "Los moratorios sustituyen a los procesales durante toda la ejecución, siempre que se pidieran en la demanda.",
+   "Los procesales corren desde la mora y los moratorios solo desde la firmeza de la sentencia."
+  ],
+  "correct": 0,
+  "clave": "Arts. 1108 y 1109 CC y 576 LEC: los moratorios se piden en la demanda y corren desde la mora hasta la primera sentencia; desde ahí corren los procesales. Nunca se devengan a la vez, por lo que no se acumulan ni se sustituyen durante la ejecución.",
+  "pagina": 56,
+  "cita": "los moratorios se piden en la demanda y corren desde la mora hasta la primera sentencia; desde ahí corren los procesales. Nunca se devengan a la vez."
+ },
+ {
+  "id": "x-b7-7.9-01",
+  "apdo": "7.9",
+  "stem": "Gonzalo obtiene sentencia firme que condena a Herminia a pagarle 12.000 euros y pide el despacho de ejecución. Su procurador pregunta si, antes de embargar, hay que requerir de pago a Herminia. Señale la respuesta correcta:",
+  "options": [
+   "Sí, el requerimiento de pago es siempre previo al embargo en toda ejecución dineraria.",
+   "Sí, salvo que Gonzalo acompañe acta notarial de requerimiento con 10 días de antelación.",
+   "No, el requerimiento de pago solo procede en la ejecución de títulos extrajudiciales.",
+   "No, el requerimiento solo procede si la condena supera el importe de 6.000 euros."
+  ],
+  "correct": 2,
+  "clave": "Arts. 580 a 583 LEC: el requerimiento de pago solo procede con títulos extrajudiciales; no con resoluciones judiciales, del LAJ o arbitrales, ni con acuerdos de mediación. Por eso no es un trámite general, la excepción del acta notarial se refiere a los títulos extrajudiciales y no existe umbral por cuantía.",
+  "pagina": 56,
+  "cita": "Solo con títulos extrajudiciales (no con resoluciones judiciales, del LAJ o arbitrales, ni con acuerdos de mediación)."
+ },
+ {
+  "id": "x-b7-7.9-02",
+  "apdo": "7.9",
+  "stem": "Una entidad financiera insta ejecución contra Isidro con base en una póliza intervenida. Acompaña a la demanda un acta notarial en la que consta que requirió de pago a Isidro doce días antes. ¿Será necesario un nuevo requerimiento de pago judicial?",
+  "options": [
+   "Sí, porque el requerimiento notarial no sustituye nunca al que debe practicar el propio tribunal.",
+   "No, porque basta un acta notarial de requerimiento hecho con al menos 10 días de antelación.",
+   "Sí, porque el requerimiento notarial debió hacerse con al menos 20 días de antelación.",
+   "No, porque en las pólizas intervenidas el requerimiento nunca es necesario."
+  ],
+  "correct": 1,
+  "clave": "Art. 581 LEC: no es necesario el requerimiento de pago si se acompaña acta notarial de requerimiento hecho con al menos 10 días de antelación. Aquí se hizo con 12, por lo que basta; el plazo no es de 20 días y, sin el acta, el requerimiento sí sería necesario en un título extrajudicial.",
+  "pagina": 57,
+  "cita": "No es necesario si se acompaña acta notarial de requerimiento hecho con al menos 10 días de antelación (art. 581)."
+ },
+ {
+  "id": "x-b7-7.9-03",
+  "apdo": "7.9",
+  "stem": "En la ejecución seguida contra Jacinta se embarga su salario. Jacinta acredita que tiene a su cargo a tres hijos menores. ¿Qué puede hacer el LAJ según el artículo 607 LEC?",
+  "options": [
+   "Declarar inembargable todo el salario mientras persistan las cargas familiares.",
+   "Rebajar un 10 a 15 % los porcentajes de los tramos 1.º a 4.º de la escala.",
+   "Rebajar un 10 a 15 % los porcentajes de todos los tramos, incluido el último.",
+   "Nada, porque solo el juez puede modificar la escala de embargo del salario."
+  ],
+  "correct": 1,
+  "clave": "Art. 607.4 a 6 LEC: por cargas familiares, el LAJ puede rebajar un 10 a 15 % los porcentajes en los tramos 1.º a 4.º. No alcanza al tramo que excede del quíntuple del SMI, no convierte el salario en inembargable y la decisión corresponde al LAJ.",
+  "pagina": 57,
+  "cita": "Por cargas familiares, el LAJ puede rebajar un 10 a 15 % en los tramos 1.º a 4.º (art. 607.4 a 6)."
+ },
+ {
+  "id": "x-b7-7.9-04",
+  "apdo": "7.9",
+  "stem": "Lucía ejecuta la sentencia de divorcio que fijó una pensión de alimentos para su hijo, impagada por Marcos. Se embarga el sueldo de Marcos. ¿Cómo se determina la parte embargable?",
+  "options": [
+   "Se aplica la escala ordinaria del art. 607, con la rebaja por cargas familiares.",
+   "Se embarga íntegramente el sueldo, sin límite alguno, por tratarse de alimentos.",
+   "No se aplica la escala del art. 607: el tribunal fija la cantidad embargable.",
+   "Se aplica la escala del art. 607, pero el tramo hasta el SMI pasa a ser embargable al 30 %."
+  ],
+  "correct": 2,
+  "clave": "Art. 608 LEC: la escala del art. 607 no se aplica cuando se ejecuta por alimentos legales o fijados en nulidad, separación o divorcio (o por pensión compensatoria si el ejecutante acredita necesidad); es el tribunal quien fija la cantidad embargable. No rige la escala ordinaria ni una variante de ella, pero tampoco se embarga sin límite.",
+  "pagina": 57,
+  "cita": "no se aplica la escala si se ejecuta por alimentos legales o fijados en nulidad, separación o divorcio"
+ },
+ {
+  "id": "x-b7-7.9-05",
+  "apdo": "7.9",
+  "stem": "En la ejecución contra Nicanor, la comisión judicial reseña en el acta diversos bienes de su domicilio. ¿Cuál de ellos es absolutamente inembargable conforme al artículo 605 LEC?",
+  "options": [
+   "Los libros e instrumentos de su profesión, aunque su valor guarde proporción con la deuda.",
+   "Su perro, como animal de compañía, aunque no las rentas que pueda generar.",
+   "Las joyas familiares que conserva en una caja de seguridad de su vivienda.",
+   "El mobiliario y el menaje de la casa, sean o no superfluos."
+  ],
+  "correct": 1,
+  "clave": "Art. 605 LEC: son absolutamente inembargables, entre otros, los animales de compañía (no sus rentas). Los libros e instrumentos profesionales y el mobiliario y menaje son inembargables por razones sociales (art. 606) solo si su valor no guarda proporción con la deuda o no son superfluos; las joyas son embargables (3.º del orden legal).",
+  "pagina": 57,
+  "cita": "bienes sin contenido patrimonial; los declarados así por ley; animales de compañía (no sus rentas)."
+ },
+ {
+  "id": "x-b7-7.9-06",
+  "apdo": "7.9",
+  "stem": "En la ejecución que Olga sigue contra Pascual se embarga una furgoneta. Ramiro sostiene que la furgoneta es suya y no de Pascual, y quiere que se libere. ¿Qué cauce debe seguir y cómo se resolverá?",
+  "options": [
+   "Tercería de mejor derecho, por los cauces del verbal, que termina por sentencia.",
+   "Tercería de dominio, que no suspende la ejecución y termina por sentencia.",
+   "Tercería de mejor derecho, que suspende la ejecución sobre el bien y termina por auto.",
+   "Tercería de dominio, que suspende la ejecución sobre el bien y termina por auto."
+  ],
+  "correct": 3,
+  "clave": "Arts. 595 a 604 LEC: el propietario que pide el alzamiento ejercita la tercería de dominio; su admisión suspende la ejecución sobre ese bien y se resuelve por auto, sin cosa juzgada sobre la titularidad. La de mejor derecho la ejerce un acreedor que quiere cobrar antes, no suspende, se tramita como verbal y acaba en sentencia.",
+  "pagina": 58,
+  "cita": "la de dominio la ejerce un propietario, pide el alzamiento, suspende la ejecución sobre el bien y acaba en auto."
+ },
+ {
+  "id": "x-b7-7.9-07",
+  "apdo": "7.9",
+  "stem": "Sara, acreedora con crédito preferente, obtiene sentencia estimatoria de su tercería de mejor derecho en la ejecución que Tomás sigue contra Ulises. ¿Cuándo podrá Sara percibir lo obtenido en la ejecución?",
+  "options": [
+   "No antes de que se paguen a Tomás las tres quintas partes de las costas de la ejecución.",
+   "De inmediato, con preferencia absoluta sobre cualquier cantidad debida a Tomás.",
+   "Solo después de que Tomás haya cobrado íntegramente su crédito, los intereses y las costas.",
+   "No antes de que se paguen a Tomás la mitad de las costas de la ejecución."
+  ],
+  "correct": 0,
+  "clave": "Art. 620 LEC: aunque se estime la tercería de mejor derecho, no se entrega nada al tercerista hasta pagar al ejecutante las tres quintas partes de las costas de la ejecución. No cobra de inmediato, ni la proporción es la mitad, ni debe esperar al pago íntegro del crédito del ejecutante (eso negaría su preferencia).",
+  "pagina": 58,
+  "cita": "al ejecutante las tres quintas partes de las costas de la ejecución (art. 620)."
+ },
+ {
+  "id": "x-b7-7.9-08",
+  "apdo": "7.9",
+  "stem": "Las partes no han pactado el orden de embargo y no es posible aplicar los criterios de facilidad de enajenación y menor onerosidad. El ejecutado Valentín tiene un inmueble, su sueldo, unas joyas y participaciones sociales. Según el orden legal del artículo 592 LEC, ¿qué se embargará primero?",
+  "options": [
+   "El inmueble.",
+   "Las joyas.",
+   "Las participaciones sociales.",
+   "El sueldo."
+  ],
+  "correct": 1,
+  "clave": "Art. 592 LEC, orden legal subsidiario: 1.º dinero o cuentas; 2.º créditos realizables a corto plazo y valores cotizados; 3.º joyas y objetos de arte; ... 6.º muebles, acciones no cotizadas y participaciones sociales; 7.º inmuebles; 8.º sueldos, salarios y pensiones. De los bienes de Valentín, las joyas (3.º) van primero.",
+  "pagina": 58,
+  "cita": "3.º joyas y objetos de arte; 4.º rentas en dinero; 5.º intereses, rentas y frutos"
+ },
+ {
+  "id": "x-b7-7.10-01",
+  "apdo": "7.10",
+  "stem": "Waldo quiere pujar en la subasta electrónica de un local comercial embargado, valorado en 80.000 euros. Salvo decisión distinta del LAJ, ¿qué depósito debe consignar para participar?",
+  "options": [
+   "El 10 % del valor del local, es decir, 8.000 euros.",
+   "El 20 % del valor del local, es decir, 16.000 euros.",
+   "El 5 % del valor del local, con un mínimo de 1.000 euros.",
+   "Ninguno, porque la consignación solo se exige al ejecutante."
+  ],
+  "correct": 1,
+  "clave": "Arts. 647.1 y 669.1 LEC: para pujar hay que consignar el 10 % del valor en muebles o el 20 % en inmuebles, con un mínimo de 1.000 euros, y el LAJ puede elevar o reducir el porcentaje. El local es inmueble: 20 %. Es precisamente el ejecutante quien puede pujar sin consignar.",
+  "pagina": 59,
+  "cita": "10 % del valor (muebles, art. 647.1) o 20 % (inmuebles, art. 669.1), con un mínimo de 1.000 €."
+ },
+ {
+  "id": "x-b7-7.10-02",
+  "apdo": "7.10",
+  "stem": "Concluida sin ninguna puja la subasta de un camión embargado, el ejecutante Xavier pide que se le adjudique el vehículo. ¿Es posible?",
+  "options": [
+   "Sí, por el 30 % del valor de tasación, al no haber otros postores.",
+   "Sí, por la cantidad que se le deba por todos los conceptos.",
+   "No: si quería adjudicárselo debía pujar, y no puede pedir la adjudicación si no hubo pujas.",
+   "No, salvo que consigne previamente el 10 % del valor del camión, como cualquier otro licitador."
+  ],
+  "correct": 2,
+  "clave": "Art. 647.2 LEC: el ejecutante puede pujar sin consignar, aunque no haya otros licitadores, y debe pujar si quiere adjudicarse los bienes; no puede pedir la adjudicación si no hubo pujas. No hay adjudicación posterior por un porcentaje ni por lo debido, y la consignación no le es exigible.",
+  "pagina": 60,
+  "cita": "No puede pedir la adjudicación si no hubo pujas ni mejorar el precio del mejor postor una vez finalizada (art. 647.2)."
+ },
+ {
+  "id": "x-b7-7.10-03",
+  "apdo": "7.10",
+  "stem": "El LAJ va a convocar una subasta electrónica y calcula que, con los 20 días naturales de pujas, la fecha de cierre caería en un día laborable de agosto. ¿Puede terminar ese día?",
+  "options": [
+   "Sí, porque agosto solo es inhábil para las actuaciones con intervención de las partes.",
+   "Sí, porque los plazos de la subasta se computan por días naturales.",
+   "No, salvo que el ejecutante preste su conformidad expresa.",
+   "No, porque la subasta no puede terminar en agosto."
+  ],
+  "correct": 3,
+  "clave": "Art. 649.1 LEC: la subasta no puede terminar en sábado, domingo, festivo nacional, entre el 24 de diciembre y el 6 de enero ni en agosto. Es una prohibición sin excepción por conformidad de parte, que no depende de que el plazo de pujas sea de días naturales.",
+  "pagina": 60,
+  "cita": "No puede terminar en sábado, domingo, festivo nacional, entre el 24 de diciembre y el 6 de enero ni en agosto (art. 649.1)."
+ },
+ {
+  "id": "x-b7-7.10-05",
+  "apdo": "7.10",
+  "stem": "En la subasta de un local (que no es vivienda habitual) valorado en 200.000 euros, la mejor postura de un tercero es de 110.000 euros. En los 10 días siguientes el ejecutado no presenta a nadie que mejore la oferta. ¿Qué ocurrirá?",
+  "options": [
+   "Se aprobará el remate, porque la postura alcanza el 50 % del valor de subasta.",
+   "No se aprobará, porque en inmuebles toda postura inferior al 70 % debe rechazarse.",
+   "Decidirá el LAJ oídas las partes, porque la postura no llega al 60 %.",
+   "Se aprobará solo si el ejecutante consiente expresamente la postura."
+  ],
+  "correct": 0,
+  "clave": "Art. 670 LEC: si la postura es inferior al 70 % y el ejecutado no presenta un tercero que mejore, se aprueba si es igual o superior al 50 % (o por lo suficiente para pagar al ejecutante sin bajar del 40 %). La postura es del 55 %: se aprueba. Solo por debajo de esos umbrales decide el LAJ con los criterios legales; no se exige el consentimiento del ejecutante.",
+  "pagina": 60,
+  "cita": "Se aprueba si es ≥ 50 %, o por lo suficiente para satisfacer al ejecutante sin bajar del 40 %"
+ },
+ {
+  "id": "x-b7-7.10-06",
+  "apdo": "7.10",
+  "stem": "En la subasta de una embarcación de recreo no inscribible valorada en 10.000 euros, la mejor postura es de 3.500 euros y el ejecutado no presenta en plazo a ningún tercero que la mejore. ¿Qué sucede con el remate?",
+  "options": [
+   "No se aprueba, porque en muebles la postura nunca puede ser inferior al 50 %.",
+   "Se aprueba, porque la postura alcanza el 30 % del valor de subasta.",
+   "Decide el LAJ, oídas las partes, porque la postura no llega al 40 %.",
+   "Se declara desierta la subasta y se alza el embargo de oficio."
+  ],
+  "correct": 1,
+  "clave": "Art. 650 LEC: en muebles, si la postura es inferior al 50 % y el ejecutado no presenta mejora en 10 días, se aprueba si es igual o superior al 30 % o basta para satisfacer al ejecutante; solo por debajo decide el LAJ. La postura es del 35 %, por lo que se aprueba. El umbral del 40 % es propio de inmuebles y no hay subasta desierta, pues hubo pujas.",
+  "pagina": 60,
+  "cita": "Se aprueba si la postura es ≥ 30 % o basta para satisfacer al ejecutante."
+ },
+ {
+  "id": "x-b7-7.10-07",
+  "apdo": "7.10",
+  "stem": "Se subasta la vivienda habitual de Zoe y la mejor postura es del 62 % del valor de subasta, cantidad que no cubre toda la deuda. ¿Puede aprobarse el remate?",
+  "options": [
+   "Sí, porque en la vivienda habitual basta con superar el 60 %.",
+   "Sí, porque en inmuebles basta con que la postura alcance el 50 %.",
+   "No, porque no llega al 70 % ni cubre toda la deuda.",
+   "No, porque la vivienda habitual nunca puede adjudicarse por debajo del 80 %."
+  ],
+  "correct": 2,
+  "clave": "Art. 670 LEC: tratándose de vivienda habitual, el remate no se aprueba por menos del 70 %, salvo que cubra toda la deuda, y nunca por menos del 60 %. El 60 % es un suelo absoluto para el supuesto en que la postura cubre la deuda, no el umbral general; aquí no se cubre, por lo que el mínimo es el 70 %.",
+  "pagina": 60,
+  "cita": "No se aprueba por menos del 70 %, salvo que cubra toda la deuda"
+ },
+ {
+  "id": "x-b7-7.10-08",
+  "apdo": "7.10",
+  "stem": "Lo obtenido en la subasta de los bienes de Abel no alcanza para cubrir toda la cantidad despachada. ¿En qué orden se imputa el pago según el artículo 654.3 LEC?",
+  "options": [
+   "Principal, intereses remuneratorios, intereses moratorios y costas.",
+   "Costas, intereses moratorios, intereses remuneratorios y principal.",
+   "Intereses remuneratorios, principal, intereses moratorios y costas.",
+   "Intereses moratorios, intereses remuneratorios, principal y costas."
+  ],
+  "correct": 2,
+  "clave": "Art. 654.3 LEC: si lo obtenido no alcanza, se imputa a intereses remuneratorios, luego al principal, después a intereses moratorios y por último a las costas, y se expide certificación de lo pendiente. Los demás órdenes alteran esa secuencia.",
+  "pagina": 61,
+  "cita": "Si no alcanza, imputación de pagos: intereses remuneratorios → principal → intereses moratorios → costas."
+ },
+ {
+  "id": "x-b7-7.11-01",
+  "apdo": "7.11",
+  "stem": "Un banco quiere acudir al procedimiento especial de ejecución hipotecaria. En la escritura se pactó un valor de tasación para subasta equivalente al 70 % de la tasación realizada conforme al art. 18 RDL 24/2021. ¿Es válido ese valor para seguir este procedimiento?",
+  "options": [
+   "Sí, porque el valor de tasación lo fijan libremente las partes en la escritura.",
+   "Sí, porque basta con que no sea inferior al 50 % de la tasación.",
+   "No, porque debe coincidir exactamente con la tasación oficial.",
+   "No, porque no puede ser inferior al 75 % de esa tasación."
+  ],
+  "correct": 3,
+  "clave": "Art. 682 LEC: en la escritura debe constar el valor de tasación pactado, que nunca puede ser inferior al 75 % de la tasación del art. 18 RDL 24/2021. No es libre, no exige coincidencia exacta y el umbral no es el 50 %; un 70 % no lo alcanza.",
+  "pagina": 61,
+  "cita": "nunca inferior al 75 % de la tasación del art. 18 RDL 24/2021"
+ },
+ {
+  "id": "x-b7-7.11-02",
+  "apdo": "7.11",
+  "stem": "Una hipoteca grava dos fincas de Bruno, una en Ávila y otra en Segovia. En la escritura se pactó la sumisión a los tribunales de Madrid. ¿Ante qué tribunal debe presentarse la demanda de ejecución hipotecaria?",
+  "options": [
+   "Ante el de Madrid, porque prevalece la sumisión expresa pactada por las partes en la escritura.",
+   "Ante el de Ávila o el de Segovia, a elección del acreedor, sin que valga la sumisión.",
+   "Ante el del domicilio de Bruno, como fuero general del demandado.",
+   "Ante el de la finca de mayor valor, que determina el tribunal competente."
+  ],
+  "correct": 1,
+  "clave": "Art. 684 LEC: para inmuebles es competente el Tribunal de Instancia del lugar donde radique la finca; si hay varias, a elección del acreedor, y sin sumisión. La sumisión solo opera en la hipoteca mobiliaria; ni el domicilio del deudor ni el valor de la finca determinan la competencia.",
+  "pagina": 61,
+  "cita": "inmuebles, Tribunal de Instancia del lugar donde radique la finca (si hay varias, a elección del acreedor), sin sumisión."
+ },
+ {
+  "id": "x-b7-7.11-03",
+  "apdo": "7.11",
+  "stem": "En una ejecución hipotecaria sobre un edificio de oficinas arrendado, el acreedor obtiene la administración interina de la finca para percibir las rentas. ¿Cuál es la duración máxima de esa administración?",
+  "options": [
+   "1 año, y después debe rendir cuentas.",
+   "2 años, y después debe rendir cuentas.",
+   "Hasta la celebración de la subasta, sin límite temporal.",
+   "6 meses, prorrogables por otros 6."
+  ],
+  "correct": 1,
+  "clave": "Art. 690 LEC: pasados 10 días desde el requerimiento, el acreedor puede pedir la administración o posesión interina y percibir frutos y rentas, por un máximo de 2 años en inmuebles o 1 año en muebles; después, rendición de cuentas. Se trata de un inmueble.",
+  "pagina": 62,
+  "cita": "Máximo 2 años (inmuebles) o 1 año (muebles); después, rendición de cuentas."
+ },
+ {
+  "id": "x-b7-7.11-04",
+  "apdo": "7.11",
+  "stem": "En la ejecución hipotecaria contra Carmela se le requirió de pago y no ha pagado. ¿Desde cuándo y a instancia de quién puede pedirse la subasta del bien hipotecado?",
+  "options": [
+   "Pasados 10 días desde el requerimiento, solo a instancia del acreedor.",
+   "Pasados 20 días desde el requerimiento, a instancia de acreedor, deudor o tercer poseedor.",
+   "Pasados 20 días desde el despacho de la ejecución, solo a instancia del acreedor hipotecario.",
+   "Pasado 1 mes desde el requerimiento de pago, a instancia de cualquier interesado en la ejecución."
+  ],
+  "correct": 1,
+  "clave": "Art. 691 LEC: la subasta puede pedirse pasados 20 días desde el requerimiento sin pago, a instancia del acreedor, del deudor o del tercer poseedor. Los 10 días son los de la administración interina (art. 690); el cómputo es desde el requerimiento y la legitimación no es exclusiva del acreedor.",
+  "pagina": 62,
+  "cita": "pasados 20 días desde el requerimiento sin pago, a instancia del acreedor, del deudor o del tercer poseedor (art. 691)."
+ },
+ {
+  "id": "x-b7-7.11-05",
+  "apdo": "7.11",
+  "stem": "En una ejecución hipotecaria, Daniel se opone alegando varios motivos y el juez resuelve por auto. ¿Contra cuál de estos autos cabe recurso de apelación?",
+  "options": [
+   "El que estima la pluspetición y fija la cantidad por la que debe seguir la ejecución.",
+   "El que desestima la oposición fundada en la extinción de la obligación.",
+   "El que desestima la oposición fundada en el carácter abusivo de una cláusula.",
+   "El que desestima la oposición fundada en un embargo anterior sobre el bien mueble."
+  ],
+  "correct": 2,
+  "clave": "Art. 695 LEC: cabe apelación solo contra el auto que sobresee, el que inaplica una cláusula o el que desestima la oposición por abusividad. Los autos que fijan la cantidad por pluspetición o desestiman la oposición por otros motivos (extinción, garantía o embargo anterior) no son apelables.",
+  "pagina": 62,
+  "cita": "Cabe apelación solo contra el auto que sobresee, inaplica una cláusula o desestima la oposición por abusividad."
+ },
+ {
+  "id": "x-b7-7.11-06",
+  "apdo": "7.11",
+  "stem": "En la ejecución hipotecaria de una finca, Elisa interpone tercería de dominio alegando que la finca es suya. ¿Qué debe acreditar para que se suspenda la ejecución?",
+  "options": [
+   "Un título de propiedad anterior a la constitución de la hipoteca e inscrito antes que esta, si es inscribible.",
+   "Un principio de prueba por escrito de su propiedad, cualquiera que sea su fecha.",
+   "Un título de propiedad anterior a la presentación de la demanda ejecutiva, aunque no esté inscrito en el Registro.",
+   "La posesión pacífica de la finca durante al menos los 2 años anteriores."
+  ],
+  "correct": 0,
+  "clave": "Art. 696 LEC: la tercería de dominio solo suspende la ejecución hipotecaria si se presenta título de propiedad anterior a la constitución de la hipoteca y, si es inscribible, inscrito antes que esta. No basta el principio de prueba de la tercería ordinaria, ni la anterioridad respecto de la demanda, ni la posesión.",
+  "pagina": 62,
+  "cita": "Con título de propiedad anterior a la constitución de la hipoteca y, si es inscribible, inscrito antes que esta."
+ },
+ {
+  "id": "x-b7-7.12-01",
+  "apdo": "7.12",
+  "stem": "Un pintor de prestigio, Félix, fue condenado a realizar un retrato por encargo y no cumple. La ejecutante Gloria opta por el equivalente pecuniario. Según el artículo 709 LEC, ¿qué consecuencia adicional puede imponerse a Félix?",
+  "options": [
+   "Multas mensuales de hasta el 20 % de la contraprestación, sin límite temporal.",
+   "Una única multa de hasta el 50 % de la contraprestación.",
+   "Una única multa de hasta el 20 % de la contraprestación.",
+   "Ninguna, porque optar por el equivalente excluye cualquier multa."
+  ],
+  "correct": 1,
+  "clave": "Art. 709 LEC (hacer personalísimo): si se opta por el equivalente pecuniario, se impone además una única multa de hasta el 50 % de la contraprestación (art. 711). Las multas mensuales de hasta el 20 % son la alternativa al equivalente, no un añadido a él.",
+  "pagina": 63,
+  "cita": "Si se opta por el equivalente, se impone además una única multa de hasta el 50 % de la contraprestación."
+ },
+ {
+  "id": "x-b7-7.12-02",
+  "apdo": "7.12",
+  "stem": "Horacio fue condenado a otorgar escritura pública de compraventa de un piso, con todos los elementos esenciales determinados en la sentencia. Pasados 20 días desde la firmeza, no la otorga. ¿Qué hará el tribunal?",
+  "options": [
+   "Convertir la condena en indemnización de daños y perjuicios.",
+   "Imponer a Horacio multas coercitivas mensuales hasta que la otorgue.",
+   "Tener por emitida la declaración de voluntad por auto, con posible mandamiento al Registro.",
+   "Encomendar el otorgamiento de la escritura a un tercero, a costa del patrimonio de Horacio."
+  ],
+  "correct": 2,
+  "clave": "Art. 708 LEC: pasados los 20 días del art. 548, si los elementos esenciales están determinados, el tribunal tiene por emitida la declaración por auto, y cabe mandamiento al Registro. Los daños y perjuicios solo proceden si faltan elementos esenciales; las multas y la ejecución por tercero son propias de otras condenas de hacer.",
+  "pagina": 63,
+  "cita": "con elementos esenciales determinados, el tribunal la tiene por emitida por auto (y cabe mandamiento al Registro)."
+ },
+ {
+  "id": "x-b7-7.12-03",
+  "apdo": "7.12",
+  "stem": "Inés presenta relación detallada y valorada de los daños y perjuicios derivados del incumplimiento de Julián. Dado traslado por 10 días, Julián se limita a negar genéricamente que deba esa cantidad. ¿Qué ocurrirá?",
+  "options": [
+   "Se aprobará la liquidación y se ejecutará como una ejecución dineraria.",
+   "Se seguirá el juicio verbal, con prueba pericial y vista, como en cualquier impugnación.",
+   "Se archivará la liquidación hasta que Inés presente prueba pericial.",
+   "Se dictará auto apelable fijando la cantidad tras oír a las partes."
+  ],
+  "correct": 0,
+  "clave": "Arts. 713 a 716 LEC: si el ejecutado se conforma, no contesta o niega genéricamente, la liquidación se aprueba y se ejecuta como dineraria. Solo la impugnación razonada lleva al juicio verbal (perito, vista) y a un auto apelable.",
+  "pagina": 63,
+  "cita": "Si se conforma, no contesta o niega genéricamente, se aprueba y se ejecuta como dineraria"
+ },
+ {
+  "id": "x-b7-7.13-01",
+  "apdo": "7.13",
+  "stem": "Recurrida en apelación una sentencia que condena a Lorenzo a pagar 30.000 euros, el tribunal dicta auto despachando ejecución provisional. Lorenzo quiere recurrir ese auto. ¿Es posible?",
+  "options": [
+   "Sí, mediante recurso de apelación, sin efecto suspensivo.",
+   "Sí, mediante recurso de reposición ante el mismo tribunal.",
+   "No, porque solo el auto que deniega el despacho es recurrible, en reposición.",
+   "No, el auto que despacha no es recurrible, sin perjuicio de la oposición."
+  ],
+  "correct": 3,
+  "clave": "Art. 527.4 LEC: el auto que deniega la ejecución provisional es apelable; el que la despacha no es recurrible, sin perjuicio de la oposición del ejecutado. El recurso contra la denegación es la apelación, no la reposición.",
+  "pagina": 64,
+  "cita": "El auto que deniega es apelable; el que despacha no es recurrible, sin perjuicio de la oposición (art. 527.4)."
+ },
+ {
+  "id": "x-b7-7.13-02",
+  "apdo": "7.13",
+  "stem": "En una ejecución provisional por una condena de 40.000 euros, Manuela, ejecutada, se opone al embargo de su vehículo profesional alegando que le causa un perjuicio irreparable, pero no indica ninguna medida alternativa ni ofrece caución. ¿Qué sucederá con su oposición?",
+  "options": [
+   "Se tendrá por no formulada.",
+   "Se resolverá por auto apelable.",
+   "Suspenderá el despacho entero.",
+   "Se convertirá en oposición al despacho."
+  ],
+  "correct": 0,
+  "clave": "Art. 528.3 LEC: en condenas dinerarias no cabe oponerse al despacho, sino solo a actos ejecutivos concretos que causen perjuicio irreparable, indicando medidas alternativas y ofreciendo caución; si no se indican alternativas ni se presta caución, la oposición se tiene por no formulada. El auto de oposición es, además, irrecurrible (art. 530).",
+  "pagina": 64,
+  "cita": "si no indica alternativas ni presta caución, la oposición se tiene por no formulada (art. 528.3)."
+ },
+ {
+  "id": "x-b7-7.13-03",
+  "apdo": "7.13",
+  "stem": "Nuria, abogada del ejecutado provisionalmente, compara la oposición en la ejecución provisional con la de la ejecución definitiva. ¿Qué afirmación es correcta?",
+  "options": [
+   "En ambas el plazo es de 10 días y el auto que resuelve es apelable.",
+   "En la provisional el plazo es de 5 días y el auto que resuelve es irrecurrible.",
+   "En la provisional el plazo es de 10 días y el auto que resuelve es irrecurrible.",
+   "En la provisional el plazo es de 5 días y el auto que resuelve es apelable."
+  ],
+  "correct": 1,
+  "clave": "Arts. 529 y 530 LEC: en la ejecución provisional la oposición se formula en 5 días y el auto que la resuelve es irrecurrible; en la definitiva, 10 días y auto apelable. Los demás enunciados mezclan ambos regímenes.",
+  "pagina": 64,
+  "cita": "oposición en 5 días (definitiva: 10); el auto que la resuelve es irrecurrible (definitiva: apelable)"
+ },
+ {
+  "id": "x-b7-7.13-04",
+  "apdo": "7.13",
+  "stem": "Óscar obtiene en primera instancia una sentencia que condena a Pilar a emitir la declaración de voluntad necesaria para otorgar una escritura. Pilar apela. ¿Puede Óscar pedir la ejecución provisional?",
+  "options": [
+   "Sí, prestando caución suficiente para responder de los daños y perjuicios si la sentencia se revoca.",
+   "Sí, porque es una sentencia de condena y se pide sin necesidad de caución.",
+   "No, porque las condenas a emitir una declaración de voluntad no se ejecutan provisionalmente.",
+   "No, porque solo se ejecutan provisionalmente las condenas al pago de dinero."
+  ],
+  "correct": 2,
+  "clave": "Art. 525 LEC: no son ejecutables provisionalmente, entre otras, las sentencias que condenan a emitir una declaración de voluntad. La caución no se exige en la provisional (art. 526), pero aquí la exclusión es legal; y no es cierto que solo las condenas dinerarias se ejecuten provisionalmente.",
+  "pagina": 63,
+  "cita": "Las que condenan a emitir una declaración de voluntad. • Las que declaran la nulidad o caducidad de títulos de propiedad industrial."
+ },
+ {
+  "id": "x-b7-7.13-05",
+  "apdo": "7.13",
+  "stem": "Ramón cobró en ejecución provisional 50.000 euros, pero la Audiencia revoca parcialmente la condena y la reduce a 35.000 euros. ¿Qué debe hacer Ramón?",
+  "options": [
+   "Devolver los 50.000 euros, reintegrar costas e indemnizar los daños causados.",
+   "Devolver los 15.000 euros de diferencia, sin intereses, porque cobró de buena fe en virtud de una resolución judicial.",
+   "Nada, hasta que la sentencia de apelación adquiera firmeza.",
+   "Devolver los 15.000 euros de diferencia con el interés legal desde que los percibió."
+  ],
+  "correct": 3,
+  "clave": "Art. 533 LEC: en la revocación parcial de una condena dineraria, el ejecutante devuelve la diferencia con el interés legal desde la percepción. La devolución íntegra con costas y daños corresponde a la revocación total; y aunque la revocatoria no sea firme, el ejecutado puede pedir la devolución por vía de apremio.",
+  "pagina": 64,
+  "cita": "parcial, devuelve la diferencia con el interés legal desde la percepción."
+ },
+ {
+  "id": "x-b7-7.14-01",
+  "apdo": "7.14",
+  "stem": "Se sigue ejecución dineraria contra dos codeudores solidarios, Sergio y Teresa. Durante la ejecución se declara a Sergio en concurso de acreedores. ¿Qué ocurre con la ejecución?",
+  "options": [
+   "Se suspende respecto de Sergio y sigue contra Teresa.",
+   "Se suspende en su totalidad, también respecto de Teresa.",
+   "Sigue contra ambos hasta que el juez del concurso la suspenda.",
+   "Se archiva y el ejecutante debe acudir al concurso."
+  ],
+  "correct": 0,
+  "clave": "Art. 568.2 y 3 LEC y art. 143 TRLC: las ejecuciones en curso contra el concursado quedan en suspenso y el LAJ decreta la suspensión en cuanto consta el concurso; si hay varios ejecutados, la ejecución sigue contra los demás. No se suspende entera, no espera a decisión del juez del concurso y no se archiva.",
+  "pagina": 67,
+  "cita": "El LAJ decreta la suspensión en cuanto consta el concurso (art. 568.2 LEC). Si hay varios ejecutados, sigue contra los demás (art. 568.3)."
+ },
+ {
+  "id": "x-b7-7.14-02",
+  "apdo": "7.14",
+  "stem": "La sociedad Umbría, S.L. ha comunicado la apertura de negociaciones con sus acreedores (preconcurso). Un proveedor quiere iniciar ejecución sobre una máquina necesaria para la actividad de la empresa. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque la comunicación de negociaciones no afecta a las ejecuciones singulares.",
+   "No, durante 3 meses no pueden iniciarse ejecuciones sobre bienes necesarios para la actividad.",
+   "No, durante 1 año no pueden iniciarse ejecuciones sobre ningún bien del deudor, sea o no necesario.",
+   "Sí, siempre que preste caución para responder de los daños a la empresa."
+  ],
+  "correct": 1,
+  "clave": "Arts. 585, 600 y 607 TRLC: comunicada la apertura de negociaciones, durante 3 meses (prorrogables hasta 3 más) no pueden iniciarse ejecuciones sobre bienes necesarios para la actividad. La prohibición se limita a esos bienes y no se salva con caución; el plazo de 1 año es el de la reanudación de las ejecuciones de garantías reales en el concurso (art. 148).",
+  "pagina": 67,
+  "cita": "durante 3 meses no pueden iniciarse ejecuciones sobre bienes necesarios para la actividad (art. 600)"
+ }
+]

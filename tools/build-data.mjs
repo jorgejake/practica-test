@@ -16,14 +16,15 @@ const FIXED = /anterior|ningun[ao]|ambas|\btodas\b|\b[a-d]\)? y (la )?[a-d]\)?(?
 const dedupeKey = (q) => (q.stem + '|' + [...q.options].sort().join('|')).toLowerCase().replace(/[^a-z0-9áéíóúüñ]/g, '');
 
 const errors = [];
+const built = {};
 const fail = (m) => errors.push(m);
 
 for (const subj of Object.values(SUBJECTS)) {
-  const prefix = subj.id[0];
+  const prefix = subj.prefix || subj.id[0];
   const apdoIndex = new Map();
   for (const t of subj.topics) for (const [id, title, page] of t.apdos) apdoIndex.set(id, { topic: t.id, title, page });
 
-  const exams = read(`content/real-${subj.id}.json`);
+  const exams = existsSync(join(ROOT, `content/real-${subj.id}.json`)) ? read(`content/real-${subj.id}.json`) : [];
   const notas = existsSync(join(ROOT, `content/notas-${subj.id}.json`)) ? read(`content/notas-${subj.id}.json`) : {};
   const byKey = new Map();
   const questions = [];
@@ -76,6 +77,27 @@ for (const subj of Object.values(SUBJECTS)) {
     });
   }
 
+  // Preguntas prestadas de otra asignatura (la PEC toma de Procesal el bloque 2 y las reales de bloques que ya no entran en el final).
+  if (subj.borrow) {
+    const { from, topics, pageShift } = subj.borrow;
+    const src = built[from];
+    if (!src) fail(`${subj.id}: hay que construir antes ${from}`);
+    const mapFile = `content/${subj.id}-reales.json`;
+    const remap = existsSync(join(ROOT, mapFile)) ? new Map(read(mapFile).map((r) => [r.id, r])) : new Map();
+    for (const q0 of src || []) {
+      const m = remap.get(q0.id);
+      if (!topics.includes(q0.t) && !m) continue;
+      const q = { ...q0, id: prefix + q0.id.slice(q0.id.indexOf('-')) };
+      if (m) {
+        if (!apdoIndex.has(m.apdo)) fail(`${mapFile} ${m.id}: apartado desconocido ${m.apdo}`);
+        q.a = m.apdo; q.t = apdoIndex.get(m.apdo)?.topic; q.p = m.pagina;
+        delete q.a2;
+        if (q.m) { q.m = q.m.replace('N', ''); if (!q.m) delete q.m; }
+      } else if (q.p) q.p += pageShift;
+      questions.push(q);
+    }
+  }
+
   // Preguntas de Claude
   const claudeFile = `content/claude-${subj.id}.json`;
   let nClaude = 0;
@@ -114,7 +136,9 @@ for (const subj of Object.values(SUBJECTS)) {
     if (!(q.c >= 0 && q.c < q.o.length)) fail(`${q.id}: respuesta fuera de rango`);
   }
 
+  built[subj.id] = questions;
   const out = {
+    sim: subj.sim,
     id: subj.id, name: subj.name, short: subj.short, unit: subj.unit, nOpts: subj.nOpts,
     topics: subj.topics.map((t) => ({ id: t.id, title: t.title, apdos: t.apdos.map(([id, title, page]) => ({ id, title, page })) })),
     questions,

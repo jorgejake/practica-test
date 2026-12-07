@@ -1,0 +1,602 @@
+[
+ {
+  "id": "x-b4-4.1-01",
+  "apdo": "4.1",
+  "stem": "Marta presenta una solicitud de jurisdicción voluntaria en una materia que podía plantear tanto por esta vía como por la contenciosa. Días después, su abogado le aconseja que el asunto se tramite como proceso contencioso. ¿Qué puede hacer Marta?",
+  "options": [
+   "Pedir al LAJ que transforme el expediente en proceso contencioso, conservando lo actuado.",
+   "No puede pedir la transformación: la elección entre ambas vías se hace al principio.",
+   "Pedir la transformación al Juez, que la acordará si no ha habido aún comparecencia.",
+   "Formular ella misma oposición, lo que convierte siempre el expediente en contencioso."
+  ],
+  "correct": 1,
+  "clave": "En las materias que admiten ambas vías, el interesado elige al principio; una vez presentada la solicitud no puede pedir la transformación de una en otra. Ni el LAJ ni el Juez pueden acordarla a petición suya, y la oposición, como regla, no hace contencioso el expediente (art. 17.3 LJV).",
+  "pagina": 14,
+  "cita": "una vez presentada la solicitud no puede pedir la transformación de una en otra."
+ },
+ {
+  "id": "x-b4-4.1-02",
+  "apdo": "4.1",
+  "stem": "¿Qué reforma introdujo en la Ley de Jurisdicción Voluntaria el capítulo de declaraciones judiciales sobre hechos pasados (arts. 80 bis a 80 quinquies)?",
+  "options": [
+   "La Ley 8/2021, de apoyo a las personas con discapacidad.",
+   "La Ley 4/2023, para la igualdad de las personas trans.",
+   "La Ley 20/2022, de Memoria Democrática.",
+   "La LO 8/2021, de protección de la infancia frente a la violencia."
+  ],
+  "correct": 2,
+  "clave": "La Ley 20/2022 (Memoria Democrática) añadió los arts. 80 bis a 80 quinquies LJV. La Ley 8/2021 introdujo el expediente de medidas de apoyo (art. 42 bis); la Ley 4/2023, los expedientes sobre la mención registral del sexo; la LO 8/2021, el derecho del menor a ser escuchado.",
+  "pagina": 14,
+  "cita": "Ley 20/2022 (Memoria Democrática): nuevo capítulo de declaraciones judiciales sobre hechos pasados (arts. 80 bis a 80 quinquies)."
+ },
+ {
+  "id": "x-b4-4.2-01",
+  "apdo": "4.2",
+  "stem": "Se tramita ante el Tribunal de Instancia un expediente de jurisdicción voluntaria que afecta al estado civil de una persona, y el precepto que lo regula no indica quién debe resolverlo. Según el artículo 2 LJV, ¿a quién corresponde la decisión de fondo?",
+  "options": [
+   "Al LAJ, a quien corresponden siempre el impulso y la dirección del expediente.",
+   "Al Juez, por tratarse de un expediente que afecta al estado civil.",
+   "Al LAJ, salvo que algún interesado formule oposición, en cuyo caso al Juez.",
+   "Al Juez o al LAJ, según elija el solicitante en su escrito inicial."
+  ],
+  "correct": 1,
+  "clave": "Art. 2 LJV: si la ley no dice quién resuelve, decide el Juez los expedientes que afecten al interés público, al estado civil, a la tutela de normas sustantivas, a actos de disposición de derechos o a menores y personas con discapacidad; el resto, el LAJ. El impulso es siempre del LAJ, pero no la decisión; ni la oposición ni la elección del solicitante determinan el órgano.",
+  "pagina": 15,
+  "cita": "Si la ley no dice quién resuelve, decide el Juez los expedientes que afecten: a) al interés público; b) al estado civil"
+ },
+ {
+  "id": "x-b4-4.2-02",
+  "apdo": "4.2",
+  "stem": "Ernesto y Clara pactan por escrito que cualquier expediente de jurisdicción voluntaria entre ellos se tramitará ante el Tribunal de Instancia de Segovia, distinto del que fija la LJV para ese expediente. ¿Qué valor tiene ese pacto?",
+  "options": [
+   "Ninguno: en jurisdicción voluntaria no cabe sumisión expresa ni tácita.",
+   "Es válido como sumisión expresa, igual que en el juicio ordinario.",
+   "Es válido solo si el expediente no afecta a menores ni al estado civil.",
+   "Es válido si el LAJ lo acepta al examinar de oficio su competencia."
+  ],
+  "correct": 0,
+  "clave": "Art. 2 LJV: la competencia territorial es la que fija el precepto de cada expediente y no cabe sumisión expresa ni tácita. No hay excepciones por materia, y el control de oficio del LAJ (art. 16) sirve precisamente para remitir el expediente al órgano territorialmente competente.",
+  "pagina": 14,
+  "cita": "Territorial: la que fija el precepto de cada expediente. No cabe sumisión expresa ni tácita."
+ },
+ {
+  "id": "x-b4-4.2-03",
+  "apdo": "4.2",
+  "stem": "Mientras se tramita un expediente de jurisdicción voluntaria promovido por Andrés, otra interesada acredita que ya ha presentado una demanda contenciosa con idéntico objeto. Según el artículo 6 LJV, ¿qué sucede con el expediente?",
+  "options": [
+   "Se suspende hasta que recaiga sentencia firme en el proceso contencioso.",
+   "Continúa, porque fue el primero en iniciarse, y se archiva la demanda.",
+   "Se acumula al proceso contencioso y ambos se resuelven en una sola sentencia.",
+   "Se archiva y se remiten las actuaciones al tribunal del proceso contencioso."
+  ],
+  "correct": 3,
+  "clave": "Art. 6 LJV: no puede iniciarse ni continuarse el expediente si sobre el mismo objeto se sigue un proceso jurisdiccional; acreditada la demanda, se archiva y se remiten las actuaciones (prevalece el proceso contencioso). La suspensión se reserva al proceso que solo puede afectar al expediente; la prioridad temporal rige entre expedientes, y los expedientes no son acumulables a procesos contenciosos.",
+  "pagina": 15,
+  "cita": "acreditada la demanda, se archiva y se remiten las actuaciones al tribunal del proceso. Prevalece el proceso contencioso."
+ },
+ {
+  "id": "x-b4-4.2-04",
+  "apdo": "4.2",
+  "stem": "En un expediente de jurisdicción voluntaria promovido por Nuria, uno de los interesados propone y obtiene la declaración de un perito. Salvo que la ley disponga otra cosa, ¿quién soporta los gastos de esa pericial?",
+  "options": [
+   "Nuria, porque todos los gastos del expediente corren a cargo del solicitante.",
+   "El interesado que propuso la prueba pericial.",
+   "Nuria y los interesados por partes iguales, al no haber condena en costas.",
+   "El interesado cuya posición resulte desestimada en la resolución final."
+  ],
+  "correct": 1,
+  "clave": "Art. 7 LJV: los gastos del expediente son a cargo del solicitante, salvo que la ley disponga otra cosa, pero los de testigos y peritos corren a cargo de quien los propuso. No hay reparto por mitad ni criterio de vencimiento.",
+  "pagina": 15,
+  "cita": "Gastos: a cargo del solicitante, salvo que la ley disponga otra cosa; los de testigos y peritos, a cargo de quien los propuso."
+ },
+ {
+  "id": "x-b4-4.3-01",
+  "apdo": "4.3",
+  "stem": "Al examinar la solicitud de un expediente de jurisdicción voluntaria presentada por Gonzalo, el LAJ advierte que falta la identificación de varios interesados. Según el artículo 16 LJV, ¿cómo debe actuar?",
+  "options": [
+   "Dar a Gonzalo 10 días para subsanar; si no lo hace, dar cuenta al Juez para que inadmita.",
+   "Admitir la solicitud y requerir la identificación en la comparecencia.",
+   "Dar a Gonzalo 5 días para subsanar; si no lo hace, tener por no presentada la solicitud y archivar.",
+   "Archivar de inmediato la solicitud, sin perjuicio de que Gonzalo pueda presentarla de nuevo."
+  ],
+  "correct": 2,
+  "clave": "Art. 16 LJV: ante defectos u omisiones se concede un plazo de 5 días para subsanar; si no se subsana, se tiene por no presentada la solicitud y se archiva. No son 10 días, no se difiere a la comparecencia y no cabe el archivo sin trámite de subsanación.",
+  "pagina": 16,
+  "cita": "Defectos u omisiones: plazo de 5 días para subsanar; si no se subsana, se tiene por no presentada la solicitud y se archiva."
+ },
+ {
+  "id": "x-b4-4.3-02",
+  "apdo": "4.3",
+  "stem": "Admitida la solicitud de Irene, el LAJ cita a comparecencia a los demás interesados porque deben ser oídos y hay prueba que practicar. Según el artículo 17 LJV, ¿con qué antelación mínima debe hacerse la citación?",
+  "options": [
+   "Al menos 15 días, advirtiendo que acudan con sus medios de prueba.",
+   "Al menos 5 días, advirtiendo que acudan con sus medios de prueba.",
+   "Al menos 10 días, que es también el plazo del informe escrito del Fiscal.",
+   "Al menos 30 días, que es el plazo máximo para celebrar la comparecencia."
+  ],
+  "correct": 0,
+  "clave": "Art. 17 LJV: la citación se hace con al menos 15 días de antelación. Los 5 días son el plazo de oposición desde la citación, los 10 días el del informe escrito del Fiscal y los 30 días el plazo para celebrar la comparecencia desde la admisión.",
+  "pagina": 16,
+  "cita": "La citación se hace con al menos 15 días de antelación, advirtiendo que acudan con sus medios de prueba."
+ },
+ {
+  "id": "x-b4-4.3-03",
+  "apdo": "4.3",
+  "stem": "Citado a comparecencia en un expediente cuya regulación específica no prevé nada sobre la oposición, Rubén quiere oponerse a lo solicitado por su hermana. ¿En qué plazo debe hacerlo y qué efecto tiene su oposición?",
+  "options": [
+   "En 10 días desde la citación; el expediente se archiva y queda abierta la vía contenciosa.",
+   "En 5 días desde la citación; el expediente se transforma en un juicio verbal.",
+   "En la propia comparecencia; el Juez decide si el expediente pasa a ser contencioso.",
+   "En 5 días desde la citación; no hace contencioso el expediente ni impide que continúe."
+  ],
+  "correct": 3,
+  "clave": "Art. 17.3 LJV: la oposición se formula en los 5 días siguientes a la citación y no hace contencioso el expediente ni impide que continúe, salvo que la ley lo prevea (adopción, remoción de tutor o curador, inventario controvertido, fijación de plazo...). El archivo es propio del expediente de medidas de apoyo, no la regla general.",
+  "pagina": 17,
+  "cita": "Oposición: en los 5 días siguientes a la citación. No hace contencioso el expediente ni impide que continúe, salvo que la ley lo prevea."
+ },
+ {
+  "id": "x-b4-4.3-04",
+  "apdo": "4.3",
+  "stem": "El día de la comparecencia de un expediente de jurisdicción voluntaria acude uno de los interesados citados, pero no comparece Begoña, la solicitante. Según el artículo 18 LJV, ¿qué ocurre?",
+  "options": [
+   "Se celebra el acto y el expediente continúa, porque el impulso es de oficio.",
+   "Se suspende el acto y se cita de nuevo a Begoña dentro de los 5 días siguientes.",
+   "Se archiva el expediente, teniendo a Begoña por desistida.",
+   "Se tiene el expediente por intentado sin efecto y queda abierta la vía contenciosa."
+  ],
+  "correct": 2,
+  "clave": "Art. 18 LJV: la incomparecencia del solicitante produce el archivo, teniéndolo por desistido; si falta otro citado, el acto se celebra y el expediente continúa. Tener el acto por intentado es el efecto de la incomparecencia del requerido en la conciliación, no aplicable aquí.",
+  "pagina": 17,
+  "cita": "Incomparecencia del solicitante: archivo, teniéndolo por desistido. Si falta otro citado, el acto se celebra y el expediente continúa."
+ },
+ {
+  "id": "x-b4-4.3-05",
+  "apdo": "4.3",
+  "stem": "En un expediente de jurisdicción voluntaria, pese al impulso de oficio, ninguno de los interesados realiza actividad alguna desde la última notificación. Según el artículo 21.1 LJV en su texto vigente, ¿cuándo se tiene por abandonado y quién lo declara?",
+  "options": [
+   "A los 3 meses; lo declara el Juez por auto, recurrible en apelación.",
+   "A los 6 meses; lo declara el LAJ por decreto, recurrible solo en revisión.",
+   "A los 2 años; lo declara el LAJ por decreto, recurrible en reposición.",
+   "A los 6 meses; lo declara el Juez por auto, recurrible en reposición."
+  ],
+  "correct": 1,
+  "clave": "Art. 21 LJV: el expediente caduca si no hay actividad de los interesados en 6 meses desde la última notificación; lo declara el LAJ y contra el decreto solo cabe revisión. Los 3 meses son un error del Módulo 4 que los apuntes señalan expresamente; el plazo legal vigente es de 6 meses.",
+  "pagina": 17,
+  "cita": "no hay actividad de los interesados en 6 meses desde la última notificación. La declara el LAJ; contra el decreto, solo revisión."
+ },
+ {
+  "id": "x-b4-4.3-06",
+  "apdo": "4.3",
+  "stem": "El Juez dicta auto que resuelve definitivamente un expediente de jurisdicción voluntaria. Héctor, interesado que se considera perjudicado, quiere recurrirlo; la ley especial no dice nada sobre los efectos del recurso. ¿Qué recurso procede y con qué efecto?",
+  "options": [
+   "Apelación, sin efecto suspensivo.",
+   "Revisión ante el mismo Juez, con efecto suspensivo.",
+   "Apelación, con efecto suspensivo.",
+   "Reposición ante el mismo Juez, sin efecto suspensivo."
+  ],
+  "correct": 0,
+  "clave": "Art. 20 LJV: contra las resoluciones definitivas del Juez cabe apelación por cualquier interesado perjudicado, sin efecto suspensivo salvo que la ley disponga otra cosa. La revisión procede contra las definitivas del LAJ y la reposición contra las interlocutorias.",
+  "pagina": 17,
+  "cita": "Apelación, por cualquier interesado que se considere perjudicado. Sin efecto suspensivo, salvo que la ley disponga otra cosa"
+ },
+ {
+  "id": "x-b4-4.4-01",
+  "apdo": "4.4",
+  "stem": "Samuel, de 17 años, no puede casarse por razón de edad y quiere reconocer como hijo suyo a un bebé, cuyo reconocimiento necesita aprobación judicial. El niño vive en Cáceres y Samuel en Badajoz. ¿Qué tribunal es competente y es necesaria postulación?",
+  "options": [
+   "El de Badajoz, domicilio del progenitor que reconoce, con abogado y procurador.",
+   "El de Cáceres, domicilio del reconocido, con abogado pero sin procurador.",
+   "El de Badajoz, domicilio del progenitor que reconoce, sin abogado ni procurador.",
+   "El de Cáceres, domicilio del reconocido, sin abogado ni procurador."
+  ],
+  "correct": 3,
+  "clave": "Arts. 23 y ss. LJV: es competente el tribunal del domicilio del reconocido (o su residencia en España); solo si no lo hay, el del progenitor que reconoce. El expediente no requiere abogado ni procurador.",
+  "pagina": 18,
+  "cita": "Competencia: tribunal del domicilio del reconocido (o residencia en España); si no, el del progenitor que reconoce."
+ },
+ {
+  "id": "x-b4-4.4-02",
+  "apdo": "4.4",
+  "stem": "Leo, de 15 años, que vive con su madre en Logroño, necesita ejercitar una acción contra su padre, con quien tiene intereses contrapuestos; la madre tiene también interés opuesto al suyo. Según los artículos 27 y ss. LJV, ¿quién nombra al defensor judicial?",
+  "options": [
+   "El Juez del domicilio del padre, previa habilitación de Leo para comparecer en juicio.",
+   "El LAJ del tribunal del domicilio o residencia de Leo, sin abogado ni procurador.",
+   "El Juez del domicilio de Leo, con intervención preceptiva de abogado y procurador.",
+   "El Ministerio Fiscal, que asume definitivamente la representación de Leo."
+  ],
+  "correct": 1,
+  "clave": "Arts. 27 a 32 LJV: el defensor judicial lo nombra el LAJ del tribunal del domicilio o residencia del menor (o del que conozca del asunto), sin abogado ni procurador y sin habilitación previa para litigar contra los progenitores. El Fiscal solo asume la representación hasta el nombramiento.",
+  "pagina": 19,
+  "cita": "Competencia: el LAJ del tribunal del domicilio o residencia del menor o persona con discapacidad, o del que conozca del asunto."
+ },
+ {
+  "id": "x-b4-4.4-03",
+  "apdo": "4.4",
+  "stem": "En un expediente de adopción, los progenitores biológicos del menor sostienen que su asentimiento es necesario y no prestarlo debe impedir la adopción. Según la LJV, ¿qué deben hacer?",
+  "options": [
+   "Formular oposición en los 5 días siguientes a la citación, y el Juez resolverá en la comparecencia.",
+   "Recurrir en apelación el auto de adopción, con efecto suspensivo.",
+   "Presentar demanda en 15 días; el LAJ declarará contencioso el expediente (art. 781 LEC).",
+   "Presentar demanda en 20 días; el Juez suspenderá el expediente hasta la sentencia."
+  ],
+  "correct": 2,
+  "clave": "Arts. 33 a 42 LJV: si los progenitores pretenden que su asentimiento es necesario deben presentar demanda en 15 días; el LAJ declara contencioso el expediente, que sigue por el art. 781 LEC. Sin demanda en plazo, el LAJ da por terminado el trámite y no cabe reclamación posterior. La apelación contra el auto de adopción no tiene efecto suspensivo.",
+  "pagina": 19,
+  "cita": "Si los progenitores pretenden que su asentimiento es necesario, deben presentar demanda en 15 días"
+ },
+ {
+  "id": "x-b4-4.4-04",
+  "apdo": "4.4",
+  "stem": "En el expediente de provisión de medidas judiciales de apoyo promovido para Aurelio, este se opone a recibir cualquier tipo de apoyo. Según el artículo 42 bis LJV, ¿qué ocurre?",
+  "options": [
+   "Se pone fin al expediente; el juez puede adoptar medidas provisionales hasta 30 días si no se presenta antes la demanda.",
+   "El expediente continúa, porque la oposición no lo convierte en contencioso, y el juez resuelve por auto en los 5 días siguientes a la comparecencia.",
+   "El LAJ declara contencioso el expediente, que continúa por los trámites del juicio verbal.",
+   "Se pone fin al expediente; el juez puede adoptar medidas provisionales por un máximo de 3 meses mientras se prepara la demanda contenciosa."
+  ],
+  "correct": 0,
+  "clave": "Art. 42 bis LJV: la oposición de la persona a cualquier apoyo (o del Fiscal o de un interesado) pone fin al expediente; el juez puede adoptar medidas provisionales durante un máximo de 30 días si no se presenta antes la demanda contenciosa. Es una excepción a la regla de que la oposición no impide continuar, y no hay conversión en juicio verbal.",
+  "pagina": 20,
+  "cita": "pone fin al expediente; el juez puede adoptar medidas provisionales durante un máximo de 30 días si no se presenta antes la demanda contenciosa."
+ },
+ {
+  "id": "x-b4-4.4-05",
+  "apdo": "4.4",
+  "stem": "Gregorio cree que su tío Fermín, viudo y sin hijos ni hermanos, necesita una medida judicial de apoyo estable. ¿Puede Gregorio promover el expediente de provisión de medidas de apoyo del artículo 42 bis LJV?",
+  "options": [
+   "Sí, como pariente colateral en tercer grado, con abogado y procurador.",
+   "Sí, porque cualquier persona está legitimada para iniciar este expediente ante el tribunal de la residencia.",
+   "No; solo puede instarlo el Ministerio Fiscal, sin que nadie más pueda siquiera poner los hechos en su conocimiento.",
+   "No está legitimado, pero puede comunicar los hechos al Fiscal, que iniciará el expediente."
+  ],
+  "correct": 3,
+  "clave": "Art. 42 bis LJV: están legitimados el Fiscal, la propia persona, su cónyuge no separado o pareja asimilable, descendientes, ascendientes o hermanos. El sobrino no lo está, pero cualquier persona puede comunicar los hechos al Fiscal, que inicia el expediente. La legitimación no es exclusiva del Fiscal.",
+  "pagina": 20,
+  "cita": "Cualquier persona puede comunicar los hechos al Fiscal, y las autoridades y funcionarios deben hacerlo; en ambos casos el Fiscal inicia el expediente."
+ },
+ {
+  "id": "x-b4-4.4-06",
+  "apdo": "4.4",
+  "stem": "Tomás ha sido nombrado tutor de su sobrina menor y quiere excusarse alegando una causa que ya existía cuando fue designado. Según el artículo 50 LJV, ¿en qué plazo debe hacerlo?",
+  "options": [
+   "En cualquier momento, siempre que exista una persona que pueda sustituirle.",
+   "Dentro de 10 días desde la firmeza de la resolución que le nombra.",
+   "Dentro de 15 días desde que conoce el nombramiento.",
+   "Dentro de 30 días desde que acepta el cargo ante el LAJ."
+  ],
+  "correct": 2,
+  "clave": "Art. 50 LJV: la excusa se presenta dentro de 15 días desde que se conoce el nombramiento. Solo si la causa es sobrevenida puede alegarse en cualquier momento (salvo personas jurídicas) si hay sustituto. Mientras se tramita, sigue obligado a ejercer el cargo.",
+  "pagina": 20,
+  "cita": "Excusa (art. 50): dentro de 15 días desde que conoce el nombramiento"
+ },
+ {
+  "id": "x-b4-4.4-07",
+  "apdo": "4.4",
+  "stem": "Una aeronave desaparece sin que se encuentren restos identificables. La hermana de uno de los pasajeros quiere instar la declaración de fallecimiento por siniestro conforme al artículo 194.2 CC. ¿Quién está legitimado para instarla?",
+  "options": [
+   "Solo el Ministerio Fiscal.",
+   "La hermana, como pariente consanguínea hasta el cuarto grado.",
+   "Cualquier interesado, con abogado y procurador.",
+   "El cónyuge no separado o, en su defecto, los herederos."
+  ],
+  "correct": 0,
+  "clave": "Arts. 67 y ss. LJV: en general están legitimados el Fiscal, el cónyuge o pareja, los parientes consanguíneos hasta el cuarto grado y quien tenga derechos sobre los bienes; pero la declaración de fallecimiento por siniestro de nave o aeronave (art. 194.2 y 3 CC) solo puede instarla el Fiscal. Además, no se exige abogado ni procurador.",
+  "pagina": 21,
+  "cita": "La declaración de fallecimiento por siniestro de nave o aeronave (art. 194.2 y 3 CC) solo a instancia del Fiscal."
+ },
+ {
+  "id": "x-b4-4.5-01",
+  "apdo": "4.5",
+  "stem": "Alberto, domiciliado en Soria, quiere casarse con su sobrina Elena, que reside en Zamora. ¿Cómo puede obtener la dispensa del impedimento de parentesco?",
+  "options": [
+   "Ante el LAJ del domicilio de Alberto, que resuelve por decreto, con abogado.",
+   "Ante el Juez del domicilio o residencia de cualquiera de los dos, sin abogado ni procurador.",
+   "Ante el encargado del Registro Civil, porque el parentesco de tercer grado no es dispensable judicialmente.",
+   "Ante el Juez de Zamora, residencia de la contrayente, con intervención preceptiva del Fiscal."
+  ],
+  "correct": 1,
+  "clave": "Arts. 81 a 84 LJV: son dispensables la muerte dolosa del cónyuge o pareja y el parentesco de tercer grado entre colaterales (tío y sobrina). Es competente el tribunal del domicilio o residencia de cualquiera de los contrayentes, sin abogado ni procurador; resuelve el Juez (el LAJ solo expide testimonio) y el Fiscal interviene en la dispensa de muerte dolosa.",
+  "pagina": 22,
+  "cita": "Dispensa de los impedimentos de muerte dolosa del cónyuge o pareja y de parentesco de tercer grado entre colaterales (art. 48 CC)."
+ },
+ {
+  "id": "x-b4-4.5-02",
+  "apdo": "4.5",
+  "stem": "Los padres de Lucas, que ejercen conjuntamente la patria potestad por así haberlo fijado la sentencia de divorcio dictada en Valladolid, discrepan sobre su colegio. Lucas vive ahora con su madre en Palencia. ¿Qué tribunal es competente para el expediente de desacuerdo?",
+  "options": [
+   "El de Palencia, domicilio actual del hijo.",
+   "El del domicilio del progenitor que inicie el expediente, a su elección.",
+   "El de Valladolid, que fijó judicialmente el ejercicio conjunto.",
+   "El de Palencia o el de Valladolid, a elección del progenitor solicitante."
+  ],
+  "correct": 2,
+  "clave": "Arts. 85 y ss. LJV: es competente el tribunal del domicilio o residencia del hijo; pero si el ejercicio conjunto se fijó judicialmente, el que lo fijó. No hay fuero electivo ni fuero del progenitor solicitante.",
+  "pagina": 23,
+  "cita": "Tribunal del domicilio o residencia del hijo; si el ejercicio conjunto se fijó judicialmente, el que lo fijó."
+ },
+ {
+  "id": "x-b4-4.5-03",
+  "apdo": "4.5",
+  "stem": "Paloma quiere promover un expediente de jurisdicción voluntaria porque su marido se niega injustificadamente a autorizar un acto de disposición onerosa sobre un bien ganancial. Tras la LO 1/2025, ¿debe acreditar algo antes de presentar la solicitud?",
+  "options": [
+   "No, porque la jurisdicción voluntaria nunca está sujeta al requisito de procedibilidad de los MASC.",
+   "Solo si el acto supera 6.000 €, en cuyo caso debe acreditar también la intervención de abogado.",
+   "Sí, que ha intentado un MASC, pues en este expediente es requisito de procedibilidad.",
+   "Sí, el informe previo del Ministerio Fiscal, porque afecta a bienes comunes."
+  ],
+  "correct": 2,
+  "clave": "LO 1/2025: la jurisdicción voluntaria no está sujeta, como regla, a los MASC, pero el expediente de desacuerdo conyugal y administración de gananciales es la excepción: hay que acreditar haber intentado un MASC. El umbral de 6.000 € afecta a la postulación, no al MASC, y el Fiscal solo interviene si hay menores o personas con discapacidad.",
+  "pagina": 23,
+  "cita": "En este expediente sí se exige, como requisito de procedibilidad, acreditar haber intentado un MASC antes de la solicitud."
+ },
+ {
+  "id": "x-b4-4.6-01",
+  "apdo": "4.6",
+  "stem": "Los herederos de Ricardo solicitan la remoción del albacea que este designó en testamento, por mala gestión. En el expediente de albaceazgo de la LJV, ¿quién resuelve esta petición?",
+  "options": [
+   "El LAJ, que resuelve todas las cuestiones del albaceazgo, incluida la remoción.",
+   "El notario del último domicilio del causante.",
+   "El LAJ, salvo que algún heredero se oponga a la remoción, en cuyo caso el Juez.",
+   "El Juez, porque solo la renuncia y la prórroga corresponden al LAJ."
+  ],
+  "correct": 3,
+  "clave": "Arts. 91 y ss. LJV: en el albaceazgo (renuncia, prórroga, remoción, rendición de cuentas y autorización de actos de disposición) decide el Juez, salvo la renuncia y la prórroga del plazo, que resuelve el LAJ. La remoción, por tanto, es del Juez.",
+  "pagina": 23,
+  "cita": "Decide el Juez, salvo la renuncia y la prórroga, que resuelve el LAJ"
+ },
+ {
+  "id": "x-b4-4.6-02",
+  "apdo": "4.6",
+  "stem": "Varios herederos y legatarios de Pilar quieren pedir judicialmente el nombramiento de un contador-partidor dativo conforme al artículo 1057 CC. ¿Qué requisito de legitimación deben cumplir y quién decide?",
+  "options": [
+   "Representar al menos el 50 % del haber hereditario; tramita y decide el LAJ.",
+   "Representar al menos dos tercios del haber hereditario; decide el Juez.",
+   "Representar al menos el 50 % del haber hereditario; decide el Juez por auto.",
+   "Basta que lo pida cualquier heredero; tramita y decide el LAJ."
+  ],
+  "correct": 0,
+  "clave": "Art. 1057 CC y arts. 91 y ss. LJV: la designación del contador-partidor dativo se pide por herederos y legatarios que representen al menos el 50 % del haber; la tramita y decide el LAJ (también puede designarlo el notario). La disconformidad de un interesado no cierra el expediente.",
+  "pagina": 23,
+  "cita": "Designación (art. 1057 CC: a petición de herederos y legatarios que representen al menos el 50 % del haber)"
+ },
+ {
+  "id": "x-b4-4.6-03",
+  "apdo": "4.6",
+  "stem": "Fallece en Sevilla, donde tenía su último domicilio, el abuelo de Iker, de 10 años, que vive con sus padres en Bilbao. Los padres quieren repudiar la herencia en nombre de Iker. Tras la LO 1/2025, ¿ante qué tribunal deben solicitar la autorización?",
+  "options": [
+   "Ante el de Sevilla, último domicilio del causante.",
+   "Ante el de Bilbao, lugar de residencia del menor.",
+   "Ante un notario de Sevilla, pues la repudiación es competencia notarial.",
+   "Ante el de Sevilla o el de Bilbao, a elección de los padres."
+  ],
+  "correct": 1,
+  "clave": "Arts. 91 a 95 LJV: los progenitores necesitan autorización para repudiar en nombre de hijos menores de 16 años. La regla general es el tribunal del último domicilio del causante, pero tras la LO 1/2025, si el llamado es un menor o persona con discapacidad, es competente el tribunal del lugar donde residan estos. Lo que es notarial es la declaración de herederos abintestato, no esta autorización.",
+  "pagina": 24,
+  "cita": "LO 1/2025: si el llamado es un menor o persona con discapacidad, el tribunal del lugar donde residan estos."
+ },
+ {
+  "id": "x-b4-4.7-01",
+  "apdo": "4.7",
+  "stem": "Pablo, consumidor domiciliado en Valencia, contrató una reforma con una empresa domiciliada en Madrid, dejando el plazo de ejecución a voluntad de esta. Quiere que se fije judicialmente el plazo (art. 1128 CC). ¿Ante qué tribunal puede promover el expediente?",
+  "options": [
+   "Solo ante el de Madrid, domicilio del deudor.",
+   "Solo ante el de Valencia, domicilio del acreedor consumidor.",
+   "Ante el de Madrid o, a su elección, el de Valencia.",
+   "Ante el del lugar donde deba ejecutarse la reforma."
+  ],
+  "correct": 2,
+  "clave": "Art. 96 LJV: es competente el tribunal del domicilio del deudor; si el acreedor es consumidor y el deudor un empresario, también el del domicilio del acreedor, a su elección. El lugar de cumplimiento es el fuero del ofrecimiento de pago y consignación.",
+  "pagina": 24,
+  "cita": "si el acreedor es consumidor y el deudor un empresario, también el del domicilio del acreedor, a su elección."
+ },
+ {
+  "id": "x-b4-4.7-02",
+  "apdo": "4.7",
+  "stem": "Tras acreditar el ofrecimiento de pago rechazado y el anuncio de la consignación, Daniel consigna judicialmente la cantidad adeudada a su acreedora. ¿Qué plazo concede el LAJ a los interesados para retirar la cosa o alegar?",
+  "options": [
+   "5 días.",
+   "15 días.",
+   "20 días.",
+   "10 días."
+  ],
+  "correct": 3,
+  "clave": "Arts. 98 y 99 LJV: el LAJ notifica a los interesados para que en 10 días retiren la cosa o aleguen. Los 5 días son el plazo que tiene después el promotor para instar la devolución o el mantenimiento (y el acreedor para pronunciarse sobre la devolución).",
+  "pagina": 24,
+  "cita": "El LAJ notifica a los interesados para que en 10 días retiren la cosa o aleguen."
+ },
+ {
+  "id": "x-b4-4.7-03",
+  "apdo": "4.7",
+  "stem": "En un expediente de consignación, la acreedora no retira la cosa; el promotor, Óscar, pide que se mantenga y el Tribunal declara que la consignación está bien hecha. ¿Qué consecuencias tiene?",
+  "options": [
+   "Se entrega la cosa a la acreedora, se cancela la obligación y los gastos son de la acreedora.",
+   "Se entrega la cosa a la acreedora, se cancela la obligación y los gastos son de Óscar.",
+   "La obligación subsiste hasta que la acreedora retire la cosa, y los gastos se reparten.",
+   "Se devuelve lo consignado a Óscar y la acreedora pierde su preferencia."
+  ],
+  "correct": 0,
+  "clave": "Arts. 98 y 99 LJV: si la consignación se declara bien hecha, se entrega la cosa y se cancela la obligación; los gastos son del acreedor si se acepta o se declara bien hecha, y del promotor si es improcedente o la retira. La pérdida de preferencia del acreedor se produce cuando autoriza la devolución.",
+  "pagina": 24,
+  "cita": "Gastos: del acreedor si se acepta o se declara bien hecha; del promotor si es improcedente o la retira."
+ },
+ {
+  "id": "x-b4-4.8-01",
+  "apdo": "4.8",
+  "stem": "En un expediente de deslinde de una finca no inscrita promovido por Jacinta, de los tres colindantes citados uno no comparece y otro se opone al acto. ¿Cómo afecta esto al deslinde?",
+  "options": [
+   "Se archiva todo el expediente, porque cualquier oposición pone fin al deslinde.",
+   "Se suspende hasta que comparezca el colindante ausente y el opositor presente su demanda contenciosa.",
+   "Se archiva solo respecto del lindero del opositor; la incomparecencia no suspende el deslinde.",
+   "El expediente se hace contencioso y continúa por el juicio verbal respecto de todos."
+  ],
+  "correct": 2,
+  "clave": "Arts. 100 a 107 LJV: la incomparecencia de un colindante no suspende el deslinde; si uno se opone, se archiva el expediente solo respecto de su lindero. No hay archivo total ni conversión en juicio verbal.",
+  "pagina": 24,
+  "cita": "La incomparecencia de un colindante no suspende el deslinde; si uno se opone, se archiva solo respecto de su lindero."
+ },
+ {
+  "id": "x-b4-4.8-02",
+  "apdo": "4.8",
+  "stem": "Elena, usufructuaria dispensada de fianza y sin autorización del nudo propietario, quiere reclamar y cobrar un crédito vencido que forma parte del usufructo. ¿Ante quién debe solicitar la autorización y con qué postulación?",
+  "options": [
+   "Ante el tribunal del domicilio del deudor del crédito, con abogado.",
+   "Ante el tribunal de su último domicilio o residencia, sin abogado ni procurador.",
+   "Ante el registrador de la propiedad, si el crédito está garantizado con hipoteca.",
+   "Ante el tribunal del domicilio del nudo propietario, con abogado y procurador."
+  ],
+  "correct": 1,
+  "clave": "Arts. 100 y ss. LJV: la autorización al usufructuario para reclamar y cobrar créditos vencidos se pide al tribunal del último domicilio o residencia del solicitante, sin abogado ni procurador. Si se autoriza el cobro, debe informar periódicamente.",
+  "pagina": 24,
+  "cita": "Tribunal del último domicilio o residencia del solicitante; sin abogado ni procurador."
+ },
+ {
+  "id": "x-b4-4.9-01",
+  "apdo": "4.9",
+  "stem": "Rosario, domiciliada en Granada, quiere vender en subasta voluntaria un local de su propiedad situado en Almería, fuera de cualquier procedimiento de apremio. ¿Qué tribunal es competente y necesita abogado y procurador?",
+  "options": [
+   "El de Granada, su domicilio, con abogado y procurador.",
+   "El de Almería, lugar del inmueble, con abogado pero sin procurador.",
+   "El de Granada o el de Almería, a su elección, sin abogado ni procurador.",
+   "El de Almería, lugar del inmueble, sin abogado ni procurador."
+  ],
+  "correct": 3,
+  "clave": "Arts. 108 y ss. LJV: es competente el tribunal del domicilio del titular, pero para inmuebles el del lugar donde radiquen. No se exige abogado ni procurador.",
+  "pagina": 25,
+  "cita": "Tribunal del domicilio del titular (si son varios, cualquiera); para inmuebles, el del lugar donde radiquen."
+ },
+ {
+  "id": "x-b4-4.9-02",
+  "apdo": "4.9",
+  "stem": "En una subasta voluntaria electrónica, la mejor postura cubre el tipo mínimo fijado y el solicitante no se reservó la facultad de aprobar el remate. ¿Quién aprueba el remate y en qué forma?",
+  "options": [
+   "El Juez, por auto, previa audiencia del solicitante por 3 días.",
+   "El LAJ, por decreto, a favor del mejor postor.",
+   "El notario, mediante acta de adjudicación inscribible.",
+   "El LAJ, por diligencia de ordenación, recurrible en reposición."
+  ],
+  "correct": 1,
+  "clave": "Arts. 108 a 111 LJV: la subasta se celebra en el Portal de Subastas del BOE bajo la responsabilidad del LAJ, que aprueba el remate por decreto a favor del mejor postor si cubre el tipo mínimo, salvo que el solicitante se reservara aprobarlo (vista por 3 días). El testimonio del decreto es título inscribible.",
+  "pagina": 25,
+  "cita": "El LAJ aprueba el remate por decreto a favor del mejor postor si cubre el tipo mínimo"
+ },
+ {
+  "id": "x-b4-4.10-01",
+  "apdo": "4.10",
+  "stem": "Fermín, socio de una sociedad limitada, quiere que se convoque la junta general que los administradores se niegan a convocar. ¿Quién es competente para tramitar el expediente de convocatoria?",
+  "options": [
+   "El LAJ, con competencia compartida con el registrador mercantil.",
+   "Exclusivamente el Juez de la Sección de lo Mercantil.",
+   "Exclusivamente el registrador mercantil del domicilio social de la sociedad.",
+   "El notario del domicilio social, en exclusiva."
+  ],
+  "correct": 0,
+  "clave": "Arts. 112 y ss. LJV: la convocatoria de juntas generales (como la de la asamblea de obligacionistas o los títulos valores sustraídos o extraviados) está a cargo del LAJ, con competencia compartida con los registradores mercantiles. Otros expedientes, como la disolución judicial de sociedades, sí corresponden al Juez de la Sección de lo Mercantil.",
+  "pagina": 25,
+  "cita": "A cargo del LAJ, con competencia compartida con los registradores mercantiles: convocatoria de juntas generales o de la asamblea de obligacionistas"
+ },
+ {
+  "id": "x-b4-4.10-02",
+  "apdo": "4.10",
+  "stem": "ALFA, S.A. quiere promover un expediente de jurisdicción voluntaria para obtener la disolución judicial de una sociedad de la que es socia. Nadie ha anunciado oposición. ¿Necesita abogado y procurador?",
+  "options": [
+   "No, salvo que algún interesado formule oposición en el plazo de 5 días.",
+   "Solo abogado, porque el procurador no es preceptivo en jurisdicción voluntaria.",
+   "Sí, abogado y procurador en todo caso, como en los siete expedientes mercantiles.",
+   "Solo si el capital social de la sociedad cuya disolución se pide supera 6.000 €."
+  ],
+  "correct": 2,
+  "clave": "Arts. 112 y ss. LJV: en los expedientes mercantiles de exhibición de libros, convocatoria de juntas, nombramiento de liquidador, auditor o interventor, reducción de capital, disolución judicial, asamblea de obligacionistas y títulos valores, son siempre preceptivos abogado y procurador, haya o no oposición y sin umbral económico.",
+  "pagina": 27,
+  "cita": "fijación de plazo con oposición de más de 2.000 €; y los siete expedientes mercantiles."
+ },
+ {
+  "id": "x-b4-4.11-01",
+  "apdo": "4.11",
+  "stem": "Ramiro, domiciliado en Cuenca, quiere intentar una conciliación con una sociedad domiciliada en Madrid que tiene una sucursal abierta en Cuenca. La cuantía supera 6.000 €. ¿Ante quién puede presentar la solicitud?",
+  "options": [
+   "Solo ante el LAJ del Tribunal de Instancia de Madrid, domicilio del requerido.",
+   "Ante el Juez de Paz de Cuenca, por tener allí su domicilio Ramiro.",
+   "Ante el notario de Cuenca, en exclusiva, por ser el requerido persona jurídica.",
+   "Ante el LAJ del Tribunal de Instancia de Madrid o, también, el de Cuenca."
+  ],
+  "correct": 3,
+  "clave": "Arts. 139 y ss. LJV: es competente el LAJ del Tribunal de Instancia del domicilio del requerido; si este es persona jurídica, también el del domicilio del solicitante si allí tiene delegación, sucursal u oficina. Los Jueces de Paz solo conocen, en su caso, de cuantías inferiores a 6.000 € no mercantiles.",
+  "pagina": 25,
+  "cita": "Si el requerido es persona jurídica, también el del domicilio del solicitante si allí tiene delegación, sucursal u oficina."
+ },
+ {
+  "id": "x-b4-4.11-02",
+  "apdo": "4.11",
+  "stem": "Celia promueve un acto de conciliación contra su antiguo socio, pero el día señalado no comparece ni alega justa causa, mientras que el requerido sí acude. ¿Qué consecuencia tiene su incomparecencia?",
+  "options": [
+   "La conciliación se tiene por intentada sin efecto, a efectos de la demanda posterior.",
+   "Se la tiene por desistida y puede ser condenada a indemnizar al requerido.",
+   "Se celebra el acto con el requerido y se levanta acta sin avenencia.",
+   "Se señala nuevo acto dentro de los 5 días siguientes."
+  ],
+  "correct": 1,
+  "clave": "Arts. 139 y ss. LJV: si no comparece el solicitante sin justa causa, se le tiene por desistido y puede ser condenado a indemnizar al requerido. Tener la conciliación por intentada es el efecto de la incomparecencia del requerido, y el nuevo señalamiento en 5 días solo procede si se acredita justa causa.",
+  "pagina": 25,
+  "cita": "Si no comparece el solicitante sin justa causa: se le tiene por desistido y puede ser condenado a indemnizar al requerido"
+ },
+ {
+  "id": "x-b4-4.11-03",
+  "apdo": "4.11",
+  "stem": "Tras alcanzar una avenencia en un acto de conciliación, Valeria considera que dio su consentimiento por error. ¿Qué puede hacer contra lo convenido?",
+  "options": [
+   "Ejercitar la acción de nulidad por las causas que invalidan los contratos, en 15 días desde la conciliación.",
+   "Recurrir en revisión el decreto del LAJ que aprobó la avenencia, en 5 días.",
+   "Ejercitar la acción de nulidad en 20 días desde la conciliación, cuyo ejercicio no suspende la ejecución de lo convenido.",
+   "Oponerse en la ejecución alegando el error, dentro de los 10 días siguientes al despacho."
+  ],
+  "correct": 0,
+  "clave": "Arts. 139 y ss. LJV: contra lo convenido solo cabe la acción de nulidad por las causas que invalidan los contratos, en 15 días desde la conciliación, y su ejercicio suspende la ejecución. No cabe recurso contra la avenencia ni el plazo es de 20 días.",
+  "pagina": 26,
+  "cita": "Contra lo convenido solo cabe la acción de nulidad por las causas que invalidan los contratos, en 15 días desde la conciliación"
+ },
+ {
+  "id": "x-b4-4.11-04",
+  "apdo": "4.11",
+  "stem": "Sergio quiere intentar un acto de conciliación ante el LAJ antes de reclamar a su Ayuntamiento una cantidad por unas obras. ¿Es admisible la conciliación?",
+  "options": [
+   "Sí, siempre que la cuantía reclamada al Ayuntamiento no supere los 6.000 €.",
+   "Sí, pero solo ante el Juez de Paz del término municipal.",
+   "No, porque no se admite la conciliación en asuntos de las Administraciones públicas.",
+   "Sí, aunque la incomparecencia del Ayuntamiento no producirá efecto alguno sobre la reclamación."
+  ],
+  "correct": 2,
+  "clave": "Arts. 139 y ss. LJV: no se admite la conciliación en asuntos de menores o personas con discapacidad con medidas de apoyo, del Estado y demás Administraciones públicas, de responsabilidad civil de jueces y magistrados, ni en materias no susceptibles de transacción, cualquiera que sea la cuantía o el órgano.",
+  "pagina": 25,
+  "cita": "No se admite en asuntos de menores o personas con discapacidad con medidas de apoyo, del Estado y demás Administraciones públicas"
+ },
+ {
+  "id": "x-b4-4.12-01",
+  "apdo": "4.12",
+  "stem": "Inés, madre de un menor, necesita autorización judicial para vender un piso de su hijo valorado en 90.000 €. ¿Qué regla de postulación se aplica a su solicitud?",
+  "options": [
+   "Abogado y procurador son siempre preceptivos desde la solicitud, por superar el acto 6.000 €.",
+   "Solo es preceptivo el abogado, por superar el acto 6.000 €.",
+   "Nunca son preceptivos, porque los expedientes sobre bienes de menores no requieren postulación en ningún caso.",
+   "Puede presentarla sin ellos, aunque el tribunal puede exigirlos por complejidad o intereses enfrentados."
+  ],
+  "correct": 3,
+  "clave": "Arts. 61 a 66 LJV: no se requiere abogado ni procurador si el acto no supera 6.000 €; si lo supera, la solicitud puede presentarse sin ellos, pero el tribunal puede exigirlos por la complejidad del asunto o por intereses enfrentados. No hay, pues, exigencia automática ni exclusión absoluta.",
+  "pagina": 21,
+  "cita": "si lo supera, la solicitud puede presentarse sin ellos, pero el tribunal puede exigirlos por la complejidad o intereses enfrentados."
+ },
+ {
+  "id": "x-b4-4.12-02",
+  "apdo": "4.12",
+  "stem": "Joaquín promueve ante el LAJ el deslinde de una finca no inscrita valorada en 40.000 €. Según el artículo 105.3 LJV, ¿qué postulación necesita?",
+  "options": [
+   "Abogado y procurador, por superar la finca 6.000 €.",
+   "Ninguna, porque el deslinde se tramita ante el LAJ.",
+   "Solo abogado, por superar la finca 6.000 €.",
+   "Solo procurador, con independencia del valor de la finca."
+  ],
+  "correct": 2,
+  "clave": "Art. 105.3 LJV: en el deslinde de fincas no inscritas se exige abogado si la finca vale más de 6.000 €, pero no procurador. El Módulo 4 lo incluye por error entre los que exigen abogado y procurador; que lo tramite el LAJ no excluye la postulación.",
+  "pagina": 26,
+  "cita": "Abogado si la finca vale más de 6.000 €"
+ }
+]

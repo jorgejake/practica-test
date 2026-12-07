@@ -117,7 +117,9 @@ export function buildReview(pool, n) {
 /** Reparte `total` preguntas entre los temas en proporción a lo que han pesado en los exámenes reales. */
 export function examDistribution(subject, total) {
   const counts = {};
-  for (const q of subject.questions) if (q.k === 'r' && q.t) counts[q.t] = (counts[q.t] || 0) + q.src.length;
+  // Con convocatorias: lo que ha pesado cada tema en ellas. Sin ellas (PEC): lo que da de sí cada tema.
+  if (subject.exams.length) for (const q of subject.questions) { if (q.k === 'r' && q.t) counts[q.t] = (counts[q.t] || 0) + q.src.length; }
+  else for (const q of subject.questions) if (q.t) counts[q.t] = (counts[q.t] || 0) + 1;
   const sum = Object.values(counts).reduce((a, b) => a + b, 0);
   const shares = Object.entries(counts).map(([t, c]) => ({ t, exact: (c / sum) * total }));
   const out = {};
@@ -128,9 +130,9 @@ export function examDistribution(subject, total) {
   return out;
 }
 
-/** Simulacro: 20 preguntas con el reparto por temas de los exámenes reales, ordenadas por tema. */
+/** Simulacro: 20 preguntas (o las de la PEC) con el reparto por temas de los exámenes reales, ordenadas por tema. */
 export function buildSimulacro(subject) {
-  const dist = examDistribution(subject, 20);
+  const dist = examDistribution(subject, subject.sim?.n || 20);
   const pool = subject.questions.filter((q) => q.t && !state.flagged[q.id]);
   const ids = [];
   for (const topic of subject.topics) {
@@ -140,7 +142,7 @@ export function buildSimulacro(subject) {
   return ids;
 }
 
-/** Nota de un examen: +0,5 por acierto y, si la convocatoria penalizaba, −penalty por fallo. Solo puntúan las `main` primeras. */
+/** Nota de un examen: +0,5 por acierto (+1 en la PEC) y, si la convocatoria penalizaba, −penalty por fallo. Solo puntúan las `main` primeras. */
 export function scoreExam(exam, byId) {
   let ok = 0, bad = 0, blank = 0;
   exam.items.slice(0, exam.main).forEach((it, i) => {
@@ -149,6 +151,6 @@ export function scoreExam(exam, byId) {
     else if (a === byId.get(it.id).c) ok++;
     else bad++;
   });
-  const nota = Math.max(0, ok * 0.5 - bad * exam.penalty);
+  const nota = Math.max(0, ok * (exam.pts || 0.5) - bad * exam.penalty);
   return { ok, bad, blank, nota };
 }
