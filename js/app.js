@@ -117,7 +117,7 @@ function settle() {
     for (const el of bars) el.style.width = el.dataset.width;
     for (const el of counts) {
       const dec = el.dataset.dec === '1';
-      tween(el, 0, +el.dataset.count, 900, (n) => (dec ? nota(Math.round(n * 4) / 4) : String(Math.round(n))));
+      tween(el, 0, +el.dataset.count, 900, (n) => (dec ? nota(Math.round(n * 100) / 100) : String(Math.round(n))));
     }
   }));
 }
@@ -152,7 +152,7 @@ function toast(html, ms = 2600) {
 /* ---------- datos ---------- */
 
 async function loadData() {
-  const ids = ['civil', 'procesal', 'pec'];
+  const ids = ['civil', 'procesal', 'pec', 'mercantil'];
   const all = await Promise.all(ids.map((id) => fetch(`data/${id}.json`).then((r) => {
     if (!r.ok) throw new Error(r.status);
     return r.json();
@@ -535,7 +535,7 @@ function viewSummary() {
 
 const ruleText = (e) => {
   const pts = `+${nota(e.pts || 0.5)}${e.pts === 1 ? '' : '0'} por acierto`;
-  return e.penalty ? `${pts}, −${nota(e.penalty)} por fallo` : `${pts}, los fallos no restan`;
+  return e.penalty ? `${pts}, −${e.penalty.toFixed(2).replace('.', ',')} por fallo` : `${pts}, los fallos no restan`;
 };
 
 function viewExams(d) {
@@ -563,7 +563,7 @@ function viewExams(d) {
 function examInfo(d, id) {
   if (id === 'sim') {
     const n = d.sim?.n || 20;
-    return { id: 'sim', title: 'Simulacro', sub: d.sim ? 'Preguntas de todos los bloques' : 'Preguntas reales y nuevas', penalty: 0, main: n, n, min: d.sim?.min || 60, pts: d.sim?.pts || 0.5 };
+    return { id: 'sim', title: 'Simulacro', sub: d.sim?.sub || (d.sim ? 'Preguntas de todos los bloques' : 'Preguntas reales y nuevas'), penalty: d.sim?.penalty || 0, main: n, n, min: d.sim?.min || 60, pts: d.sim?.pts || 0.5 };
   }
   const e = d.exams.find((x) => x.id === id);
   return e ? { ...e, n: e.q.length, min: 60, pts: 0.5 } : null;

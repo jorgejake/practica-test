@@ -1,0 +1,226 @@
+[
+ {
+  "id": "m-t3a-3.1-01",
+  "apdo": "3.1",
+  "stem": "Según el principio de territorialidad, cada derecho sobre bienes inmateriales vale en el Estado o la región que lo concede. ¿Cuál de los siguientes títulos es una excepción, por ser un título unitario de la UE?",
+  "options": [
+   "La obtención vegetal comunitaria.",
+   "El nombre comercial registrado en la OEPM.",
+   "El modelo de utilidad concedido en España."
+  ],
+  "correct": 0,
+  "clave": "La territorialidad cede ante los títulos unitarios de la UE: marca de la UE, diseño de la UE, obtención vegetal comunitaria y patente unitaria. El nombre comercial y el modelo de utilidad españoles son títulos nacionales, limitados a España.",
+  "pagina": 69,
+  "cita": "salvo los títulos unitarios de la UE: marca de la UE, diseño de la UE, obtención vegetal comunitaria y patente unitaria"
+ },
+ {
+  "id": "m-t3a-3.1-02",
+  "apdo": "3.1",
+  "stem": "Textiles Ribera, S.L. demanda a un competidor que usa como signo distintivo de sus productos una denominación idéntica a la marca registrada de Ribera, sin ninguna otra circunstancia añadida. Según la doctrina de la «complementariedad relativa» (STS 94/2017), ¿qué norma se aplica?",
+  "options": [
+   "La LCD, que se aplica de forma acumulada siempre que exista una marca registrada.",
+   "La Ley de Marcas, porque la conducta se agota en la infracción de la marca.",
+   "La LCD, porque ofrece una protección más amplia que la exclusiva de marca."
+  ],
+  "correct": 1,
+  "clave": "Complementariedad relativa: la LCD no puede proteger lo que la propiedad industrial dejó fuera ni ampliar esa protección. Si la conducta se agota en la infracción de una marca, se aplica la Ley de Marcas; la LCD solo cabe cuando hay un desvalor adicional (uso sin finalidad distintiva, signo no registrado, aprovechamiento de reputación con «tipo» o «modelo»).",
+  "pagina": 69,
+  "cita": "Si la conducta se agota en la infracción de una marca, se aplica la Ley de Marcas."
+ },
+ {
+  "id": "m-t3a-3.2-01",
+  "apdo": "3.2",
+  "stem": "Lucía, programadora asalariada de Datos Levante, S.L., desarrolla en el ejercicio de sus funciones un programa de ordenador. Su contrato no dice nada sobre los derechos. ¿A quién corresponden los derechos de explotación del programa?",
+  "options": [
+   "A Lucía, salvo que los ceda expresamente por escrito a la empresa.",
+   "A Lucía y a la empresa en cotitularidad, como obra en colaboración.",
+   "A Datos Levante, S.L., salvo pacto en contrario."
+  ],
+  "correct": 2,
+  "clave": "Art. 97.4 LPI: en los programas de ordenador creados por un asalariado, los derechos de explotación corresponden al empresario salvo pacto en contrario. No hace falta cesión escrita, y no es una obra en colaboración (que exige coautores).",
+  "pagina": 70,
+  "cita": "Para los programas de ordenador creados por un asalariado, los derechos de explotación corresponden al empresario, salvo pacto en contrario (art. 97.4)."
+ },
+ {
+  "id": "m-t3a-3.2-02",
+  "apdo": "3.2",
+  "stem": "Un novelista cede por escrito a Ediciones Mirto, S.L. el derecho de reproducción de su novela, sin fijar en el contrato ni el tiempo ni el ámbito territorial de la cesión. Según la LPI, la cesión:",
+  "options": [
+   "Se limita a 5 años y al país en que se realizó la cesión.",
+   "Se entiende hecha por toda la duración de los derechos y para todo el mundo.",
+   "Es nula por no determinar el tiempo ni el ámbito territorial."
+  ],
+  "correct": 0,
+  "clave": "Art. 43 LPI: la cesión se limita a los derechos, modalidades, tiempo y ámbito pactados; a falta de pacto, a 5 años, al país de la cesión y a las modalidades indispensables para el fin del contrato. No es nula ni se extiende sin límite.",
+  "pagina": 71,
+  "cita": "A falta de pacto, se limita a 5 años, al país de la cesión y a las modalidades indispensables para el fin del contrato"
+ },
+ {
+  "id": "m-t3a-3.2-03",
+  "apdo": "3.2",
+  "stem": "Ana y Bruno escriben juntos una obra en colaboración. Ana fallece en 2010 y Bruno en 2020. ¿Cómo se computa la duración de los derechos de explotación?",
+  "options": [
+   "70 años desde la muerte de Ana, la primera coautora fallecida.",
+   "70 años desde la muerte de Bruno, el último coautor fallecido.",
+   "70 años desde la divulgación de la obra, como en las obras colectivas."
+  ],
+  "correct": 1,
+  "clave": "La regla general es vida del autor más 70 años desde el 1 de enero siguiente a su muerte (art. 26 LPI); en las obras en colaboración se cuenta desde la muerte del último coautor. El cómputo desde la divulgación es para las obras anónimas, seudónimas y colectivas.",
+  "pagina": 71,
+  "cita": "en las obras en colaboración, se cuenta desde la muerte del último coautor."
+ },
+ {
+  "id": "m-t3a-3.3-01",
+  "apdo": "3.3",
+  "stem": "Marta compra un NFT vinculado a una ilustración digital de un conocido artista. Después quiere imprimir láminas de la ilustración y venderlas. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque la compra del NFT le transmite el derecho de reproducción de la obra.",
+   "Sí, siempre que en las láminas mencione el nombre del artista.",
+   "No, porque adquirir el NFT no le transmite los derechos de autor sobre la ilustración."
+  ],
+  "correct": 2,
+  "clave": "Adquirir un NFT no transmite los derechos de autor sobre la obra asociada: solo se adquiere el token, como ocurre con la propiedad del soporte (art. 56 LPI). Reproducir y vender láminas exige autorización del autor; citar su nombre (paternidad) no suple esa autorización.",
+  "pagina": 72,
+  "cita": "Adquirir un NFT no transmite los derechos de autor sobre la obra a la que se asocia."
+ },
+ {
+  "id": "m-t3a-3.3-02",
+  "apdo": "3.3",
+  "stem": "Una imagen ha sido generada de forma íntegramente autónoma por un sistema de inteligencia artificial, sin ninguna intervención creativa humana. Según los apuntes, esa imagen:",
+  "options": [
+   "No es obra protegida, y ni el programador ni el usuario son autores de ella.",
+   "Es obra protegida cuyo autor es el usuario que puso en marcha el sistema.",
+   "Es obra protegida cuyo autor es el programador del sistema de IA."
+  ],
+  "correct": 0,
+  "clave": "La IA no puede ser autor (autor es la persona natural, art. 5.1 LPI) y lo generado íntegramente por ella no es obra, porque le falta una creación intelectual humana original. Ni el programador ni el usuario son autores de lo generado de forma autónoma; solo habría protección si la intervención humana reflejara decisiones libres y creativas.",
+  "pagina": 73,
+  "cita": "ni el programador ni el usuario son autores de lo generado de forma autónoma"
+ },
+ {
+  "id": "m-t3a-3.4-01",
+  "apdo": "3.4",
+  "stem": "Gestiona Derechos, S.L., operador de gestión independiente (OGI), quiere encargarse de cobrar la compensación por copia privada de varios autores que se lo han pedido. ¿Puede hacerlo?",
+  "options": [
+   "Sí, si obtiene una autorización previa específica del Ministerio de Cultura.",
+   "No, porque es un derecho de gestión colectiva obligatoria, reservado a las entidades de gestión.",
+   "Sí, siempre que lo pacte en contratos de gestión con cada uno de los autores."
+  ],
+  "correct": 1,
+  "clave": "La compensación por copia privada es de gestión colectiva obligatoria: solo puede ejercerse a través de entidades de gestión. Los OGI (RDL 2/2018) gestionan derechos mediante contratos de gestión y solo comunican al Ministerio el inicio de su actividad, pero no pueden gestionar derechos de gestión colectiva obligatoria.",
+  "pagina": 73,
+  "cita": "Ciertos derechos solo pueden ejercerse a través de entidades de gestión: la compensación por copia privada"
+ },
+ {
+  "id": "m-t3a-3.4-02",
+  "apdo": "3.4",
+  "stem": "Las entidades de gestión de derechos de propiedad intelectual, como SGAE o CEDRO (arts. 147 y ss. LPI), son:",
+  "options": [
+   "Sociedades mercantiles con ánimo de lucro que solo deben comunicar al Ministerio el inicio de su actividad.",
+   "Organismos públicos dependientes del Ministerio de Cultura que gestionan los derechos por mandato legal.",
+   "Organizaciones privadas de base asociativa y sin ánimo de lucro que necesitan autorización del Ministerio de Cultura."
+  ],
+  "correct": 2,
+  "clave": "Las entidades de gestión son organizaciones privadas, de base asociativa y sin ánimo de lucro, que gestionan derechos patrimoniales por cuenta de sus titulares y necesitan autorización del Ministerio de Cultura. La descripción de sociedad mercantil con ánimo de lucro que solo comunica su actividad corresponde a los OGI.",
+  "pagina": 73,
+  "cita": "Son organizaciones privadas de base asociativa y sin ánimo de lucro que gestionan derechos patrimoniales por cuenta de sus titulares."
+ },
+ {
+  "id": "m-t3a-3.5-01",
+  "apdo": "3.5",
+  "stem": "Construcciones Duero, S.L. presentó la solicitud de su marca en la OEPM el 10 de marzo de 2020 y la marca se le concedió el 2 de octubre de 2020. ¿Cuánto dura el registro?",
+  "options": [
+   "10 años desde el 2 de octubre de 2020, renovables una sola vez.",
+   "10 años desde el 10 de marzo de 2020, renovables indefinidamente por períodos de 10 años.",
+   "20 años desde el 10 de marzo de 2020, sin posibilidad de renovación."
+  ],
+  "correct": 1,
+  "clave": "Art. 31 LM: la marca dura 10 años desde la presentación de la solicitud (no desde la concesión) y es renovable indefinidamente por períodos de 10 años. Los 20 años sin renovación son propios de la patente, no de la marca.",
+  "pagina": 75,
+  "cita": "Duración: 10 años desde la presentación de la solicitud, renovables indefinidamente por períodos de 10 años (art. 31)."
+ },
+ {
+  "id": "m-t3a-3.5-02",
+  "apdo": "3.5",
+  "stem": "Alba solicita en la OEPM la marca LUMINIA para lámparas, muy semejante a la marca anterior LUMINA, registrada por Iluminaciones Sur, S.L. para los mismos productos. Iluminaciones Sur no presenta oposición. Tras la reforma de 2018:",
+  "options": [
+   "La OEPM no examina de oficio esa prohibición relativa: solo actúa si el titular anterior se opone.",
+   "La OEPM denegará de oficio el registro por la prohibición relativa del art. 6 LM.",
+   "La OEPM debe advertir de oficio al titular anterior y suspender el procedimiento hasta que conteste."
+  ],
+  "correct": 0,
+  "clave": "Desde 2018 las prohibiciones relativas (arts. 6 a 10 LM) no se examinan de oficio: solo actúan si el titular del derecho anterior se opone (en 2 meses desde la publicación en el BOPI). El examen de oficio con advertencia a los titulares anteriores era el sistema previo a la reforma. La excepción es el art. 9.1.b (nombre civil o imagen de un tercero).",
+  "pagina": 76,
+  "cita": "Desde la reforma de 2018, la OEPM no las examina de oficio: solo actúan si el titular del derecho anterior se opone."
+ },
+ {
+  "id": "m-t3a-3.5-03",
+  "apdo": "3.5",
+  "stem": "Moda Atlántica, S.L. es titular en España de la marca NAVÍA para chaquetas. Un importador compra en Estados Unidos chaquetas NAVÍA puestas allí en el mercado por la propia Moda Atlántica y las revende en España sin su consentimiento. Moda Atlántica:",
+  "options": [
+   "No puede oponerse, porque su derecho se agotó con la primera venta hecha por ella misma.",
+   "Solo puede oponerse si el estado de las chaquetas se ha modificado o alterado.",
+   "Puede oponerse a la importación, porque no hay agotamiento internacional fuera del EEE."
+  ],
+  "correct": 2,
+  "clave": "Art. 36 LM: el agotamiento es comunitario, solo para productos comercializados en el Espacio Económico Europeo por el titular o con su consentimiento. No hay agotamiento internacional: el titular puede oponerse a la importación de productos puestos en el mercado fuera del EEE, aunque los haya vendido él. La alteración de los productos es un motivo legítimo que solo importa cuando sí hay agotamiento.",
+  "pagina": 78,
+  "cita": "No hay agotamiento internacional: puede oponerse a la importación de productos puestos en el mercado fuera del EEE"
+ },
+ {
+  "id": "m-t3a-3.5-04",
+  "apdo": "3.5",
+  "stem": "Cafés Sierra, S.A. ha concedido a Tostados Ruiz, S.L. una licencia exclusiva de su marca, sin pactar nada sobre el ejercicio de acciones. Un tercero empieza a usar un signo idéntico para café y Tostados Ruiz quiere demandarle por infracción de marca. ¿Puede hacerlo?",
+  "options": [
+   "No, porque la legitimación activa corresponde únicamente al titular registral.",
+   "Sí, directamente y sin requerir al titular, por tratarse de una licencia exclusiva.",
+   "Sí, si requiere fehacientemente a Cafés Sierra y esta no ejercita la acción en 3 meses."
+  ],
+  "correct": 2,
+  "clave": "El licenciatario solo puede ejercer las acciones con el consentimiento del titular, salvo pacto; pero el licenciatario exclusivo puede ejercerlas si el titular, requerido, no las ejerce: se aplica el art. 117.3-4 LP (requerimiento fehaciente, 3 meses y notificación al titular), por remisión del art. 48.7 LM.",
+  "pagina": 79,
+  "cita": "el licenciatario exclusivo puede ejercerlas si el titular, requerido, no las ejerce. Se aplica el régimen del art. 117.3-4 LP: requerimiento fehaciente, 3 meses"
+ },
+ {
+  "id": "m-t3a-3.5-05",
+  "apdo": "3.5",
+  "stem": "En un pleito por infracción de marca, el titular no logra probar ni su lucro cesante ni el beneficio obtenido por el infractor. ¿Qué indemnización mínima puede reclamar?",
+  "options": [
+   "600 € por cada producto infractor vendido, sin necesidad de prueba.",
+   "El 1 % de la cifra de negocios del infractor con los productos ilícitamente marcados, sin necesidad de prueba.",
+   "El 10 % de la cifra de negocios total del infractor, si acredita además un daño moral."
+  ],
+  "correct": 1,
+  "clave": "Mínimo legal (arts. 42-43 LM): 1 % de la cifra de negocios del infractor con los productos ilícitamente marcados, sin necesidad de prueba. Los 600 € son la indemnización coercitiva mínima por día de retraso hasta la cesación, no por producto.",
+  "pagina": 80,
+  "cita": "Mínimo legal: 1 % de la cifra de negocios del infractor con los productos ilícitamente marcados, sin necesidad de prueba."
+ },
+ {
+  "id": "m-t3a-3.5-06",
+  "apdo": "3.5",
+  "stem": "En marzo de 2025, Bodegas Llano, S.A. quiere que se declare la caducidad por falta de uso de una marca ajena. No existe ningún pleito por infracción entre las partes. ¿Dónde debe plantear la acción?",
+  "options": [
+   "En vía administrativa ante la OEPM.",
+   "Mediante demanda ante el Juzgado de lo Mercantil.",
+   "Directamente ante la sección especializada en lo mercantil de la Audiencia Provincial."
+  ],
+  "correct": 0,
+  "clave": "Desde el 14 de enero de 2023 (DT del RDL 23/2018), las acciones directas de nulidad y caducidad de marcas se plantean ante la OEPM; los tribunales solo conocen de ellas por reconvención en un proceso por infracción. Las secciones mercantiles de las Audiencias Provinciales conocen del recurso contra la resolución de la OEPM que agota la vía administrativa, no de la acción directa.",
+  "pagina": 82,
+  "cita": "las acciones directas de nulidad y caducidad de marcas y nombres comerciales se plantean en vía administrativa ante la OEPM."
+ },
+ {
+  "id": "m-t3a-3.5-07",
+  "apdo": "3.5",
+  "stem": "Certifica Calidad, S.L. quiere registrar una marca de garantía que certifique que ciertos aceites cumplen unos requisitos comunes de calidad y método de elaboración. Respecto de esta marca, es correcto que:",
+  "options": [
+   "Puede registrarse sin reglamento de uso, que solo se exige a las marcas colectivas.",
+   "Solo puede solicitarla una asociación de fabricantes, productores o comerciantes.",
+   "Su titular no puede dedicarse a suministrar los aceites que certifica."
+  ],
+  "correct": 2,
+  "clave": "La marca de garantía o certificación garantiza que los productos cumplen requisitos comunes, requiere también reglamento de uso y su titular no puede desarrollar una actividad de suministro de los productos o servicios certificados. La limitación a asociaciones de fabricantes, productores o comerciantes (y personas jurídicas de Derecho público) es propia de la marca colectiva.",
+  "pagina": 82,
+  "cita": "Su titular no puede desarrollar una actividad de suministro de los productos o servicios certificados."
+ }
+]

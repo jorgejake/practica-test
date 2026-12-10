@@ -1,0 +1,268 @@
+[
+ {
+  "id": "m-t3b-3.6-01",
+  "apdo": "3.6",
+  "stem": "Lácteos Ribera, S.L. comercializa en Valencia un queso con la etiqueta «tipo Idiazábal – elaborado en Valencia». Desde el punto de vista de la Ley de Competencia Desleal, esa conducta:",
+  "options": [
+   "Es un acto desleal, aunque se indique la verdadera procedencia del producto.",
+   "Es lícita, porque la mención de la verdadera procedencia excluye el engaño.",
+   "Solo es desleal si se prueba que algún consumidor confundió efectivamente el origen."
+  ],
+  "correct": 0,
+  "clave": "El art. 12 LCD considera desleal el empleo de denominaciones de origen falsas aunque vayan acompañadas de la verdadera procedencia o de expresiones como «tipo», «modelo» o «sistema». Indicar el origen real no sana la conducta, ni hace falta probar una confusión efectiva.",
+  "pagina": 83,
+  "cita": "También es desleal el empleo de denominaciones de origen falsas aunque vayan acompañadas de la verdadera procedencia"
+ },
+ {
+  "id": "m-t3b-3.6-02",
+  "apdo": "3.6",
+  "stem": "Bodegas Altozano, S.A. elabora un vino en el que el 90 % de la uva procede de una zona geográfica delimitada y el resto de fuera de ella. Atendiendo solo a ese requisito de vinculación, el vino:",
+  "options": [
+   "Puede acogerse tanto a una DOP como a una IGP.",
+   "Puede acogerse a una IGP, pero no a una DOP.",
+   "No puede acogerse ni a una DOP ni a una IGP."
+  ],
+  "correct": 1,
+  "clave": "En los vinos, la DOP exige el 100 % de la uva de la zona y la IGP, al menos el 85 %. Con un 90 % cumple el umbral de la IGP pero no el de la DOP.",
+  "pagina": 84,
+  "cita": "Al menos una de las fases en la zona. En los vinos, al menos el 85 % de la uva de la zona"
+ },
+ {
+  "id": "m-t3b-3.6-03",
+  "apdo": "3.6",
+  "stem": "La asociación de cuchilleros de Albacete quiere proteger el nombre «Cuchillería de Albacete» como indicación geográfica en toda la Unión Europea. Usted les informa de que:",
+  "options": [
+   "No es posible: la protección de la UE solo alcanza a productos agrícolas, vinos y bebidas espirituosas.",
+   "No es posible en la UE; solo cabe una protección nacional mediante marca colectiva geográfica.",
+   "Es posible: el Reglamento (UE) 2023/2411 permite registrarla como IG, y el registro lo tramita la EUIPO."
+  ],
+  "correct": 2,
+  "clave": "El Reglamento (UE) 2023/2411, aplicable desde el 1 de diciembre de 2025, crea por primera vez una protección de la UE para indicaciones geográficas de productos artesanales e industriales (cerámica, cuchillería, vidrio…), cuyo registro tramita la EUIPO. La limitación a productos agroalimentarios, vinos y bebidas espirituosas es la de los apuntes antiguos.",
+  "pagina": 84,
+  "cita": "Aplicable desde el 1 de diciembre de 2025, crea por primera vez una protección UE para productos no agrícolas: cerámica, cuchillería, vidrio, textiles, piedra"
+ },
+ {
+  "id": "m-t3b-3.7-01",
+  "apdo": "3.7",
+  "stem": "TermoVal, S.L. presentó una solicitud de patente española sobre un termostato el 10 de marzo de 2021; la concesión se publicó en el BOPI en 2024. En cuanto a la duración de la patente:",
+  "options": [
+   "Durará 20 años contados desde la publicación de la concesión en el BOPI.",
+   "Durará 25 años desde la solicitud, como las obtenciones vegetales.",
+   "Durará 20 años improrrogables contados desde la presentación de la solicitud."
+  ],
+  "correct": 2,
+  "clave": "La patente dura 20 años improrrogables desde la presentación de la solicitud; la publicación de la concesión marca el nacimiento de los efectos frente a terceros, no el inicio del cómputo. Los 25 años son propios de las obtenciones vegetales (y del máximo del diseño registrado).",
+  "pagina": 87,
+  "cita": "Duración: 20 años improrrogables desde la presentación de la solicitud. Los efectos frente a terceros nacen con la publicación de la concesión en el BOPI."
+ },
+ {
+  "id": "m-t3b-3.7-02",
+  "apdo": "3.7",
+  "stem": "Marta es comercial de Climatix, S.A.; su contrato no incluye ninguna tarea de investigación. Valiéndose de conocimientos adquiridos en la empresa y de su laboratorio, inventa un sistema de ventilación patentable. La invención:",
+  "options": [
+   "Pertenece a Climatix, por haberse realizado con medios de la empresa.",
+   "Pertenece a Marta, sin que Climatix tenga derecho alguno sobre ella.",
+   "Es de Marta, pero Climatix puede asumirla o reservarse su uso con una compensación justa."
+  ],
+  "correct": 2,
+  "clave": "Es una invención asumible (art. 17 LP): no es de servicio porque investigar no es objeto del contrato, pero se hizo con conocimientos o medios de la empresa. Pertenece al trabajador, aunque el empresario puede asumir la titularidad o reservarse un derecho de utilización pagando una compensación económica justa.",
+  "pagina": 86,
+  "cita": "Si el trabajador inventa con conocimientos adquiridos en la empresa o con sus medios, la invención es suya, pero el empresario puede asumir la titularidad"
+ },
+ {
+  "id": "m-t3b-3.7-03",
+  "apdo": "3.7",
+  "stem": "El ingeniero Tomás López trabajó como investigador en Fotónica Levante, S.L. hasta el 30 de junio de 2025. En marzo de 2026 solicita a su nombre una patente sobre un láser relacionado con su trabajo anterior. ¿Qué regla se aplica?",
+  "options": [
+   "Se presume que la invención se realizó durante la relación, por solicitarse en el año siguiente a su extinción.",
+   "La invención es de Tomás, porque la relación laboral ya se había extinguido al presentar la solicitud.",
+   "Solo se presumiría realizada durante la relación si se hubiera solicitado en los 3 meses siguientes a su fin."
+  ],
+  "correct": 0,
+  "clave": "Art. 19.2 LP: se presume que una invención para la que se solicita patente en el año siguiente a la extinción de la relación se realizó durante esta. Los 3 meses son el plazo del trabajador para informar de la invención (art. 18), no el de la presunción.",
+  "pagina": 86,
+  "cita": "se presume que una invención para la que se solicita patente en el año siguiente a la extinción de la relación se realizó durante esta"
+ },
+ {
+  "id": "m-t3b-3.7-04",
+  "apdo": "3.7",
+  "stem": "Antes de presentar su solicitud en la OEPM, la ingeniera Clara Ruiz publicó un artículo que describía con detalle su invención en una revista técnica japonesa. Al solicitar después la patente en España:",
+  "options": [
+   "La invención ya no es nueva, porque lo divulgado en el extranjero forma parte del estado de la técnica.",
+   "La invención sigue siendo nueva, porque solo cuenta lo que se ha hecho accesible al público en España.",
+   "La invención sigue siendo nueva si solicita la patente en los 12 meses siguientes a la publicación."
+  ],
+  "correct": 0,
+  "clave": "La novedad es mundial (art. 6 LP): el estado de la técnica comprende todo lo accesible al público antes de la fecha de presentación, en España o en el extranjero. Las excepciones del art. 7 son solo las divulgaciones de los 6 meses anteriores por abuso evidente o en exposiciones oficiales; el período de gracia de 12 meses es propio del diseño.",
+  "pagina": 85,
+  "cita": "todo lo que antes de la fecha de presentación se ha hecho accesible al público en España o en el extranjero, por descripción escrita u oral"
+ },
+ {
+  "id": "m-t3b-3.7-05",
+  "apdo": "3.7",
+  "stem": "Laboratorios Ébano, S.A. ha desarrollado un nuevo método quirúrgico para extirpar tumores y un aparato específico para practicarlo. Según la Ley de Patentes:",
+  "options": [
+   "Pueden patentarse tanto el método quirúrgico como el aparato.",
+   "Puede patentarse el aparato, pero no el método quirúrgico.",
+   "No puede patentarse ninguno de los dos, por ser materia médica."
+  ],
+  "correct": 1,
+  "clave": "Art. 5 LP: los métodos de tratamiento quirúrgico o terapéutico y de diagnóstico están excluidos de la patentabilidad, pero sí se patentan los productos y aparatos para aplicarlos.",
+  "pagina": 86,
+  "cita": "los métodos de tratamiento quirúrgico o terapéutico y de diagnóstico (aunque sí se patentan los productos y aparatos para aplicarlos)."
+ },
+ {
+  "id": "m-t3b-3.7-06",
+  "apdo": "3.7",
+  "stem": "Agrotec, S.L. es licenciataria NO exclusiva de una patente de Semillas Norte, S.A. Detecta que un tercero fabrica productos que la infringen. ¿Puede Agrotec demandar por violación de la patente?",
+  "options": [
+   "Sí, en su propio nombre y desde el primer momento, sin requisito previo.",
+   "Solo si, requerido fehacientemente el titular, este no ejercita la acción en 3 meses.",
+   "No, en ningún caso: la acción corresponde únicamente al titular inscrito."
+  ],
+  "correct": 1,
+  "clave": "Art. 117 LP: el licenciatario no exclusivo no está legitimado, pero puede requerir fehacientemente al titular; si este se niega o no actúa en 3 meses, puede demandar en su propio nombre acompañando el requerimiento (y antes puede pedir medidas cautelares urgentes). Quien demanda desde el primer momento, salvo pacto, es el licenciatario exclusivo.",
+  "pagina": 89,
+  "cita": "Si el titular se niega o no la ejercita en 3 meses, puede ejercitarla en su propio nombre, acompañando el requerimiento."
+ },
+ {
+  "id": "m-t3b-3.7-07",
+  "apdo": "3.7",
+  "stem": "Bazar Centro, S.L., tienda minorista, vende sin saberlo aparatos que infringen una patente de Hidrotec, S.A.; los fabricó en España Mecanor, S.L. Sin haber advertido antes a la tienda, Hidrotec reclama daños y perjuicios a ambas. ¿Quién responde?",
+  "options": [
+   "Mecanor, como fabricante; Bazar Centro, solo si fue advertida o actuó con culpa.",
+   "Las dos responden objetivamente, por intervenir ambas en la comercialización.",
+   "Ninguna, porque la indemnización exige siempre culpa o negligencia del infractor."
+  ],
+  "correct": 0,
+  "clave": "Arts. 72-74 LP: responde objetivamente quien fabrica o importa; los demás infractores solo si fueron advertidos de la infracción o actuaron con culpa. La tienda, sin advertencia ni culpa, no responde de los daños.",
+  "pagina": 89,
+  "cita": "responsabilidad objetiva de quien fabrica o importa; los demás infractores responden si fueron advertidos o actuaron con culpa;"
+ },
+ {
+  "id": "m-t3b-3.7-08",
+  "apdo": "3.7",
+  "stem": "Sensorix, S.L. compra en el mercado, sin ningún pacto de confidencialidad, un dispositivo de un competidor, lo desmonta y averigua la fórmula que este mantenía en secreto y nunca patentó. Según la Ley 1/2019 de Secretos Empresariales, esa obtención del secreto:",
+  "options": [
+   "Es una violación del secreto, por hacerse sin consentimiento de su titular.",
+   "Es ilícita, pero solo si Sensorix llega a comercializar productos que lo incorporen.",
+   "Es lícita, por ser ingeniería inversa de un producto puesto a disposición del público."
+  ],
+  "correct": 2,
+  "clave": "Art. 2 Ley 1/2019: es lícito obtener el secreto mediante ingeniería inversa de un producto puesto a disposición del público o poseído lícitamente sin obligación de confidencialidad (también por creación independiente). No hay violación del art. 3 porque no hay acceso no autorizado ni práctica desleal.",
+  "pagina": 92,
+  "cita": "ingeniería inversa de un producto puesto a disposición del público o poseído lícitamente sin obligación de confidencialidad"
+ },
+ {
+  "id": "m-t3b-3.8-01",
+  "apdo": "3.8",
+  "stem": "Viveros del Ebro, S.L. obtiene un título de obtención vegetal para una nueva variedad de vid. ¿Cuánto dura la protección?",
+  "options": [
+   "25 años, como cualquier otra variedad vegetal.",
+   "30 años, contados hasta el final del año natural correspondiente.",
+   "20 años desde la solicitud, como una patente."
+  ],
+  "correct": 1,
+  "clave": "La protección dura 25 años con carácter general y 30 para la vid, los árboles y las especies arbóreas, contados hasta el final del año natural correspondiente desde la concesión. Los 20 años desde la solicitud son de la patente.",
+  "pagina": 93,
+  "cita": "25 años con carácter general; 30 años para la vid, los árboles y las especies arbóreas;"
+ },
+ {
+  "id": "m-t3b-3.8-02",
+  "apdo": "3.8",
+  "stem": "Agrovert, S.A. tiene un título español de obtención vegetal sobre una variedad de tomate y después obtiene de la OCVV un título comunitario sobre la misma variedad. ¿Qué ocurre con el título español?",
+  "options": [
+   "Queda sin efecto mientras subsista el título comunitario.",
+   "Coexiste con el comunitario y Agrovert acumula ambas protecciones.",
+   "Prevalece sobre el comunitario dentro del territorio español."
+  ],
+  "correct": 0,
+  "clave": "Las vías española y comunitaria son alternativas y no cabe la doble protección: el título comunitario deja sin efecto el nacional sobre la misma variedad mientras subsista.",
+  "pagina": 93,
+  "cita": "no cabe la doble protección: el título comunitario deja sin efecto el nacional sobre la misma variedad mientras subsista."
+ },
+ {
+  "id": "m-t3b-3.8-03",
+  "apdo": "3.8",
+  "stem": "Semillas Duero, S.L. utiliza una variedad de trigo protegida de un competidor como material de partida para crear una variedad nueva, distinta y no esencialmente derivada de la original. ¿Infringe el título de obtención vegetal?",
+  "options": [
+   "Sí, porque cualquier uso del material de la variedad exige autorización del titular.",
+   "No, pero solo si Semillas Duero tiene la condición de pequeño agricultor.",
+   "No, porque la «excepción del obtentor» permite usarla para crear variedades nuevas."
+  ],
+  "correct": 2,
+  "clave": "Entre los límites del derecho del obtentor está la «excepción del obtentor»: usar la variedad protegida para crear otras nuevas. La condición de pequeño agricultor solo exime de la remuneración en el privilegio del agricultor (resembrar la propia cosecha).",
+  "pagina": 94,
+  "cita": "y la “excepción del obtentor”: usar la variedad para crear otras nuevas."
+ },
+ {
+  "id": "m-t3b-3.9-01",
+  "apdo": "3.9",
+  "stem": "Lucía ha registrado en la OEPM el diseño de una lámpara. ¿Cuál es la duración de la protección de su diseño registrado?",
+  "options": [
+   "10 años desde la solicitud, renovables indefinidamente.",
+   "5 años desde la solicitud, renovables por períodos de 5 hasta 25.",
+   "3 años desde que se hizo accesible al público por primera vez."
+  ],
+  "correct": 1,
+  "clave": "El diseño registrado (nacional o de la UE) dura 5 años desde la solicitud, renovables por períodos de 5 hasta un máximo de 25. Los 10 años renovables indefinidamente son de la marca; los 3 años, del diseño de la UE no registrado.",
+  "pagina": 96,
+  "cita": "5 años desde la solicitud, renovables por períodos de 5 hasta un máximo de 25 años"
+ },
+ {
+  "id": "m-t3b-3.9-02",
+  "apdo": "3.9",
+  "stem": "Andrés, diseñador, presentó su nueva silla en una feria hace 8 meses y ahora quiere registrar el diseño. ¿Le perjudica esa divulgación?",
+  "options": [
+   "No, porque la divulgación del propio autor en los 12 meses anteriores a la solicitud no destruye la novedad.",
+   "Sí, porque cualquier divulgación anterior a la fecha de solicitud destruye la novedad del diseño.",
+   "Sí, porque el período de gracia es de 6 meses y ya ha transcurrido cuando presenta la solicitud."
+  ],
+  "correct": 0,
+  "clave": "En el diseño hay un período de gracia de 12 meses: la divulgación hecha por el propio autor en los 12 meses anteriores a la solicitud no destruye la novedad. Los 6 meses son el plazo de las excepciones a la novedad en patentes (y de la prioridad unionista del diseño).",
+  "pagina": 95,
+  "cita": "período de gracia de 12 meses: no destruye la novedad la divulgación hecha por el propio autor en los 12 meses anteriores a la solicitud."
+ },
+ {
+  "id": "m-t3b-3.9-03",
+  "apdo": "3.9",
+  "stem": "Irene, diseñadora en plantilla de Mobiliario Sur, S.L., crea siguiendo las instrucciones de la empresa el diseño de un sofá. El contrato no dice nada sobre la titularidad de los diseños. El derecho sobre ese diseño corresponde:",
+  "options": [
+   "A Irene, como autora, que podrá cederlo después a la empresa.",
+   "A Mobiliario Sur, S.L., por no existir pacto en contrario.",
+   "A Irene y a la empresa en cotitularidad, por partes iguales."
+  ],
+  "correct": 1,
+  "clave": "Art. 15 LDI: el diseño creado por un empleado en el ejercicio de sus funciones o siguiendo las instrucciones del empresario corresponde al empresario, salvo pacto. No hay cotitularidad.",
+  "pagina": 95,
+  "cita": "el diseño creado por un empleado en el ejercicio de sus funciones o siguiendo las instrucciones del empresario corresponde al empresario, salvo pacto"
+ },
+ {
+  "id": "m-t3b-3.9-04",
+  "apdo": "3.9",
+  "stem": "Ropa Brisa, S.L. divulgó en la UE hace un año, sin registrarlo, el diseño de un bolso. Un competidor lanza un bolso que produce la misma impresión general, pero prueba que lo creó de forma independiente, sin conocer el de Ropa Brisa. Con base en el diseño de la UE no registrado, Ropa Brisa:",
+  "options": [
+   "Puede impedirlo, porque durante 3 años tiene el mismo derecho exclusivo que daría el registro.",
+   "Puede impedirlo, siempre que pruebe que su diseño se divulgó antes que el del competidor.",
+   "No puede impedirlo, porque el diseño no registrado solo protege frente a la copia."
+  ],
+  "correct": 2,
+  "clave": "El diseño de la UE no registrado solo da derecho a impedir la copia y no alcanza a los diseños creados de forma independiente por otro creador. El registrado, en cambio, protege incluso frente a la creación independiente.",
+  "pagina": 96,
+  "cita": "Solo derecho a impedir la copia. No alcanza a los diseños creados de forma independiente por otro creador"
+ },
+ {
+  "id": "m-t3b-3.9-05",
+  "apdo": "3.9",
+  "stem": "Demandada en España por infringir un diseño de la UE registrado, Calzados Ibérica, S.L. quiere atacar su validez mediante reconvención. ¿Ante qué órgano puede plantearla?",
+  "options": [
+   "Ante los Juzgados de lo Mercantil de Alicante, como tribunales de diseños de la UE.",
+   "Ante el Tribunal General de la UE, que conoce de ella en primera instancia.",
+   "Ante el Juzgado de lo Mercantil del domicilio del titular del diseño."
+  ],
+  "correct": 0,
+  "clave": "La nulidad del diseño de la UE registrado puede pedirse ante la propia EUIPO o por reconvención ante los tribunales de diseños de la UE, que en España son los Juzgados de lo Mercantil de Alicante. El Tribunal General solo conoce después de los recursos ante las Salas de la EUIPO.",
+  "pagina": 95,
+  "cita": "también cabe la reconvención ante los tribunales de diseños de la UE, que en España son los Juzgados de lo Mercantil de Alicante."
+ }
+]

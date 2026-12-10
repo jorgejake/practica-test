@@ -1,0 +1,2718 @@
+[
+ {
+  "id": "m-t1a-1.1-01",
+  "apdo": "1.1",
+  "stem": "Sobre la empresa, entendida como organización de medios destinada a producir o distribuir bienes o servicios para el mercado, es correcto afirmar que:",
+  "options": [
+   "Tiene personalidad jurídica propia, distinta de la del empresario que la explota.",
+   "Carece de personalidad jurídica y puede transmitirse, es decir, cambiar de empresario.",
+   "Carece de personalidad jurídica y no puede transmitirse separada de su titular."
+  ],
+  "correct": 1,
+  "clave": "La empresa no es sujeto de derecho: es un conjunto organizado de elementos, cada uno con su régimen, y puede cambiar de titular. El sujeto que adquiere derechos y responde es siempre el empresario. Por eso fallan tanto la personalidad propia como la intransmisibilidad.",
+  "pagina": 7,
+  "cita": "La empresa no tiene personalidad jurídica. Es un conjunto organizado de elementos,"
+ },
+ {
+  "id": "m-t1a-1.1-02",
+  "apdo": "1.1",
+  "stem": "Según la interpretación actual que equipara comerciante y empresario mercantil, ¿cuál de los siguientes sujetos queda fuera del estatuto del comerciante?",
+  "options": [
+   "Una cooperativa que desarrolla realmente una actividad empresarial.",
+   "Una fundación que produce bienes o servicios para el mercado.",
+   "Una abogada que ejerce personalmente su profesión con su cualificación."
+  ],
+  "correct": 2,
+  "clave": "Quedan fuera los profesionales liberales, que ejercen personalmente y con una cualificación académica o profesional (y, tradicionalmente, agricultores, ganaderos y artesanos). En cambio, cooperativas, mutuas, sociedades civiles e incluso fundaciones y asociaciones que producen para el mercado sí se consideran empresarios.",
+  "pagina": 8,
+  "cita": "los profesionales liberales, que ejercen personalmente y con una cualificación académica"
+ },
+ {
+  "id": "m-t1a-1.1-03",
+  "apdo": "1.1",
+  "stem": "Marta, emprendedora persona física, quiere que su vivienda habitual quede a salvo de las deudas de su actividad empresarial acogiéndose a la figura del emprendedor de responsabilidad limitada (Ley 14/2013). ¿Qué debe hacer?",
+  "options": [
+   "Inscribirse en el Registro Mercantil, formular y depositar cuentas y hacer constar su condición de «ERL» en la documentación.",
+   "Constituir sobre la vivienda una hipoteca de establecimiento mercantil inscrita en el Registro de Bienes Muebles.",
+   "Otorgar ante notario una declaración de exclusión de la vivienda, sin necesidad de inscribirse en ningún registro."
+  ],
+  "correct": 0,
+  "clave": "El ERL (arts. 7-11 Ley 14/2013) puede excluir su vivienda habitual, dentro de los límites de valor legales, de las deudas empresariales. Para ello debe inscribirse en el Registro Mercantil (y la exclusión, en el de la Propiedad), formular y depositar cuentas y hacer constar «ERL» en su documentación. La hipoteca de establecimiento es otra figura y no limita la responsabilidad.",
+  "pagina": 8,
+  "cita": "debe inscribirse en el Registro Mercantil (y la exclusión, en el de la Propiedad), formular y depositar cuentas y hacer constar su condición"
+ },
+ {
+  "id": "m-t1a-1.2-01",
+  "apdo": "1.2",
+  "stem": "Andrés, de 16 años, no ha heredado ningún negocio, pero quiere abrir una tienda de bicicletas y que sus padres, como representantes legales, la gestionen en su nombre. ¿Es posible?",
+  "options": [
+   "Sí, porque el menor puede ejercer el comercio a través de sus representantes legales.",
+   "Sí, siempre que sus padres nombren un factor que se ponga al frente de la tienda.",
+   "No, porque el menor solo puede continuar el comercio que ejercían sus padres o causantes."
+  ],
+  "correct": 2,
+  "clave": "El art. 5 CCom permite a menores y personas con medidas de apoyo continuar, a través de sus representantes, el comercio que ejercían sus padres o causantes, pero no iniciar una actividad. El nombramiento de factor está previsto para cuando el representante es incapaz o incompatible, no para permitir el inicio.",
+  "pagina": 9,
+  "cita": "el comercio que ejercían sus padres o causantes. Lo que no pueden es iniciar una actividad."
+ },
+ {
+  "id": "m-t1a-1.2-02",
+  "apdo": "1.2",
+  "stem": "Gonzalo, juez en servicio activo, abre por su cuenta una tienda de vinos y celebra varios contratos con proveedores. ¿Qué consecuencias tiene su actuación?",
+  "options": [
+   "Adquiere la condición de empresario y sus contratos son válidos, sin perjuicio de las sanciones que procedan.",
+   "Sus contratos son nulos de pleno derecho por infringir la incompatibilidad del art. 14 CCom.",
+   "No adquiere la condición de empresario, aunque los contratos celebrados con los proveedores son válidos."
+  ],
+  "correct": 0,
+  "clave": "Los jueces en servicio activo están incursos en la incompatibilidad del art. 14 CCom, pero quien comercia pese a la prohibición no pierde la condición de empresario ni sus actos son nulos: queda sometido al estatuto del empresario y a las sanciones administrativas o disciplinarias que correspondan.",
+  "pagina": 10,
+  "cita": "el que comercia pese a la prohibición no pierde la condición de empresario ni sus actos son nulos."
+ },
+ {
+  "id": "m-t1a-1.2-03",
+  "apdo": "1.2",
+  "stem": "Ignacio, factor de Ferretería Ebro, S.L., abre por su cuenta y sin autorización otra ferretería en la misma ciudad. ¿Qué consecuencia tiene la infracción de esta prohibición de competencia?",
+  "options": [
+   "Una sanción administrativa, como en las incompatibilidades de los arts. 13 y 14 CCom.",
+   "La responsabilidad civil de Ignacio frente a la sociedad, no una sanción pública.",
+   "La nulidad de los contratos que Ignacio celebre en su propia ferretería."
+  ],
+  "correct": 1,
+  "clave": "Las prohibiciones de competencia (factores y dependientes, art. 288 CCom; socios colectivos; administradores; agentes; transmitente de la empresa) protegen el interés de una persona concreta, no el interés público. Su infracción genera responsabilidad civil frente al protegido, no sanciones públicas ni nulidad.",
+  "pagina": 10,
+  "cita": "Su infracción genera responsabilidad civil frente al protegido, no sanciones públicas."
+ },
+ {
+  "id": "m-t1a-1.2-04",
+  "apdo": "1.2",
+  "stem": "Rocío, empresaria individual, vive en Toledo, pero su único establecimiento, una tienda de ropa, está en Madrid. ¿Qué Registro Mercantil es competente para legalizar sus libros?",
+  "options": [
+   "El de Madrid, donde tiene su establecimiento.",
+   "El de Toledo, donde tiene su domicilio particular.",
+   "El Registro Mercantil Central, por ser empresaria individual."
+  ],
+  "correct": 0,
+  "clave": "El domicilio del empresario individual es el lugar donde ejerce su actividad (su establecimiento), no su domicilio particular. Ese domicilio determina el juez y el Registro Mercantil competentes, también para la legalización de libros. El Registro Central es meramente informativo.",
+  "pagina": 11,
+  "cita": "el lugar donde ejerce su actividad, es decir, donde tiene su establecimiento, no su domicilio particular."
+ },
+ {
+  "id": "m-t1a-1.3-01",
+  "apdo": "1.3",
+  "stem": "Desde la Ley 14/2013, ¿cómo y cuándo deben legalizarse los libros obligatorios del empresario?",
+  "options": [
+   "En papel y en blanco, antes de empezar a utilizarlos, en el Registro Mercantil del domicilio.",
+   "Telemáticamente, ya cumplimentados, en los seis meses siguientes al cierre del ejercicio.",
+   "Telemáticamente, ya cumplimentados, antes de que pasen cuatro meses desde el cierre del ejercicio."
+  ],
+  "correct": 2,
+  "clave": "La legalización (art. 27 CCom) se hace en el Registro Mercantil del domicilio, telemáticamente y a posteriori, con los libros ya cumplimentados en soporte electrónico, antes de que pasen cuatro meses desde el cierre. Ya no se legalizan libros en blanco. Seis meses es el plazo de aprobación de cuentas por la junta.",
+  "pagina": 11,
+  "cita": "telemáticamente y a posteriori, ya cumplimentados en soporte electrónico, antes de que pasen cuatro meses desde el cierre del ejercicio"
+ },
+ {
+  "id": "m-t1a-1.3-02",
+  "apdo": "1.3",
+  "stem": "Ramón, empresario individual, fallece y sus hijos heredan el negocio y deciden cerrarlo. ¿Qué ocurre con los libros de contabilidad de Ramón?",
+  "options": [
+   "La obligación de conservarlos se extingue con la muerte del empresario.",
+   "Sus herederos deben conservarlos durante 6 años desde el último asiento.",
+   "Sus herederos deben conservarlos durante 4 años desde el fallecimiento."
+  ],
+  "correct": 1,
+  "clave": "Los libros se conservan 6 años desde el último asiento (art. 30 CCom). Si el empresario cesa, la obligación pasa a sus herederos si fallece (o a los liquidadores en las sociedades). Cuatro meses es el plazo de legalización, no de conservación.",
+  "pagina": 11,
+  "cita": "Conservación: 6 años desde el último asiento (art. 30). Si el empresario cesa, la obligación pasa a sus herederos (si fallece)"
+ },
+ {
+  "id": "m-t1a-1.3-03",
+  "apdo": "1.3",
+  "stem": "Lucía tiene el 6 % del capital de Conservas Atlánticas, S.L., sociedad no obligada a auditarse y que no ha nombrado auditor voluntariamente. El ejercicio cerró el 31 de diciembre y el 20 de febrero Lucía pide al Registrador que nombre un auditor. ¿Prosperará su petición?",
+  "options": [
+   "Sí, porque representa al menos el 5 % del capital y la pide en los 3 meses siguientes al cierre.",
+   "No, porque para pedir el nombramiento hace falta representar al menos el 10 % del capital.",
+   "No, porque en las sociedades no obligadas solo la junta general puede nombrar auditor."
+  ],
+  "correct": 0,
+  "clave": "Art. 265.2 LSC: en las sociedades no obligadas a auditarse, los socios que representen al menos el 5 % del capital pueden pedir al Registrador que nombre auditor dentro de los 3 meses siguientes al cierre del ejercicio, salvo que ya se hubiera nombrado auditor voluntariamente antes del cierre.",
+  "pagina": 14,
+  "cita": "los socios que representen al menos el 5 % del capital pueden pedir al Registrador que nombre auditor dentro de los 3 meses siguientes al cierre del ejercicio"
+ },
+ {
+  "id": "m-t1a-1.4-01",
+  "apdo": "1.4",
+  "stem": "Transportes Iruña, S.L., domiciliada en Pamplona, necesita acreditar fehacientemente en un pleito quién es su administrador inscrito. ¿Dónde debe pedir la certificación?",
+  "options": [
+   "En el Registro Mercantil Central, que centraliza los datos de todos los registros.",
+   "En el Registro Mercantil de Pamplona, que es el registro territorial de su domicilio.",
+   "En el BORME, mediante certificación de la publicación del nombramiento."
+  ],
+  "correct": 1,
+  "clave": "El Registro Mercantil Central es meramente informativo: solo expide notas informativas sobre los datos de los registros territoriales. Las certificaciones, único medio de acreditar fehacientemente el contenido de los asientos, las expiden los registradores territoriales del domicilio.",
+  "pagina": 15,
+  "cita": "Solo expide notas informativas sobre los datos de los registros territoriales. Certificaciones de esos asientos solo las expiden los registradores territoriales."
+ },
+ {
+  "id": "m-t1a-1.4-02",
+  "apdo": "1.4",
+  "stem": "¿Cuál es, como regla general, la vigencia del asiento de presentación en el Registro Mercantil?",
+  "options": [
+   "1 mes, salvo el de depósito de cuentas, que dura 3 meses.",
+   "6 meses, salvo el de depósito de cuentas, que dura 1 año.",
+   "2 meses, salvo el de depósito de cuentas, que dura 5 meses."
+  ],
+  "correct": 2,
+  "clave": "El asiento de presentación se practica en el Libro Diario con día, hora y minuto, y su vigencia es de 2 meses, salvo el de depósito de cuentas, que dura 5 meses. Su fecha es la de la inscripción a todos los efectos.",
+  "pagina": 16,
+  "cita": "Vigencia: 2 meses, salvo el de depósito de cuentas, que dura 5 meses."
+ },
+ {
+  "id": "m-t1a-1.4-03",
+  "apdo": "1.4",
+  "stem": "La revocación del poder de Elena, apoderada general de Hierros del Norte, S.L., se publica en el BORME el 2 de marzo. El 10 de marzo Elena vende en nombre de la sociedad a Metales Sur, S.A., que prueba que no pudo conocer la revocación. ¿Puede la sociedad oponerle la revocación?",
+  "options": [
+   "No, porque la operación se hizo dentro de los 15 días siguientes a la publicación y el tercero prueba que no pudo conocerla.",
+   "Sí, porque desde la publicación en el BORME la revocación es oponible a todos los terceros sin excepción.",
+   "Sí, porque la revocación era oponible desde su inscripción, con independencia de su publicación."
+  ],
+  "correct": 0,
+  "clave": "Art. 21 CCom: los actos inscritos son oponibles a terceros de buena fe desde su publicación en el BORME, con una excepción: las operaciones realizadas dentro de los 15 días siguientes a la publicación, si el tercero prueba que no pudo conocer el acto. La oponibilidad nace con la publicación, no con la inscripción.",
+  "pagina": 19,
+  "cita": "Excepción: las operaciones realizadas dentro de los 15 días siguientes a la publicación, si el tercero prueba que no pudo conocer el acto."
+ },
+ {
+  "id": "m-t1a-1.5-01",
+  "apdo": "1.5",
+  "stem": "Sergio, factor de Ferretería Ebro, S.L., compra en nombre propio una partida de herramientas del giro de la ferretería. Si no se le paga, ¿contra quién puede dirigirse el vendedor?",
+  "options": [
+   "Solo contra Sergio, porque contrató en su propio nombre.",
+   "Contra Sergio y contra la sociedad, porque se presume que actuó por cuenta de ella.",
+   "Solo contra la sociedad, porque el factor nunca queda obligado personalmente."
+  ],
+  "correct": 1,
+  "clave": "Si el factor contrata en nombre propio queda obligado él directamente, pero si el contrato se hizo por cuenta del principal (lo que se presume cuando es del giro de la empresa), el tercero puede dirigirse contra ambos (art. 287 CCom).",
+  "pagina": 21,
+  "cita": "Pero si el contrato se hizo por cuenta del principal (lo que se presume cuando es del giro de la empresa), el tercero puede dirigirse contra ambos"
+ },
+ {
+  "id": "m-t1a-1.5-02",
+  "apdo": "1.5",
+  "stem": "Emilio, empresario individual, fallece. Clara, factora de su establecimiento con poder inscrito, sigue contratando con proveedores al día siguiente. ¿Qué ocurre con su poder?",
+  "options": [
+   "Se extingue automáticamente con la muerte del empresario que lo otorgó.",
+   "Subsiste solo si los herederos lo ratifican en el plazo de un mes.",
+   "Subsiste, porque el poder del factor no se extingue por la muerte del empresario."
+  ],
+  "correct": 2,
+  "clave": "El poder de los auxiliares dependientes no se extingue por la muerte del empresario (art. 290 CCom). Se extingue por revocación, enajenación del establecimiento o renuncia, muerte o inhabilitación del factor. No hay plazo de ratificación por los herederos.",
+  "pagina": 20,
+  "cita": "el poder no se extingue por la muerte del empresario (art. 290)."
+ },
+ {
+  "id": "m-t1a-1.5-03",
+  "apdo": "1.5",
+  "stem": "Pablo es mancebo encargado de vender en el almacén abierto al público de Muebles Sella, S.L. Un cliente le paga a él el precio de una mesa y Pablo se queda el dinero. ¿Ha pagado bien el cliente?",
+  "options": [
+   "Sí, porque el mancebo que vende en un almacén público está autorizado para cobrar el precio.",
+   "No, porque el mancebo solo puede cobrar si su poder consta inscrito en el Registro Mercantil.",
+   "No, porque el cobro del precio corresponde en exclusiva al empresario o a su factor."
+  ],
+  "correct": 0,
+  "clave": "Art. 294 CCom: el mancebo encargado de vender en un almacén público está autorizado para cobrar el precio de lo vendido. El poder de dependientes y mancebos no es inscribible: se rige por la publicidad de hecho.",
+  "pagina": 22,
+  "cita": "el mancebo encargado de vender en un almacén público está autorizado para cobrar el precio de lo vendido (art. 294)."
+ },
+ {
+  "id": "m-t1a-1.5-04",
+  "apdo": "1.5",
+  "stem": "Supermercados Duero, S.L. quiere limitar las facultades de su dependiente Tomás, que hasta ahora concertaba ventas del giro con los clientes. ¿Qué debe hacer para que la limitación sea eficaz frente a terceros?",
+  "options": [
+   "Inscribir la limitación en el Registro Mercantil y publicarla en el BORME.",
+   "Darle publicidad de hecho expresa, porque el poder del dependiente no es inscribible.",
+   "Comunicársela por escrito a Tomás, sin necesidad de ninguna otra publicidad."
+  ],
+  "correct": 1,
+  "clave": "El poder de dependientes y mancebos (arts. 292-295 CCom) no es inscribible: se rige por la publicidad de hecho, de modo que suprimirlo o limitarlo exige publicidad de hecho expresa. La inscripción y publicación en el BORME es el régimen del poder del factor.",
+  "pagina": 22,
+  "cita": "su poder no es inscribible: se rige por la publicidad de hecho, de modo que suprimirlo o limitarlo exige publicidad de hecho expresa"
+ },
+ {
+  "id": "m-t1a-1.6-01",
+  "apdo": "1.6",
+  "stem": "Hierros del Norte, S.L. vende su fábrica de tornillos a Aceros Cantábricos, S.A. mediante un contrato único que incluye un préstamo bancario pendiente. ¿Qué se necesita para que Aceros Cantábricos asuma esa deuda frente al banco?",
+  "options": [
+   "Basta con notificar la transmisión al banco, como en la cesión de créditos.",
+   "Basta con incluir la deuda en el inventario detallado del contrato de compraventa.",
+   "Hace falta el consentimiento del banco acreedor para la asunción de la deuda."
+  ],
+  "correct": 2,
+  "clave": "En la transmisión de la empresa no hay régimen legal unitario: cada elemento se transmite según su régimen propio. Para los créditos basta notificar al deudor (arts. 347-348 CCom), pero la asunción de deudas exige el consentimiento del acreedor (art. 1205 CC). El inventario del contrato vincula a las partes, no al acreedor.",
+  "pagina": 23,
+  "cita": "notificación al deudor para los créditos (arts. 347-348 CCom; arts. 1526 y ss. CC), consentimiento del acreedor para la asunción de deudas"
+ },
+ {
+  "id": "m-t1a-1.6-02",
+  "apdo": "1.6",
+  "stem": "Imprenta Sol, S.L. transmite su negocio de artes gráficas, con toda su plantilla, a Gráficas Luna, S.A. ¿Cómo se responde de las obligaciones laborales anteriores a la transmisión?",
+  "options": [
+   "Solidariamente cedente y cesionario durante 3 años (art. 44 ET).",
+   "Solo el cedente, porque las deudas nacieron antes de la transmisión.",
+   "Solidariamente cedente y cesionario durante 1 año (art. 44 ET)."
+  ],
+  "correct": 0,
+  "clave": "La transmisión de la empresa produce sucesión de empresa (art. 44 ET), con responsabilidad solidaria de cedente y cesionario durante 3 años por las obligaciones laborales anteriores.",
+  "pagina": 24,
+  "cita": "con responsabilidad solidaria de cedente y cesionario durante 3 años por las obligaciones laborales anteriores."
+ },
+ {
+  "id": "m-t1a-1.6-03",
+  "apdo": "1.6",
+  "stem": "Teresa constituye en escritura pública una hipoteca sobre su librería, establecimiento mercantil, en garantía de un préstamo, pero la hipoteca nunca llega a inscribirse. ¿Qué situación tiene el acreedor?",
+  "options": [
+   "Tiene todos los derechos de la ley desde la escritura; la inscripción solo da oponibilidad.",
+   "No tiene los derechos de la ley, porque la inscripción en el Registro de Bienes Muebles es constitutiva.",
+   "No tiene los derechos de la ley hasta que la hipoteca se inscriba en el Registro Mercantil."
+  ],
+  "correct": 1,
+  "clave": "La hipoteca de establecimiento mercantil (arts. 19-26 LHMPSD) exige escritura pública e inscripción en el Registro de Bienes Muebles, que es constitutiva: sin inscripción, el acreedor no tiene los derechos de la ley. El registro competente no es el Mercantil.",
+  "pagina": 25,
+  "cita": "escritura pública e inscripción en el Registro de Bienes Muebles, que es constitutiva. Sin inscripción, el acreedor no tiene los derechos de la ley."
+ },
+ {
+  "id": "m-t1a-1.6-04",
+  "apdo": "1.6",
+  "stem": "En la hipoteca del establecimiento de Ferretería Ebro, S.L. se pactó expresamente incluir las mercaderías. Meses después, las existencias han disminuido un 30 % respecto del valor fijado en la escritura y no se han repuesto. ¿Qué puede hacer el acreedor?",
+  "options": [
+   "Nada, porque las mercaderías nunca forman parte del ámbito de esta hipoteca.",
+   "Solo exigir que se repongan, sin poder dar por vencida la deuda.",
+   "Dar por vencida anticipadamente la deuda por la disminución no repuesta."
+  ],
+  "correct": 2,
+  "clave": "En el ámbito expreso (por pacto), las mercaderías y materias primas quedan incluidas y el deudor debe mantenerlas en cantidad y valor igual o superior al fijado en la escritura. Una disminución del 25 % no repuesta permite el vencimiento anticipado; aquí es del 30 %.",
+  "pagina": 26,
+  "cita": "una disminución del 25 % no repuesta permite el vencimiento anticipado"
+ },
+ {
+  "id": "m-t1a-1.6-05",
+  "apdo": "1.6",
+  "stem": "Valentín arrienda su panadería, como empresa en funcionamiento, a Horno Dorado, S.L. En el almacén hay harina y otras materias primas. ¿Qué tratamiento reciben esos bienes en el arrendamiento?",
+  "options": [
+   "Se pacta que el arrendatario los adquiera y devuelva otros en igual cantidad y valor al terminar.",
+   "Quedan necesariamente excluidos del contrato y el arrendador debe retirarlos antes de la entrega.",
+   "Se arriendan como el resto de elementos y deben devolverse los mismos al terminar el contrato."
+  ],
+  "correct": 0,
+  "clave": "Los bienes fungibles (mercaderías, materias primas) no pueden arrendarse, porque se consumen con el uso. Por eso se pacta que el arrendatario los adquiera y que al terminar devuelva otros en igual cantidad y valor.",
+  "pagina": 25,
+  "cita": "se pacta que el arrendatario los adquiera y que al terminar el contrato devuelva otros en igual cantidad y valor."
+ },
+ {
+  "id": "m-t1a-1.6-06",
+  "apdo": "1.6",
+  "stem": "Amparo compra un reloj en la joyería abierta al público de un comerciante inscrito. Después se descubre que el reloj había sido robado a Benito. ¿Puede Benito recuperarlo de Amparo?",
+  "options": [
+   "Sí, mediante la acción reivindicatoria, aunque debe reembolsarle el precio pagado.",
+   "No, porque es irreivindicable; Benito conserva sus acciones contra el vendedor.",
+   "Sí, siempre que ejercite la acción reivindicatoria dentro del año siguiente al robo."
+  ],
+  "correct": 1,
+  "clave": "Art. 85 CCom: la compra de mercaderías en almacenes o tiendas abiertos al público causa prescripción de derecho a favor del comprador. Es irreivindicable, salvo la acción civil o penal del despojado contra el vendedor. La tienda del comerciante inscrito se reputa abierta al público (art. 86).",
+  "pagina": 26,
+  "cita": "es irreivindicable, salvo la acción civil o penal del despojado contra el vendedor."
+ },
+ {
+  "id": "m-t1a-1.7-01",
+  "apdo": "1.7",
+  "stem": "Un proveedor de Hermanos Ruiz, Sociedad Colectiva, no ha cobrado una factura y quiere demandar directamente a Pedro, socio colectivo, sin reclamar antes a la sociedad. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque el socio colectivo responde solidariamente con la sociedad desde el principio.",
+   "No, porque el socio colectivo solo responde hasta el importe de su aportación.",
+   "No, porque la responsabilidad del socio colectivo es subsidiaria: después de la sociedad."
+  ],
+  "correct": 2,
+  "clave": "En la sociedad colectiva todos los socios responden personal, subsidiaria (después de la sociedad), ilimitada y solidariamente (arts. 127 y 237 CCom). La solidaridad es entre los socios, pero su responsabilidad es subsidiaria respecto de la sociedad. Responder hasta la aportación es propio del comanditario.",
+  "pagina": 27,
+  "cita": "todos los socios responden personal, subsidiaria (después de la sociedad), ilimitada y solidariamente"
+ },
+ {
+  "id": "m-t1a-1.7-02",
+  "apdo": "1.7",
+  "stem": "Los fundadores de Logística Meseta, S.L. aportan a la sociedad una nave industrial en lugar de dinero. ¿Qué exige la ley respecto de esta aportación no dineraria?",
+  "options": [
+   "Un informe de experto independiente nombrado por el Registrador Mercantil.",
+   "No hace falta informe de experto; los fundadores responden solidariamente de su realidad y valor durante 5 años.",
+   "No hace falta informe de experto; los fundadores responden solidariamente de su realidad y valor durante 3 años."
+  ],
+  "correct": 1,
+  "clave": "En la SL las aportaciones no dinerarias no necesitan informe de experto, pero los fundadores y adquirentes responden solidariamente de su realidad y valor durante 5 años (arts. 73-76 LSC). El informe de experto nombrado por el Registrador es propio de la SA (art. 67 LSC).",
+  "pagina": 28,
+  "cita": "Los fundadores y adquirentes responden solidariamente de su realidad y valor durante 5 años"
+ },
+ {
+  "id": "m-t1a-1.7-03",
+  "apdo": "1.7",
+  "stem": "Diseños Brisa, S.L. se constituyó con 500 € de capital, al amparo de la Ley 18/2022. Este ejercicio ha obtenido beneficios. ¿Qué obligación tiene respecto de ellos?",
+  "options": [
+   "Destinar a reserva legal al menos el 10 % del beneficio hasta que la reserva alcance el 20 % del capital.",
+   "Destinar a reserva legal al menos el 20 % del beneficio hasta que reserva y capital sumen 3.000 €.",
+   "Aplicar todo el beneficio a ampliar el capital hasta 3.000 € antes de repartir dividendos."
+  ],
+  "correct": 1,
+  "clave": "Desde la Ley 18/2022 («Crea y Crece») el capital mínimo de la SL es 1 €, pero mientras sea inferior a 3.000 € debe destinarse a reserva legal al menos el 20 % del beneficio hasta que reserva y capital sumen 3.000 €. Además, en la liquidación los socios responden solidariamente de la diferencia hasta 3.000 € si el patrimonio no basta.",
+  "pagina": 29,
+  "cita": "debe destinarse a reserva legal al menos el 20 % del beneficio hasta que reserva y capital sumen 3.000 €"
+ },
+ {
+  "id": "m-t1a-1.8-01",
+  "apdo": "1.8",
+  "stem": "La escritura de constitución de Huertas del Jalón, S.L. se otorgó en marzo de 2025 y en abril de 2026 todavía nadie ha solicitado su inscripción. ¿En qué situación se encuentra la sociedad?",
+  "options": [
+   "Es una sociedad irregular y cualquier socio puede instar su disolución.",
+   "Sigue siendo una sociedad en formación hasta que se solicite la inscripción.",
+   "Es nula de pleno derecho y los socios deben otorgar una nueva escritura."
+  ],
+  "correct": 0,
+  "clave": "La sociedad es irregular cuando se verifica la voluntad de no inscribir o transcurre un año desde el otorgamiento sin solicitar la inscripción (arts. 39-40 LSC). Se le aplican las normas de la colectiva o de la civil, y cualquier socio puede instar la disolución y exigir su cuota de liquidación.",
+  "pagina": 31,
+  "cita": "cuando transcurre un año desde el otorgamiento sin solicitar la inscripción."
+ },
+ {
+  "id": "m-t1a-1.8-02",
+  "apdo": "1.8",
+  "stem": "Para la constitución de Cerámicas Teruel, S.A., con aportaciones dinerarias, ¿cómo deben acreditarse ante el notario esas aportaciones?",
+  "options": [
+   "Con la manifestación de los fundadores, que responden solidariamente de la realidad de las aportaciones.",
+   "Con certificación bancaria del depósito, con una antigüedad no superior a 6 meses respecto de la escritura.",
+   "Con certificación bancaria del depósito, con una antigüedad no superior a 2 meses respecto de la escritura."
+  ],
+  "correct": 2,
+  "clave": "Las aportaciones dinerarias se acreditan con certificación bancaria del depósito a nombre de la sociedad, de antigüedad no superior a 2 meses respecto de la escritura (art. 62 LSC). La sustitución por la manifestación de los fundadores, que responden solidariamente, solo cabe en la SL (art. 62.2).",
+  "pagina": 30,
+  "cita": "certificación bancaria del depósito a nombre de la sociedad, con una antigüedad no superior a 2 meses respecto de la escritura"
+ },
+ {
+  "id": "m-t1b-1.9-01",
+  "apdo": "1.9",
+  "stem": "El 3 de marzo se publica la convocatoria de la junta general de Aceros Levante, S.A., fijada para el 10 de abril. Marta Ruiz, accionista con el 6 % del capital, quiere añadir un punto al orden del día. ¿Cómo y en qué plazo debe pedirlo?",
+  "options": [
+   "Mediante notificación fehaciente en los 5 días siguientes a la publicación de la convocatoria.",
+   "Mediante escrito dirigido a los administradores hasta 7 días antes de la fecha de la junta.",
+   "Mediante solicitud al Registrador del domicilio en los 15 días siguientes a la convocatoria."
+  ],
+  "correct": 0,
+  "clave": "Art. 172 LSC (SA): los socios con al menos el 5 % pueden pedir un complemento de convocatoria por notificación fehaciente en los 5 días siguientes a la publicación; el complemento se publica al menos 15 días antes de la junta. Los 7 días son el plazo del derecho de información por escrito, y el Registrador interviene cuando los administradores no convocan la junta solicitada.",
+  "pagina": 31,
+  "cita": "mediante notificación fehaciente en los 5 días siguientes a la publicación de la convocatoria"
+ },
+ {
+  "id": "m-t1b-1.9-02",
+  "apdo": "1.9",
+  "stem": "La junta de Hierros del Norte, S.L. va a votar la fusión con otra sociedad del grupo. ¿Qué mayoría exige la ley para aprobarla?",
+  "options": [
+   "La mayoría de los votos válidamente emitidos, siempre que representen al menos 1/3 de los votos del capital.",
+   "Más de la mitad de los votos correspondientes a las participaciones en que se divide el capital.",
+   "Al menos 2/3 de los votos correspondientes a las participaciones en que se divide el capital."
+  ],
+  "correct": 2,
+  "clave": "Art. 199 LSC: en la SL, la transformación, fusión, escisión, cesión global, supresión del derecho de preferencia, traslado al extranjero, exclusión de socios y autorización para competir exigen 2/3 de los votos del capital. Más de la mitad es la reforzada para aumentos, reducciones y demás modificaciones estatutarias; la mayoría con 1/3 es la ordinaria.",
+  "pagina": 32,
+  "cita": "reforzada de 2/3: transformación, fusión, escisión, cesión global, supresión o limitación del derecho de preferencia"
+ },
+ {
+  "id": "m-t1b-1.9-03",
+  "apdo": "1.9",
+  "stem": "Un acuerdo de modificación de estatutos de Textiles Albacete, S.L., que según un socio contraviene los estatutos, se adoptó en junta presencial, se inscribió en el Registro Mercantil y se publicó después en el BORME. ¿Desde cuándo se cuenta el plazo de un año para impugnarlo?",
+  "options": [
+   "Desde el día en que se adoptó el acuerdo en la junta general.",
+   "Desde su publicación en el BORME, que marca su oponibilidad.",
+   "Desde que el socio recibió una copia del acta de la junta."
+  ],
+  "correct": 1,
+  "clave": "Art. 205 LSC: el plazo de caducidad de un año se cuenta desde la adopción del acuerdo; si se adoptó por escrito, desde la recepción de la copia del acta; y si se inscribió, desde su oponibilidad, es decir, desde la publicación en el BORME. Como el acuerdo está inscrito, rige esta última regla.",
+  "pagina": 33,
+  "cita": "Si se inscribió, desde la fecha de su oponibilidad, es decir, desde su publicación en el BORME."
+ },
+ {
+  "id": "m-t1b-1.9-04",
+  "apdo": "1.9",
+  "stem": "El consejo de administración de Logística Ebro, S.A. quiere delegar de forma permanente sus facultades en un consejero delegado. ¿Qué exige la ley?",
+  "options": [
+   "La mayoría absoluta de los consejeros; la delegación es eficaz desde la aceptación del designado.",
+   "El voto favorable de 2/3 del consejo; la delegación no surte efecto hasta su inscripción.",
+   "El voto favorable de 2/3 del consejo; la inscripción posterior es solo declarativa."
+  ],
+  "correct": 1,
+  "clave": "Art. 249 LSC: la delegación permanente de facultades exige el voto favorable de 2/3 del consejo y no surte efecto hasta su inscripción en el Registro Mercantil, que es constitutiva. Fallan la mayoría absoluta y la eficacia desde la aceptación (eso es para el nombramiento de administradores), y la idea de una inscripción solo declarativa.",
+  "pagina": 36,
+  "cita": "no surte efecto hasta su inscripción: la inscripción es constitutiva"
+ },
+ {
+  "id": "m-t1b-1.9-05",
+  "apdo": "1.9",
+  "stem": "Demandado por la acción social de responsabilidad, Andrés Lobo, administrador único de Conservas Barbate, S.L., alega que la operación que dañó a la sociedad fue autorizada previamente por la junta general. ¿Qué efecto tiene esa autorización?",
+  "options": [
+   "Ninguno: el acuerdo de la junta que adoptó, autorizó o ratificó el acto no le exonera de responsabilidad.",
+   "Le exonera por completo, porque la junta es el órgano soberano y asumió la decisión como propia.",
+   "Solo le exonera si el acuerdo se adoptó con la mayoría reforzada de 2/3 de los votos del capital."
+  ],
+  "correct": 0,
+  "clave": "Art. 236 LSC: no exonera de responsabilidad que la junta haya adoptado, autorizado o ratificado el acto o acuerdo lesivo. No hay ninguna mayoría que convierta la autorización en causa de exoneración.",
+  "pagina": 36,
+  "cita": "No exonera que la junta haya adoptado, autorizado o ratificado el acto."
+ },
+ {
+  "id": "m-t1b-1.10-01",
+  "apdo": "1.10",
+  "stem": "Mármoles del Sur, S.L. acuerda un aumento de capital de 60.000 € con aportaciones dinerarias, sin decir nada sobre qué ocurre si no se asume entero. Al terminar el plazo, los socios y terceros solo han asumido 45.000 €. ¿Qué sucede?",
+  "options": [
+   "El aumento queda sin efecto, porque el acuerdo no previó expresamente la asunción incompleta.",
+   "La junta debe adoptar un nuevo acuerdo de aumento por los 45.000 € efectivamente asumidos.",
+   "El capital se aumenta en los 45.000 € efectivamente asumidos, porque el acuerdo no dispuso lo contrario."
+  ],
+  "correct": 2,
+  "clave": "Arts. 310-311 LSC: en la SL el capital se aumenta en la cuantía efectivamente asumida salvo que el acuerdo haya previsto lo contrario. La regla inversa (queda sin efecto salvo previsión expresa de suscripción incompleta) es la de la SA. No hace falta un nuevo acuerdo.",
+  "pagina": 39,
+  "cita": "SL: el capital se aumenta en la cuantía efectivamente asumida, salvo que el acuerdo haya previsto lo contrario."
+ },
+ {
+  "id": "m-t1b-1.10-02",
+  "apdo": "1.10",
+  "stem": "Inversiones Duero, S.L. reduce su capital restituyendo a los socios parte de sus aportaciones. Los estatutos no dicen nada al respecto y no se dota ninguna reserva. Un proveedor con un crédito anterior a la reducción, todavía no vencido, quiere protegerse. ¿Qué régimen se aplica?",
+  "options": [
+   "No tiene derecho de oposición, pero los socios que recibieron la restitución responden solidariamente de esa deuda durante 5 años y hasta el importe recibido.",
+   "Puede oponerse durante un mes desde el último anuncio del acuerdo, y la reducción no puede ejecutarse hasta que la sociedad le preste garantía suficiente.",
+   "Puede pedir al Juzgado de lo Mercantil que suspenda la reducción hasta el vencimiento de su crédito, sin que los socios respondan personalmente de la deuda."
+  ],
+  "correct": 0,
+  "clave": "Arts. 331-333 LSC: en la SL no hay derecho de oposición de los acreedores; los socios a quienes se restituyen aportaciones responden solidariamente entre sí y con la sociedad, durante 5 años y hasta lo recibido, de las deudas anteriores a la oponibilidad de la reducción (salvo reserva indisponible estatutaria, art. 332). El derecho de oposición durante un mes es el régimen de la SA (arts. 334-337).",
+  "pagina": 39,
+  "cita": "Los socios a quienes se restituyan aportaciones responden solidariamente entre sí y con la sociedad, durante 5 años"
+ },
+ {
+  "id": "m-t1b-1.10-03",
+  "apdo": "1.10",
+  "stem": "Lucía Ferrer, accionista con el 15 % de Editorial Brisa, S.A., se entera de que la junta ha aprobado un aumento de capital en el que las nuevas acciones se desembolsarán compensando créditos que varios acreedores tienen contra la sociedad. Quiere ejercitar su derecho de suscripción preferente. ¿Puede hacerlo?",
+  "options": [
+   "Sí, en el plazo mínimo de 14 días desde el anuncio de la oferta en el BORME.",
+   "No, porque el derecho de preferencia no existe en los aumentos por compensación de créditos.",
+   "Sí, pero solo si los administradores emiten un informe que justifique el interés social."
+  ],
+  "correct": 1,
+  "clave": "Arts. 304-308 LSC: el derecho de suscripción o asunción preferente solo existe en los aumentos con aportaciones dinerarias; no en los aumentos con aportaciones no dinerarias ni por compensación de créditos. Los 14 días son el plazo mínimo de ejercicio cuando el derecho existe, y el informe de los administradores sobre el interés social se exige para excluirlo.",
+  "pagina": 38,
+  "cita": "No existe en los aumentos con aportaciones no dinerarias ni por compensación de créditos."
+ },
+ {
+  "id": "m-t1b-1.11-01",
+  "apdo": "1.11",
+  "stem": "Rosa Pardo, socia con el 4 % de Viveros Tajo, S.L. (no cotizada, inscrita hace 9 años, sin concurso), votó a favor de repartir dividendos, pero la junta acordó destinar a reservas todo el beneficio distribuible del ejercicio anterior. La sociedad ha tenido beneficios en los 3 últimos ejercicios. ¿Puede separarse?",
+  "options": [
+   "Sí, porque votó a favor del reparto y la junta no acordó distribuir al menos el 25 % de los beneficios distribuibles; debe ejercitarlo en un mes desde la junta.",
+   "No, porque la separación por falta de dividendos solo la pueden ejercer socios que representen al menos el 5 % del capital social.",
+   "No, porque este derecho solo corresponde a los socios que votaron en contra del acuerdo de aplicación del resultado y además impugnaron el acuerdo."
+  ],
+  "correct": 0,
+  "clave": "Art. 348 bis LSC: a partir del quinto ejercicio desde la inscripción, el socio que votó a favor del reparto puede separarse si la junta no acuerda distribuir al menos el 25 % de los beneficios del ejercicio anterior legalmente distribuibles, siempre que haya habido beneficios en los 3 ejercicios anteriores; plazo de un mes desde la junta. No exige porcentaje mínimo de capital ni impugnar el acuerdo.",
+  "pagina": 41,
+  "cita": "la junta no acuerda distribuir al menos el 25 % de los beneficios del ejercicio anterior legalmente distribuibles"
+ },
+ {
+  "id": "m-t1b-1.11-02",
+  "apdo": "1.11",
+  "stem": "Tomás Gil, socio administrador con el 30 % de Mobiliario Turia, S.L., ha infringido la prohibición de competencia. La junta acuerda excluirlo con el voto del 70 % restante, pero Tomás no se conforma con la exclusión. ¿Qué ocurre?",
+  "options": [
+   "La exclusión es eficaz desde el acuerdo, porque se ha alcanzado la mayoría de 2/3 que exige la ley.",
+   "La exclusión requiere resolución judicial firme, porque el socio tiene el 25 % o más y no se conforma.",
+   "La exclusión no es posible, porque en la SL solo cabe excluir por causas previstas en los estatutos."
+  ],
+  "correct": 1,
+  "clave": "Arts. 350-352 LSC: en la SL se puede excluir al socio administrador que infrinja la prohibición de competencia, con acuerdo de 2/3; pero si el socio tiene el 25 % o más y no se conforma, la exclusión requiere resolución judicial firme (art. 352). La causa es legal, no solo estatutaria.",
+  "pagina": 42,
+  "cita": "Si el socio tiene el 25 % o más y no se conforma, la exclusión requiere resolución judicial"
+ },
+ {
+  "id": "m-t1b-1.12-01",
+  "apdo": "1.12",
+  "stem": "Los estatutos de Frutas Segura, S.L. no dicen nada sobre quién decide el cambio de domicilio. La sociedad quiere trasladar su domicilio social de Murcia a Valencia. ¿Qué órgano es competente?",
+  "options": [
+   "La junta general, con la mayoría reforzada de cualquier modificación estatutaria.",
+   "La junta general, con la mayoría reforzada de 2/3 de los votos del capital.",
+   "El órgano de administración, porque el traslado es dentro del territorio nacional."
+  ],
+  "correct": 2,
+  "clave": "Art. 285.2 LSC: el traslado del domicilio dentro del territorio nacional lo acuerda el órgano de administración, salvo disposición contraria de los estatutos. La junta con 2/3 es competente para el traslado al extranjero, no para el traslado interior.",
+  "pagina": 42,
+  "cita": "el traslado del domicilio dentro del territorio nacional lo acuerda el órgano de administración, salvo disposición contraria"
+ },
+ {
+  "id": "m-t1b-1.12-02",
+  "apdo": "1.12",
+  "stem": "Navieras Cantábrico, S.A. tiene dos clases de acciones. La junta aprueba una modificación de estatutos que perjudica directamente los derechos de la clase B. ¿Qué requisito adicional exige la ley?",
+  "options": [
+   "Que la modificación se apruebe también en una votación separada de los titulares de la clase B.",
+   "Que todos y cada uno de los titulares de acciones de la clase B consientan individualmente.",
+   "Ninguno: basta la mayoría reforzada y los perjudicados solo tienen derecho de separación."
+  ],
+  "correct": 0,
+  "clave": "Art. 293 LSC: en la SA, la modificación que lesione a una clase de acciones exige una votación separada de esa clase. El consentimiento individual de cada afectado se exige para imponer nuevas obligaciones (art. 291) o, en la SL, para lesionar derechos individuales (art. 292). El derecho de separación es la tutela residual en otros casos.",
+  "pagina": 43,
+  "cita": "en la SA, la modificación que lesione a una clase de acciones exige una votación separada de esa clase"
+ },
+ {
+  "id": "m-t1b-1.13-01",
+  "apdo": "1.13",
+  "stem": "Gráficas Norte, S.L. y Papelera Sil, S.L. preparan una fusión interna. Un banco con un crédito nacido antes de la publicación del proyecto, todavía no vencido, considera insuficientes las garantías ofrecidas. Con el RDL 5/2023, ¿qué puede hacer?",
+  "options": [
+   "Oponerse a la fusión durante un mes, y la operación no puede inscribirse hasta que se le garantice el crédito.",
+   "Reclamar garantías adecuadas en el plazo de un mes desde la publicación del proyecto, sin que eso impida inscribir la fusión.",
+   "Reclamar garantías adecuadas en el plazo de 3 meses desde la inscripción de la fusión en el Registro Mercantil."
+  ],
+  "correct": 1,
+  "clave": "Art. 13 RDL 5/2023: desaparece el derecho de oposición. Los acreedores con créditos anteriores a la publicación del proyecto, no vencidos y no conformes con las garantías pueden reclamar garantías adecuadas en un mes (operaciones internas) o 3 meses (transfronterizas) desde la publicación del proyecto; decide en último término el Juzgado de lo Mercantil y el ejercicio de estos derechos no impide la inscripción.",
+  "pagina": 44,
+  "cita": "El ejercicio de estos derechos no impide la inscripción de la operación."
+ },
+ {
+  "id": "m-t1b-1.13-02",
+  "apdo": "1.13",
+  "stem": "Distribuciones Ágora, S.A. va a absorber a Ágora Logística, S.L., de la que es titular del 100 % de las participaciones. ¿Cuál de estos requisitos NO es necesario en esta fusión?",
+  "options": [
+   "La escritura de fusión y su inscripción en el Registro Mercantil, que determina la eficacia de la operación.",
+   "El acuerdo de fusión de la junta de la sociedad absorbente, con las mayorías reforzadas.",
+   "El aumento de capital de la absorbente y el tipo de canje de las participaciones de la absorbida."
+  ],
+  "correct": 2,
+  "clave": "Fusión simplificada por absorción de sociedad íntegramente participada: no hace falta tipo de canje, informes de administradores y expertos, aumento de capital ni acuerdo de la junta de la absorbida. Sí siguen siendo necesarias la escritura e inscripción (constitutiva) y el acuerdo de la absorbente, ya que solo se dispensa el de la absorbida.",
+  "pagina": 45,
+  "cita": "absorción de sociedad íntegramente participada (100 %): no hace falta tipo de canje,"
+ },
+ {
+  "id": "m-t1b-1.14-01",
+  "apdo": "1.14",
+  "stem": "Las pérdidas dejaron el patrimonio neto de Cerámicas Duna, S.L. por debajo de la mitad del capital al cierre de 2024. Su administradora, Elena Prieto, no convocó la junta ni pidió la disolución ni el concurso. Un proveedor reclama a Elena una factura de 2025 que la sociedad no paga. ¿Qué responde la ley?",
+  "options": [
+   "Elena no responde, porque la responsabilidad del administrador exige siempre probar su culpa y el daño directo al acreedor.",
+   "Elena responde solo de las deudas anteriores a la causa de disolución, porque las posteriores las asumió el acreedor sabiendo la situación.",
+   "Elena responde solidariamente de las obligaciones sociales posteriores a la causa de disolución, que se presumen posteriores salvo prueba en contrario."
+  ],
+  "correct": 2,
+  "clave": "Arts. 365-367 LSC: con causa de disolución, los administradores deben convocar la junta en 2 meses y, si no se acuerda lo procedente, pedir la disolución judicial o el concurso en otros 2 meses. Si no lo hacen, responden solidariamente de las obligaciones sociales posteriores a la causa, que se presumen posteriores salvo prueba en contrario. No es la acción individual (daño directo) ni se limita a deudas anteriores.",
+  "pagina": 46,
+  "cita": "responden solidariamente de las obligaciones sociales posteriores a la causa de disolución (art. 367), y estas se presumen posteriores salvo prueba en contrario."
+ },
+ {
+  "id": "m-t1b-1.14-02",
+  "apdo": "1.14",
+  "stem": "Ópticas Brezo, S.L. está en liquidación y los liquidadores ya han formulado el inventario, pero aún no han empezado a repartir el patrimonio entre los socios. La junta aprueba la reactivación con el voto en contra de Pablo Sanz. ¿Cuál es la situación?",
+  "options": [
+   "La reactivación es posible porque no ha comenzado el reparto, y Pablo tiene derecho de separación.",
+   "La reactivación ya no es posible porque, formulado el inventario, la sociedad ha perdido su personalidad.",
+   "La reactivación es posible, pero Pablo solo puede impugnarla en el plazo de un año, sin derecho de separación."
+  ],
+  "correct": 0,
+  "clave": "La reactivación es posible mientras no haya comenzado el reparto del patrimonio y da derecho de separación a quienes no votaron a favor (art. 346). La sociedad conserva su personalidad durante la liquidación; se extingue con la escritura y la cancelación registral.",
+  "pagina": 46,
+  "cita": "Reactivación: posible mientras no haya comenzado el reparto del patrimonio, y da derecho de separación."
+ },
+ {
+  "id": "m-t2-2.1-01",
+  "apdo": "2.1",
+  "stem": "¿Qué criterio determina si a una conducta restrictiva de la competencia se le aplican, además de la LDC, los arts. 101 y 102 TFUE?",
+  "options": [
+   "Que alguna de las empresas implicadas tenga su domicilio en otro Estado miembro.",
+   "Que la conducta pueda afectar al comercio entre Estados miembros.",
+   "Que la cuota conjunta de las empresas en el mercado de la UE supere el 30 %."
+  ],
+  "correct": 1,
+  "clave": "Ambos sistemas coexisten y el criterio que los delimita es la posible afectación al comercio intracomunitario: si existe, se aplica el Derecho de la UE además del nacional; si no, solo el nacional. No depende del domicilio de las empresas ni de un umbral de cuota.",
+  "pagina": 48,
+  "cita": "El criterio que los delimita es la posible afectación al comercio entre Estados miembros"
+ },
+ {
+  "id": "m-t2-2.1-02",
+  "apdo": "2.1",
+  "stem": "Dos fabricantes, uno español y otro portugués, celebran un acuerdo de cooperación que puede afectar al comercio entre Estados miembros, pero que reúne los requisitos de exención del art. 101.3 TFUE. ¿Puede la CNMC prohibirlo aplicando únicamente el art. 1 LDC?",
+  "options": [
+   "No: el Derecho nacional no puede prohibir acuerdos que el art. 101 TFUE permite por estar exentos.",
+   "Sí: el Derecho nacional siempre puede ser más estricto que el europeo con cualquier conducta.",
+   "Sí, siempre que imponga una sola multa para no vulnerar el principio non bis in idem."
+  ],
+  "correct": 0,
+  "clave": "Según la doctrina de la «doble barrera» (art. 3 Reglamento 1/2003), el Derecho nacional no puede prohibir acuerdos que el art. 101 TFUE permite (por estar exentos o por no restringir la competencia). Solo puede ser más estricto con las conductas unilaterales, no con los acuerdos.",
+  "pagina": 49,
+  "cita": "el Derecho nacional no puede prohibir acuerdos que el art. 101 TFUE permite (por estar exentos o por no restringir la competencia)"
+ },
+ {
+  "id": "m-t2-2.1-03",
+  "apdo": "2.1",
+  "stem": "Varias empresas, todas españolas, se reparten clientes únicamente dentro del territorio español. Sus abogados sostienen que, al limitarse a un solo Estado, el acuerdo nunca puede afectar al comercio entre Estados miembros. ¿Es correcto?",
+  "options": [
+   "Sí: un acuerdo limitado a un solo Estado queda siempre fuera de los arts. 101 y 102 TFUE.",
+   "Sí, salvo que alguna de las empresas exporte directamente a otro Estado miembro.",
+   "No: un acuerdo limitado a un solo Estado puede consolidar barreras nacionales y afectar a ese comercio."
+  ],
+  "correct": 2,
+  "clave": "La «afectación» se interpreta en sentido amplio (Directrices de 2004): basta una influencia directa o indirecta, real o potencial, e incluye la compartimentación de mercados nacionales, porque un acuerdo limitado a un solo Estado puede consolidar barreras nacionales. Eso sí, debe ser apreciable.",
+  "pagina": 49,
+  "cita": "incluye la compartimentación de mercados nacionales: un acuerdo limitado a un solo Estado puede consolidar barreras nacionales"
+ },
+ {
+  "id": "m-t2-2.2-01",
+  "apdo": "2.2",
+  "stem": "Los gerentes de tres distribuidoras de gasóleo competidoras se comprometen de palabra, en una comida, a no rebajar sus tarifas por debajo de un precio común. No firman nada y reconocen que el compromiso no les obliga jurídicamente. A efectos del art. 1 LDC:",
+  "options": [
+   "No hay acuerdo prohibido, porque falta un pacto escrito y jurídicamente vinculante.",
+   "Hay un acuerdo prohibido, porque basta un concierto de voluntades aunque sea verbal y no vinculante.",
+   "Solo habría infracción si alguna de las distribuidoras tuviera posición dominante."
+  ],
+  "correct": 1,
+  "clave": "El concepto de acuerdo es antiformalista: cualquier concierto de voluntades, escrito o verbal, expreso o tácito, aunque no sea jurídicamente vinculante (un «pacto entre caballeros»). La posición dominante es requisito del abuso (art. 2), no de las colusiones (art. 1).",
+  "pagina": 50,
+  "cita": "cualquier concierto de voluntades, escrito o verbal, expreso o tácito, aunque no sea jurídicamente vinculante"
+ },
+ {
+  "id": "m-t2-2.2-02",
+  "apdo": "2.2",
+  "stem": "Cuatro fabricantes de envases competidores se envían cada trimestre, a través de una hoja compartida, sus costes y márgenes previstos para el trimestre siguiente, sin pactar precio alguno. Esta conducta:",
+  "options": [
+   "Es en sí misma una práctica restrictiva, porque se intercambia información sensible entre competidores.",
+   "Es lícita mientras no se acredite que los fabricantes han fijado después un precio común.",
+   "Solo es ilícita si la información se comparte con los distribuidores de los fabricantes."
+  ],
+  "correct": 0,
+  "clave": "Los apuntes señalan que el intercambio de información sensible (precios, márgenes, costes futuros) entre competidores es en sí mismo una práctica restrictiva: no hace falta probar un pacto posterior de precios.",
+  "pagina": 50,
+  "cita": "El intercambio de información sensible (precios, márgenes, costes futuros) entre competidores es en sí mismo una práctica restrictiva."
+ },
+ {
+  "id": "m-t2-2.2-03",
+  "apdo": "2.2",
+  "stem": "Dos empresas firman un acuerdo de producción conjunta que restringe la competencia, pero creen que mejora la producción y beneficia a los usuarios. ¿Qué deben hacer para acogerse a la exención del art. 1.3 LDC?",
+  "options": [
+   "Solicitar a la CNMC una autorización previa, sin la cual el acuerdo es nulo.",
+   "Acreditar que cumplen al menos uno de los cuatro requisitos legales.",
+   "Nada previo: la exención opera por ley, pero si la invocan deben probar los cuatro requisitos."
+  ],
+  "correct": 2,
+  "clave": "Desde el Reglamento 1/2003 el sistema es de excepción legal, sin autorización previa. Los cuatro requisitos (mejora de la producción o distribución, participación equitativa de los usuarios, restricciones indispensables, no eliminación de la competencia) son acumulativos, y la empresa que invoca la exención debe probarla.",
+  "pagina": 51,
+  "cita": "Desde el Reglamento 1/2003 no hay autorización previa: el sistema es de excepción legal."
+ },
+ {
+  "id": "m-t2-2.2-04",
+  "apdo": "2.2",
+  "stem": "Bebidas del Cierzo, S.A., con un 18 % de cuota, impone a sus distribuidores, cuya cuota tampoco supera el 30 %, una cláusula de no competencia de siete años. Según el Reglamento (UE) 2022/720 de restricciones verticales:",
+  "options": [
+   "La cláusula está exenta, porque ambas cuotas son inferiores al 30 %.",
+   "La cláusula no está exenta, porque las de no competencia de más de 5 años no lo están.",
+   "La cláusula está exenta solo si la autoriza previamente la Comisión Europea."
+  ],
+  "correct": 1,
+  "clave": "El Reglamento 2022/720 exige que las cuotas de proveedor y comprador no superen el 30 % y que no haya restricciones especialmente graves; además, las cláusulas de no competencia de más de 5 años no están exentas. No hay autorización previa de la Comisión.",
+  "pagina": 51,
+  "cita": "Las cláusulas de no competencia de más de 5 años no están exentas"
+ },
+ {
+  "id": "m-t2-2.2-05",
+  "apdo": "2.2",
+  "stem": "Dos pequeñas imprentas competidoras, que suman un 6 % del mercado, acuerdan aplicar las mismas tarifas mínimas. Alegan que se trata de una conducta de menor importancia (art. 5 LDC). ¿Tienen razón?",
+  "options": [
+   "No: la fijación de precios es una restricción especialmente grave que nunca se beneficia de esa regla.",
+   "Sí: entre competidores basta con que la cuota conjunta no supere el 10 %.",
+   "Sí, siempre que cada una de ellas no supere individualmente el 15 % del mercado."
+  ],
+  "correct": 0,
+  "clave": "La regla de minimis (cuota conjunta no superior al 10 % entre competidores; 15 % de cada una entre no competidores) nunca alcanza a las restricciones especialmente graves: precios, reparto de mercados, limitación de producción. Por eso no basta con estar por debajo del umbral.",
+  "pagina": 52,
+  "cita": "Nunca se benefician las restricciones especialmente graves: precios, reparto de mercados, limitación de producción…"
+ },
+ {
+  "id": "m-t2-2.2-06",
+  "apdo": "2.2",
+  "stem": "Grúas Levante, S.A. tiene el 64 % del mercado español de alquiler de grúas torre. Respecto de su posición dominante, cabe afirmar que:",
+  "options": [
+   "Con esa cuota ya comete una infracción del art. 2 LDC, aunque no realice ninguna conducta abusiva.",
+   "La cuota es irrelevante: la posición dominante solo se aprecia por las barreras de entrada.",
+   "Con una cuota superior al 50 % se presume la posición dominante, pero solo se prohíbe su explotación abusiva."
+  ],
+  "correct": 2,
+  "clave": "Por encima del 50 % se presume la posición dominante (jurisprudencia AKZO), junto con otros indicios como las barreras de entrada. Pero ser dominante es lícito: lo prohibido es su explotación abusiva.",
+  "pagina": 52,
+  "cita": "cuota de mercado (por encima del 50 % se presume, según la jurisprudencia AKZO), barreras de entrada, poder financiero, integración vertical"
+ },
+ {
+  "id": "m-t2-2.2-07",
+  "apdo": "2.2",
+  "stem": "Logística Meseta, S.L. ejecuta una concentración sujeta a control antes de obtener la autorización de la CNMC. Según el art. 62 LDC, esa conducta es una infracción:",
+  "options": [
+   "Muy grave, como las conductas de los arts. 1 y 2 LDC.",
+   "Leve, como la notificación tardía de una concentración.",
+   "Grave, como la obstrucción a la labor de la CNMC."
+  ],
+  "correct": 2,
+  "clave": "Son graves los actos desleales del art. 3 LDC, ejecutar una concentración sin autorización y obstruir a la CNMC. Las muy graves son las conductas de los arts. 1 y 2 LDC (y 101 y 102 TFUE); las leves, notificar tarde o no notificar cuando la CNMC lo requiere.",
+  "pagina": 53,
+  "cita": "graves: actos desleales del art. 3, ejecutar una concentración sin autorización y obstruir a la CNMC"
+ },
+ {
+  "id": "m-t2-2.2-08",
+  "apdo": "2.2",
+  "stem": "En un cártel de fabricantes de piensos, una empresa obtuvo la exención de la multa por ser la primera en aportar pruebas. Después, otras dos empresas aportan elementos de valor añadido significativo: primero Granjas Altas, S.L. y luego Piensos Ribera, S.A. ¿Qué reducción puede obtener Piensos Ribera?",
+  "options": [
+   "Entre el 30 y el 50 % del importe de la multa.",
+   "Entre el 20 y el 30 % del importe de la multa.",
+   "La exención total, si coopera plenamente."
+  ],
+  "correct": 1,
+  "clave": "La exención solo corresponde a la primera empresa que aporta pruebas (arts. 65-66 LDC). Las que aportan después valor añadido significativo obtienen reducciones: 30-50 % la primera (Granjas Altas), 20-30 % la segunda (Piensos Ribera) y hasta un 20 % las siguientes.",
+  "pagina": 54,
+  "cita": "30-50 % la primera, 20-30 % la segunda y hasta un 20 % las siguientes."
+ },
+ {
+  "id": "m-t2-2.3-01",
+  "apdo": "2.3",
+  "stem": "Un Estado miembro concede a una empresa naval una ayuda que no estaba exenta de notificación, sin haberla notificado a la Comisión. Según el régimen de la UE:",
+  "options": [
+   "La ayuda es válida, porque la notificación posterior subsana la omisión.",
+   "Solo procede una multa al Estado, sin consecuencias para la empresa beneficiaria.",
+   "Es una ayuda ilegal que puede obligar a reembolsar lo percibido, con intereses."
+  ],
+  "correct": 2,
+  "clave": "El art. 108 TFUE obliga a notificar los proyectos de ayuda, que no pueden ejecutarse antes de la autorización (standstill). Las ayudas ilegales (no notificadas) pueden obligar a reembolsar lo percibido, con intereses.",
+  "pagina": 54,
+  "cita": "Las ayudas ilegales (no notificadas) pueden obligar a reembolsar lo percibido, con intereses."
+ },
+ {
+  "id": "m-t2-2.3-02",
+  "apdo": "2.3",
+  "stem": "Según el Reglamento (UE) 2023/2831, aplicable desde el 1 de enero de 2024, ¿cuál es el umbral general de las ayudas de minimis?",
+  "options": [
+   "300.000 € por empresa en un período de 3 años.",
+   "200.000 € por empresa en tres ejercicios fiscales.",
+   "750.000 € por empresa en un período de 3 años."
+  ],
+  "correct": 0,
+  "clave": "El nuevo Reglamento 2023/2831 eleva el umbral a 300.000 € por empresa en un período móvil de 3 años. Los 200.000 € en tres ejercicios fiscales eran del antiguo Reglamento 1407/2013; los 750.000 € son el límite del Reglamento 2023/2832 para servicios de interés económico general.",
+  "pagina": 55,
+  "cita": "el umbral pasa a 300.000 € por empresa en un período de 3 años"
+ },
+ {
+  "id": "m-t2-2.4-01",
+  "apdo": "2.4",
+  "stem": "Ferretería Cantábrica, S.A. (90 M€ de volumen de negocios en España) va a adquirir el control exclusivo de Suministros Duero, S.L. (150 M€ en España). La operación no tiene dimensión europea. Según el umbral de volumen del art. 8 LDC:",
+  "options": [
+   "No hay obligación de notificar, porque solo se alcanza el umbral si el conjunto supera 500 M€.",
+   "Debe notificarse a la CNMC, porque el conjunto supera 240 M€ y ambas partícipes superan 60 M€.",
+   "Debe notificarse a la Comisión Europea, porque el conjunto supera 240 M€."
+  ],
+  "correct": 1,
+  "clave": "El art. 8 LDC obliga a notificar si el volumen de negocios en España del conjunto supera 240 M€ y al menos dos partícipes superan individualmente 60 M€ en España (aquí 240 M€ y 90 y 150 M€). Sin dimensión europea, la autoridad es la CNMC, no la Comisión.",
+  "pagina": 56,
+  "cita": "en España del conjunto > 240 M€, siempre que al menos dos partícipes superen individualmente los 60 M€ en España"
+ },
+ {
+  "id": "m-t2-2.4-02",
+  "apdo": "2.4",
+  "stem": "En el procedimiento de control de concentraciones ante la CNMC (art. 36.2 LDC), ¿cuánto dura la primera fase?",
+  "options": [
+   "Un mes.",
+   "Tres meses.",
+   "Veinticinco días hábiles."
+  ],
+  "correct": 0,
+  "clave": "La primera fase dura un mes y termina con autorización (con o sin compromisos), archivo o paso a segunda fase, que dura tres meses. Los 25 días hábiles (ampliables a 35) son la fase 1 del procedimiento de la UE.",
+  "pagina": 56,
+  "cita": "primera fase: un mes. Termina con autorización (con o sin compromisos), archivo o paso a segunda fase"
+ },
+ {
+  "id": "m-t2-2.4-03",
+  "apdo": "2.4",
+  "stem": "La CNMC, en segunda fase, prohíbe la concentración entre dos grandes grupos farmacéuticos. Las empresas alegan que la operación es necesaria para la salud pública. ¿Qué vía prevé la LDC?",
+  "options": [
+   "Ninguna: la LDC prohíbe que el Gobierno intervenga por criterios distintos de la competencia.",
+   "Las empresas pueden pedir directamente al Consejo de Ministros, en tres meses, que revise la decisión.",
+   "El Ministro de Economía puede elevarla en 15 días al Consejo de Ministros, que decide en un mes."
+  ],
+  "correct": 2,
+  "clave": "El art. 60 LDC permite la intervención del Consejo de Ministros solo si, en segunda fase, la CNMC prohíbe la operación o la subordina a compromisos o condiciones. Es el Ministro de Economía quien puede elevarla, en 15 días; el Consejo decide en un mes y puede autorizar por razones de interés general como la salud pública (art. 10.4).",
+  "pagina": 56,
+  "cita": "El Ministro de Economía puede, en 15 días, elevarla al Consejo de Ministros, que decide en un mes"
+ },
+ {
+  "id": "m-t2-2.5-01",
+  "apdo": "2.5",
+  "stem": "En un pleito ante un Juzgado de lo Mercantil sobre la nulidad de un contrato de distribución por infringir el art. 101 TFUE, ¿quién puede intervenir como amicus curiae (art. 15 bis LEC)?",
+  "options": [
+   "La Comisión Europea y la CNMC.",
+   "Solo el Ministerio Fiscal, en defensa del interés público.",
+   "Solo la CNMC, porque la Comisión carece de competencia ante jueces nacionales."
+  ],
+  "correct": 0,
+  "clave": "En la aplicación privada del Derecho de la competencia, la Comisión y la CNMC pueden intervenir como amicus curiae (art. 15 bis LEC). El Ministerio Fiscal no aparece en esta función en los apuntes.",
+  "pagina": 57,
+  "cita": "Como amicus curiae pueden intervenir la Comisión y la CNMC (art. 15 bis LEC)."
+ },
+ {
+  "id": "m-t2-2.5-02",
+  "apdo": "2.5",
+  "stem": "Transportes Oria, S.L. quiere reclamar los daños sufridos por un cártel de fabricantes de camiones. ¿Cuál es el plazo de prescripción de la acción de daños del art. 74 LDC?",
+  "options": [
+   "Un año desde que el perjudicado conoció el daño.",
+   "Tres años desde que cesó la infracción.",
+   "Cinco años desde que cesó la infracción y el demandante conoció o pudo conocer la conducta, el daño y el infractor."
+  ],
+  "correct": 2,
+  "clave": "La acción de daños por infracciones de la competencia prescribe a los 5 años (art. 74 LDC) desde que cesó la infracción y el demandante conoció o pudo conocer la conducta, el daño y la identidad del infractor. Se interrumpe si una autoridad inicia una investigación. El año y los tres años corresponden a las acciones de competencia desleal (art. 35 LCD).",
+  "pagina": 58,
+  "cita": "Prescripción: 5 años (art. 74) desde que cesó la infracción y el demandante conoció o pudo conocer la conducta"
+ },
+ {
+  "id": "m-t2-2.5-03",
+  "apdo": "2.5",
+  "stem": "Marta compró una furgoneta a un concesionario, que a su vez la había adquirido a un fabricante sancionado por participar en un cártel. Marta quiere reclamar el sobrecoste al fabricante. ¿Está legitimada?",
+  "options": [
+   "Sí: está legitimada cualquier persona perjudicada, sea comprador directo o indirecto.",
+   "No: solo el concesionario, como comprador directo, puede reclamar al fabricante.",
+   "Solo si antes demanda al concesionario y este no puede pagar."
+  ],
+  "correct": 0,
+  "clave": "En las acciones de daños de los arts. 71-81 LDC la legitimación corresponde a cualquier persona perjudicada, ya sea comprador directo o indirecto. Además, se presume que el comprador indirecto soportó el sobrecoste si prueba la infracción, el sobrecoste y su adquisición.",
+  "pagina": 58,
+  "cita": "Legitimación: cualquier persona perjudicada, ya sea comprador directo o indirecto."
+ },
+ {
+  "id": "m-t2-2.6-01",
+  "apdo": "2.6",
+  "stem": "La CNMC sancionó a varias navieras por un cártel y la resolución es firme. En la posterior acción de daños ante un tribunal español (art. 75 LDC):",
+  "options": [
+   "La existencia de la infracción es irrefutable, pero el actor debe acreditar el daño y su cuantía.",
+   "La resolución vincula al juez tanto en la existencia de la infracción como en la cuantía del daño.",
+   "La resolución solo crea una presunción de infracción que admite prueba en contrario."
+  ],
+  "correct": 0,
+  "clave": "La infracción constatada por resolución firme de una autoridad o tribunal españoles es irrefutable en la acción de daños ante tribunales españoles, pero la vinculación alcanza a la existencia de la infracción, no al daño ni a su cuantía. La mera presunción iuris tantum es para resoluciones de otro Estado miembro (art. 75.2).",
+  "pagina": 58,
+  "cita": "Esta vinculación alcanza a la existencia de la infracción, no al daño ni a su cuantía"
+ },
+ {
+  "id": "m-t2-2.6-02",
+  "apdo": "2.6",
+  "stem": "Una autoridad de competencia italiana declaró, por resolución firme, la existencia de un cártel. Una empresa española perjudicada demanda ante un Juzgado de lo Mercantil español. ¿Qué valor tiene esa resolución?",
+  "options": [
+   "Ninguno: el juez español solo queda vinculado por resoluciones españolas o de la Comisión.",
+   "Crea una presunción de que la infracción existe, salvo prueba en contrario.",
+   "La infracción se considera irrefutable, igual que si la hubiera declarado la CNMC."
+  ],
+  "correct": 1,
+  "clave": "Según el art. 75.2 LDC, la infracción constatada por resolución firme de otro Estado miembro crea una presunción, salvo prueba en contrario, de que existe. El carácter irrefutable se reserva a las resoluciones firmes de autoridades o tribunales españoles (art. 75.1).",
+  "pagina": 58,
+  "cita": "la constatada por resolución firme de otro Estado miembro crea una presunción, salvo prueba en contrario, de que la infracción existe"
+ },
+ {
+  "id": "m-t2-2.7-01",
+  "apdo": "2.7",
+  "stem": "Una cadena hotelera difunde que el programa de reservas de Softur, S.L. pierde los datos de los clientes. Softur demanda por competencia desleal y la cadena alega que no son competidores, pues una se dedica a la hostelería y la otra al software. ¿Prospera la alegación?",
+  "options": [
+   "Sí: la LCD exige que sujeto activo y pasivo compitan en el mismo mercado.",
+   "Sí, salvo que Softur pruebe que la cadena pretende entrar en el mercado del software.",
+   "No: la aplicación de la LCD no puede supeditarse a la existencia de una relación de competencia."
+  ],
+  "correct": 2,
+  "clave": "El ámbito subjetivo de la LCD (art. 3) alcanza a empresarios, profesionales y cualesquiera otras personas que participen en el mercado, y su aplicación no puede supeditarse a la existencia de una relación de competencia entre el sujeto activo y el pasivo.",
+  "pagina": 60,
+  "cita": "Su aplicación no puede supeditarse a la existencia de una relación de competencia entre el sujeto activo y el pasivo."
+ },
+ {
+  "id": "m-t2-2.7-02",
+  "apdo": "2.7",
+  "stem": "Cada vez que Modas Albor, S.L. lanza una colección, un competidor la copia de forma sistemática con el fin de impedir que Albor se afirme en el mercado, yendo más allá de una respuesta natural del mercado. Los diseños no están protegidos por ningún derecho exclusivo. Esa conducta:",
+  "options": [
+   "Es lícita, porque rige el principio de libre imitación de lo no protegido.",
+   "Es desleal como imitación sistemática encaminada a obstaculizar al competidor.",
+   "Solo puede combatirse si Albor registra antes los diseños como diseño industrial."
+  ],
+  "correct": 1,
+  "clave": "La imitación de prestaciones no protegidas es libre (art. 11.1 LCD), pero es desleal la imitación sistemática de las prestaciones e iniciativas de un competidor encaminada a impedir u obstaculizar su afirmación en el mercado cuando excede de una respuesta natural del mercado (art. 11.3). No hace falta un derecho exclusivo.",
+  "pagina": 61,
+  "cita": "es imitación sistemática de las prestaciones e iniciativas de un competidor encaminada a impedir u obstaculizar su afirmación en el mercado"
+ },
+ {
+  "id": "m-t2-2.7-03",
+  "apdo": "2.7",
+  "stem": "El gerente de Cerrajería Norte, S.L. difunde entre los clientes de un competidor datos ciertos sobre las creencias religiosas y la vida privada del dueño de este. Demandado por denigración, alega que todo lo dicho es exacto y verdadero. ¿Le sirve esa defensa?",
+  "options": [
+   "No: las manifestaciones sobre creencias o vida privada nunca se consideran pertinentes.",
+   "Sí: la exactitud y veracidad de lo dicho excluye siempre la deslealtad.",
+   "Sí, siempre que sea el demandante quien no logre probar la falsedad."
+  ],
+  "correct": 0,
+  "clave": "La exceptio veritatis exige que las manifestaciones sean exactas, verdaderas y pertinentes (art. 9 LCD), y nunca son pertinentes las referidas a la nacionalidad, las creencias o la ideología, la vida privada u otras circunstancias estrictamente personales. Además, la carga de probar la exactitud corresponde al demandado.",
+  "pagina": 62,
+  "cita": "Nunca se consideran pertinentes las que se refieran a la nacionalidad, las creencias o la ideología, la vida privada"
+ },
+ {
+  "id": "m-t2-2.7-04",
+  "apdo": "2.7",
+  "stem": "Gestoría Duero, S.L. convence a un cliente de una gestoría competidora para que no renueve su contrato cuando venza, ofreciéndole mejores tarifas, sin engaño ni uso de secretos ni ánimo de expulsar al competidor del mercado. ¿Es desleal (art. 14 LCD)?",
+  "options": [
+   "Sí: toda inducción a dejar de contratar con un competidor es desleal.",
+   "Sí, porque supone inducir a infringir un deber contractual básico.",
+   "No: la inducción a la terminación regular solo es desleal si concurren circunstancias como engaño, secretos o intención de eliminar al competidor."
+  ],
+  "correct": 2,
+  "clave": "El art. 14 LCD distingue: es desleal inducir a infringir deberes contractuales básicos; pero la inducción a la terminación regular de un contrato solo es desleal si tiene por objeto difundir o explotar un secreto empresarial, va acompañada de engaño, busca eliminar a un competidor u otras circunstancias análogas. No renovar al vencimiento no infringe el contrato.",
+  "pagina": 62,
+  "cita": "La inducción a la terminación regular de un contrato, o el aprovechamiento en beneficio propio o ajeno de una infracción contractual ajena, solo es desleal cuando:"
+ },
+ {
+  "id": "m-t2-2.7-05",
+  "apdo": "2.7",
+  "stem": "Un supermercado vende un detergente por debajo de su precio de coste durante una campaña. ¿Cuándo será desleal esa venta según el art. 17 LCD?",
+  "options": [
+   "Siempre, porque toda venta bajo coste falsea la competencia.",
+   "Solo si induce a error sobre el nivel de precios del establecimiento, desacredita un producto ajeno o busca eliminar a competidores.",
+   "Solo si el supermercado tiene posición dominante en el mercado de detergentes."
+  ],
+  "correct": 1,
+  "clave": "La fijación de precios es libre y la venta a pérdida solo es desleal si puede inducir a error sobre el nivel de precios de otros productos del establecimiento, desacredita la imagen de un producto o establecimiento ajenos o forma parte de una estrategia para eliminar competidores. No se exige posición dominante.",
+  "pagina": 63,
+  "cita": "La fijación de precios es libre. La venta bajo coste solo es desleal si:"
+ },
+ {
+  "id": "m-t2-2.7-06",
+  "apdo": "2.7",
+  "stem": "Conservas Ría, S.L. vende casi toda su producción a una gran cadena de distribución, sin alternativa equivalente. Tras doce años de relación, la cadena le comunica por correo electrónico que deja de comprarle al día siguiente, sin que haya habido incumplimiento ni fuerza mayor. Según el art. 16 LCD:",
+  "options": [
+   "Es lícito, porque nadie está obligado a mantener una relación comercial indefinida.",
+   "Solo sería desleal si la cadena tuviera posición dominante en el mercado.",
+   "Es desleal la ruptura brusca sin un preaviso escrito y preciso de al menos 6 meses."
+  ],
+  "correct": 2,
+  "clave": "En el marco de la explotación de la dependencia económica (art. 16.2 y 16.3 LCD), es desleal la ruptura brusca de relaciones comerciales sin un preaviso escrito y preciso de al menos 6 meses, salvo incumplimiento grave o fuerza mayor. La posición dominante es concepto de la LDC, no requisito de este acto desleal.",
+  "pagina": 64,
+  "cita": "sin un preaviso escrito y preciso de al menos 6 meses, salvo incumplimiento grave o fuerza mayor"
+ },
+ {
+  "id": "m-t2-2.7-07",
+  "apdo": "2.7",
+  "stem": "Lácteos Prado, S.A. publica un anuncio en el que compara, con datos verificables, el precio por litro de su yogur natural con el del yogur natural de una marca competidora, a la que nombra. ¿Es lícita esa publicidad?",
+  "options": [
+   "No: la publicidad que menciona a un competidor identificado está prohibida.",
+   "Sí, si la comparación es objetiva y se refiere a características esenciales y verificables como el precio.",
+   "Solo si el competidor aludido presta antes su consentimiento por escrito."
+  ],
+  "correct": 1,
+  "clave": "La publicidad comparativa (art. 10 LCD) está permitida si compara bienes con la misma finalidad, de forma objetiva y sobre características esenciales, pertinentes, verificables y representativas (entre ellas, el precio), y no es engañosa, denigratoria ni confusoria. No requiere consentimiento del competidor.",
+  "pagina": 64,
+  "cita": "la comparación es objetiva y se refiere a características esenciales, pertinentes, verificables y representativas (entre ellas, el precio)"
+ },
+ {
+  "id": "m-t2-2.8-01",
+  "apdo": "2.8",
+  "stem": "Ópticas Sella, S.L. conoció en marzo de 2025 que un competidor, a quien identificó entonces, venía realizando actos de confusión. ¿De qué plazo dispone para ejercitar las acciones de competencia desleal (art. 35 LCD)?",
+  "options": [
+   "Un año desde que pudo ejercitarlas y conoció al autor, y en todo caso tres años desde que finalizó la conducta.",
+   "Cinco años desde que finalizó la conducta, sea cual sea el momento en que la conoció.",
+   "Dos años desde que pudo ejercitarlas, sin otro límite."
+  ],
+  "correct": 0,
+  "clave": "Las acciones de competencia desleal prescriben en un año desde que pudieron ejercitarse y el legitimado conoció a la persona que realizó el acto, y en todo caso a los tres años desde la finalización de la conducta. Los cinco años son de la acción de daños por infracción del Derecho de defensa de la competencia (art. 74 LDC).",
+  "pagina": 66,
+  "cita": "un año desde el momento en que pudieron ejercitarse y el legitimado tuvo conocimiento de la persona que realizó el acto"
+ },
+ {
+  "id": "m-t2-2.8-02",
+  "apdo": "2.8",
+  "stem": "Un fabricante ha difundido, sin saberlo, información engañosa sobre el producto de un competidor, creyéndola cierta tras un error ajeno y sin culpa por su parte. ¿Qué acción no podrá prosperar frente a él?",
+  "options": [
+   "La de cesación de la conducta.",
+   "La de rectificación de las informaciones engañosas.",
+   "La de resarcimiento de daños y perjuicios."
+  ],
+  "correct": 2,
+  "clave": "La acción de resarcimiento de daños y perjuicios (art. 32.1 LCD) exige dolo o culpa del agente. Las acciones 1.ª a 4.ª (declarativa, cesación, remoción y rectificación) no exigen culpa.",
+  "pagina": 65,
+  "cita": "De resarcimiento de daños y perjuicios, si ha intervenido dolo o culpa del agente. Las acciones 1.ª a 4.ª, en cambio, no exigen culpa."
+ },
+ {
+  "id": "m-t2-2.8-03",
+  "apdo": "2.8",
+  "stem": "Un comercial de Seguros Atalaya, S.A., en el ejercicio de sus funciones, difunde entre clientes afirmaciones denigratorias sobre una aseguradora competidora. ¿Frente a quién puede dirigirse la acción de competencia desleal (art. 34 LCD)?",
+  "options": [
+   "Únicamente frente al comercial, como autor material de la conducta.",
+   "Frente a Seguros Atalaya, porque si la realizan trabajadores en el ejercicio de sus funciones responde el principal.",
+   "Únicamente frente a la asociación profesional a la que pertenezca Seguros Atalaya."
+  ],
+  "correct": 1,
+  "clave": "La legitimación pasiva alcanza a quien realiza u ordena la conducta o coopera en ella; si la realizan trabajadores o colaboradores en el ejercicio de sus funciones, responde el principal (art. 34 LCD).",
+  "pagina": 66,
+  "cita": "si la realizan trabajadores o colaboradores en el ejercicio de sus funciones, responde el principal"
+ },
+ {
+  "id": "m-t2-2.9-01",
+  "apdo": "2.9",
+  "stem": "Juguetes Brisa, S.L. emite en horario infantil un anuncio que incita a los niños a comprar un juguete aprovechando su inexperiencia. Según el art. 3 de la Ley General de Publicidad, esa publicidad:",
+  "options": [
+   "Es ilícita, y por tanto también desleal conforme al art. 18 LCD.",
+   "Es lícita si el producto anunciado es apto para menores.",
+   "Solo es ilícita si contiene información falsa sobre el juguete."
+  ],
+  "correct": 0,
+  "clave": "El art. 3 LGP considera ilícita la publicidad dirigida a menores que les incite a la compra explotando su inexperiencia, con independencia de que la información sea veraz. El art. 18 LCD reputa desleal la publicidad ilícita.",
+  "pagina": 67,
+  "cita": "la dirigida a menores que les incite a la compra explotando su inexperiencia"
+ },
+ {
+  "id": "m-t2-2.9-02",
+  "apdo": "2.9",
+  "stem": "Una campaña publicitaria utiliza el cuerpo de la mujer como mero objeto. Además de los legitimados por la LCD, ¿quién puede ejercitar acciones frente a ella según el art. 6 LGP?",
+  "options": [
+   "Únicamente el Jurado de Autocontrol, cuyas resoluciones vinculan a todos los anunciantes.",
+   "El Ministerio de Igualdad, los organismos autonómicos, las asociaciones de defensa de la mujer y el Ministerio Fiscal.",
+   "Solo las empresas competidoras del anunciante perjudicadas por la campaña."
+  ],
+  "correct": 1,
+  "clave": "Frente a la publicidad que atenta contra la dignidad de la mujer están además legitimados el Ministerio de Igualdad, los organismos autonómicos, las asociaciones de defensa de la mujer y el Ministerio Fiscal (art. 6 LGP). Las resoluciones del Jurado de Autocontrol solo vinculan a los adheridos.",
+  "pagina": 67,
+  "cita": "Frente a la publicidad que atenta contra la dignidad de la mujer están además legitimados el Ministerio de Igualdad"
+ },
+ {
+  "id": "m-t3a-3.1-01",
+  "apdo": "3.1",
+  "stem": "Según el principio de territorialidad, cada derecho sobre bienes inmateriales vale en el Estado o la región que lo concede. ¿Cuál de los siguientes títulos es una excepción, por ser un título unitario de la UE?",
+  "options": [
+   "La obtención vegetal comunitaria.",
+   "El nombre comercial registrado en la OEPM.",
+   "El modelo de utilidad concedido en España."
+  ],
+  "correct": 0,
+  "clave": "La territorialidad cede ante los títulos unitarios de la UE: marca de la UE, diseño de la UE, obtención vegetal comunitaria y patente unitaria. El nombre comercial y el modelo de utilidad españoles son títulos nacionales, limitados a España.",
+  "pagina": 69,
+  "cita": "salvo los títulos unitarios de la UE: marca de la UE, diseño de la UE, obtención vegetal comunitaria y patente unitaria"
+ },
+ {
+  "id": "m-t3a-3.1-02",
+  "apdo": "3.1",
+  "stem": "Textiles Ribera, S.L. demanda a un competidor que usa como signo distintivo de sus productos una denominación idéntica a la marca registrada de Ribera, sin ninguna otra circunstancia añadida. Según la doctrina de la «complementariedad relativa» (STS 94/2017), ¿qué norma se aplica?",
+  "options": [
+   "La LCD, que se aplica de forma acumulada siempre que exista una marca registrada.",
+   "La Ley de Marcas, porque la conducta se agota en la infracción de la marca.",
+   "La LCD, porque ofrece una protección más amplia que la exclusiva de marca."
+  ],
+  "correct": 1,
+  "clave": "Complementariedad relativa: la LCD no puede proteger lo que la propiedad industrial dejó fuera ni ampliar esa protección. Si la conducta se agota en la infracción de una marca, se aplica la Ley de Marcas; la LCD solo cabe cuando hay un desvalor adicional (uso sin finalidad distintiva, signo no registrado, aprovechamiento de reputación con «tipo» o «modelo»).",
+  "pagina": 69,
+  "cita": "Si la conducta se agota en la infracción de una marca, se aplica la Ley de Marcas."
+ },
+ {
+  "id": "m-t3a-3.2-01",
+  "apdo": "3.2",
+  "stem": "Lucía, programadora asalariada de Datos Levante, S.L., desarrolla en el ejercicio de sus funciones un programa de ordenador. Su contrato no dice nada sobre los derechos. ¿A quién corresponden los derechos de explotación del programa?",
+  "options": [
+   "A Lucía, salvo que los ceda expresamente por escrito a la empresa.",
+   "A Lucía y a la empresa en cotitularidad, como obra en colaboración.",
+   "A Datos Levante, S.L., salvo pacto en contrario."
+  ],
+  "correct": 2,
+  "clave": "Art. 97.4 LPI: en los programas de ordenador creados por un asalariado, los derechos de explotación corresponden al empresario salvo pacto en contrario. No hace falta cesión escrita, y no es una obra en colaboración (que exige coautores).",
+  "pagina": 70,
+  "cita": "Para los programas de ordenador creados por un asalariado, los derechos de explotación corresponden al empresario, salvo pacto en contrario (art. 97.4)."
+ },
+ {
+  "id": "m-t3a-3.2-02",
+  "apdo": "3.2",
+  "stem": "Un novelista cede por escrito a Ediciones Mirto, S.L. el derecho de reproducción de su novela, sin fijar en el contrato ni el tiempo ni el ámbito territorial de la cesión. Según la LPI, la cesión:",
+  "options": [
+   "Se limita a 5 años y al país en que se realizó la cesión.",
+   "Se entiende hecha por toda la duración de los derechos y para todo el mundo.",
+   "Es nula por no determinar el tiempo ni el ámbito territorial."
+  ],
+  "correct": 0,
+  "clave": "Art. 43 LPI: la cesión se limita a los derechos, modalidades, tiempo y ámbito pactados; a falta de pacto, a 5 años, al país de la cesión y a las modalidades indispensables para el fin del contrato. No es nula ni se extiende sin límite.",
+  "pagina": 71,
+  "cita": "A falta de pacto, se limita a 5 años, al país de la cesión y a las modalidades indispensables para el fin del contrato"
+ },
+ {
+  "id": "m-t3a-3.2-03",
+  "apdo": "3.2",
+  "stem": "Ana y Bruno escriben juntos una obra en colaboración. Ana fallece en 2010 y Bruno en 2020. ¿Cómo se computa la duración de los derechos de explotación?",
+  "options": [
+   "70 años desde la muerte de Ana, la primera coautora fallecida.",
+   "70 años desde la muerte de Bruno, el último coautor fallecido.",
+   "70 años desde la divulgación de la obra, como en las obras colectivas."
+  ],
+  "correct": 1,
+  "clave": "La regla general es vida del autor más 70 años desde el 1 de enero siguiente a su muerte (art. 26 LPI); en las obras en colaboración se cuenta desde la muerte del último coautor. El cómputo desde la divulgación es para las obras anónimas, seudónimas y colectivas.",
+  "pagina": 71,
+  "cita": "en las obras en colaboración, se cuenta desde la muerte del último coautor."
+ },
+ {
+  "id": "m-t3a-3.3-01",
+  "apdo": "3.3",
+  "stem": "Marta compra un NFT vinculado a una ilustración digital de un conocido artista. Después quiere imprimir láminas de la ilustración y venderlas. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque la compra del NFT le transmite el derecho de reproducción de la obra.",
+   "Sí, siempre que en las láminas mencione el nombre del artista.",
+   "No, porque adquirir el NFT no le transmite los derechos de autor sobre la ilustración."
+  ],
+  "correct": 2,
+  "clave": "Adquirir un NFT no transmite los derechos de autor sobre la obra asociada: solo se adquiere el token, como ocurre con la propiedad del soporte (art. 56 LPI). Reproducir y vender láminas exige autorización del autor; citar su nombre (paternidad) no suple esa autorización.",
+  "pagina": 72,
+  "cita": "Adquirir un NFT no transmite los derechos de autor sobre la obra a la que se asocia."
+ },
+ {
+  "id": "m-t3a-3.3-02",
+  "apdo": "3.3",
+  "stem": "Una imagen ha sido generada de forma íntegramente autónoma por un sistema de inteligencia artificial, sin ninguna intervención creativa humana. Según los apuntes, esa imagen:",
+  "options": [
+   "No es obra protegida, y ni el programador ni el usuario son autores de ella.",
+   "Es obra protegida cuyo autor es el usuario que puso en marcha el sistema.",
+   "Es obra protegida cuyo autor es el programador del sistema de IA."
+  ],
+  "correct": 0,
+  "clave": "La IA no puede ser autor (autor es la persona natural, art. 5.1 LPI) y lo generado íntegramente por ella no es obra, porque le falta una creación intelectual humana original. Ni el programador ni el usuario son autores de lo generado de forma autónoma; solo habría protección si la intervención humana reflejara decisiones libres y creativas.",
+  "pagina": 73,
+  "cita": "ni el programador ni el usuario son autores de lo generado de forma autónoma"
+ },
+ {
+  "id": "m-t3a-3.4-01",
+  "apdo": "3.4",
+  "stem": "Gestiona Derechos, S.L., operador de gestión independiente (OGI), quiere encargarse de cobrar la compensación por copia privada de varios autores que se lo han pedido. ¿Puede hacerlo?",
+  "options": [
+   "Sí, si obtiene una autorización previa específica del Ministerio de Cultura.",
+   "No, porque es un derecho de gestión colectiva obligatoria, reservado a las entidades de gestión.",
+   "Sí, siempre que lo pacte en contratos de gestión con cada uno de los autores."
+  ],
+  "correct": 1,
+  "clave": "La compensación por copia privada es de gestión colectiva obligatoria: solo puede ejercerse a través de entidades de gestión. Los OGI (RDL 2/2018) gestionan derechos mediante contratos de gestión y solo comunican al Ministerio el inicio de su actividad, pero no pueden gestionar derechos de gestión colectiva obligatoria.",
+  "pagina": 73,
+  "cita": "Ciertos derechos solo pueden ejercerse a través de entidades de gestión: la compensación por copia privada"
+ },
+ {
+  "id": "m-t3a-3.4-02",
+  "apdo": "3.4",
+  "stem": "Las entidades de gestión de derechos de propiedad intelectual, como SGAE o CEDRO (arts. 147 y ss. LPI), son:",
+  "options": [
+   "Sociedades mercantiles con ánimo de lucro que solo deben comunicar al Ministerio el inicio de su actividad.",
+   "Organismos públicos dependientes del Ministerio de Cultura que gestionan los derechos por mandato legal.",
+   "Organizaciones privadas de base asociativa y sin ánimo de lucro que necesitan autorización del Ministerio de Cultura."
+  ],
+  "correct": 2,
+  "clave": "Las entidades de gestión son organizaciones privadas, de base asociativa y sin ánimo de lucro, que gestionan derechos patrimoniales por cuenta de sus titulares y necesitan autorización del Ministerio de Cultura. La descripción de sociedad mercantil con ánimo de lucro que solo comunica su actividad corresponde a los OGI.",
+  "pagina": 73,
+  "cita": "Son organizaciones privadas de base asociativa y sin ánimo de lucro que gestionan derechos patrimoniales por cuenta de sus titulares."
+ },
+ {
+  "id": "m-t3a-3.5-01",
+  "apdo": "3.5",
+  "stem": "Construcciones Duero, S.L. presentó la solicitud de su marca en la OEPM el 10 de marzo de 2020 y la marca se le concedió el 2 de octubre de 2020. ¿Cuánto dura el registro?",
+  "options": [
+   "10 años desde el 2 de octubre de 2020, renovables una sola vez.",
+   "10 años desde el 10 de marzo de 2020, renovables indefinidamente por períodos de 10 años.",
+   "20 años desde el 10 de marzo de 2020, sin posibilidad de renovación."
+  ],
+  "correct": 1,
+  "clave": "Art. 31 LM: la marca dura 10 años desde la presentación de la solicitud (no desde la concesión) y es renovable indefinidamente por períodos de 10 años. Los 20 años sin renovación son propios de la patente, no de la marca.",
+  "pagina": 75,
+  "cita": "Duración: 10 años desde la presentación de la solicitud, renovables indefinidamente por períodos de 10 años (art. 31)."
+ },
+ {
+  "id": "m-t3a-3.5-02",
+  "apdo": "3.5",
+  "stem": "Alba solicita en la OEPM la marca LUMINIA para lámparas, muy semejante a la marca anterior LUMINA, registrada por Iluminaciones Sur, S.L. para los mismos productos. Iluminaciones Sur no presenta oposición. Tras la reforma de 2018:",
+  "options": [
+   "La OEPM no examina de oficio esa prohibición relativa: solo actúa si el titular anterior se opone.",
+   "La OEPM denegará de oficio el registro por la prohibición relativa del art. 6 LM.",
+   "La OEPM debe advertir de oficio al titular anterior y suspender el procedimiento hasta que conteste."
+  ],
+  "correct": 0,
+  "clave": "Desde 2018 las prohibiciones relativas (arts. 6 a 10 LM) no se examinan de oficio: solo actúan si el titular del derecho anterior se opone (en 2 meses desde la publicación en el BOPI). El examen de oficio con advertencia a los titulares anteriores era el sistema previo a la reforma. La excepción es el art. 9.1.b (nombre civil o imagen de un tercero).",
+  "pagina": 76,
+  "cita": "Desde la reforma de 2018, la OEPM no las examina de oficio: solo actúan si el titular del derecho anterior se opone."
+ },
+ {
+  "id": "m-t3a-3.5-03",
+  "apdo": "3.5",
+  "stem": "Moda Atlántica, S.L. es titular en España de la marca NAVÍA para chaquetas. Un importador compra en Estados Unidos chaquetas NAVÍA puestas allí en el mercado por la propia Moda Atlántica y las revende en España sin su consentimiento. Moda Atlántica:",
+  "options": [
+   "No puede oponerse, porque su derecho se agotó con la primera venta hecha por ella misma.",
+   "Solo puede oponerse si el estado de las chaquetas se ha modificado o alterado.",
+   "Puede oponerse a la importación, porque no hay agotamiento internacional fuera del EEE."
+  ],
+  "correct": 2,
+  "clave": "Art. 36 LM: el agotamiento es comunitario, solo para productos comercializados en el Espacio Económico Europeo por el titular o con su consentimiento. No hay agotamiento internacional: el titular puede oponerse a la importación de productos puestos en el mercado fuera del EEE, aunque los haya vendido él. La alteración de los productos es un motivo legítimo que solo importa cuando sí hay agotamiento.",
+  "pagina": 78,
+  "cita": "No hay agotamiento internacional: puede oponerse a la importación de productos puestos en el mercado fuera del EEE"
+ },
+ {
+  "id": "m-t3a-3.5-04",
+  "apdo": "3.5",
+  "stem": "Cafés Sierra, S.A. ha concedido a Tostados Ruiz, S.L. una licencia exclusiva de su marca, sin pactar nada sobre el ejercicio de acciones. Un tercero empieza a usar un signo idéntico para café y Tostados Ruiz quiere demandarle por infracción de marca. ¿Puede hacerlo?",
+  "options": [
+   "No, porque la legitimación activa corresponde únicamente al titular registral.",
+   "Sí, directamente y sin requerir al titular, por tratarse de una licencia exclusiva.",
+   "Sí, si requiere fehacientemente a Cafés Sierra y esta no ejercita la acción en 3 meses."
+  ],
+  "correct": 2,
+  "clave": "El licenciatario solo puede ejercer las acciones con el consentimiento del titular, salvo pacto; pero el licenciatario exclusivo puede ejercerlas si el titular, requerido, no las ejerce: se aplica el art. 117.3-4 LP (requerimiento fehaciente, 3 meses y notificación al titular), por remisión del art. 48.7 LM.",
+  "pagina": 79,
+  "cita": "el licenciatario exclusivo puede ejercerlas si el titular, requerido, no las ejerce. Se aplica el régimen del art. 117.3-4 LP: requerimiento fehaciente, 3 meses"
+ },
+ {
+  "id": "m-t3a-3.5-05",
+  "apdo": "3.5",
+  "stem": "En un pleito por infracción de marca, el titular no logra probar ni su lucro cesante ni el beneficio obtenido por el infractor. ¿Qué indemnización mínima puede reclamar?",
+  "options": [
+   "600 € por cada producto infractor vendido, sin necesidad de prueba.",
+   "El 1 % de la cifra de negocios del infractor con los productos ilícitamente marcados, sin necesidad de prueba.",
+   "El 10 % de la cifra de negocios total del infractor, si acredita además un daño moral."
+  ],
+  "correct": 1,
+  "clave": "Mínimo legal (arts. 42-43 LM): 1 % de la cifra de negocios del infractor con los productos ilícitamente marcados, sin necesidad de prueba. Los 600 € son la indemnización coercitiva mínima por día de retraso hasta la cesación, no por producto.",
+  "pagina": 80,
+  "cita": "Mínimo legal: 1 % de la cifra de negocios del infractor con los productos ilícitamente marcados, sin necesidad de prueba."
+ },
+ {
+  "id": "m-t3a-3.5-06",
+  "apdo": "3.5",
+  "stem": "En marzo de 2025, Bodegas Llano, S.A. quiere que se declare la caducidad por falta de uso de una marca ajena. No existe ningún pleito por infracción entre las partes. ¿Dónde debe plantear la acción?",
+  "options": [
+   "En vía administrativa ante la OEPM.",
+   "Mediante demanda ante el Juzgado de lo Mercantil.",
+   "Directamente ante la sección especializada en lo mercantil de la Audiencia Provincial."
+  ],
+  "correct": 0,
+  "clave": "Desde el 14 de enero de 2023 (DT del RDL 23/2018), las acciones directas de nulidad y caducidad de marcas se plantean ante la OEPM; los tribunales solo conocen de ellas por reconvención en un proceso por infracción. Las secciones mercantiles de las Audiencias Provinciales conocen del recurso contra la resolución de la OEPM que agota la vía administrativa, no de la acción directa.",
+  "pagina": 82,
+  "cita": "las acciones directas de nulidad y caducidad de marcas y nombres comerciales se plantean en vía administrativa ante la OEPM."
+ },
+ {
+  "id": "m-t3a-3.5-07",
+  "apdo": "3.5",
+  "stem": "Certifica Calidad, S.L. quiere registrar una marca de garantía que certifique que ciertos aceites cumplen unos requisitos comunes de calidad y método de elaboración. Respecto de esta marca, es correcto que:",
+  "options": [
+   "Puede registrarse sin reglamento de uso, que solo se exige a las marcas colectivas.",
+   "Solo puede solicitarla una asociación de fabricantes, productores o comerciantes.",
+   "Su titular no puede dedicarse a suministrar los aceites que certifica."
+  ],
+  "correct": 2,
+  "clave": "La marca de garantía o certificación garantiza que los productos cumplen requisitos comunes, requiere también reglamento de uso y su titular no puede desarrollar una actividad de suministro de los productos o servicios certificados. La limitación a asociaciones de fabricantes, productores o comerciantes (y personas jurídicas de Derecho público) es propia de la marca colectiva.",
+  "pagina": 82,
+  "cita": "Su titular no puede desarrollar una actividad de suministro de los productos o servicios certificados."
+ },
+ {
+  "id": "m-t3b-3.6-01",
+  "apdo": "3.6",
+  "stem": "Lácteos Ribera, S.L. comercializa en Valencia un queso con la etiqueta «tipo Idiazábal – elaborado en Valencia». Desde el punto de vista de la Ley de Competencia Desleal, esa conducta:",
+  "options": [
+   "Es un acto desleal, aunque se indique la verdadera procedencia del producto.",
+   "Es lícita, porque la mención de la verdadera procedencia excluye el engaño.",
+   "Solo es desleal si se prueba que algún consumidor confundió efectivamente el origen."
+  ],
+  "correct": 0,
+  "clave": "El art. 12 LCD considera desleal el empleo de denominaciones de origen falsas aunque vayan acompañadas de la verdadera procedencia o de expresiones como «tipo», «modelo» o «sistema». Indicar el origen real no sana la conducta, ni hace falta probar una confusión efectiva.",
+  "pagina": 83,
+  "cita": "También es desleal el empleo de denominaciones de origen falsas aunque vayan acompañadas de la verdadera procedencia"
+ },
+ {
+  "id": "m-t3b-3.6-02",
+  "apdo": "3.6",
+  "stem": "Bodegas Altozano, S.A. elabora un vino en el que el 90 % de la uva procede de una zona geográfica delimitada y el resto de fuera de ella. Atendiendo solo a ese requisito de vinculación, el vino:",
+  "options": [
+   "Puede acogerse tanto a una DOP como a una IGP.",
+   "Puede acogerse a una IGP, pero no a una DOP.",
+   "No puede acogerse ni a una DOP ni a una IGP."
+  ],
+  "correct": 1,
+  "clave": "En los vinos, la DOP exige el 100 % de la uva de la zona y la IGP, al menos el 85 %. Con un 90 % cumple el umbral de la IGP pero no el de la DOP.",
+  "pagina": 84,
+  "cita": "Al menos una de las fases en la zona. En los vinos, al menos el 85 % de la uva de la zona"
+ },
+ {
+  "id": "m-t3b-3.6-03",
+  "apdo": "3.6",
+  "stem": "La asociación de cuchilleros de Albacete quiere proteger el nombre «Cuchillería de Albacete» como indicación geográfica en toda la Unión Europea. Usted les informa de que:",
+  "options": [
+   "No es posible: la protección de la UE solo alcanza a productos agrícolas, vinos y bebidas espirituosas.",
+   "No es posible en la UE; solo cabe una protección nacional mediante marca colectiva geográfica.",
+   "Es posible: el Reglamento (UE) 2023/2411 permite registrarla como IG, y el registro lo tramita la EUIPO."
+  ],
+  "correct": 2,
+  "clave": "El Reglamento (UE) 2023/2411, aplicable desde el 1 de diciembre de 2025, crea por primera vez una protección de la UE para indicaciones geográficas de productos artesanales e industriales (cerámica, cuchillería, vidrio…), cuyo registro tramita la EUIPO. La limitación a productos agroalimentarios, vinos y bebidas espirituosas es la de los apuntes antiguos.",
+  "pagina": 84,
+  "cita": "Aplicable desde el 1 de diciembre de 2025, crea por primera vez una protección UE para productos no agrícolas: cerámica, cuchillería, vidrio, textiles, piedra"
+ },
+ {
+  "id": "m-t3b-3.7-01",
+  "apdo": "3.7",
+  "stem": "TermoVal, S.L. presentó una solicitud de patente española sobre un termostato el 10 de marzo de 2021; la concesión se publicó en el BOPI en 2024. En cuanto a la duración de la patente:",
+  "options": [
+   "Durará 20 años contados desde la publicación de la concesión en el BOPI.",
+   "Durará 25 años desde la solicitud, como las obtenciones vegetales.",
+   "Durará 20 años improrrogables contados desde la presentación de la solicitud."
+  ],
+  "correct": 2,
+  "clave": "La patente dura 20 años improrrogables desde la presentación de la solicitud; la publicación de la concesión marca el nacimiento de los efectos frente a terceros, no el inicio del cómputo. Los 25 años son propios de las obtenciones vegetales (y del máximo del diseño registrado).",
+  "pagina": 87,
+  "cita": "Duración: 20 años improrrogables desde la presentación de la solicitud. Los efectos frente a terceros nacen con la publicación de la concesión en el BOPI."
+ },
+ {
+  "id": "m-t3b-3.7-02",
+  "apdo": "3.7",
+  "stem": "Marta es comercial de Climatix, S.A.; su contrato no incluye ninguna tarea de investigación. Valiéndose de conocimientos adquiridos en la empresa y de su laboratorio, inventa un sistema de ventilación patentable. La invención:",
+  "options": [
+   "Pertenece a Climatix, por haberse realizado con medios de la empresa.",
+   "Pertenece a Marta, sin que Climatix tenga derecho alguno sobre ella.",
+   "Es de Marta, pero Climatix puede asumirla o reservarse su uso con una compensación justa."
+  ],
+  "correct": 2,
+  "clave": "Es una invención asumible (art. 17 LP): no es de servicio porque investigar no es objeto del contrato, pero se hizo con conocimientos o medios de la empresa. Pertenece al trabajador, aunque el empresario puede asumir la titularidad o reservarse un derecho de utilización pagando una compensación económica justa.",
+  "pagina": 86,
+  "cita": "Si el trabajador inventa con conocimientos adquiridos en la empresa o con sus medios, la invención es suya, pero el empresario puede asumir la titularidad"
+ },
+ {
+  "id": "m-t3b-3.7-03",
+  "apdo": "3.7",
+  "stem": "El ingeniero Tomás López trabajó como investigador en Fotónica Levante, S.L. hasta el 30 de junio de 2025. En marzo de 2026 solicita a su nombre una patente sobre un láser relacionado con su trabajo anterior. ¿Qué regla se aplica?",
+  "options": [
+   "Se presume que la invención se realizó durante la relación, por solicitarse en el año siguiente a su extinción.",
+   "La invención es de Tomás, porque la relación laboral ya se había extinguido al presentar la solicitud.",
+   "Solo se presumiría realizada durante la relación si se hubiera solicitado en los 3 meses siguientes a su fin."
+  ],
+  "correct": 0,
+  "clave": "Art. 19.2 LP: se presume que una invención para la que se solicita patente en el año siguiente a la extinción de la relación se realizó durante esta. Los 3 meses son el plazo del trabajador para informar de la invención (art. 18), no el de la presunción.",
+  "pagina": 86,
+  "cita": "se presume que una invención para la que se solicita patente en el año siguiente a la extinción de la relación se realizó durante esta"
+ },
+ {
+  "id": "m-t3b-3.7-04",
+  "apdo": "3.7",
+  "stem": "Antes de presentar su solicitud en la OEPM, la ingeniera Clara Ruiz publicó un artículo que describía con detalle su invención en una revista técnica japonesa. Al solicitar después la patente en España:",
+  "options": [
+   "La invención ya no es nueva, porque lo divulgado en el extranjero forma parte del estado de la técnica.",
+   "La invención sigue siendo nueva, porque solo cuenta lo que se ha hecho accesible al público en España.",
+   "La invención sigue siendo nueva si solicita la patente en los 12 meses siguientes a la publicación."
+  ],
+  "correct": 0,
+  "clave": "La novedad es mundial (art. 6 LP): el estado de la técnica comprende todo lo accesible al público antes de la fecha de presentación, en España o en el extranjero. Las excepciones del art. 7 son solo las divulgaciones de los 6 meses anteriores por abuso evidente o en exposiciones oficiales; el período de gracia de 12 meses es propio del diseño.",
+  "pagina": 85,
+  "cita": "todo lo que antes de la fecha de presentación se ha hecho accesible al público en España o en el extranjero, por descripción escrita u oral"
+ },
+ {
+  "id": "m-t3b-3.7-05",
+  "apdo": "3.7",
+  "stem": "Laboratorios Ébano, S.A. ha desarrollado un nuevo método quirúrgico para extirpar tumores y un aparato específico para practicarlo. Según la Ley de Patentes:",
+  "options": [
+   "Pueden patentarse tanto el método quirúrgico como el aparato.",
+   "Puede patentarse el aparato, pero no el método quirúrgico.",
+   "No puede patentarse ninguno de los dos, por ser materia médica."
+  ],
+  "correct": 1,
+  "clave": "Art. 5 LP: los métodos de tratamiento quirúrgico o terapéutico y de diagnóstico están excluidos de la patentabilidad, pero sí se patentan los productos y aparatos para aplicarlos.",
+  "pagina": 86,
+  "cita": "los métodos de tratamiento quirúrgico o terapéutico y de diagnóstico (aunque sí se patentan los productos y aparatos para aplicarlos)."
+ },
+ {
+  "id": "m-t3b-3.7-06",
+  "apdo": "3.7",
+  "stem": "Agrotec, S.L. es licenciataria NO exclusiva de una patente de Semillas Norte, S.A. Detecta que un tercero fabrica productos que la infringen. ¿Puede Agrotec demandar por violación de la patente?",
+  "options": [
+   "Sí, en su propio nombre y desde el primer momento, sin requisito previo.",
+   "Solo si, requerido fehacientemente el titular, este no ejercita la acción en 3 meses.",
+   "No, en ningún caso: la acción corresponde únicamente al titular inscrito."
+  ],
+  "correct": 1,
+  "clave": "Art. 117 LP: el licenciatario no exclusivo no está legitimado, pero puede requerir fehacientemente al titular; si este se niega o no actúa en 3 meses, puede demandar en su propio nombre acompañando el requerimiento (y antes puede pedir medidas cautelares urgentes). Quien demanda desde el primer momento, salvo pacto, es el licenciatario exclusivo.",
+  "pagina": 89,
+  "cita": "Si el titular se niega o no la ejercita en 3 meses, puede ejercitarla en su propio nombre, acompañando el requerimiento."
+ },
+ {
+  "id": "m-t3b-3.7-07",
+  "apdo": "3.7",
+  "stem": "Bazar Centro, S.L., tienda minorista, vende sin saberlo aparatos que infringen una patente de Hidrotec, S.A.; los fabricó en España Mecanor, S.L. Sin haber advertido antes a la tienda, Hidrotec reclama daños y perjuicios a ambas. ¿Quién responde?",
+  "options": [
+   "Mecanor, como fabricante; Bazar Centro, solo si fue advertida o actuó con culpa.",
+   "Las dos responden objetivamente, por intervenir ambas en la comercialización.",
+   "Ninguna, porque la indemnización exige siempre culpa o negligencia del infractor."
+  ],
+  "correct": 0,
+  "clave": "Arts. 72-74 LP: responde objetivamente quien fabrica o importa; los demás infractores solo si fueron advertidos de la infracción o actuaron con culpa. La tienda, sin advertencia ni culpa, no responde de los daños.",
+  "pagina": 89,
+  "cita": "responsabilidad objetiva de quien fabrica o importa; los demás infractores responden si fueron advertidos o actuaron con culpa;"
+ },
+ {
+  "id": "m-t3b-3.7-08",
+  "apdo": "3.7",
+  "stem": "Sensorix, S.L. compra en el mercado, sin ningún pacto de confidencialidad, un dispositivo de un competidor, lo desmonta y averigua la fórmula que este mantenía en secreto y nunca patentó. Según la Ley 1/2019 de Secretos Empresariales, esa obtención del secreto:",
+  "options": [
+   "Es una violación del secreto, por hacerse sin consentimiento de su titular.",
+   "Es ilícita, pero solo si Sensorix llega a comercializar productos que lo incorporen.",
+   "Es lícita, por ser ingeniería inversa de un producto puesto a disposición del público."
+  ],
+  "correct": 2,
+  "clave": "Art. 2 Ley 1/2019: es lícito obtener el secreto mediante ingeniería inversa de un producto puesto a disposición del público o poseído lícitamente sin obligación de confidencialidad (también por creación independiente). No hay violación del art. 3 porque no hay acceso no autorizado ni práctica desleal.",
+  "pagina": 92,
+  "cita": "ingeniería inversa de un producto puesto a disposición del público o poseído lícitamente sin obligación de confidencialidad"
+ },
+ {
+  "id": "m-t3b-3.8-01",
+  "apdo": "3.8",
+  "stem": "Viveros del Ebro, S.L. obtiene un título de obtención vegetal para una nueva variedad de vid. ¿Cuánto dura la protección?",
+  "options": [
+   "25 años, como cualquier otra variedad vegetal.",
+   "30 años, contados hasta el final del año natural correspondiente.",
+   "20 años desde la solicitud, como una patente."
+  ],
+  "correct": 1,
+  "clave": "La protección dura 25 años con carácter general y 30 para la vid, los árboles y las especies arbóreas, contados hasta el final del año natural correspondiente desde la concesión. Los 20 años desde la solicitud son de la patente.",
+  "pagina": 93,
+  "cita": "25 años con carácter general; 30 años para la vid, los árboles y las especies arbóreas;"
+ },
+ {
+  "id": "m-t3b-3.8-02",
+  "apdo": "3.8",
+  "stem": "Agrovert, S.A. tiene un título español de obtención vegetal sobre una variedad de tomate y después obtiene de la OCVV un título comunitario sobre la misma variedad. ¿Qué ocurre con el título español?",
+  "options": [
+   "Queda sin efecto mientras subsista el título comunitario.",
+   "Coexiste con el comunitario y Agrovert acumula ambas protecciones.",
+   "Prevalece sobre el comunitario dentro del territorio español."
+  ],
+  "correct": 0,
+  "clave": "Las vías española y comunitaria son alternativas y no cabe la doble protección: el título comunitario deja sin efecto el nacional sobre la misma variedad mientras subsista.",
+  "pagina": 93,
+  "cita": "no cabe la doble protección: el título comunitario deja sin efecto el nacional sobre la misma variedad mientras subsista."
+ },
+ {
+  "id": "m-t3b-3.8-03",
+  "apdo": "3.8",
+  "stem": "Semillas Duero, S.L. utiliza una variedad de trigo protegida de un competidor como material de partida para crear una variedad nueva, distinta y no esencialmente derivada de la original. ¿Infringe el título de obtención vegetal?",
+  "options": [
+   "Sí, porque cualquier uso del material de la variedad exige autorización del titular.",
+   "No, pero solo si Semillas Duero tiene la condición de pequeño agricultor.",
+   "No, porque la «excepción del obtentor» permite usarla para crear variedades nuevas."
+  ],
+  "correct": 2,
+  "clave": "Entre los límites del derecho del obtentor está la «excepción del obtentor»: usar la variedad protegida para crear otras nuevas. La condición de pequeño agricultor solo exime de la remuneración en el privilegio del agricultor (resembrar la propia cosecha).",
+  "pagina": 94,
+  "cita": "y la “excepción del obtentor”: usar la variedad para crear otras nuevas."
+ },
+ {
+  "id": "m-t3b-3.9-01",
+  "apdo": "3.9",
+  "stem": "Lucía ha registrado en la OEPM el diseño de una lámpara. ¿Cuál es la duración de la protección de su diseño registrado?",
+  "options": [
+   "10 años desde la solicitud, renovables indefinidamente.",
+   "5 años desde la solicitud, renovables por períodos de 5 hasta 25.",
+   "3 años desde que se hizo accesible al público por primera vez."
+  ],
+  "correct": 1,
+  "clave": "El diseño registrado (nacional o de la UE) dura 5 años desde la solicitud, renovables por períodos de 5 hasta un máximo de 25. Los 10 años renovables indefinidamente son de la marca; los 3 años, del diseño de la UE no registrado.",
+  "pagina": 96,
+  "cita": "5 años desde la solicitud, renovables por períodos de 5 hasta un máximo de 25 años"
+ },
+ {
+  "id": "m-t3b-3.9-02",
+  "apdo": "3.9",
+  "stem": "Andrés, diseñador, presentó su nueva silla en una feria hace 8 meses y ahora quiere registrar el diseño. ¿Le perjudica esa divulgación?",
+  "options": [
+   "No, porque la divulgación del propio autor en los 12 meses anteriores a la solicitud no destruye la novedad.",
+   "Sí, porque cualquier divulgación anterior a la fecha de solicitud destruye la novedad del diseño.",
+   "Sí, porque el período de gracia es de 6 meses y ya ha transcurrido cuando presenta la solicitud."
+  ],
+  "correct": 0,
+  "clave": "En el diseño hay un período de gracia de 12 meses: la divulgación hecha por el propio autor en los 12 meses anteriores a la solicitud no destruye la novedad. Los 6 meses son el plazo de las excepciones a la novedad en patentes (y de la prioridad unionista del diseño).",
+  "pagina": 95,
+  "cita": "período de gracia de 12 meses: no destruye la novedad la divulgación hecha por el propio autor en los 12 meses anteriores a la solicitud."
+ },
+ {
+  "id": "m-t3b-3.9-03",
+  "apdo": "3.9",
+  "stem": "Irene, diseñadora en plantilla de Mobiliario Sur, S.L., crea siguiendo las instrucciones de la empresa el diseño de un sofá. El contrato no dice nada sobre la titularidad de los diseños. El derecho sobre ese diseño corresponde:",
+  "options": [
+   "A Irene, como autora, que podrá cederlo después a la empresa.",
+   "A Mobiliario Sur, S.L., por no existir pacto en contrario.",
+   "A Irene y a la empresa en cotitularidad, por partes iguales."
+  ],
+  "correct": 1,
+  "clave": "Art. 15 LDI: el diseño creado por un empleado en el ejercicio de sus funciones o siguiendo las instrucciones del empresario corresponde al empresario, salvo pacto. No hay cotitularidad.",
+  "pagina": 95,
+  "cita": "el diseño creado por un empleado en el ejercicio de sus funciones o siguiendo las instrucciones del empresario corresponde al empresario, salvo pacto"
+ },
+ {
+  "id": "m-t3b-3.9-04",
+  "apdo": "3.9",
+  "stem": "Ropa Brisa, S.L. divulgó en la UE hace un año, sin registrarlo, el diseño de un bolso. Un competidor lanza un bolso que produce la misma impresión general, pero prueba que lo creó de forma independiente, sin conocer el de Ropa Brisa. Con base en el diseño de la UE no registrado, Ropa Brisa:",
+  "options": [
+   "Puede impedirlo, porque durante 3 años tiene el mismo derecho exclusivo que daría el registro.",
+   "Puede impedirlo, siempre que pruebe que su diseño se divulgó antes que el del competidor.",
+   "No puede impedirlo, porque el diseño no registrado solo protege frente a la copia."
+  ],
+  "correct": 2,
+  "clave": "El diseño de la UE no registrado solo da derecho a impedir la copia y no alcanza a los diseños creados de forma independiente por otro creador. El registrado, en cambio, protege incluso frente a la creación independiente.",
+  "pagina": 96,
+  "cita": "Solo derecho a impedir la copia. No alcanza a los diseños creados de forma independiente por otro creador"
+ },
+ {
+  "id": "m-t3b-3.9-05",
+  "apdo": "3.9",
+  "stem": "Demandada en España por infringir un diseño de la UE registrado, Calzados Ibérica, S.L. quiere atacar su validez mediante reconvención. ¿Ante qué órgano puede plantearla?",
+  "options": [
+   "Ante los Juzgados de lo Mercantil de Alicante, como tribunales de diseños de la UE.",
+   "Ante el Tribunal General de la UE, que conoce de ella en primera instancia.",
+   "Ante el Juzgado de lo Mercantil del domicilio del titular del diseño."
+  ],
+  "correct": 0,
+  "clave": "La nulidad del diseño de la UE registrado puede pedirse ante la propia EUIPO o por reconvención ante los tribunales de diseños de la UE, que en España son los Juzgados de lo Mercantil de Alicante. El Tribunal General solo conoce después de los recursos ante las Salas de la EUIPO.",
+  "pagina": 95,
+  "cita": "también cabe la reconvención ante los tribunales de diseños de la UE, que en España son los Juzgados de lo Mercantil de Alicante."
+ },
+ {
+  "id": "m-t4a-4.1-01",
+  "apdo": "4.1",
+  "stem": "Aceros Bilbaínos, S.A. debía pagar a un proveedor el 15 de marzo, fecha fijada en un contrato mercantil. No paga y el proveedor no le reclama nada hasta mayo. Según el art. 63 CCom, ¿desde cuándo está Aceros Bilbaínos en mora?",
+  "options": [
+   "Desde que el proveedor le interpele judicial o notarialmente.",
+   "Desde el 16 de marzo, sin necesidad de interpelación.",
+   "Desde que transcurran 10 días desde el vencimiento."
+  ],
+  "correct": 1,
+  "clave": "Art. 63 CCom: en los contratos con día señalado, la mora se produce al día siguiente del vencimiento sin interpelación (dies interpellat pro homine). La interpelación judicial o la intimación notarial solo se exigen en los contratos sin día señalado; los 10 días son el plazo del art. 62 para exigir obligaciones sin plazo.",
+  "pagina": 100,
+  "cita": "en los contratos con día señalado para su cumplimiento, la mora se produce al día siguiente del vencimiento, sin necesidad de interpelación"
+ },
+ {
+  "id": "m-t4a-4.1-02",
+  "apdo": "4.1",
+  "stem": "Conforme al art. 62 CCom, una obligación mercantil sin plazo señalado que solo produce acción ordinaria es exigible:",
+  "options": [
+   "A los 10 días de contraída.",
+   "Al día siguiente de contraída.",
+   "A los 30 días de contraída."
+  ],
+  "correct": 0,
+  "clave": "Art. 62 CCom: las obligaciones sin plazo son exigibles a los 10 días si solo producen acción ordinaria, y al día siguiente si llevan aparejada ejecución. Los 30 días son el plazo supletorio de pago de la Ley 3/2004, no el del art. 62.",
+  "pagina": 100,
+  "cita": "son exigibles a los 10 días de contraídas si solo producen acción ordinaria, y al día siguiente si llevan aparejada ejecución"
+ },
+ {
+  "id": "m-t4a-4.1-03",
+  "apdo": "4.1",
+  "stem": "Maderas del Cinca, S.L. vende tablones a Muebles Ribera, S.L., que paga con retraso. Maderas del Cinca no ha pedido nada por los gastos de cobro. Según la Ley 3/2004, ¿qué puede exigir por este concepto?",
+  "options": [
+   "Nada, porque no lo pidió expresamente al reclamar.",
+   "Solo los costes de cobro que acredite haber soportado.",
+   "Una cantidad fija de 40 €, más los costes acreditados que la superen."
+  ],
+  "correct": 2,
+  "clave": "Art. 8 Ley 3/2004: el acreedor tiene derecho a una cantidad fija de 40 € sin necesidad de petición expresa, y además a los costes de cobro debidamente acreditados que superen esa cantidad. No depende de petición previa ni se limita a lo acreditado.",
+  "pagina": 101,
+  "cita": "el acreedor tiene derecho a una cantidad fija de 40 €, sin necesidad de petición expresa, más los demás costes de cobro debidamente acreditados"
+ },
+ {
+  "id": "m-t4a-4.1-04",
+  "apdo": "4.1",
+  "stem": "En un contrato de suministro con condiciones generales, una condición particular negociada fija un plazo de entrega de 15 días, pero la condición general aplicable, más favorable para el adherente, fija 10 días. Según el art. 6 LCGC, ¿qué plazo rige?",
+  "options": [
+   "El de 15 días, porque la condición particular prevalece siempre.",
+   "El de 10 días, porque la condición general es más beneficiosa.",
+   "Ninguno: la contradicción hace nula la cláusula y se aplica el CCom."
+  ],
+  "correct": 1,
+  "clave": "Art. 6 LCGC: las condiciones particulares prevalecen sobre las generales, salvo que las generales sean más beneficiosas para el adherente. La prevalencia de la particular no es absoluta, y la contradicción no provoca nulidad: se resuelve por esta regla y, en caso de duda, contra el predisponente.",
+  "pagina": 102,
+  "cita": "prevalencia de las condiciones particulares sobre las generales, salvo que las generales sean más beneficiosas"
+ },
+ {
+  "id": "m-t4a-4.1-05",
+  "apdo": "4.1",
+  "stem": "Recambios Tajo, S.L., con sede en Toledo, compra por la plataforma web de Software Ebro, S.A., establecida en Zaragoza, una licencia para su negocio. No han pactado nada sobre el lugar de celebración. Según el art. 29 LSSI, ¿dónde se entiende celebrado el contrato?",
+  "options": [
+   "En Zaragoza, lugar en que está establecido el prestador de servicios.",
+   "En Toledo, lugar de establecimiento del adquirente.",
+   "En el lugar desde el que se envió la aceptación electrónica."
+  ],
+  "correct": 0,
+  "clave": "Art. 29 LSSI: entre empresarios, salvo pacto, el contrato se entiende celebrado en el lugar en que esté establecido el prestador de servicios. La residencia habitual del adquirente solo rige cuando este es consumidor.",
+  "pagina": 103,
+  "cita": "entre empresarios: salvo pacto, el lugar en que esté establecido el prestador de servicios."
+ },
+ {
+  "id": "m-t4a-4.2-01",
+  "apdo": "4.2",
+  "stem": "Ferretería Lozano, S.L. compra para revender un lote de taladros. Dos meses después de la entrega descubre un defecto interno que no era apreciable al recibirlos y reclama al vendedor por la vía del art. 342 CCom. ¿Prosperará la reclamación?",
+  "options": [
+   "Sí, porque los vicios ocultos pueden reclamarse en 6 meses.",
+   "Sí, porque dispone de un plazo razonable de hasta 2 años.",
+   "No, porque debía reclamar en los 30 días siguientes a la entrega."
+  ],
+  "correct": 2,
+  "clave": "Art. 342 CCom: en la compraventa mercantil, los vicios internos u ocultos deben reclamarse dentro de los 30 días siguientes a la entrega; pasado ese plazo se pierde toda acción. No hay un plazo de 6 meses, y el plazo razonable con el tope de 2 años es el de la CISG.",
+  "pagina": 105,
+  "cita": "el comprador debe reclamar dentro de los 30 días siguientes a la entrega. Pasado ese plazo, pierde toda acción contra el vendedor."
+ },
+ {
+  "id": "m-t4a-4.2-02",
+  "apdo": "4.2",
+  "stem": "En una compraventa mercantil de mercancías entregadas embaladas, ¿de qué plazo dispone el comprador, desde la recepción, para reclamar por falta de cantidad o defecto de calidad (art. 336 CCom)?",
+  "options": [
+   "De 4 días.",
+   "De 24 horas.",
+   "De 30 días."
+  ],
+  "correct": 0,
+  "clave": "Art. 336 CCom: si las mercancías se entregaron enfardadas o embaladas, el comprador tiene 4 días desde la recepción para reclamar por falta de cantidad o defecto de calidad, salvo caso fortuito o vicio propio. Las 24 horas son el plazo supletorio de entrega (art. 337) y los 30 días, el de los vicios ocultos (art. 342).",
+  "pagina": 105,
+  "cita": "tiene 4 días desde la recepción para reclamar por falta de cantidad o defecto de calidad (art. 336)"
+ },
+ {
+  "id": "m-t4a-4.2-03",
+  "apdo": "4.2",
+  "stem": "Distribuciones Arlanza, S.L. compra para revender 500 cajas de aceite sin pactar plazo de entrega. Según el art. 337 CCom, ¿cuándo debe el vendedor entregarlas?",
+  "options": [
+   "Cuando el comprador lo requiera, en un plazo razonable.",
+   "Dentro de las 24 horas siguientes al contrato.",
+   "Dentro de los 10 días siguientes al contrato."
+  ],
+  "correct": 1,
+  "clave": "Art. 337 CCom: la entrega debe hacerse en el plazo pactado o, si no se pactó, dentro de las 24 horas siguientes al contrato. Los 10 días corresponden a la exigibilidad de las obligaciones sin plazo del art. 62, que aquí cede ante la regla especial.",
+  "pagina": 105,
+  "cita": "debe hacerse en el plazo pactado o, si no se pactó, dentro de las 24 horas siguientes al contrato (art. 337)"
+ },
+ {
+  "id": "m-t4a-4.2-04",
+  "apdo": "4.2",
+  "stem": "Granos del Duero, S.A. vende a una harinera 20 toneladas de trigo a granel, sin identificar con marcas ni separar del resto de su almacén. Antes de pesarlas, una inundación fortuita destruye el almacén. ¿Quién soporta la pérdida?",
+  "options": [
+   "La harinera, porque el contrato ya estaba perfeccionado.",
+   "Ambas partes por mitad, al tratarse de caso fortuito.",
+   "Granos del Duero, porque la venta se hizo por peso y la cosa no estaba especificada."
+  ],
+  "correct": 2,
+  "clave": "Art. 334 CCom: el riesgo sigue siendo del vendedor si la venta se hizo por número, peso o medida o si la cosa no está especificada con marcas o señales. La regla del art. 333 (riesgo del comprador una vez puestas las mercancías a su disposición) no se aplica aquí, y la ley no reparte la pérdida.",
+  "pagina": 106,
+  "cita": "el riesgo sigue siendo del vendedor si la venta se hizo por número, peso o medida, o si la cosa no está especificada con marcas o señales"
+ },
+ {
+  "id": "m-t4a-4.2-05",
+  "apdo": "4.2",
+  "stem": "Cerámicas Onda, S.A. vende azulejos a un importador de Boston en condiciones «CIF Boston, Incoterms® 2020». El buque sufre una tormenta en alta mar y la mercancía se daña. ¿Quién soporta el riesgo?",
+  "options": [
+   "El vendedor, porque paga el flete y el seguro hasta Boston.",
+   "El comprador, porque el riesgo pasó con la mercancía a bordo en el puerto de embarque.",
+   "El vendedor, porque el riesgo no pasa hasta la descarga en destino."
+  ],
+  "correct": 1,
+  "clave": "En los términos «C» (CPT, CIP, CFR, CIF) el riesgo se transmite en origen, aunque el vendedor pague el transporte hasta destino: en CIF pasa con la mercancía a bordo en el puerto de embarque. Pagar flete y seguro no traslada el riesgo; la entrega en destino es propia de los términos «D».",
+  "pagina": 110,
+  "cita": "el riesgo se transmite en origen, pero el vendedor paga el transporte hasta destino: el punto de riesgo y el punto de gastos no coinciden."
+ },
+ {
+  "id": "m-t4a-4.3-01",
+  "apdo": "4.3",
+  "stem": "Vinos Rioja Alta, S.A. encarga a Tomás, comisionista, la venta de un lote de vino. Tomás lo vende en su propio nombre a Hostelería Getafe, S.L., que no paga. ¿Puede Vinos Rioja Alta reclamar directamente el precio a Hostelería Getafe?",
+  "options": [
+   "No: el comisionista queda obligado con el tercero, y el comitente no tiene acción frente a este.",
+   "Sí, porque el comisionista actúa siempre por cuenta del comitente.",
+   "Sí, pero solo si Tomás había cobrado una comisión de garantía."
+  ],
+  "correct": 0,
+  "clave": "Art. 246 CCom: en la comisión indirecta (en nombre propio) el comisionista queda obligado directamente con el tercero y el comitente no tiene acción frente a este, ni este frente al comitente. Que actúe por cuenta ajena no cambia esa relación externa; la comisión de garantía (art. 272) solo hace al comisionista asumir la insolvencia del tercero.",
+  "pagina": 112,
+  "cita": "queda obligado directamente con el tercero, y el comitente no tiene acción frente a este, ni este frente al comitente (art. 246)"
+ },
+ {
+  "id": "m-t4a-4.3-02",
+  "apdo": "4.3",
+  "stem": "Lucía Ferrer fue agente de Cosméticos Albor, S.L. durante 18 meses. El contrato incluía, por escrito, un pacto de no competencia para después de su extinción. ¿Cuál es su duración máxima según el art. 20 LCA?",
+  "options": [
+   "2 años desde la extinción.",
+   "1 año desde la extinción.",
+   "6 meses desde la extinción."
+  ],
+  "correct": 1,
+  "clave": "Art. 20 LCA: el pacto de limitación de la competencia debe constar por escrito y dura como máximo 2 años desde la extinción, o 1 año si el contrato duró menos de 2. Como duró 18 meses, el máximo es 1 año; los 6 meses son el tope del preaviso del art. 25.",
+  "pagina": 113,
+  "cita": "duración máxima de 2 años desde la extinción, o de 1 año si el contrato duró menos de 2"
+ },
+ {
+  "id": "m-t4a-4.3-03",
+  "apdo": "4.3",
+  "stem": "Textiles Bermeo, S.A. quiere poner fin al contrato de agencia por tiempo indefinido que la une con Andrés Soler desde hace 4 años, sin que este haya incumplido. Si no se ha pactado otra cosa, ¿qué preaviso por escrito debe darle?",
+  "options": [
+   "1 mes, cualquiera que sea la duración.",
+   "6 meses, por ser el máximo legal.",
+   "4 meses, a razón de 1 mes por año de vigencia."
+  ],
+  "correct": 2,
+  "clave": "Art. 25 LCA: en el contrato indefinido, el preaviso es de 1 mes por cada año de vigencia, con un máximo de 6 meses; si dura menos de un año, 1 mes. Con 4 años de vigencia corresponden 4 meses; los 6 meses son solo el tope.",
+  "pagina": 114,
+  "cita": "1 mes por cada año de vigencia; con un máximo de 6 meses; si el contrato dura menos de un año, el preaviso es de 1 mes."
+ },
+ {
+  "id": "m-t4a-4.3-04",
+  "apdo": "4.3",
+  "stem": "El contrato de agencia de Rosa Vidal con Lácteos Pasiego, S.A. se extingue el 1 de marzo. El 20 de abril Lácteos Pasiego cierra un pedido que se debe principalmente a las gestiones de Rosa durante la vigencia. ¿Tiene Rosa derecho a comisión?",
+  "options": [
+   "No, porque el acto se concluyó después de la extinción.",
+   "Sí, porque se concluyó dentro de los 3 meses siguientes a la extinción.",
+   "Sí, pero solo si tenía exclusiva sobre esa zona."
+  ],
+  "correct": 1,
+  "clave": "Art. 13 LCA: el agente tiene derecho a comisión por actos concluidos tras la extinción si se deben principalmente a su actividad durante la vigencia y se concluyen dentro de los 3 meses siguientes. La exclusiva de zona es un criterio del art. 12 para actos concluidos durante la vigencia.",
+  "pagina": 113,
+  "cita": "se devenga si el acto se debe principalmente a la actividad del agente durante la vigencia y se concluye dentro de los 3 meses siguientes a la extinción"
+ },
+ {
+  "id": "m-t4a-4.3-05",
+  "apdo": "4.3",
+  "stem": "Tras diez años como agente de Calzados Elda, S.L., Javier Ruiz, que ha creado una clientela importante, decide denunciar el contrato porque ha recibido una oferta mejor de otro empresario. ¿Tiene derecho a la indemnización por clientela?",
+  "options": [
+   "Sí, porque la clientela que aportó sigue beneficiando al empresario.",
+   "Sí, limitada a la media anual de remuneraciones de los últimos 5 años.",
+   "No, porque la denuncia del agente no se funda en causas imputables al empresario ni en su edad, invalidez o enfermedad."
+  ],
+  "correct": 2,
+  "clave": "Art. 30 LCA: no hay indemnización por clientela ni por inversiones cuando el agente denuncia el contrato, salvo que se funde en circunstancias imputables al empresario o en la edad, invalidez o enfermedad del agente. Aportar clientela no basta; la media de 5 años es solo el tope de cuantía cuando hay derecho.",
+  "pagina": 114,
+  "cita": "cuando el agente denuncia el contrato, salvo que la denuncia se funde en circunstancias imputables al empresario o en la edad, invalidez o enfermedad del agente"
+ },
+ {
+  "id": "m-t4a-4.3-06",
+  "apdo": "4.3",
+  "stem": "Electrodomésticos Sur, S.L., distribuidora de un fabricante durante años, reclama indemnización por clientela tras la extinción del contrato. Según la STS 2580/2023, ¿sobre qué base se calcula, tomando como orientación el art. 28 LCA?",
+  "options": [
+   "Sobre el margen bruto de reventa del distribuidor.",
+   "Sobre las comisiones que habría cobrado como agente.",
+   "Sobre los beneficios netos del distribuidor (margen neto)."
+  ],
+  "correct": 2,
+  "clave": "STS 2580/2023: en la distribución, la indemnización por clientela se calcula con el art. 28 LCA como criterio orientador, pero sobre los beneficios netos del distribuidor, no sobre el margen bruto. El distribuidor no cobra comisiones: su remuneración es el margen de reventa.",
+  "pagina": 116,
+  "cita": "pero sobre los beneficios netos del distribuidor (el margen neto), no sobre el margen bruto"
+ },
+ {
+  "id": "m-t4a-4.3-07",
+  "apdo": "4.3",
+  "stem": "Pastelerías Dulcinea, S.L., franquiciadora, va a firmar un contrato de franquicia con Marta Gil. ¿Con qué antelación mínima debe entregarle por escrito la información precontractual?",
+  "options": [
+   "20 días hábiles antes de la firma o del pago de cualquier cantidad.",
+   "14 días naturales antes de la firma del contrato.",
+   "1 mes antes de la inscripción en el Registro de Franquiciadores."
+  ],
+  "correct": 0,
+  "clave": "Art. 62 Ley 7/1996 y RD 201/2010: el franquiciador debe entregar por escrito la información precontractual al menos 20 días hábiles antes de la firma o del pago de cualquier cantidad. Los 14 días naturales son el desistimiento del consumidor en ventas a distancia, y el Registro de Franquiciadores es meramente informativo desde la Ley 20/2013.",
+  "pagina": 117,
+  "cita": "al menos 20 días hábiles antes de la firma o del pago de cualquier cantidad."
+ },
+ {
+  "id": "m-t4b-4.4-01",
+  "apdo": "4.4",
+  "stem": "Frutas Vega, S.L. encarga por teléfono a Transportes Duero, S.A. el traslado de diez palés de Murcia a Valladolid. Ninguna de las dos partes pide que se extienda carta de porte. Tras la entrega surge una discusión sobre el precio. ¿Qué afirmación es correcta?",
+  "options": [
+   "El contrato es nulo, porque la carta de porte es requisito de validez del transporte.",
+   "El contrato es válido: es consensual y la carta de porte solo tiene efectos probatorios.",
+   "El contrato es válido solo si el porteador emitió después el talón de transporte."
+  ],
+  "correct": 1,
+  "clave": "El contrato de transporte de la LCTTM es consensual. La carta de porte (arts. 10-15) la puede exigir cualquiera de las partes y hace prueba de la celebración y del contenido del contrato, pero no es requisito de validez. Tampoco lo es el talón, que es solo un resguardo de recepción.",
+  "pagina": 118,
+  "cita": "no es un requisito de validez del contrato, que es consensual;"
+ },
+ {
+  "id": "m-t4b-4.4-02",
+  "apdo": "4.4",
+  "stem": "Cerámicas Alba, S.L. contrata con Logística Centro, S.L. un transporte a Bilbao. Logística Centro no tiene camiones y encarga la ejecución a un autónomo, que vuelca y daña la carga. ¿Quién responde frente a Cerámicas Alba de la totalidad del transporte?",
+  "options": [
+   "Logística Centro, como porteador contractual, aunque no haya ejecutado el transporte.",
+   "Solo el autónomo, como porteador efectivo, por ser quien causó el daño.",
+   "Nadie, salvo que Cerámicas Alba hubiera contratado directamente con el autónomo."
+  ],
+  "correct": 0,
+  "clave": "El porteador contractual (quien contrata con el cargador, aunque no ejecute) responde frente al cargador de la totalidad del transporte. El porteador efectivo responde además por la parte que ejecuta, mediante la acción directa del art. 6 LCTTM: no es el único responsable ni hace falta contratar con él.",
+  "pagina": 117,
+  "cita": "El porteador contractual responde frente al cargador de la totalidad del transporte."
+ },
+ {
+  "id": "m-t4b-4.4-03",
+  "apdo": "4.4",
+  "stem": "Electrodomésticos Sur, S.A. recibe un envío en apariencia perfecto. Al desembalarlo descubre que varias lavadoras tienen el tambor roto por un golpe. Según el art. 60 LCTTM, ¿en qué plazo debe formular sus reservas por estos daños no aparentes?",
+  "options": [
+   "Dentro de los 21 días siguientes a la entrega.",
+   "Dentro de los 30 días naturales siguientes a la entrega.",
+   "Dentro de los 7 días hábiles siguientes a la entrega."
+  ],
+  "correct": 2,
+  "clave": "Art. 60 LCTTM: los daños aparentes se reservan en el momento de la entrega; los no aparentes, dentro de los 7 días hábiles siguientes; el retraso, dentro de los 21 días siguientes. Sin reservas se presume que la mercancía se entregó como describe la carta de porte.",
+  "pagina": 121,
+  "cita": "daños no aparentes: dentro de los 7 días hábiles siguientes a la entrega;"
+ },
+ {
+  "id": "m-t4b-4.4-04",
+  "apdo": "4.4",
+  "stem": "Un cargador reclama a su porteador 9.000 € por averías en la mercancía. El contrato nada dice sobre arbitraje ni sobre tribunales. Según el art. 38 LOTT, ¿qué ocurre con la controversia?",
+  "options": [
+   "Se presume la sumisión a la Junta Arbitral del Transporte, al no superar 15.000 €.",
+   "Debe acudirse a los tribunales, porque el arbitraje exige pacto expreso de sumisión.",
+   "Se presume la sumisión a la Junta Arbitral solo si la cuantía supera 15.000 €."
+  ],
+  "correct": 0,
+  "clave": "Art. 38 LOTT: se presume la sumisión al arbitraje de la Junta Arbitral del Transporte en las controversias de cuantía no superior a 15.000 €, salvo pacto expreso en contrario. Lo que hace falta es pacto para excluirla, no para someterse; y la presunción opera por debajo del umbral, no por encima.",
+  "pagina": 121,
+  "cita": "se presume la sumisión al arbitraje de la Junta en las controversias de cuantía no superior a 15.000 €, salvo pacto expreso en contrario."
+ },
+ {
+  "id": "m-t4b-4.5-01",
+  "apdo": "4.5",
+  "stem": "Muebles Rivera, S.L. lleva al descuento un efecto de 20.000 € contra su cliente Decor Hogar, S.A. El banco le anticipa el importe, deducidos intereses y comisiones. Al vencimiento, Decor Hogar no paga. ¿Qué ocurre?",
+  "options": [
+   "El banco asume la pérdida, porque adquirió el crédito al anticiparlo.",
+   "Muebles Rivera debe reembolsar el importe al banco, porque la cesión es salvo buen fin.",
+   "El banco solo puede dirigirse contra Decor Hogar, nunca contra Muebles Rivera."
+  ],
+  "correct": 1,
+  "clave": "En el descuento, el cliente cede al banco un crédito no vencido contra un tercero, pero la cesión es «salvo buen fin»: si el tercero no paga a su vencimiento, el cliente debe reembolsar el importe al banco. El banco no asume el riesgo de impago (a diferencia del factoring sin recurso).",
+  "pagina": 122,
+  "cita": "si el tercero no paga a su vencimiento, el cliente debe reembolsar el importe al banco."
+ },
+ {
+  "id": "m-t4b-4.5-02",
+  "apdo": "4.5",
+  "stem": "Talleres Ebro, S.L. firma con su banco una póliza de apertura de crédito con un límite de 100.000 € por un año. Durante ese año solo dispone de 30.000 €. ¿Qué debe pagar, en principio?",
+  "options": [
+   "Intereses sobre los 100.000 € del límite, dispuestos o no.",
+   "Intereses solo sobre los 30.000 €, sin ningún otro coste por lo no dispuesto.",
+   "Intereses sobre los 30.000 € y una comisión de disponibilidad sobre los 70.000 € restantes."
+  ],
+  "correct": 2,
+  "clave": "En la apertura de crédito el acreditado paga intereses solo por lo dispuesto, más una comisión de disponibilidad sobre lo no dispuesto. La póliza intervenida por notario es título ejecutivo (art. 517.2.5.º LEC).",
+  "pagina": 122,
+  "cita": "paga intereses solo por lo dispuesto, más una comisión de disponibilidad sobre lo no dispuesto."
+ },
+ {
+  "id": "m-t4b-4.5-03",
+  "apdo": "4.5",
+  "stem": "Textiles Norte, S.A. cede a un factor, en factoring sin recurso, una factura de 40.000 € contra un cliente. Después se descubre que la factura correspondía a un pedido que nunca llegó a existir. ¿Quién soporta el riesgo?",
+  "options": [
+   "Textiles Norte, porque el factor sin recurso asume la insolvencia, no la inexistencia del crédito.",
+   "El factor, porque en el factoring sin recurso asume cualquier riesgo de impago.",
+   "El cliente deudor, que debe pagar la factura aunque no haya recibido el pedido."
+  ],
+  "correct": 0,
+  "clave": "En el factoring sin recurso (non-recourse) el factor asume la insolvencia del deudor cedido, pero no la falta de existencia o legitimidad del crédito, que sigue respondiendo el cedente. En el factoring con recurso el riesgo de insolvencia también queda en el cedente.",
+  "pagina": 122,
+  "cita": "el factor asume la insolvencia, aunque no la falta de existencia o legitimidad del crédito;"
+ },
+ {
+  "id": "m-t4b-4.5-04",
+  "apdo": "4.5",
+  "stem": "A Lorena le roban la tarjeta bancaria. Antes de que notifique la sustracción al banco, el ladrón realiza compras por 400 €. No ha habido fraude ni negligencia grave por parte de Lorena. Según el RDL 19/2018, ¿cuánto soporta ella?",
+  "options": [
+   "Los 400 €, porque las operaciones se hicieron antes de la notificación.",
+   "Hasta 50 €; el resto corresponde al proveedor de servicios de pago.",
+   "Nada en ningún caso, porque se trata de operaciones no autorizadas."
+  ],
+  "correct": 1,
+  "clave": "RDL 19/2018 (PSD2): hasta la notificación de la pérdida o sustracción, el usuario soporta las pérdidas hasta 50 €, salvo fraude o negligencia grave; después de notificar, no soporta ninguna. No las soporta todas, pero tampoco queda totalmente indemne antes de notificar.",
+  "pagina": 124,
+  "cita": "Hasta la notificación, soporta las pérdidas hasta 50 €, salvo fraude o negligencia grave."
+ },
+ {
+  "id": "m-t4b-4.6-01",
+  "apdo": "4.6",
+  "stem": "Gonzalo sufre un incendio en su nave asegurada y no lo comunica a la aseguradora hasta tres semanas después. La póliza no amplía el plazo legal y la aseguradora no supo del siniestro por otro medio. ¿Qué consecuencia tiene el retraso?",
+  "options": [
+   "Gonzalo pierde automáticamente el derecho a la indemnización.",
+   "Ninguna, porque el plazo de comunicación es de un mes desde el siniestro.",
+   "La aseguradora puede reclamarle los daños y perjuicios causados por la falta de declaración."
+  ],
+  "correct": 2,
+  "clave": "Art. 16 LCS: el siniestro debe comunicarse dentro de los 7 días siguientes a conocerlo, salvo pacto de un plazo más amplio. Si no se hace, el asegurador puede reclamar los daños y perjuicios causados por la falta de declaración (salvo que lo conociera por otro medio), pero el asegurado no pierde por ello el derecho a la indemnización.",
+  "pagina": 126,
+  "cita": "Si no lo hacen, el asegurador puede reclamar los daños y perjuicios causados por la falta"
+ },
+ {
+  "id": "m-t4b-4.6-02",
+  "apdo": "4.6",
+  "stem": "Construcciones Pardo, S.L. contrata un seguro de daños y, por descuido propio, no paga la primera prima. Dos semanas después se produce el siniestro, sin que la póliza diga nada sobre esta situación. ¿Qué ocurre?",
+  "options": [
+   "El asegurador queda liberado de su obligación, salvo pacto en contrario.",
+   "La cobertura está suspendida solo si ha pasado un mes desde el vencimiento.",
+   "El asegurador debe pagar, descontando de la indemnización la prima debida."
+  ],
+  "correct": 0,
+  "clave": "Art. 15 LCS: si la primera prima o prima única no se ha pagado por culpa del tomador, el asegurador puede resolver o exigir el pago, y si no se ha pagado antes del siniestro queda liberado, salvo pacto en contrario. La suspensión al mes del vencimiento es la regla de las primas siguientes, no de la primera.",
+  "pagina": 125,
+  "cita": "Si no ha sido pagada antes del siniestro, el asegurador queda liberado, salvo pacto en contrario."
+ },
+ {
+  "id": "m-t4b-4.6-03",
+  "apdo": "4.6",
+  "stem": "La aseguradora de Inés no ha pagado ni consignado la indemnización de un siniestro ocurrido hace ocho meses, sin causa que lo justifique. Según el art. 20 LCS, ¿qué interés de demora se devenga en este momento?",
+  "options": [
+   "El interés legal del dinero incrementado en dos puntos.",
+   "El interés legal del dinero incrementado en un 50 %.",
+   "Un interés que no puede ser inferior al 20 % anual."
+  ],
+  "correct": 1,
+  "clave": "Art. 20 LCS: hay mora si el asegurador no paga ni consigna en los 3 meses siguientes al siniestro (o el importe mínimo en 40 días). El interés es el legal del dinero incrementado en un 50 %; el mínimo del 20 % anual solo opera transcurridos 2 años desde el siniestro, y aquí han pasado ocho meses.",
+  "pagina": 126,
+  "cita": "interés de demora: el interés legal del dinero incrementado en un 50 %;"
+ },
+ {
+  "id": "m-t4b-4.6-04",
+  "apdo": "4.6",
+  "stem": "Bodegas Lara, S.A. asegura su almacén, valorado en 200.000 €, por una suma de 100.000 €. Un incendio causa daños por 50.000 €. Si la póliza no contiene pacto en contrario, ¿cuánto debe indemnizar el asegurador?",
+  "options": [
+   "50.000 €, porque el daño no supera la suma asegurada.",
+   "Nada, porque el infraseguro deja el contrato sin efecto.",
+   "25.000 €, por aplicación de la regla proporcional."
+  ],
+  "correct": 2,
+  "clave": "Infraseguro (art. 30 LCS): si la suma asegurada es inferior al valor del interés, el asegurador indemniza en la proporción en que la suma cubre el valor, salvo pacto en contrario. La suma cubre la mitad del valor (100.000/200.000), luego paga la mitad del daño: 25.000 €.",
+  "pagina": 127,
+  "cita": "se aplica la regla proporcional: el asegurador indemniza en la proporción en que la suma cubre el valor"
+ },
+ {
+  "id": "m-t4b-4.6-05",
+  "apdo": "4.6",
+  "stem": "Un seguro anual con prórroga tácita vence el 31 de diciembre. Según el art. 22 LCS, ¿con qué antelación mínima debe notificar por escrito su oposición a la prórroga cada una de las partes?",
+  "options": [
+   "Dos meses el tomador y un mes el asegurador.",
+   "Un mes el tomador y dos meses el asegurador.",
+   "Un mes cualquiera de las partes."
+  ],
+  "correct": 1,
+  "clave": "Art. 22 LCS: la duración no puede exceder de 10 años y cabe la prórroga tácita por períodos no superiores a un año. Para oponerse hace falta notificación escrita con al menos un mes de antelación si es el tomador y dos meses si es el asegurador.",
+  "pagina": 126,
+  "cita": "notificación escrita con al menos un mes de antelación si es el tomador, y dos meses si es el asegurador."
+ },
+ {
+  "id": "m-t4b-4.7-01",
+  "apdo": "4.7",
+  "stem": "Para garantizar un suministro entre dos empresas, Rafael se compromete verbalmente, ante testigos, a responder si el comprador no paga. No se firma ningún documento. Según el art. 440 CCom, ¿qué valor tiene esa fianza mercantil?",
+  "options": [
+   "Ninguno: la fianza mercantil debe constar en documento para tener valor y efecto.",
+   "Es válida, porque la presencia de testigos suple la falta de forma escrita.",
+   "Es válida, pero solo si Rafael tiene la condición de comerciante."
+  ],
+  "correct": 0,
+  "clave": "La fianza mercantil (la que asegura un contrato mercantil, aunque el fiador no sea comerciante, art. 439) debe constar por escrito: sin documento no tiene valor ni efecto (art. 440 CCom). Los testigos no suplen la forma y la condición de comerciante del fiador es irrelevante.",
+  "pagina": 129,
+  "cita": "debe constar en documento, sin lo cual no tiene valor ni efecto (art. 440);"
+ },
+ {
+  "id": "m-t4b-4.7-02",
+  "apdo": "4.7",
+  "stem": "Banco Meseta emite una garantía a primer requerimiento a favor de Obras Atlántico, S.A. para asegurar la ejecución de una obra por Montajes Sierra, S.L. Obras Atlántico reclama el pago y el banco quiere oponer que la obra se terminó con retraso por culpa de la propia Obras Atlántico. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque como garante accesorio puede oponer todas las excepciones del deudor.",
+   "No, porque no puede oponer las excepciones del contrato garantizado, salvo fraude o abuso manifiesto.",
+   "Sí, siempre que Obras Atlántico no haya acreditado antes el incumplimiento."
+  ],
+  "correct": 1,
+  "clave": "La garantía a primer requerimiento es autónoma y no accesoria: el garante paga a la primera solicitud sin poder oponer las excepciones de la relación subyacente. Su único límite es la reclamación manifiestamente abusiva o fraudulenta. Exigir que se acredite el incumplimiento es propio de los avales documentales.",
+  "pagina": 129,
+  "cita": "se obliga a pagar al beneficiario a su primera solicitud, sin poder oponer las excepciones derivadas del contrato garantizado"
+ },
+ {
+  "id": "m-t5-5.1-01",
+  "apdo": "5.1",
+  "stem": "Tras la reforma de la Ley 16/2022, ¿en qué Libro del Texto Refundido de la Ley Concursal se regulan la comunicación de apertura de negociaciones y los planes de reestructuración?",
+  "options": [
+   "En el Libro I, junto al concurso de acreedores.",
+   "En el Libro II, dedicado al Derecho preconcursal.",
+   "En el Libro IV, junto a las normas de Derecho internacional privado."
+  ],
+  "correct": 1,
+  "clave": "El TRLC se estructura así: Libro I, concurso de acreedores; Libro II, Derecho preconcursal (comunicación de negociaciones y planes de reestructuración); Libro III, procedimiento especial de microempresas; Libro IV, Derecho internacional privado.",
+  "pagina": 133,
+  "cita": "Libro II: el Derecho preconcursal, con la comunicación de negociaciones y los planes de"
+ },
+ {
+  "id": "m-t5-5.1-02",
+  "apdo": "5.1",
+  "stem": "El administrador de Lácteos Ribera, S.L. prevé que en los 3 meses siguientes la sociedad no podrá cumplir regular y puntualmente sus obligaciones, aunque hoy todavía las atiende. ¿Qué situación es y qué consecuencias tiene?",
+  "options": [
+   "Insolvencia inminente: puede pedir el concurso voluntario o acudir al preconcurso, pero no tiene deber de solicitarlo.",
+   "Insolvencia actual: debe solicitar el concurso dentro de los 2 meses siguientes.",
+   "Probabilidad de insolvencia: solo puede acudir al preconcurso, y no cabe solicitar el concurso."
+  ],
+  "correct": 0,
+  "clave": "La insolvencia inminente (art. 2.3 TRLC) es prever que en los 3 meses siguientes no se podrán cumplir regular y puntualmente las obligaciones. Permite el preconcurso o el concurso voluntario (solo a instancia del deudor), sin deber de solicitarlo. El deber de 2 meses nace con la insolvencia actual; la probabilidad de insolvencia mira a los próximos 2 años.",
+  "pagina": 133,
+  "cita": "Preconcurso o concurso voluntario (solo a instancia del deudor). No hay deber de solicitarlo"
+ },
+ {
+  "id": "m-t5-5.2-01",
+  "apdo": "5.2",
+  "stem": "Gráficas Duero, S.A. comunicó al juzgado el inicio de negociaciones con sus acreedores para alcanzar un plan de reestructuración. Un mes después, un proveedor impagado presenta solicitud de concurso necesario contra ella. ¿Qué ocurrirá con esa solicitud?",
+  "options": [
+   "Se admitirá a trámite si el proveedor representa más del 50 % del pasivo.",
+   "Se admitirá, pero su tramitación quedará en suspenso hasta que pase un año.",
+   "No se admitirá mientras dure el plazo de 3 meses de protección de la comunicación."
+  ],
+  "correct": 2,
+  "clave": "Durante los 3 meses siguientes a la comunicación de negociaciones no se admiten solicitudes de concurso necesario (art. 610 TRLC). El 50 % del pasivo es la mayoría de acreedores que puede pedir la prórroga de otros 3 meses (art. 607); el año es el plazo para hacer una nueva comunicación (art. 609).",
+  "pagina": 135,
+  "cita": "sobre el concurso: durante esos 3 meses no se admiten solicitudes de concurso necesario (art. 610)"
+ },
+ {
+  "id": "m-t5-5.2-02",
+  "apdo": "5.2",
+  "stem": "En el plan de reestructuración de Hierros del Norte, S.L., los créditos con garantía real forman una clase propia. ¿Qué mayoría del pasivo de esa clase se necesita para que la clase apruebe el plan?",
+  "options": [
+   "Más de 2/3 del pasivo de la clase.",
+   "3/4 del pasivo de la clase.",
+   "La mayoría simple del pasivo de la clase."
+  ],
+  "correct": 1,
+  "clave": "Según el art. 629 TRLC, cada clase aprueba el plan con más de 2/3 de su pasivo, pero la clase de créditos con garantía real necesita 3/4. La mayoría simple aparece en el arrastre entre clases, referida al número de clases, no al pasivo de una clase.",
+  "pagina": 135,
+  "cita": "cada clase lo aprueba con más de 2/3 del pasivo de la clase; en la clase de garantía real, con 3/4."
+ },
+ {
+  "id": "m-t5-5.3-01",
+  "apdo": "5.3",
+  "stem": "Inversiones Ébano, S.L. compró hace 4 meses, mediante cesión, un crédito ya vencido contra Muebles Alcor, S.A., que está en insolvencia actual. Inversiones Ébano quiere solicitar el concurso necesario de Muebles Alcor. ¿Está legitimada?",
+  "options": [
+   "No, porque adquirió el crédito vencido, inter vivos y a título singular, en los 6 meses anteriores.",
+   "Sí, porque cualquier acreedor está legitimado para pedir el concurso necesario.",
+   "Sí, siempre que funde la solicitud en alguno de los hechos reveladores de la insolvencia."
+  ],
+  "correct": 0,
+  "clave": "El art. 3.2 TRLC niega legitimación al acreedor que, en los 6 meses anteriores, adquirió el crédito por actos inter vivos y a título singular después de su vencimiento. Ni la regla general de legitimación de los acreedores ni la alegación de un hecho revelador salvan esa exclusión.",
+  "pagina": 137,
+  "cita": "dentro de los 6 meses anteriores, haya adquirido el crédito por actos inter vivos y a título singular después de su vencimiento"
+ },
+ {
+  "id": "m-t5-5.3-02",
+  "apdo": "5.3",
+  "stem": "El administrador único de Construcciones Lera, S.L. conoció el 1 de marzo que la sociedad no podía cumplir regularmente sus obligaciones exigibles. ¿Hasta cuándo tiene para solicitar el concurso sin incumplir el deber legal?",
+  "options": [
+   "Hasta el 1 de abril, porque dispone de 1 mes.",
+   "Hasta el 1 de junio, porque dispone de 3 meses.",
+   "Hasta el 1 de mayo, porque dispone de 2 meses."
+  ],
+  "correct": 2,
+  "clave": "El art. 5 TRLC obliga al deudor a solicitar el concurso dentro de los 2 meses siguientes a la fecha en que conoció o debió conocer su insolvencia actual. Incumplirlo es presunción de culpabilidad (art. 444) y, en las sociedades de capital, genera responsabilidad de los administradores por las deudas posteriores.",
+  "pagina": 137,
+  "cita": "El deudor debe solicitar el concurso dentro de los 2 meses siguientes a la fecha en que conoció o debió conocer su insolvencia actual."
+ },
+ {
+  "id": "m-t5-5.3-03",
+  "apdo": "5.3",
+  "stem": "Cítricos Turia, S.L., que administra sus intereses desde Valencia, trasladó su domicilio social a Madrid 4 meses antes de solicitar su propio concurso. ¿Qué juzgado es territorialmente competente?",
+  "options": [
+   "El Juzgado de lo Mercantil de Madrid, porque el COMI se presume en el domicilio social.",
+   "El Juzgado de lo Mercantil de Valencia, porque el cambio de domicilio en los 6 meses anteriores es ineficaz.",
+   "El de Primera Instancia de Valencia, porque el deudor solicita su propio concurso."
+  ],
+  "correct": 1,
+  "clave": "Es competente el juez del lugar del centro de intereses principales (arts. 44-45 TRLC). En las personas jurídicas se presume que es el domicilio social, pero es ineficaz el cambio de domicilio hecho en los 6 meses anteriores a la solicitud. La competencia objetiva es siempre del Juzgado de lo Mercantil.",
+  "pagina": 138,
+  "cita": "En las personas jurídicas se presume que el COMI es el domicilio social, pero es ineficaz el cambio de domicilio realizado en los 6 meses anteriores a la solicitud."
+ },
+ {
+  "id": "m-t5-5.4-01",
+  "apdo": "5.4",
+  "stem": "Muebles Alcor, S.A. ha sido declarada en concurso voluntario y el auto no dice nada especial sobre las facultades patrimoniales de la deudora. ¿Cuál es su situación?",
+  "options": [
+   "Queda sustituida por la administración concursal en la administración y disposición de su patrimonio.",
+   "Conserva plenamente sus facultades hasta que se abra la fase de liquidación.",
+   "Conserva sus facultades, pero sus actos requieren la autorización o conformidad de la administración concursal."
+  ],
+  "correct": 2,
+  "clave": "En el concurso voluntario la regla es la intervención (art. 106 TRLC): el deudor conserva la administración y disposición, sometida a autorización o conformidad de la administración concursal. La suspensión (sustitución) es la regla del concurso necesario y se produce siempre con la apertura de la liquidación (art. 413).",
+  "pagina": 140,
+  "cita": "concurso voluntario: intervención. El deudor conserva la administración y disposición de su patrimonio, pero sus actos requieren la autorización o conformidad de la administración concursal"
+ },
+ {
+  "id": "m-t5-5.4-02",
+  "apdo": "5.4",
+  "stem": "Tras la declaración de su concurso voluntario con intervención de facultades, Paula Ruiz, empresaria individual, vende una furgoneta de su negocio sin autorización ni conformidad de la administración concursal. ¿Qué régimen tiene esa venta?",
+  "options": [
+   "Es nula de pleno derecho y no cabe convalidarla.",
+   "Es anulable a instancia de la administración concursal.",
+   "Es válida, aunque podrá rescindirse si perjudica a la masa."
+  ],
+  "correct": 1,
+  "clave": "Los actos realizados en contra de la limitación de facultades son anulables a instancia de la administración concursal (art. 109 TRLC) y no pueden inscribirse en los registros mientras no se convaliden o confirmen. No son nulos de pleno derecho, y la rescisión concursal se refiere a actos anteriores a la declaración.",
+  "pagina": 140,
+  "cita": "Actos en contra de la limitación: son anulables a instancia de la administración concursal"
+ },
+ {
+  "id": "m-t5-5.4-03",
+  "apdo": "5.4",
+  "stem": "Antes de la declaración de concurso de Talleres Vigo, S.L., la Agencia Tributaria había acordado en vía de apremio el embargo de un local que la sociedad no utiliza en su actividad. ¿Puede continuar ese procedimiento tras la declaración?",
+  "options": [
+   "Sí, porque el embargo se acordó antes de la declaración y el bien no es necesario para la actividad.",
+   "No, porque desde la declaración todos los apremios administrativos en tramitación se suspenden sin excepción.",
+   "Solo si la Agencia Tributaria lo reinicia como ejecución ante el juez del concurso."
+  ],
+  "correct": 0,
+  "clave": "Desde la declaración no pueden iniciarse ejecuciones ni apremios, y los que están en curso se suspenden (arts. 142-144 TRLC). Excepción: los procedimientos administrativos de ejecución con embargo ya acordado antes de la declaración pueden continuar si los bienes no son necesarios para la continuidad de la actividad.",
+  "pagina": 141,
+  "cita": "los procedimientos administrativos de ejecución con embargo ya acordado antes de la declaración"
+ },
+ {
+  "id": "m-t5-5.4-04",
+  "apdo": "5.4",
+  "stem": "Declarado el concurso de Aceites Montoro, S.L., se suspende con carácter general el devengo de intereses de los créditos. ¿Cuáles de los siguientes siguen devengándolos?",
+  "options": [
+   "Los créditos de Derecho público, por su propio régimen.",
+   "Los créditos ordinarios reconocidos en la lista con cuantía fija.",
+   "Los créditos con garantía real, hasta donde alcance la garantía."
+  ],
+  "correct": 2,
+  "clave": "El art. 152 TRLC suspende el devengo de intereses, salvo los de los créditos con garantía real hasta donde alcance la garantía y los salariales, que devengan el interés legal. Ni los créditos públicos ni los ordinarios están exceptuados.",
+  "pagina": 141,
+  "cita": "suspensión del devengo de intereses (art. 152), salvo los de los créditos con garantía real hasta donde alcance la garantía"
+ },
+ {
+  "id": "m-t5-5.4-05",
+  "apdo": "5.4",
+  "stem": "El contrato de suministro entre Gasóleos del Sur, S.L. y Transportes Martínez, S.L. permite al proveedor resolverlo si el cliente es declarado en concurso. Declarado el concurso de Transportes Martínez, sin otro incumplimiento, el proveedor quiere resolver. ¿Puede hacerlo?",
+  "options": [
+   "Sí, pero la indemnización que corresponda se pagará con cargo a la masa.",
+   "No: la cláusula que permite resolver por la sola declaración de concurso se tiene por no puesta.",
+   "Sí, si el juez del concurso lo autoriza por no ser un contrato necesario."
+  ],
+  "correct": 1,
+  "clave": "Las cláusulas ipso facto se tienen por no puestas (art. 160 TRLC): la declaración de concurso no afecta por sí sola a la vigencia de los contratos con obligaciones recíprocas (art. 156). La resolución cabe por incumplimiento, no por el mero concurso.",
+  "pagina": 142,
+  "cita": "se tienen por no puestas las cláusulas que establezcan la facultad de resolución o la extinción del contrato por la sola declaración de concurso"
+ },
+ {
+  "id": "m-t5-5.4-06",
+  "apdo": "5.4",
+  "stem": "Un préstamo de Hierros del Norte, S.L. venció anticipadamente por impago antes de su declaración de concurso. ¿Hasta qué antigüedad de ese vencimiento puede la administración concursal rehabilitarlo, satisfaciendo las cantidades debidas?",
+  "options": [
+   "Si venció en los 2 años anteriores a la declaración.",
+   "Si venció en los 6 meses anteriores a la declaración.",
+   "Si venció en los 3 meses anteriores a la declaración."
+  ],
+  "correct": 2,
+  "clave": "Según los arts. 166-167 TRLC, la administración concursal puede rehabilitar los préstamos y los contratos de adquisición a plazos vencidos por impago en los 3 meses anteriores a la declaración, pagando lo debido. Los 2 años son el período sospechoso de la rescisión concursal.",
+  "pagina": 142,
+  "cita": "de préstamo y de adquisición a plazos de bienes muebles o inmuebles vencidos por impago en los 3 meses anteriores a la declaración"
+ },
+ {
+  "id": "m-t5-5.4-07",
+  "apdo": "5.4",
+  "stem": "Dieciocho meses antes de su declaración de concurso, Envases Sella, S.L. donó una carretilla elevadora a una fundación sin relación con la sociedad. La administración concursal quiere rescindir la donación. ¿Qué tiene que probar?",
+  "options": [
+   "Nada sobre el perjuicio: en los actos a título gratuito se presume sin admitir prueba en contrario.",
+   "El perjuicio para la masa y la intención fraudulenta de la deudora.",
+   "El perjuicio, porque se presume solo en actos con personas especialmente relacionadas."
+  ],
+  "correct": 0,
+  "clave": "Son rescindibles los actos perjudiciales de los 2 años anteriores, aunque no haya intención fraudulenta (art. 226 TRLC). Los actos de disposición a título gratuito (salvo liberalidades de uso) tienen presunción iuris et de iure de perjuicio (art. 227). La presunción iuris tantum (art. 228) es la de los actos onerosos con personas especialmente relacionadas.",
+  "pagina": 143,
+  "cita": "iuris et de iure (art. 227): no admiten prueba en contrario. Son: los actos de disposición a título gratuito, salvo las liberalidades de uso"
+ },
+ {
+  "id": "m-t5-5.5-01",
+  "apdo": "5.5",
+  "stem": "Bodegas Arlanza, S.L. tenía en depósito, en sus naves, 2.000 botellas propiedad de Vinos Ribera, S.A., sin derecho de uso, garantía ni retención sobre ellas. Declarado el concurso de Bodegas Arlanza, ¿qué puede hacer Vinos Ribera?",
+  "options": [
+   "Comunicar a la administración concursal un crédito por el valor de las botellas.",
+   "Nada, porque las botellas figuran en el inventario y forman parte de la masa activa.",
+   "Solicitar la separación y que se le entreguen las botellas."
+  ],
+  "correct": 2,
+  "clave": "Los bienes de propiedad ajena en poder del concursado, sobre los que este no tiene derecho de uso, garantía o retención, se entregan a sus titulares a solicitud de estos (arts. 239-240 TRLC); el depósito es el ejemplo típico. Incluir un bien en el inventario no atribuye su titularidad.",
+  "pagina": 144,
+  "cita": "Los bienes de propiedad ajena que se encuentren en poder del concursado, y sobre los que este no tenga derecho de uso, garantía o retención"
+ },
+ {
+  "id": "m-t5-5.5-02",
+  "apdo": "5.5",
+  "stem": "En el concurso de Cárnicas Tormes, S.A. el juez autoriza la venta de una unidad productiva a Alimentación Duero, S.L., sociedad sin relación con la concursada que no asume deuda alguna. ¿Responde la adquirente de las deudas anteriores?",
+  "options": [
+   "Sí, de todas las deudas vinculadas a la unidad productiva adquirida.",
+   "No, salvo la sucesión de empresa a efectos laborales y de Seguridad Social, que el juez puede limitar.",
+   "No responde de ninguna deuda anterior, tampoco laboral ni de Seguridad Social."
+  ],
+  "correct": 1,
+  "clave": "En la venta de unidades productivas (arts. 215-224 TRLC) el adquirente no responde de las deudas anteriores, salvo que las asuma expresamente o sea persona especialmente relacionada. Excepción: hay sucesión de empresa a efectos laborales y de Seguridad Social, aunque el juez puede limitarla en los términos legales.",
+  "pagina": 144,
+  "cita": "Excepción: sí hay sucesión de empresa a efectos laborales y de Seguridad Social, aunque el juez puede limitarla"
+ },
+ {
+  "id": "m-t5-5.6-01",
+  "apdo": "5.6",
+  "stem": "Suministros Lira, S.L. comunica su crédito a la administración concursal de su cliente cuatro meses después de publicarse en el BOE el extracto del auto de declaración. Salvo excepciones, ¿qué ocurre con su crédito?",
+  "options": [
+   "Queda excluido definitivamente de la masa pasiva.",
+   "Se reconoce como ordinario, pero sin derecho de voto en la junta.",
+   "Puede incluirse en la lista definitiva, pero como subordinado."
+  ],
+  "correct": 2,
+  "clave": "El plazo de comunicación es de 1 mes desde la publicación del extracto en el BOE (arts. 255-257 TRLC). La comunicación tardía no excluye el crédito: puede incluirse en la lista definitiva, pero como subordinado, salvo excepciones (art. 268). Los créditos comunicados tarde encabezan la lista de subordinados del art. 281.",
+  "pagina": 145,
+  "cita": "Si se comunica tarde, el crédito puede incluirse en la lista definitiva, pero como subordinado, salvo excepciones"
+ },
+ {
+  "id": "m-t5-5.6-02",
+  "apdo": "5.6",
+  "stem": "Un acreedor de Cerámicas Baena, S.A. no está conforme con la clasificación de su crédito en la lista de acreedores. ¿En qué plazo puede impugnarla?",
+  "options": [
+   "En 10 días desde la notificación del informe de la administración concursal.",
+   "En 1 mes desde la publicación del extracto del auto en el BOE.",
+   "En 2 meses desde la aceptación del administrador concursal."
+  ],
+  "correct": 0,
+  "clave": "La impugnación del inventario y de la lista se hace en el plazo de 10 días desde la notificación del informe y se tramita por el incidente concursal, cualquiera que sea la cuantía (arts. 297-300 TRLC). El mes es el plazo de comunicación de créditos; los 2 meses, el plazo del informe.",
+  "pagina": 145,
+  "cita": "plazo de 10 días desde la notificación del informe; se tramita por el cauce del incidente concursal"
+ },
+ {
+  "id": "m-t5-5.6-03",
+  "apdo": "5.6",
+  "stem": "Lucía Montes acepta el cargo de administradora concursal de Textiles Alba, S.L. ¿De qué plazo dispone para presentar su informe, si no hay prórroga?",
+  "options": [
+   "1 mes desde la publicación del extracto del auto en el BOE.",
+   "2 meses desde la aceptación del cargo.",
+   "3 meses desde la fecha del auto de declaración."
+  ],
+  "correct": 1,
+  "clave": "El informe de la administración concursal se presenta en 2 meses desde la aceptación, prorrogables por causa justificada (arts. 289-293 TRLC). El mes desde el BOE es el plazo de los acreedores para comunicar sus créditos.",
+  "pagina": 145,
+  "cita": "plazo: 2 meses desde la aceptación, prorrogable por causa justificada;"
+ },
+ {
+  "id": "m-t5-5.6-04",
+  "apdo": "5.6",
+  "stem": "A Jorge, empleado de Imprenta Sorolla, S.L., se le deben los salarios de los últimos 30 días de trabajo efectivo anteriores a la declaración de concurso, por un importe inferior al doble del SMI. ¿Cómo se califica ese crédito?",
+  "options": [
+   "Como crédito contra la masa.",
+   "Como crédito concursal con privilegio general.",
+   "Como crédito concursal con privilegio especial."
+  ],
+  "correct": 0,
+  "clave": "Los salarios de los últimos 30 días de trabajo efectivo anteriores a la declaración, en cuantía que no supere el doble del SMI, son créditos contra la masa (art. 242 TRLC) y, en caso de insuficiencia de masa, se pagan los primeros (art. 250). El privilegio general (art. 280) es para los créditos laborales que no sean contra la masa.",
+  "pagina": 146,
+  "cita": "los salarios de los últimos 30 días de trabajo efectivo anteriores a la declaración, en cuantía que no supere el doble del SMI"
+ },
+ {
+  "id": "m-t5-5.6-05",
+  "apdo": "5.6",
+  "stem": "La Agencia Tributaria tiene contra Logística Esla, S.L., declarada en concurso, un crédito tributario de 40.000 € que no goza de privilegio especial ni de otro privilegio general. ¿Qué parte de ese crédito tiene privilegio general?",
+  "options": [
+   "El importe íntegro de 40.000 €.",
+   "Ninguna, porque el crédito público es siempre ordinario.",
+   "Hasta el 50 % de su importe, es decir, 20.000 €."
+  ],
+  "correct": 2,
+  "clave": "El art. 280 TRLC da privilegio general a los créditos tributarios, de la Seguridad Social y demás de Derecho público que no tengan privilegio especial ni general, hasta el 50 % de su importe.",
+  "pagina": 147,
+  "cita": "los créditos tributarios y de la Seguridad Social y demás de Derecho público que no tengan privilegio especial ni general, hasta el 50 % de su importe"
+ },
+ {
+  "id": "m-t5-5.6-06",
+  "apdo": "5.6",
+  "stem": "Ernesto Gil, administrador único de Carpintería Gil, S.L., prestó 30.000 € a la sociedad un año antes de que fuera declarada en concurso. ¿Cómo se clasificará su crédito?",
+  "options": [
+   "Como ordinario, a cobrar a prorrata con los demás.",
+   "Como subordinado, por ser persona especialmente relacionada con la concursada.",
+   "Como privilegiado general, por tratarse de financiación de la sociedad."
+  ],
+  "correct": 1,
+  "clave": "Son subordinados (art. 281 TRLC) los créditos de las personas especialmente relacionadas con el concursado, entre ellas los administradores (presunciones del art. 283). Se pagan después de los ordinarios.",
+  "pagina": 148,
+  "cita": "los créditos de las personas especialmente relacionadas con el concursado: el cónyuge y los parientes, los socios con más del 5 % o el 10 %, los administradores"
+ },
+ {
+  "id": "m-t5-5.7-01",
+  "apdo": "5.7",
+  "stem": "Calzados Elda, S.L. presenta una propuesta de convenio con una espera de 8 años para el pasivo ordinario. ¿Qué mayoría se necesita para aceptarla?",
+  "options": [
+   "El 65 % del pasivo ordinario.",
+   "La mitad del pasivo ordinario.",
+   "Que el pasivo que vote a favor supere al que vote en contra."
+  ],
+  "correct": 0,
+  "clave": "Según el art. 376 TRLC, la regla general es la mitad del pasivo ordinario; si la propuesta es poco gravosa (quitas de hasta 1/5, esperas de hasta 5 años) basta con más votos a favor que en contra; si es muy gravosa (esperas de 5 a 10 años, quitas superiores a la mitad, conversión de deuda), el 65 % del pasivo ordinario.",
+  "pagina": 149,
+  "cita": "si es muy gravosa (esperas de 5 a 10 años, quitas superiores a la mitad, conversión de deuda, etc.): el 65 % del pasivo ordinario."
+ },
+ {
+  "id": "m-t5-5.7-02",
+  "apdo": "5.7",
+  "stem": "En el concurso de Plásticos Ebro, S.A., además de la deudora, ¿qué acreedores pueden presentar una propuesta de convenio?",
+  "options": [
+   "Los acreedores cuyos créditos superen la mitad de la masa pasiva.",
+   "Cualquier acreedor reconocido en la lista, sea cual sea su crédito.",
+   "Los acreedores cuyos créditos superen una quinta parte de la masa pasiva."
+  ],
+  "correct": 2,
+  "clave": "La propuesta de convenio puede presentarla el deudor (incluso de forma anticipada, con la solicitud) y los acreedores cuyos créditos superen 1/5 de la masa pasiva (arts. 315 y 337 TRLC).",
+  "pagina": 148,
+  "cita": "Los acreedores cuyos créditos superen una quinta parte (1/5) de la masa pasiva también pueden presentarla"
+ },
+ {
+  "id": "m-t5-5.8-01",
+  "apdo": "5.8",
+  "stem": "En el concurso de Hilaturas Béjar, S.L. se aprueba un convenio con una quita del 25 % y una espera de 2 años. ¿Se abrirá la sección de calificación?",
+  "options": [
+   "Sí, porque la sección de calificación se abre en todo concurso.",
+   "No, porque el convenio no es gravoso: ni la quita supera 1/3 ni la espera 3 años.",
+   "Sí, porque la quita supera una quinta parte de los créditos."
+  ],
+  "correct": 1,
+  "clave": "La sección sexta se abre siempre que se abra la liquidación y, en el convenio, solo si es gravoso: quita superior a 1/3 o espera superior a 3 años (art. 446 TRLC). Un convenio con quita del 25 % y espera de 2 años no alcanza ninguno de los dos umbrales. La quinta parte es el umbral de la propuesta poco gravosa a efectos de mayorías.",
+  "pagina": 150,
+  "cita": "en el convenio, solo si es gravoso: quita superior a 1/3 o espera superior a 3 años."
+ },
+ {
+  "id": "m-t5-5.8-02",
+  "apdo": "5.8",
+  "stem": "La sentencia que califica como culpable el concurso de Promociones Arga, S.L. declara afectado a su administrador. ¿Durante cuánto tiempo puede quedar inhabilitado para administrar bienes ajenos y representar a cualquier persona?",
+  "options": [
+   "Durante un período de 2 a 15 años.",
+   "Durante un período de 1 a 10 años.",
+   "Durante un período de 5 a 20 años."
+  ],
+  "correct": 0,
+  "clave": "La sentencia de calificación culpable (art. 455 TRLC) inhabilita a las personas afectadas para administrar bienes ajenos y representar a cualquier persona durante 2 a 15 años, además de la pérdida de derechos como acreedores, la devolución de bienes, la indemnización y, en la liquidación, la posible condena a la cobertura del déficit.",
+  "pagina": 151,
+  "cita": "inhabilitación de las personas afectadas para administrar bienes ajenos y representar a cualquier persona durante un período de 2 a 15 años"
+ },
+ {
+  "id": "m-t5-5.9-01",
+  "apdo": "5.9",
+  "stem": "Andrés obtiene la exoneración del pasivo insatisfecho, que alcanza a un préstamo bancario del que su hermana Elena era fiadora. ¿Puede el banco reclamar a Elena?",
+  "options": [
+   "No, porque la exoneración del deudor principal extingue también la fianza.",
+   "Solo si Andrés vuelve a mejorar de fortuna en los 3 años siguientes.",
+   "Sí, porque la exoneración no afecta a los fiadores, que siguen obligados."
+  ],
+  "correct": 2,
+  "clave": "La exoneración no afecta a los codeudores, fiadores y avalistas, que siguen obligados frente al acreedor (arts. 490-492 ter TRLC). La mejora de fortuna en 3 años es causa de revocación de la exoneración del propio deudor (art. 493), no presupuesto para reclamar al fiador.",
+  "pagina": 152,
+  "cita": "la exoneración no afecta a los codeudores, fiadores y avalistas, que siguen obligados frente al acreedor"
+ },
+ {
+  "id": "m-t5-5.9-02",
+  "apdo": "5.9",
+  "stem": "Marina, deudora de buena fe que pide por primera vez la exoneración del pasivo insatisfecho, debe 8.000 € a la Agencia Tributaria. ¿Qué importe de esa deuda puede exonerarse?",
+  "options": [
+   "6.500 €: íntegros los primeros 5.000 € y el 50 % del resto.",
+   "Los 8.000 €, porque no supera el límite de 10.000 €.",
+   "Nada, porque los créditos de Derecho público no son exonerables."
+  ],
+  "correct": 0,
+  "clave": "Los créditos de Derecho público no son exonerables, con una excepción (art. 489 TRLC): las deudas con la AEAT (y las de la Seguridad Social) pueden exonerarse hasta 10.000 €, íntegramente los primeros 5.000 € y al 50 % el resto, una sola vez en la vida. Con 8.000 €: 5.000 + 1.500 = 6.500 €.",
+  "pagina": 152,
+  "cita": "las deudas con la AEAT pueden exonerarse hasta 10.000 €, íntegramente los primeros 5.000 € y al 50 % el resto"
+ },
+ {
+  "id": "m-t5-5.10-01",
+  "apdo": "5.10",
+  "stem": "Muebles Atlántico, S.A. tiene su centro de intereses principales en Vigo y un establecimiento en Oporto. Abierto en España el procedimiento principal de insolvencia, ¿qué alcance tendría un procedimiento abierto en Portugal?",
+  "options": [
+   "Ninguno, porque el procedimiento principal impide abrir otros en la UE.",
+   "Sería secundario y sus efectos se limitarían a los bienes situados en Portugal.",
+   "Sería un segundo procedimiento principal con efectos sobre todos los bienes."
+  ],
+  "correct": 1,
+  "clave": "Según el Reglamento (UE) 2015/848, el procedimiento principal se abre en el Estado del COMI y tiene efectos universales; en el Estado donde el deudor tenga un establecimiento cabe un procedimiento secundario o territorial limitado a los bienes situados allí, coordinado con el principal.",
+  "pagina": 153,
+  "cita": "se abren en el Estado donde el deudor tiene un establecimiento; sus efectos se limitan a los bienes situados en ese Estado"
+ },
+ {
+  "id": "m-t5-5.10-02",
+  "apdo": "5.10",
+  "stem": "Un tribunal italiano abre el procedimiento principal de insolvencia de Moda Lombarda, S.p.A., que tiene bienes en España. ¿Cómo se reconoce en España la resolución de apertura?",
+  "options": [
+   "Mediante exequatur, conforme al Libro IV del TRLC.",
+   "Mediante homologación por el Juzgado de lo Mercantil del lugar de los bienes.",
+   "Automáticamente, sin exequatur, salvo que sea contraria al orden público."
+  ],
+  "correct": 2,
+  "clave": "Dentro de la UE rige el Reglamento (UE) 2015/848: la resolución de apertura se reconoce automáticamente en los demás Estados miembros, sin exequatur, salvo contrariedad con el orden público. El exequatur del Libro IV del TRLC es para procedimientos de fuera de la UE.",
+  "pagina": 153,
+  "cita": "Reconocimiento automático de la resolución de apertura en los demás Estados miembros, sin necesidad de exequatur, salvo que sea contrario al orden público."
+ },
+ {
+  "id": "m-t5-5.11-01",
+  "apdo": "5.11",
+  "stem": "En la fase común del concurso de Talleres Nervión, S.L. se dicta sentencia que desestima el incidente de impugnación de la lista promovido por un acreedor. ¿Cómo puede este combatirla?",
+  "options": [
+   "Formulando protesta y reproduciendo la cuestión en la apelación contra la siguiente resolución apelable.",
+   "Interponiendo de inmediato recurso de apelación ante la Audiencia Provincial.",
+   "Interponiendo recurso de reposición ante el propio juez del concurso."
+  ],
+  "correct": 0,
+  "clave": "Contra las sentencias de los incidentes de la fase común o de convenio no cabe apelación inmediata: hay que formular protesta y reproducir la cuestión en la apelación contra la siguiente resolución apelable (apelación diferida, arts. 544-551 TRLC). La reposición es para providencias y autos.",
+  "pagina": 154,
+  "cita": "contra las sentencias de los incidentes de la fase común o de convenio no cabe apelación inmediata"
+ },
+ {
+  "id": "m-t5-5.11-02",
+  "apdo": "5.11",
+  "stem": "Recambios Sil, S.L. comunicó su crédito en el concurso de un cliente sin abogado ni procurador. Ahora quiere impugnar la lista de acreedores. ¿Qué postulación necesita?",
+  "options": [
+   "Ninguna, porque los acreedores actúan en el concurso sin abogado ni procurador.",
+   "Abogado y procurador, igual que para promover un incidente.",
+   "Solo abogado, porque el procurador únicamente se exige al deudor."
+  ],
+  "correct": 1,
+  "clave": "Los acreedores pueden comunicar créditos, asistir y votar en la junta y examinar documentos sin abogado ni procurador; para cualquier otra actuación, como impugnar la lista o promover un incidente, necesitan abogado y procurador (arts. 510-513 TRLC).",
+  "pagina": 154,
+  "cita": "Para cualquier otra actuación, como impugnar la lista o promover un incidente, necesitan abogado y procurador"
+ },
+ {
+  "id": "m-t6-6.1-01",
+  "apdo": "6.1",
+  "stem": "El abogado de Construcciones Albar, S.L. necesita acreditar ante un tribunal, de forma fehaciente, quiénes figuran inscritos como administradores de la sociedad demandada. ¿Qué debe solicitar al Registro Mercantil?",
+  "options": [
+   "Una nota simple informativa, que tiene el mismo valor probatorio que la certificación.",
+   "Una certificación, único medio para acreditar fehacientemente el contenido de los asientos.",
+   "Una copia del BORME, que sustituye a cualquier publicidad emitida por el Registro."
+  ],
+  "correct": 1,
+  "clave": "Publicidad formal (arts. 23 CCom y 77 y ss. RRM): la certificación es el único medio para acreditar fehacientemente el contenido de los asientos. La nota simple solo tiene valor informativo, y el BORME no sustituye a la certificación.",
+  "pagina": 156,
+  "cita": "la certificación es el único medio para acreditar fehacientemente el contenido de los asientos"
+ },
+ {
+  "id": "m-t6-6.1-02",
+  "apdo": "6.1",
+  "stem": "En la organización del Registro Mercantil, ¿qué órgano tiene la sección de denominaciones y publica el BORME?",
+  "options": [
+   "El Registro Mercantil Central, con sede en Madrid.",
+   "La Dirección General de Seguridad Jurídica y Fe Pública.",
+   "El Registro Mercantil provincial del domicilio social."
+  ],
+  "correct": 0,
+  "clave": "Hay un Registro Mercantil en cada capital de provincia, a cargo de Registradores que dependen del Ministerio de Justicia a través de la DGSJFP, y el Registro Mercantil Central, en Madrid, que tiene la sección de denominaciones y publica el BORME. Ni la DGSJFP ni los registros provinciales tienen esa función.",
+  "pagina": 156,
+  "cita": "el Registro Mercantil Central, en Madrid, que tiene la sección de denominaciones y publica el BORME."
+ },
+ {
+  "id": "m-t6-6.2-01",
+  "apdo": "6.2",
+  "stem": "Hierros del Norte, S.L. recibe una nota de calificación negativa sobre su escritura de modificación de estatutos. Decide no pedir calificación sustitutoria y recurrir ante la DGSJFP. ¿En qué plazo debe interponer el recurso?",
+  "options": [
+   "En los 15 días siguientes a la notificación de la calificación.",
+   "En los 2 meses siguientes a la notificación de la calificación.",
+   "En el plazo de 1 mes desde la notificación de la calificación."
+  ],
+  "correct": 2,
+  "clave": "El recurso gubernativo ante la DGSJFP es potestativo y se interpone en 1 mes desde la notificación; la DGSJFP resuelve en 3 meses con silencio negativo. Los 15 días son de la calificación sustitutoria (art. 19 bis LH) y los 2 meses, de la impugnación directa ante el Juzgado de lo Mercantil por juicio verbal.",
+  "pagina": 160,
+  "cita": "Recurso ante la DGSJFP: 1 mes; la DGSJFP resuelve en 3 meses, y el silencio es negativo."
+ },
+ {
+  "id": "m-t6-6.2-02",
+  "apdo": "6.2",
+  "stem": "El Registrador inscribe el nombramiento de un nuevo administrador de Olivares del Sur, S.A. Un socio, con interés legítimo, considera que la inscripción no debió practicarse. ¿Qué vía tiene?",
+  "options": [
+   "Impugnar el asiento ante la jurisdicción civil, pidiendo que se declare su nulidad o inexactitud.",
+   "Interponer recurso gubernativo ante la DGSJFP en el plazo de 1 mes desde la inscripción.",
+   "Pedir una calificación sustitutoria a otro Registrador en los 15 días siguientes a la inscripción."
+  ],
+  "correct": 0,
+  "clave": "La calificación positiva no es recurrible en vía registral: los asientos están bajo la salvaguarda de los tribunales y solo cabe impugnar el asiento ante la jurisdicción civil. El recurso ante la DGSJFP y la calificación sustitutoria son remedios frente a la calificación negativa.",
+  "pagina": 159,
+  "cita": "Quien tenga interés legítimo solo puede impugnar el asiento ante la jurisdicción civil, pidiendo que se declare su nulidad o inexactitud."
+ },
+ {
+  "id": "m-t6-6.2-03",
+  "apdo": "6.2",
+  "stem": "Tras una calificación negativa, Lucía Prieto interpuso recurso ante la DGSJFP. La Dirección General no ha resuelto ni notificado nada. ¿De qué plazo dispone para impugnar judicialmente la desestimación?",
+  "options": [
+   "De 2 meses desde la interposición del recurso, por juicio ordinario.",
+   "De 5 meses y un día desde la interposición del recurso, por juicio verbal.",
+   "De 3 meses desde la interposición del recurso, por juicio verbal."
+  ],
+  "correct": 1,
+  "clave": "Art. 328 LH: la impugnación de la resolución de la DGSJFP se tramita por juicio verbal ante el Juzgado (Sección) de lo Mercantil de la capital de provincia del Registro, en 2 meses desde la notificación de la resolución expresa o, si hay silencio, en 5 meses y un día desde la interposición. Los 3 meses son el plazo de la DGSJFP para resolver, y el proceso no es ordinario.",
+  "pagina": 160,
+  "cita": "en caso de silencio, 5 meses y un día desde la interposición del recurso."
+ },
+ {
+  "id": "m-t6-6.3-01",
+  "apdo": "6.3",
+  "stem": "La junta general de Talleres Mendaro, S.L. aprueba las cuentas anuales el 20 de junio. ¿Hasta cuándo puede presentarlas a depósito dentro de plazo?",
+  "options": [
+   "Hasta el 20 de agosto.",
+   "Hasta el 20 de noviembre.",
+   "Hasta el 20 de julio."
+  ],
+  "correct": 2,
+  "clave": "Arts. 279-284 LSC: el depósito se hace dentro del mes siguiente a la aprobación de las cuentas por la junta. Fuera de plazo se admite, pero con nota de presentación fuera de plazo. Los 5 meses son la vigencia del asiento de presentación del depósito, no el plazo para presentarlo.",
+  "pagina": 161,
+  "cita": "Si la junta se celebra el 30 de junio, el depósito puede hacerse hasta el 30 de julio."
+ },
+ {
+  "id": "m-t6-6.3-02",
+  "apdo": "6.3",
+  "stem": "Pinturas Lavín, S.A. no ha depositado las cuentas del ejercicio cerrado el 31 de diciembre de 2024, y la falta no se debe a que la junta no las haya aprobado. En marzo de 2026 presenta varias escrituras en el Registro Mercantil. ¿Cuál de ellas puede inscribirse?",
+  "options": [
+   "La dimisión de su administrador único.",
+   "Un aumento de capital por aportaciones dinerarias.",
+   "El traslado del domicilio social dentro del municipio."
+  ],
+  "correct": 0,
+  "clave": "Cierre registral provisional (art. 282 LSC; art. 378 RRM): pasado un año desde el cierre del ejercicio sin depósito, no se inscribe ningún documento de la sociedad, salvo, entre otros, el cese o dimisión de administradores, la revocación o renuncia de poderes, la disolución y nombramiento de liquidadores, los asientos ordenados por la autoridad y el propio depósito. El aumento de capital y el traslado de domicilio quedan bloqueados.",
+  "pagina": 161,
+  "cita": "los títulos relativos al cese o dimisión de administradores, gerentes, directores generales o liquidadores"
+ },
+ {
+  "id": "m-t6-6.3-03",
+  "apdo": "6.3",
+  "stem": "Marta Ugalde tiene el 6 % del capital de Carpintería Ugalde, S.L., sociedad no obligada a auditarse. Cerrado el ejercicio el 31 de diciembre, quiere que un auditor revise las cuentas de ese ejercicio y aún no se ha nombrado ninguno. ¿Qué puede hacer?",
+  "options": [
+   "Pedir al Juzgado de lo Mercantil que nombre auditor, dentro del año siguiente al cierre.",
+   "Pedir al Registrador Mercantil del domicilio que nombre auditor, en 3 meses desde el cierre.",
+   "Nada: para pedir auditor se exige representar al menos el 10 % del capital."
+  ],
+  "correct": 1,
+  "clave": "Art. 265.2 LSC: en las sociedades no obligadas a auditarse, los socios que representen al menos el 5 % del capital pueden pedir al Registrador Mercantil del domicilio que nombre un auditor, en 3 meses desde el cierre del ejercicio, siempre que no se haya nombrado ya uno. Los honorarios los paga la sociedad.",
+  "pagina": 163,
+  "cita": "los socios que representen al menos el 5 % del capital pueden pedir al Registrador Mercantil del domicilio que nombre un auditor"
+ },
+ {
+  "id": "m-t6-6.4-01",
+  "apdo": "6.4",
+  "stem": "Textiles Brisa, S.L., con domicilio en Sevilla y titular de una marca de la Unión Europea, quiere demandar por infracción de esa marca a una empresa con domicilio en Bilbao. ¿Qué órgano es competente?",
+  "options": [
+   "El Juzgado de lo Mercantil de Bilbao, domicilio del demandado.",
+   "El Juzgado de lo Mercantil de Sevilla, domicilio del demandante.",
+   "Los Juzgados de lo Mercantil de Alicante, como Tribunales de Marcas de la UE."
+  ],
+  "correct": 2,
+  "clave": "Para las marcas y diseños de la UE son competentes los Juzgados de lo Mercantil de Alicante, como Tribunales de Marcas de la UE, con competencia exclusiva en toda España (también si se acumulan acciones sobre una marca de la UE y una nacional). No rige el fuero del domicilio de ninguna de las partes.",
+  "pagina": 165,
+  "cita": "los Juzgados de lo Mercantil de Alicante, como Tribunales de Marcas de la UE, con competencia exclusiva en toda España"
+ },
+ {
+  "id": "m-t6-6.4-02",
+  "apdo": "6.4",
+  "stem": "En 2026, Andrés Llorente quiere reclamar a una compañía aérea una compensación por la cancelación de su vuelo y la pérdida de su equipaje. ¿Qué órgano es competente?",
+  "options": [
+   "El Juzgado (Sección) de Primera Instancia.",
+   "El Juzgado (Sección) de lo Mercantil, por ser Derecho aéreo.",
+   "La sección mercantil de la Audiencia Provincial, en única instancia."
+  ],
+  "correct": 0,
+  "clave": "La LO 7/2022 sacó de la competencia de los Juzgados de lo Mercantil las reclamaciones de los pasajeros (equipaje, denegación de embarque, cancelación o retraso) y las pasó a Primera Instancia. El Derecho aéreo sigue siendo mercantil salvo estas reclamaciones. La Audiencia en única instancia conoce de los recursos contra resoluciones de la OEPM.",
+  "pagina": 164,
+  "cita": "Derecho marítimo y Derecho aéreo, salvo las reclamaciones de los pasajeros, que pasaron a Primera Instancia en 2022"
+ },
+ {
+  "id": "m-t6-6.4-03",
+  "apdo": "6.4",
+  "stem": "Rosa Quintana, profesora asalariada sin actividad empresarial, está en insolvencia y quiere solicitar su concurso de acreedores. Tras la LO 7/2022, ¿qué órgano es competente?",
+  "options": [
+   "El Juzgado de Primera Instancia de su domicilio, por no ser empresaria.",
+   "El Juzgado de lo Mercantil, cualquiera que sea la condición del deudor.",
+   "El Registrador Mercantil, mediante expediente de jurisdicción voluntaria."
+  ],
+  "correct": 1,
+  "clave": "La LO 7/2022 atribuyó a los Juzgados de lo Mercantil el concurso de la persona natural no empresaria, que antes era de Primera Instancia. El concurso corresponde al juez de lo mercantil cualquiera que sea la condición civil o mercantil del deudor. El Registrador no tramita concursos.",
+  "pagina": 163,
+  "cita": "atribuye a los Juzgados de lo Mercantil el concurso de la persona natural no empresaria, que antes correspondía a los de Primera Instancia"
+ },
+ {
+  "id": "m-t6-6.4-04",
+  "apdo": "6.4",
+  "stem": "Hierros del Norte, S.L., con domicilio en Bilbao, quiere demandar por competencia desleal a Aceros Levante, S.L., que tiene su domicilio social en Valencia y su único establecimiento en Castellón. ¿Qué fuero territorial se aplica?",
+  "options": [
+   "El del domicilio social del demandado: Juzgado de lo Mercantil de Valencia.",
+   "El del domicilio del demandante: Juzgado de lo Mercantil de Bilbao.",
+   "El del establecimiento del demandado: Juzgado de lo Mercantil de Castellón."
+  ],
+  "correct": 2,
+  "clave": "Art. 52.1.12.º LEC: en competencia desleal es competente el juzgado del lugar donde el demandado tenga su establecimiento; solo en su defecto, el de su domicilio; y si no lo tiene en España, el del lugar de la conducta o de sus efectos. El domicilio del actor no es fuero.",
+  "pagina": 165,
+  "cita": "el lugar donde el demandado tenga su establecimiento; en su defecto, su domicilio"
+ },
+ {
+  "id": "m-t6-6.5-01",
+  "apdo": "6.5",
+  "stem": "Un acuerdo de Bodegas Irati, S.A., contrario a los estatutos pero no al orden público, se adoptó en junta el 10 de marzo de 2025, se inscribió y se publicó en el BORME el 20 de abril de 2025. ¿Desde cuándo se computa el plazo de caducidad de un año para impugnarlo?",
+  "options": [
+   "Desde su publicación en el BORME, el 20 de abril de 2025.",
+   "Desde su adopción en junta, el 10 de marzo de 2025.",
+   "No se computa: la acción de impugnación no está sujeta a caducidad."
+  ],
+  "correct": 0,
+  "clave": "Art. 205 LSC: la acción caduca en 1 año, que se computa desde la adopción del acuerdo; si se adoptó por escrito, desde la recepción de la copia del acta; y si está inscrito, desde su oponibilidad, es decir, la publicación en el BORME. Solo los acuerdos contrarios al orden público no caducan.",
+  "pagina": 167,
+  "cita": "y si está inscrito, desde su oponibilidad (la publicación en el BORME)."
+ },
+ {
+  "id": "m-t6-6.5-02",
+  "apdo": "6.5",
+  "stem": "Jaime Olmos es socio desde hace años de Distribuciones Cierzo, S.A., sociedad no cotizada, con el 0,5 % del capital; los estatutos no rebajan el porcentaje legal. Quiere impugnar él solo un acuerdo contrario a los estatutos, que no vulnera el orden público. ¿Está legitimado?",
+  "options": [
+   "Sí, porque cualquier socio puede impugnar los acuerdos contrarios a los estatutos.",
+   "No, porque se exige representar, individual o conjuntamente, al menos el 1 % del capital.",
+   "No, porque para impugnar se exige representar al menos el 5 % del capital."
+  ],
+  "correct": 1,
+  "clave": "Art. 206 LSC: están legitimados los socios que lo fueran antes del acuerdo y representen, individual o conjuntamente, al menos el 1 % del capital (0,1 % en las cotizadas), salvo que los estatutos fijen menos. Cualquier socio solo puede impugnar los acuerdos contrarios al orden público. El 5 % es el umbral para pedir la suspensión cautelar en las no cotizadas.",
+  "pagina": 166,
+  "cita": "los socios que lo fueran antes del acuerdo y representen, individual o conjuntamente, al menos el 1 % del capital"
+ },
+ {
+  "id": "m-t6-6.5-03",
+  "apdo": "6.5",
+  "stem": "Muebles Arga, S.L. demanda a un competidor por actos de competencia desleal, pero se limita a reclamar 9.000 € de indemnización, sin ejercitar ninguna otra acción. ¿Por qué cauce se tramita la demanda?",
+  "options": [
+   "Por el juicio ordinario por razón de la materia, cualquiera que sea la cuantía.",
+   "Por el juicio ordinario, porque la cuantía supera los 6.000 €.",
+   "Por el juicio verbal, porque se tramita por razón de la cuantía."
+  ],
+  "correct": 2,
+  "clave": "Art. 249.1.4.º LEC: las demandas de competencia desleal van por el ordinario por razón de la materia, salvo que versen exclusivamente sobre reclamaciones de cantidad, en cuyo caso se tramitan por la cuantía: verbal hasta 15.000 € (RDL 6/2023) y ordinario solo si se superan los 15.000 €. Con 9.000 € corresponde el verbal.",
+  "pagina": 166,
+  "cita": "salvo que versen exclusivamente sobre reclamaciones de cantidad, en cuyo caso se tramitan por la cuantía"
+ },
+ {
+  "id": "m-t6-6.5-04",
+  "apdo": "6.5",
+  "stem": "Laboratorios Ébano, S.L. es licenciataria no exclusiva de una patente y descubre que un tercero la está infringiendo. ¿Puede ejercitar la acción por infracción?",
+  "options": [
+   "Sí, previo requerimiento al titular y transcurridos 3 meses de espera.",
+   "Sí, directamente y sin requisito previo, igual que el licenciatario exclusivo.",
+   "No, solo están legitimados el titular inscrito y el licenciatario exclusivo."
+  ],
+  "correct": 0,
+  "clave": "Art. 117 LP: están legitimados el titular inscrito y el licenciatario exclusivo; el licenciatario no exclusivo también, pero previo requerimiento al titular y espera de 3 meses.",
+  "pagina": 168,
+  "cita": "el titular inscrito y el licenciatario exclusivo; el no exclusivo, previo requerimiento y espera de 3 meses"
+ },
+ {
+  "id": "m-t6-6.6-01",
+  "apdo": "6.6",
+  "stem": "Suministros Ría, S.L. quiere reclamar a un cliente 25.000 € de facturas impagadas mediante un proceso monitorio. ¿Necesita Procurador para presentar la petición inicial?",
+  "options": [
+   "Sí, porque la cantidad reclamada supera los 2.000 €.",
+   "No, la petición inicial del monitorio no lo exige.",
+   "Sí, porque la reclamación es de materia mercantil."
+  ],
+  "correct": 1,
+  "clave": "Art. 23.2 LEC: no es preceptivo el Procurador en la petición inicial del proceso monitorio, sea cual sea la cuantía. El límite de 2.000 € se refiere a los juicios verbales, y la naturaleza mercantil de la deuda no altera la regla.",
+  "pagina": 170,
+  "cita": "Procurador: preceptivo, salvo en el verbal de hasta 2.000 €, el monitorio inicial, la personación como acreedor en el concurso y las medidas urgentes."
+ },
+ {
+  "id": "m-t6-6.6-02",
+  "apdo": "6.6",
+  "stem": "Distribuciones Sur, S.L. es acreedora en el concurso de Mármoles Ortiz, S.A. Quiere comunicar su crédito y, además, impugnar el inventario presentado por la administración concursal. ¿Necesita Procurador?",
+  "options": [
+   "No, porque en el concurso los acreedores nunca necesitan Procurador.",
+   "Sí, para todas sus actuaciones, incluida la mera comunicación del crédito.",
+   "Solo para la impugnación; la mera comunicación del crédito no lo exige."
+  ],
+  "correct": 2,
+  "clave": "Arts. 510-513 TRLC: los acreedores necesitan Procurador para cualquier actuación salvo comunicar créditos, asistir a la junta y examinar documentos. Por eso la comunicación no lo exige, pero la impugnación del inventario sí.",
+  "pagina": 169,
+  "cita": "los acreedores necesitan Procurador para cualquier actuación salvo comunicar créditos, asistir a la junta y examinar documentos"
+ }
+]

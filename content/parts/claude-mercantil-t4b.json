@@ -1,0 +1,212 @@
+[
+ {
+  "id": "m-t4b-4.4-01",
+  "apdo": "4.4",
+  "stem": "Frutas Vega, S.L. encarga por teléfono a Transportes Duero, S.A. el traslado de diez palés de Murcia a Valladolid. Ninguna de las dos partes pide que se extienda carta de porte. Tras la entrega surge una discusión sobre el precio. ¿Qué afirmación es correcta?",
+  "options": [
+   "El contrato es nulo, porque la carta de porte es requisito de validez del transporte.",
+   "El contrato es válido: es consensual y la carta de porte solo tiene efectos probatorios.",
+   "El contrato es válido solo si el porteador emitió después el talón de transporte."
+  ],
+  "correct": 1,
+  "clave": "El contrato de transporte de la LCTTM es consensual. La carta de porte (arts. 10-15) la puede exigir cualquiera de las partes y hace prueba de la celebración y del contenido del contrato, pero no es requisito de validez. Tampoco lo es el talón, que es solo un resguardo de recepción.",
+  "pagina": 118,
+  "cita": "no es un requisito de validez del contrato, que es consensual;"
+ },
+ {
+  "id": "m-t4b-4.4-02",
+  "apdo": "4.4",
+  "stem": "Cerámicas Alba, S.L. contrata con Logística Centro, S.L. un transporte a Bilbao. Logística Centro no tiene camiones y encarga la ejecución a un autónomo, que vuelca y daña la carga. ¿Quién responde frente a Cerámicas Alba de la totalidad del transporte?",
+  "options": [
+   "Logística Centro, como porteador contractual, aunque no haya ejecutado el transporte.",
+   "Solo el autónomo, como porteador efectivo, por ser quien causó el daño.",
+   "Nadie, salvo que Cerámicas Alba hubiera contratado directamente con el autónomo."
+  ],
+  "correct": 0,
+  "clave": "El porteador contractual (quien contrata con el cargador, aunque no ejecute) responde frente al cargador de la totalidad del transporte. El porteador efectivo responde además por la parte que ejecuta, mediante la acción directa del art. 6 LCTTM: no es el único responsable ni hace falta contratar con él.",
+  "pagina": 117,
+  "cita": "El porteador contractual responde frente al cargador de la totalidad del transporte."
+ },
+ {
+  "id": "m-t4b-4.4-03",
+  "apdo": "4.4",
+  "stem": "Electrodomésticos Sur, S.A. recibe un envío en apariencia perfecto. Al desembalarlo descubre que varias lavadoras tienen el tambor roto por un golpe. Según el art. 60 LCTTM, ¿en qué plazo debe formular sus reservas por estos daños no aparentes?",
+  "options": [
+   "Dentro de los 21 días siguientes a la entrega.",
+   "Dentro de los 30 días naturales siguientes a la entrega.",
+   "Dentro de los 7 días hábiles siguientes a la entrega."
+  ],
+  "correct": 2,
+  "clave": "Art. 60 LCTTM: los daños aparentes se reservan en el momento de la entrega; los no aparentes, dentro de los 7 días hábiles siguientes; el retraso, dentro de los 21 días siguientes. Sin reservas se presume que la mercancía se entregó como describe la carta de porte.",
+  "pagina": 121,
+  "cita": "daños no aparentes: dentro de los 7 días hábiles siguientes a la entrega;"
+ },
+ {
+  "id": "m-t4b-4.4-04",
+  "apdo": "4.4",
+  "stem": "Un cargador reclama a su porteador 9.000 € por averías en la mercancía. El contrato nada dice sobre arbitraje ni sobre tribunales. Según el art. 38 LOTT, ¿qué ocurre con la controversia?",
+  "options": [
+   "Se presume la sumisión a la Junta Arbitral del Transporte, al no superar 15.000 €.",
+   "Debe acudirse a los tribunales, porque el arbitraje exige pacto expreso de sumisión.",
+   "Se presume la sumisión a la Junta Arbitral solo si la cuantía supera 15.000 €."
+  ],
+  "correct": 0,
+  "clave": "Art. 38 LOTT: se presume la sumisión al arbitraje de la Junta Arbitral del Transporte en las controversias de cuantía no superior a 15.000 €, salvo pacto expreso en contrario. Lo que hace falta es pacto para excluirla, no para someterse; y la presunción opera por debajo del umbral, no por encima.",
+  "pagina": 121,
+  "cita": "se presume la sumisión al arbitraje de la Junta en las controversias de cuantía no superior a 15.000 €, salvo pacto expreso en contrario."
+ },
+ {
+  "id": "m-t4b-4.5-01",
+  "apdo": "4.5",
+  "stem": "Muebles Rivera, S.L. lleva al descuento un efecto de 20.000 € contra su cliente Decor Hogar, S.A. El banco le anticipa el importe, deducidos intereses y comisiones. Al vencimiento, Decor Hogar no paga. ¿Qué ocurre?",
+  "options": [
+   "El banco asume la pérdida, porque adquirió el crédito al anticiparlo.",
+   "Muebles Rivera debe reembolsar el importe al banco, porque la cesión es salvo buen fin.",
+   "El banco solo puede dirigirse contra Decor Hogar, nunca contra Muebles Rivera."
+  ],
+  "correct": 1,
+  "clave": "En el descuento, el cliente cede al banco un crédito no vencido contra un tercero, pero la cesión es «salvo buen fin»: si el tercero no paga a su vencimiento, el cliente debe reembolsar el importe al banco. El banco no asume el riesgo de impago (a diferencia del factoring sin recurso).",
+  "pagina": 122,
+  "cita": "si el tercero no paga a su vencimiento, el cliente debe reembolsar el importe al banco."
+ },
+ {
+  "id": "m-t4b-4.5-02",
+  "apdo": "4.5",
+  "stem": "Talleres Ebro, S.L. firma con su banco una póliza de apertura de crédito con un límite de 100.000 € por un año. Durante ese año solo dispone de 30.000 €. ¿Qué debe pagar, en principio?",
+  "options": [
+   "Intereses sobre los 100.000 € del límite, dispuestos o no.",
+   "Intereses solo sobre los 30.000 €, sin ningún otro coste por lo no dispuesto.",
+   "Intereses sobre los 30.000 € y una comisión de disponibilidad sobre los 70.000 € restantes."
+  ],
+  "correct": 2,
+  "clave": "En la apertura de crédito el acreditado paga intereses solo por lo dispuesto, más una comisión de disponibilidad sobre lo no dispuesto. La póliza intervenida por notario es título ejecutivo (art. 517.2.5.º LEC).",
+  "pagina": 122,
+  "cita": "paga intereses solo por lo dispuesto, más una comisión de disponibilidad sobre lo no dispuesto."
+ },
+ {
+  "id": "m-t4b-4.5-03",
+  "apdo": "4.5",
+  "stem": "Textiles Norte, S.A. cede a un factor, en factoring sin recurso, una factura de 40.000 € contra un cliente. Después se descubre que la factura correspondía a un pedido que nunca llegó a existir. ¿Quién soporta el riesgo?",
+  "options": [
+   "Textiles Norte, porque el factor sin recurso asume la insolvencia, no la inexistencia del crédito.",
+   "El factor, porque en el factoring sin recurso asume cualquier riesgo de impago.",
+   "El cliente deudor, que debe pagar la factura aunque no haya recibido el pedido."
+  ],
+  "correct": 0,
+  "clave": "En el factoring sin recurso (non-recourse) el factor asume la insolvencia del deudor cedido, pero no la falta de existencia o legitimidad del crédito, que sigue respondiendo el cedente. En el factoring con recurso el riesgo de insolvencia también queda en el cedente.",
+  "pagina": 122,
+  "cita": "el factor asume la insolvencia, aunque no la falta de existencia o legitimidad del crédito;"
+ },
+ {
+  "id": "m-t4b-4.5-04",
+  "apdo": "4.5",
+  "stem": "A Lorena le roban la tarjeta bancaria. Antes de que notifique la sustracción al banco, el ladrón realiza compras por 400 €. No ha habido fraude ni negligencia grave por parte de Lorena. Según el RDL 19/2018, ¿cuánto soporta ella?",
+  "options": [
+   "Los 400 €, porque las operaciones se hicieron antes de la notificación.",
+   "Hasta 50 €; el resto corresponde al proveedor de servicios de pago.",
+   "Nada en ningún caso, porque se trata de operaciones no autorizadas."
+  ],
+  "correct": 1,
+  "clave": "RDL 19/2018 (PSD2): hasta la notificación de la pérdida o sustracción, el usuario soporta las pérdidas hasta 50 €, salvo fraude o negligencia grave; después de notificar, no soporta ninguna. No las soporta todas, pero tampoco queda totalmente indemne antes de notificar.",
+  "pagina": 124,
+  "cita": "Hasta la notificación, soporta las pérdidas hasta 50 €, salvo fraude o negligencia grave."
+ },
+ {
+  "id": "m-t4b-4.6-01",
+  "apdo": "4.6",
+  "stem": "Gonzalo sufre un incendio en su nave asegurada y no lo comunica a la aseguradora hasta tres semanas después. La póliza no amplía el plazo legal y la aseguradora no supo del siniestro por otro medio. ¿Qué consecuencia tiene el retraso?",
+  "options": [
+   "Gonzalo pierde automáticamente el derecho a la indemnización.",
+   "Ninguna, porque el plazo de comunicación es de un mes desde el siniestro.",
+   "La aseguradora puede reclamarle los daños y perjuicios causados por la falta de declaración."
+  ],
+  "correct": 2,
+  "clave": "Art. 16 LCS: el siniestro debe comunicarse dentro de los 7 días siguientes a conocerlo, salvo pacto de un plazo más amplio. Si no se hace, el asegurador puede reclamar los daños y perjuicios causados por la falta de declaración (salvo que lo conociera por otro medio), pero el asegurado no pierde por ello el derecho a la indemnización.",
+  "pagina": 126,
+  "cita": "Si no lo hacen, el asegurador puede reclamar los daños y perjuicios causados por la falta"
+ },
+ {
+  "id": "m-t4b-4.6-02",
+  "apdo": "4.6",
+  "stem": "Construcciones Pardo, S.L. contrata un seguro de daños y, por descuido propio, no paga la primera prima. Dos semanas después se produce el siniestro, sin que la póliza diga nada sobre esta situación. ¿Qué ocurre?",
+  "options": [
+   "El asegurador queda liberado de su obligación, salvo pacto en contrario.",
+   "La cobertura está suspendida solo si ha pasado un mes desde el vencimiento.",
+   "El asegurador debe pagar, descontando de la indemnización la prima debida."
+  ],
+  "correct": 0,
+  "clave": "Art. 15 LCS: si la primera prima o prima única no se ha pagado por culpa del tomador, el asegurador puede resolver o exigir el pago, y si no se ha pagado antes del siniestro queda liberado, salvo pacto en contrario. La suspensión al mes del vencimiento es la regla de las primas siguientes, no de la primera.",
+  "pagina": 125,
+  "cita": "Si no ha sido pagada antes del siniestro, el asegurador queda liberado, salvo pacto en contrario."
+ },
+ {
+  "id": "m-t4b-4.6-03",
+  "apdo": "4.6",
+  "stem": "La aseguradora de Inés no ha pagado ni consignado la indemnización de un siniestro ocurrido hace ocho meses, sin causa que lo justifique. Según el art. 20 LCS, ¿qué interés de demora se devenga en este momento?",
+  "options": [
+   "El interés legal del dinero incrementado en dos puntos.",
+   "El interés legal del dinero incrementado en un 50 %.",
+   "Un interés que no puede ser inferior al 20 % anual."
+  ],
+  "correct": 1,
+  "clave": "Art. 20 LCS: hay mora si el asegurador no paga ni consigna en los 3 meses siguientes al siniestro (o el importe mínimo en 40 días). El interés es el legal del dinero incrementado en un 50 %; el mínimo del 20 % anual solo opera transcurridos 2 años desde el siniestro, y aquí han pasado ocho meses.",
+  "pagina": 126,
+  "cita": "interés de demora: el interés legal del dinero incrementado en un 50 %;"
+ },
+ {
+  "id": "m-t4b-4.6-04",
+  "apdo": "4.6",
+  "stem": "Bodegas Lara, S.A. asegura su almacén, valorado en 200.000 €, por una suma de 100.000 €. Un incendio causa daños por 50.000 €. Si la póliza no contiene pacto en contrario, ¿cuánto debe indemnizar el asegurador?",
+  "options": [
+   "50.000 €, porque el daño no supera la suma asegurada.",
+   "Nada, porque el infraseguro deja el contrato sin efecto.",
+   "25.000 €, por aplicación de la regla proporcional."
+  ],
+  "correct": 2,
+  "clave": "Infraseguro (art. 30 LCS): si la suma asegurada es inferior al valor del interés, el asegurador indemniza en la proporción en que la suma cubre el valor, salvo pacto en contrario. La suma cubre la mitad del valor (100.000/200.000), luego paga la mitad del daño: 25.000 €.",
+  "pagina": 127,
+  "cita": "se aplica la regla proporcional: el asegurador indemniza en la proporción en que la suma cubre el valor"
+ },
+ {
+  "id": "m-t4b-4.6-05",
+  "apdo": "4.6",
+  "stem": "Un seguro anual con prórroga tácita vence el 31 de diciembre. Según el art. 22 LCS, ¿con qué antelación mínima debe notificar por escrito su oposición a la prórroga cada una de las partes?",
+  "options": [
+   "Dos meses el tomador y un mes el asegurador.",
+   "Un mes el tomador y dos meses el asegurador.",
+   "Un mes cualquiera de las partes."
+  ],
+  "correct": 1,
+  "clave": "Art. 22 LCS: la duración no puede exceder de 10 años y cabe la prórroga tácita por períodos no superiores a un año. Para oponerse hace falta notificación escrita con al menos un mes de antelación si es el tomador y dos meses si es el asegurador.",
+  "pagina": 126,
+  "cita": "notificación escrita con al menos un mes de antelación si es el tomador, y dos meses si es el asegurador."
+ },
+ {
+  "id": "m-t4b-4.7-01",
+  "apdo": "4.7",
+  "stem": "Para garantizar un suministro entre dos empresas, Rafael se compromete verbalmente, ante testigos, a responder si el comprador no paga. No se firma ningún documento. Según el art. 440 CCom, ¿qué valor tiene esa fianza mercantil?",
+  "options": [
+   "Ninguno: la fianza mercantil debe constar en documento para tener valor y efecto.",
+   "Es válida, porque la presencia de testigos suple la falta de forma escrita.",
+   "Es válida, pero solo si Rafael tiene la condición de comerciante."
+  ],
+  "correct": 0,
+  "clave": "La fianza mercantil (la que asegura un contrato mercantil, aunque el fiador no sea comerciante, art. 439) debe constar por escrito: sin documento no tiene valor ni efecto (art. 440 CCom). Los testigos no suplen la forma y la condición de comerciante del fiador es irrelevante.",
+  "pagina": 129,
+  "cita": "debe constar en documento, sin lo cual no tiene valor ni efecto (art. 440);"
+ },
+ {
+  "id": "m-t4b-4.7-02",
+  "apdo": "4.7",
+  "stem": "Banco Meseta emite una garantía a primer requerimiento a favor de Obras Atlántico, S.A. para asegurar la ejecución de una obra por Montajes Sierra, S.L. Obras Atlántico reclama el pago y el banco quiere oponer que la obra se terminó con retraso por culpa de la propia Obras Atlántico. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque como garante accesorio puede oponer todas las excepciones del deudor.",
+   "No, porque no puede oponer las excepciones del contrato garantizado, salvo fraude o abuso manifiesto.",
+   "Sí, siempre que Obras Atlántico no haya acreditado antes el incumplimiento."
+  ],
+  "correct": 1,
+  "clave": "La garantía a primer requerimiento es autónoma y no accesoria: el garante paga a la primera solicitud sin poder oponer las excepciones de la relación subyacente. Su único límite es la reclamación manifiestamente abusiva o fraudulenta. Exigir que se acredite el incumplimiento es propio de los avales documentales.",
+  "pagina": 129,
+  "cita": "se obliga a pagar al beneficiario a su primera solicitud, sin poder oponer las excepciones derivadas del contrato garantizado"
+ }
+]

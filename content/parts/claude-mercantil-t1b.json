@@ -1,0 +1,226 @@
+[
+  {
+    "id": "m-t1b-1.9-01",
+    "apdo": "1.9",
+    "stem": "El 3 de marzo se publica la convocatoria de la junta general de Aceros Levante, S.A., fijada para el 10 de abril. Marta Ruiz, accionista con el 6 % del capital, quiere añadir un punto al orden del día. ¿Cómo y en qué plazo debe pedirlo?",
+    "options": [
+      "Mediante notificación fehaciente en los 5 días siguientes a la publicación de la convocatoria.",
+      "Mediante escrito dirigido a los administradores hasta 7 días antes de la fecha de la junta.",
+      "Mediante solicitud al Registrador del domicilio en los 15 días siguientes a la convocatoria."
+    ],
+    "correct": 0,
+    "clave": "Art. 172 LSC (SA): los socios con al menos el 5 % pueden pedir un complemento de convocatoria por notificación fehaciente en los 5 días siguientes a la publicación; el complemento se publica al menos 15 días antes de la junta. Los 7 días son el plazo del derecho de información por escrito, y el Registrador interviene cuando los administradores no convocan la junta solicitada.",
+    "pagina": 31,
+    "cita": "mediante notificación fehaciente en los 5 días siguientes a la publicación de la convocatoria"
+  },
+  {
+    "id": "m-t1b-1.9-02",
+    "apdo": "1.9",
+    "stem": "La junta de Hierros del Norte, S.L. va a votar la fusión con otra sociedad del grupo. ¿Qué mayoría exige la ley para aprobarla?",
+    "options": [
+      "La mayoría de los votos válidamente emitidos, siempre que representen al menos 1/3 de los votos del capital.",
+      "Más de la mitad de los votos correspondientes a las participaciones en que se divide el capital.",
+      "Al menos 2/3 de los votos correspondientes a las participaciones en que se divide el capital."
+    ],
+    "correct": 2,
+    "clave": "Art. 199 LSC: en la SL, la transformación, fusión, escisión, cesión global, supresión del derecho de preferencia, traslado al extranjero, exclusión de socios y autorización para competir exigen 2/3 de los votos del capital. Más de la mitad es la reforzada para aumentos, reducciones y demás modificaciones estatutarias; la mayoría con 1/3 es la ordinaria.",
+    "pagina": 32,
+    "cita": "reforzada de 2/3: transformación, fusión, escisión, cesión global, supresión o limitación del derecho de preferencia"
+  },
+  {
+    "id": "m-t1b-1.9-03",
+    "apdo": "1.9",
+    "stem": "Un acuerdo de modificación de estatutos de Textiles Albacete, S.L., que según un socio contraviene los estatutos, se adoptó en junta presencial, se inscribió en el Registro Mercantil y se publicó después en el BORME. ¿Desde cuándo se cuenta el plazo de un año para impugnarlo?",
+    "options": [
+      "Desde el día en que se adoptó el acuerdo en la junta general.",
+      "Desde su publicación en el BORME, que marca su oponibilidad.",
+      "Desde que el socio recibió una copia del acta de la junta."
+    ],
+    "correct": 1,
+    "clave": "Art. 205 LSC: el plazo de caducidad de un año se cuenta desde la adopción del acuerdo; si se adoptó por escrito, desde la recepción de la copia del acta; y si se inscribió, desde su oponibilidad, es decir, desde la publicación en el BORME. Como el acuerdo está inscrito, rige esta última regla.",
+    "pagina": 33,
+    "cita": "Si se inscribió, desde la fecha de su oponibilidad, es decir, desde su publicación en el BORME."
+  },
+  {
+    "id": "m-t1b-1.9-04",
+    "apdo": "1.9",
+    "stem": "El consejo de administración de Logística Ebro, S.A. quiere delegar de forma permanente sus facultades en un consejero delegado. ¿Qué exige la ley?",
+    "options": [
+      "La mayoría absoluta de los consejeros; la delegación es eficaz desde la aceptación del designado.",
+      "El voto favorable de 2/3 del consejo; la delegación no surte efecto hasta su inscripción.",
+      "El voto favorable de 2/3 del consejo; la inscripción posterior es solo declarativa."
+    ],
+    "correct": 1,
+    "clave": "Art. 249 LSC: la delegación permanente de facultades exige el voto favorable de 2/3 del consejo y no surte efecto hasta su inscripción en el Registro Mercantil, que es constitutiva. Fallan la mayoría absoluta y la eficacia desde la aceptación (eso es para el nombramiento de administradores), y la idea de una inscripción solo declarativa.",
+    "pagina": 36,
+    "cita": "no surte efecto hasta su inscripción: la inscripción es constitutiva"
+  },
+  {
+    "id": "m-t1b-1.9-05",
+    "apdo": "1.9",
+    "stem": "Demandado por la acción social de responsabilidad, Andrés Lobo, administrador único de Conservas Barbate, S.L., alega que la operación que dañó a la sociedad fue autorizada previamente por la junta general. ¿Qué efecto tiene esa autorización?",
+    "options": [
+      "Ninguno: el acuerdo de la junta que adoptó, autorizó o ratificó el acto no le exonera de responsabilidad.",
+      "Le exonera por completo, porque la junta es el órgano soberano y asumió la decisión como propia.",
+      "Solo le exonera si el acuerdo se adoptó con la mayoría reforzada de 2/3 de los votos del capital."
+    ],
+    "correct": 0,
+    "clave": "Art. 236 LSC: no exonera de responsabilidad que la junta haya adoptado, autorizado o ratificado el acto o acuerdo lesivo. No hay ninguna mayoría que convierta la autorización en causa de exoneración.",
+    "pagina": 36,
+    "cita": "No exonera que la junta haya adoptado, autorizado o ratificado el acto."
+  },
+  {
+    "id": "m-t1b-1.10-01",
+    "apdo": "1.10",
+    "stem": "Mármoles del Sur, S.L. acuerda un aumento de capital de 60.000 € con aportaciones dinerarias, sin decir nada sobre qué ocurre si no se asume entero. Al terminar el plazo, los socios y terceros solo han asumido 45.000 €. ¿Qué sucede?",
+    "options": [
+      "El aumento queda sin efecto, porque el acuerdo no previó expresamente la asunción incompleta.",
+      "La junta debe adoptar un nuevo acuerdo de aumento por los 45.000 € efectivamente asumidos.",
+      "El capital se aumenta en los 45.000 € efectivamente asumidos, porque el acuerdo no dispuso lo contrario."
+    ],
+    "correct": 2,
+    "clave": "Arts. 310-311 LSC: en la SL el capital se aumenta en la cuantía efectivamente asumida salvo que el acuerdo haya previsto lo contrario. La regla inversa (queda sin efecto salvo previsión expresa de suscripción incompleta) es la de la SA. No hace falta un nuevo acuerdo.",
+    "pagina": 39,
+    "cita": "SL: el capital se aumenta en la cuantía efectivamente asumida, salvo que el acuerdo haya previsto lo contrario."
+  },
+  {
+    "id": "m-t1b-1.10-02",
+    "apdo": "1.10",
+    "stem": "Inversiones Duero, S.L. reduce su capital restituyendo a los socios parte de sus aportaciones. Los estatutos no dicen nada al respecto y no se dota ninguna reserva. Un proveedor con un crédito anterior a la reducción, todavía no vencido, quiere protegerse. ¿Qué régimen se aplica?",
+    "options": [
+      "No tiene derecho de oposición, pero los socios que recibieron la restitución responden solidariamente de esa deuda durante 5 años y hasta el importe recibido.",
+      "Puede oponerse durante un mes desde el último anuncio del acuerdo, y la reducción no puede ejecutarse hasta que la sociedad le preste garantía suficiente.",
+      "Puede pedir al Juzgado de lo Mercantil que suspenda la reducción hasta el vencimiento de su crédito, sin que los socios respondan personalmente de la deuda."
+    ],
+    "correct": 0,
+    "clave": "Arts. 331-333 LSC: en la SL no hay derecho de oposición de los acreedores; los socios a quienes se restituyen aportaciones responden solidariamente entre sí y con la sociedad, durante 5 años y hasta lo recibido, de las deudas anteriores a la oponibilidad de la reducción (salvo reserva indisponible estatutaria, art. 332). El derecho de oposición durante un mes es el régimen de la SA (arts. 334-337).",
+    "pagina": 39,
+    "cita": "Los socios a quienes se restituyan aportaciones responden solidariamente entre sí y con la sociedad, durante 5 años"
+  },
+  {
+    "id": "m-t1b-1.10-03",
+    "apdo": "1.10",
+    "stem": "Lucía Ferrer, accionista con el 15 % de Editorial Brisa, S.A., se entera de que la junta ha aprobado un aumento de capital en el que las nuevas acciones se desembolsarán compensando créditos que varios acreedores tienen contra la sociedad. Quiere ejercitar su derecho de suscripción preferente. ¿Puede hacerlo?",
+    "options": [
+      "Sí, en el plazo mínimo de 14 días desde el anuncio de la oferta en el BORME.",
+      "No, porque el derecho de preferencia no existe en los aumentos por compensación de créditos.",
+      "Sí, pero solo si los administradores emiten un informe que justifique el interés social."
+    ],
+    "correct": 1,
+    "clave": "Arts. 304-308 LSC: el derecho de suscripción o asunción preferente solo existe en los aumentos con aportaciones dinerarias; no en los aumentos con aportaciones no dinerarias ni por compensación de créditos. Los 14 días son el plazo mínimo de ejercicio cuando el derecho existe, y el informe de los administradores sobre el interés social se exige para excluirlo.",
+    "pagina": 38,
+    "cita": "No existe en los aumentos con aportaciones no dinerarias ni por compensación de créditos."
+  },
+  {
+    "id": "m-t1b-1.11-01",
+    "apdo": "1.11",
+    "stem": "Rosa Pardo, socia con el 4 % de Viveros Tajo, S.L. (no cotizada, inscrita hace 9 años, sin concurso), votó a favor de repartir dividendos, pero la junta acordó destinar a reservas todo el beneficio distribuible del ejercicio anterior. La sociedad ha tenido beneficios en los 3 últimos ejercicios. ¿Puede separarse?",
+    "options": [
+      "Sí, porque votó a favor del reparto y la junta no acordó distribuir al menos el 25 % de los beneficios distribuibles; debe ejercitarlo en un mes desde la junta.",
+      "No, porque la separación por falta de dividendos solo la pueden ejercer socios que representen al menos el 5 % del capital social.",
+      "No, porque este derecho solo corresponde a los socios que votaron en contra del acuerdo de aplicación del resultado y además impugnaron el acuerdo."
+    ],
+    "correct": 0,
+    "clave": "Art. 348 bis LSC: a partir del quinto ejercicio desde la inscripción, el socio que votó a favor del reparto puede separarse si la junta no acuerda distribuir al menos el 25 % de los beneficios del ejercicio anterior legalmente distribuibles, siempre que haya habido beneficios en los 3 ejercicios anteriores; plazo de un mes desde la junta. No exige porcentaje mínimo de capital ni impugnar el acuerdo.",
+    "pagina": 41,
+    "cita": "la junta no acuerda distribuir al menos el 25 % de los beneficios del ejercicio anterior legalmente distribuibles"
+  },
+  {
+    "id": "m-t1b-1.11-02",
+    "apdo": "1.11",
+    "stem": "Tomás Gil, socio administrador con el 30 % de Mobiliario Turia, S.L., ha infringido la prohibición de competencia. La junta acuerda excluirlo con el voto del 70 % restante, pero Tomás no se conforma con la exclusión. ¿Qué ocurre?",
+    "options": [
+      "La exclusión es eficaz desde el acuerdo, porque se ha alcanzado la mayoría de 2/3 que exige la ley.",
+      "La exclusión requiere resolución judicial firme, porque el socio tiene el 25 % o más y no se conforma.",
+      "La exclusión no es posible, porque en la SL solo cabe excluir por causas previstas en los estatutos."
+    ],
+    "correct": 1,
+    "clave": "Arts. 350-352 LSC: en la SL se puede excluir al socio administrador que infrinja la prohibición de competencia, con acuerdo de 2/3; pero si el socio tiene el 25 % o más y no se conforma, la exclusión requiere resolución judicial firme (art. 352). La causa es legal, no solo estatutaria.",
+    "pagina": 42,
+    "cita": "Si el socio tiene el 25 % o más y no se conforma, la exclusión requiere resolución judicial"
+  },
+  {
+    "id": "m-t1b-1.12-01",
+    "apdo": "1.12",
+    "stem": "Los estatutos de Frutas Segura, S.L. no dicen nada sobre quién decide el cambio de domicilio. La sociedad quiere trasladar su domicilio social de Murcia a Valencia. ¿Qué órgano es competente?",
+    "options": [
+      "La junta general, con la mayoría reforzada de cualquier modificación estatutaria.",
+      "La junta general, con la mayoría reforzada de 2/3 de los votos del capital.",
+      "El órgano de administración, porque el traslado es dentro del territorio nacional."
+    ],
+    "correct": 2,
+    "clave": "Art. 285.2 LSC: el traslado del domicilio dentro del territorio nacional lo acuerda el órgano de administración, salvo disposición contraria de los estatutos. La junta con 2/3 es competente para el traslado al extranjero, no para el traslado interior.",
+    "pagina": 42,
+    "cita": "el traslado del domicilio dentro del territorio nacional lo acuerda el órgano de administración, salvo disposición contraria"
+  },
+  {
+    "id": "m-t1b-1.12-02",
+    "apdo": "1.12",
+    "stem": "Navieras Cantábrico, S.A. tiene dos clases de acciones. La junta aprueba una modificación de estatutos que perjudica directamente los derechos de la clase B. ¿Qué requisito adicional exige la ley?",
+    "options": [
+      "Que la modificación se apruebe también en una votación separada de los titulares de la clase B.",
+      "Que todos y cada uno de los titulares de acciones de la clase B consientan individualmente.",
+      "Ninguno: basta la mayoría reforzada y los perjudicados solo tienen derecho de separación."
+    ],
+    "correct": 0,
+    "clave": "Art. 293 LSC: en la SA, la modificación que lesione a una clase de acciones exige una votación separada de esa clase. El consentimiento individual de cada afectado se exige para imponer nuevas obligaciones (art. 291) o, en la SL, para lesionar derechos individuales (art. 292). El derecho de separación es la tutela residual en otros casos.",
+    "pagina": 43,
+    "cita": "en la SA, la modificación que lesione a una clase de acciones exige una votación separada de esa clase"
+  },
+  {
+    "id": "m-t1b-1.13-01",
+    "apdo": "1.13",
+    "stem": "Gráficas Norte, S.L. y Papelera Sil, S.L. preparan una fusión interna. Un banco con un crédito nacido antes de la publicación del proyecto, todavía no vencido, considera insuficientes las garantías ofrecidas. Con el RDL 5/2023, ¿qué puede hacer?",
+    "options": [
+      "Oponerse a la fusión durante un mes, y la operación no puede inscribirse hasta que se le garantice el crédito.",
+      "Reclamar garantías adecuadas en el plazo de un mes desde la publicación del proyecto, sin que eso impida inscribir la fusión.",
+      "Reclamar garantías adecuadas en el plazo de 3 meses desde la inscripción de la fusión en el Registro Mercantil."
+    ],
+    "correct": 1,
+    "clave": "Art. 13 RDL 5/2023: desaparece el derecho de oposición. Los acreedores con créditos anteriores a la publicación del proyecto, no vencidos y no conformes con las garantías pueden reclamar garantías adecuadas en un mes (operaciones internas) o 3 meses (transfronterizas) desde la publicación del proyecto; decide en último término el Juzgado de lo Mercantil y el ejercicio de estos derechos no impide la inscripción.",
+    "pagina": 44,
+    "cita": "El ejercicio de estos derechos no impide la inscripción de la operación."
+  },
+  {
+    "id": "m-t1b-1.13-02",
+    "apdo": "1.13",
+    "stem": "Distribuciones Ágora, S.A. va a absorber a Ágora Logística, S.L., de la que es titular del 100 % de las participaciones. ¿Cuál de estos requisitos NO es necesario en esta fusión?",
+    "options": [
+      "La escritura de fusión y su inscripción en el Registro Mercantil, que determina la eficacia de la operación.",
+      "El acuerdo de fusión de la junta de la sociedad absorbente, con las mayorías reforzadas.",
+      "El aumento de capital de la absorbente y el tipo de canje de las participaciones de la absorbida."
+    ],
+    "correct": 2,
+    "clave": "Fusión simplificada por absorción de sociedad íntegramente participada: no hace falta tipo de canje, informes de administradores y expertos, aumento de capital ni acuerdo de la junta de la absorbida. Sí siguen siendo necesarias la escritura e inscripción (constitutiva) y el acuerdo de la absorbente, ya que solo se dispensa el de la absorbida.",
+    "pagina": 45,
+    "cita": "absorción de sociedad íntegramente participada (100 %): no hace falta tipo de canje,"
+  },
+  {
+    "id": "m-t1b-1.14-01",
+    "apdo": "1.14",
+    "stem": "Las pérdidas dejaron el patrimonio neto de Cerámicas Duna, S.L. por debajo de la mitad del capital al cierre de 2024. Su administradora, Elena Prieto, no convocó la junta ni pidió la disolución ni el concurso. Un proveedor reclama a Elena una factura de 2025 que la sociedad no paga. ¿Qué responde la ley?",
+    "options": [
+      "Elena no responde, porque la responsabilidad del administrador exige siempre probar su culpa y el daño directo al acreedor.",
+      "Elena responde solo de las deudas anteriores a la causa de disolución, porque las posteriores las asumió el acreedor sabiendo la situación.",
+      "Elena responde solidariamente de las obligaciones sociales posteriores a la causa de disolución, que se presumen posteriores salvo prueba en contrario."
+    ],
+    "correct": 2,
+    "clave": "Arts. 365-367 LSC: con causa de disolución, los administradores deben convocar la junta en 2 meses y, si no se acuerda lo procedente, pedir la disolución judicial o el concurso en otros 2 meses. Si no lo hacen, responden solidariamente de las obligaciones sociales posteriores a la causa, que se presumen posteriores salvo prueba en contrario. No es la acción individual (daño directo) ni se limita a deudas anteriores.",
+    "pagina": 46,
+    "cita": "responden solidariamente de las obligaciones sociales posteriores a la causa de disolución (art. 367), y estas se presumen posteriores salvo prueba en contrario."
+  },
+  {
+    "id": "m-t1b-1.14-02",
+    "apdo": "1.14",
+    "stem": "Ópticas Brezo, S.L. está en liquidación y los liquidadores ya han formulado el inventario, pero aún no han empezado a repartir el patrimonio entre los socios. La junta aprueba la reactivación con el voto en contra de Pablo Sanz. ¿Cuál es la situación?",
+    "options": [
+      "La reactivación es posible porque no ha comenzado el reparto, y Pablo tiene derecho de separación.",
+      "La reactivación ya no es posible porque, formulado el inventario, la sociedad ha perdido su personalidad.",
+      "La reactivación es posible, pero Pablo solo puede impugnarla en el plazo de un año, sin derecho de separación."
+    ],
+    "correct": 0,
+    "clave": "La reactivación es posible mientras no haya comenzado el reparto del patrimonio y da derecho de separación a quienes no votaron a favor (art. 346). La sociedad conserva su personalidad durante la liquidación; se extingue con la escritura y la cancelación registral.",
+    "pagina": 46,
+    "cita": "Reactivación: posible mientras no haya comenzado el reparto del patrimonio, y da derecho de separación."
+  }
+]

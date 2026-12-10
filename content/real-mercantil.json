@@ -1,0 +1,2612 @@
+[
+ {
+  "n": 1,
+  "code": "F24-A",
+  "date": "Febrero 2024",
+  "model": "Primera semana · Tipo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Rebeca es la administradora única de la sociedad Vientos Nuevos, S.A. La Junta General ha decidido revocar el nombramiento de Rebeca y nombrar a Rosario administradora única, quien acepta. Rosario, pasados tres meses, enferma y presenta su dimisión como administradora. La sociedad nombra a Rita como nueva administradora única. En el Registro Mercantil se ha comprobado que el último administrador inscrito es Rebeca. Para inscribir el nombramiento de Rita es necesario que se solicite la inscripción de:",
+    "options": [
+     "El cese de Rebeca y el nombramiento de Rita.",
+     "La dimisión de Rosario y el nombramiento de Rita.",
+     "El cese de Rebeca, el nombramiento de Rosario, la dimisión de Rosario y el nombramiento de Rita."
+    ],
+    "correct": 2,
+    "clave": "Inscribir toda la cadena (tracto sucesivo): cese, nombramiento, dimisión y nuevo nombramiento.",
+    "apdo": "1.4 / 6.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Para constituir una sociedad anónima con domicilio en Barcelona, el Registro Mercantil exigirá para su inscripción:",
+    "options": [
+     "Una certificación del Registro Mercantil Central donde conste la disponibilidad de la denominación.",
+     "La escritura de constitución y la certificación expedida por el propio Registro Mercantil de su domicilio social indicando que no existe otra sociedad con el mismo nombre.",
+     "La escritura de constitución y la certificación negativa del Registro Mercantil Central que acredite que no figura registrada la denominación elegida."
+    ],
+    "correct": 2,
+    "clave": "Escritura de constitución y certificación negativa del Registro Mercantil Central.",
+    "apdo": "1.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Justo Pedraz, empresario individual, es titular de tres empresas: una ferretería, un taller de reparación de electrodomésticos y una fábrica de cafeteras industriales. Tiene un acreedor que le reclama una deuda por importe de 6.000 euros por suministros de recambios para ollas a presión que le ha entregado en el taller. Justo Pedraz responderá de la deuda con:",
+    "options": [
+     "El patrimonio afectado al taller de reparación de electrodomésticos.",
+     "Todo su patrimonio, sin distinción entre empresarial y personal.",
+     "El patrimonio empresarial sin distinción de actividades."
+    ],
+    "correct": 1,
+    "clave": "Responde con todo su patrimonio, sin distinguir entre el empresarial y el personal.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Se ha decidido por unanimidad de la Junta General de la sociedad Ilustres Colegas, S.A. transmitir la empresa que constituye su objeto. Para ello, sus socios van a transmitir a la sociedad Todos Juntos, S.A. sus acciones. Esta transmisión supone:",
+    "options": [
+     "El cambio de titularidad de los distintos elementos que integran la empresa como elemento organizado.",
+     "Una transmisión económica sin cambio de titularidad, pues la titular de la empresa sigue siendo Ilustres Colegas, S.A.",
+     "Ninguna de las dos respuestas anteriores es correcta."
+    ],
+    "correct": 1,
+    "clave": "Transmisión económica sin cambio de titularidad: la empresa sigue siendo de la misma S.A.",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Cecilia de la Rota, socia de una sociedad anónima, quiere presentar una demanda de impugnación de acuerdos sociales, por considerar que el acuerdo de aumento de capital adoptado por la sociedad vulnera lo establecido en los estatutos sociales. Dicho acto ha sido inscrito en el Registro Mercantil. El órgano competente para conocer de dicha demanda es:",
+    "options": [
+     "El Registro Mercantil correspondiente al domicilio de la sociedad.",
+     "El Juzgado de Primera Instancia del domicilio de Cecilia de la Rota.",
+     "El Juzgado de lo Mercantil correspondiente al domicilio de la sociedad."
+    ],
+    "correct": 2,
+    "clave": "El Juzgado de lo Mercantil del domicilio social. 1.9 /",
+    "apdo": "6.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En relación con las prácticas prohibidas por las normas nacionales y europeas de protección de la libre competencia, cabe afirmar que:",
+    "options": [
+     "Están prohibidas las prácticas concertadas, es decir, las que no pueden ser explicadas sin una coordinación consciente entre las empresas implicadas.",
+     "Únicamente están prohibidas aquellas prácticas que supongan necesariamente un comportamiento paralelo, como por ejemplo la subida de precios.",
+     "Únicamente están prohibidas aquellas prácticas que se hayan sustentado en un acuerdo escrito, aunque reservado."
+    ],
+    "correct": 0,
+    "clave": "Están prohibidas las prácticas concertadas: las que no se explican sin coordinación consciente.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Los Juzgados de lo Mercantil:",
+    "options": [
+     "Conocen de las demandas que puedan plantearse en base a los artículos 101 y 102 del TFUE o en base a los artículos 1 y 2 Ley de Defensa de la Competencia (LDC) en litigios en los que esas prohibiciones afectan a las relaciones entre los litigantes.",
+     "Conocen de las demandas que puedan plantearse únicamente en base a los artículos 1 y 2 de la Ley de Defensa de la Competencia española.",
+     "Las dos respuestas anteriores son erróneas."
+    ],
+    "correct": 0,
+    "clave": "Conocen de los arts. 101-102 TFUE y 1-2 LDC (nulidad y daños), no de concentraciones ni ayudas.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Para ejercitar la acción de indemnización de daños y perjuicios derivados de un acto de competencia desleal:",
+    "options": [
+     "Está legitimado únicamente quien ha sufrido el daño o perjuicio.",
+     "Están legitimadas las asociaciones de consumidores para ejercitar la acción en favor del conjunto de sus asociados que hayan sido perjudicados.",
+     "Las dos respuestas anteriores son erróneas."
+    ],
+    "correct": 1,
+    "clave": "Además del perjudicado, las asociaciones de consumidores para sus asociados.",
+    "apdo": "2.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Si un empresario afirma que los productos de un competidor para la cloración del agua de piscinas son peligrosos:",
+    "options": [
+     "Se considerará desleal salvo que dicho empresario pudiera acreditar el carácter exacto y verdadero de las manifestaciones.",
+     "Carecería de carácter desleal, no constituyendo un caso de denigración, si quedase acreditado que las manifestaciones realizadas eran en tono jocoso, esto es, si no se trata de manifestaciones realizadas que sean aptas para menoscabar el crédito en el mercado.",
+     "Tanto lo manifestado en a) como en b) es correcto."
+    ],
+    "correct": 2,
+    "clave": "Las dos: desleal salvo que se pruebe la exactitud, y no lo es si el tono es jocoso.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Si se produce una infracción de un diseño industrial registrado en la OEPM, el titular del diseño:",
+    "options": [
+     "Tiene frente a dicha infracción la acción de cesación dirigida a detener que continúe la violación del derecho exclusivo.",
+     "Carece de acción referida al embargo o destrucción de los medios destinados a cometer la infracción.",
+     "Tiene acciones incluso frente a quienes hayan adquirido de buena fe los objetos infractores para su uso personal."
+    ],
+    "correct": 0,
+    "clave": "Tiene la acción de cesación.",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "El 28 de septiembre de 2022 la empresa CALCETINES LA PAJARITA S.A. ejercita la acción de cesación por infracción de su marca LA PAJARITA, registrada en la OEPM con fecha 25.09.1985 para distintos productos de la clase 25, frente a la mercantil MORENO S.A. (cuya marca denominativa PAJARITA FELIZ fue registrada el 21.05.1991), por entender que existe riesgo de confusión entre las marcas, dado que ambos signos son semejantes y son utilizados en relación con productos idénticos o semejantes (calcetines, bufandas, ropa deportiva). Ante esta situación la demandada:",
+    "options": [
+     "Podrá excepcionar la caducidad por falta de uso si considera que el derecho de la demandante ha decaído por tal causa.",
+     "No podrá excepcionar la caducidad por falta de uso, pero podrá reconvenir solicitando la declaración de nulidad de la marca LA PAJARITA.",
+     "Necesariamente tendrá que solicitar primeramente la nulidad de la marca anterior ante la OEPM, solicitando que el procedimiento por infracción quede en suspenso."
+    ],
+    "correct": 0,
+    "clave": "La demandada puede excepcionar la caducidad por falta de uso (art. 41.2 LM).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "En relación con el supuesto anterior cabe afirmar que la valoración de la existencia de un riesgo de confusión entre las marcas LA PAJARITA y PAJARITA FELIZ en liza:",
+    "options": [
+     "Únicamente exige la comparación de los signos.",
+     "Únicamente exige la comparación de los productos distinguidos con ellas.",
+     "Debe atender, entre otros factores, al grado de conocimiento de las marcas en el mercado."
+    ],
+    "correct": 2,
+    "clave": "Hay que atender, entre otros factores, al grado de conocimiento de las marcas.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "El Dr. RAÚL BENAVENTE ha sido contratado por Laboratorios MULTISAN S.L. para desarrollar una importante investigación en el ámbito del tratamiento terapéutico del colesterol. Como resultado de dicha investigación, se desarrolla una composición química que promete importantes beneficios para el tratamiento de la enfermedad y que cumple los requisitos de patentabilidad. En dichas circunstancias:",
+    "options": [
+     "El derecho a la patente le corresponde a MULTISAN S.L. y D. RAÚL tendrá derecho a una remuneración suplementaria por el invento.",
+     "El derecho a la patente le corresponde a MULTISAN S.L. y D. RAÚL no tendrá derecho a una remuneración suplementaria, salvo en casos excepcionales.",
+     "El derecho a la patente le corresponde conjuntamente a D. RAUL y a MULTISAN S.L."
+    ],
+    "correct": 1,
+    "clave": "La patente es del laboratorio, sin remuneración suplementaria salvo casos excepcionales.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Por la administración concursal de la empresa COMPRADORES DE GANGAS, SA se presenta su informe dentro del plazo establecido legalmente. Como quiera que uno de los acreedores manifiesta tener un crédito contra la concursada de 2.000.000 euros y solo le reconocen un crédito por importe de 5.000 euros, decide impugnar la lista de acreedores. Dicha impugnación se tramitará:",
+    "options": [
+     "Por los trámites del Juicio ordinario, dada la cuantía.",
+     "Por los trámites del incidente concursal.",
+     "Por los trámites del Juicio verbal, con las particularidades previstas en la Ley Concursal."
+    ],
+    "correct": 1,
+    "clave": "Por el incidente concursal.",
+    "apdo": "5.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "El Sr. Roberto Sánchez Hernández, funcionario de la Junta de Extremadura, con domicilio en Mérida, ahogado por las deudas derivadas de la adquisición de distintos bienes a plazos, presenta solicitud de concurso de acreedores. De acuerdo con la legislación vigente serán competentes para conocer de dicho concurso:",
+    "options": [
+     "El juzgado de lo Mercantil de Mérida.",
+     "El juzgado de Primera Instancia de Mérida que corresponda.",
+     "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "El Juzgado de lo Mercantil de Mérida.",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Las Agrupaciones de Interés Económico y las Uniones Temporales de Empresas:",
+    "options": [
+     "Ambas tienen personalidad jurídica autónoma de sus socios.",
+     "Ninguna tiene personalidad jurídica autónoma de la de sus socios.",
+     "Ninguna de las otras respuestas es correcta."
+    ],
+    "correct": 2,
+    "clave": "Ninguna de las otras: la AIE tiene personalidad jurídica y la UTE no.",
+    "apdo": "1.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "En el contrato financiero de lease back, la arrendadora adquiere previamente el inmueble:",
+    "options": [
+     "De un tercero.",
+     "Del propietario al que luego se lo arrienda.",
+     "Ninguna de las dos respuestas anteriores es correcta."
+    ],
+    "correct": 1,
+    "clave": "Se adquiere del propietario al que luego se arrienda.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "En el contrato de transporte de mercancías por carretera:",
+    "options": [
+     "El cargador emite el talón de transporte.",
+     "El porteador emite la carta de porte.",
+     "El transportista emite el talón de transporte."
+    ],
+    "correct": 2,
+    "clave": "El transportista emite el talón (resguardo) al recibir la mercancía.",
+    "apdo": "4.4",
+    "marks": "R",
+    "razonada": "El enunciado mezcla dos documentos y ninguna opción es del todo precisa, por eso los apuntes la dan como «respuesta más probable». La a) es falsa: el cargador no emite el talón. La b) tampoco encaja: la carta de porte no la «emite» el porteador, sino que puede exigirla cualquiera de las partes y la firman ambas (LCTTM). La c) es la que mejor responde: el talón es el resguardo que el transportista entrega al cargador al recibir la mercancía (terminología del Código de Comercio). Grado de seguridad: medio-alto."
+   },
+   {
+    "n": 19,
+    "stem": "La póliza de seguro puede ser:",
+    "options": [
+     "Nominativa.",
+     "Al portador o a la orden.",
+     "Las dos respuestas anteriores son correctas."
+    ],
+    "correct": 2,
+    "clave": "Las dos: nominativa, a la orden o al portador.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Se entiende por “tienda abierta al público”:",
+    "options": [
+     "La que establezca el comerciante inscrito.",
+     "La que esté abierta al público más de 8 días consecutivos por un comerciante no inscrito.",
+     "Las dos respuestas anteriores son correctas."
+    ],
+    "correct": 2,
+    "clave": "Las dos: la del comerciante inscrito y la del no inscrito abierta más de 8 días.",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 2,
+  "code": "F24-B",
+  "date": "Febrero 2024",
+  "model": "Segunda semana · Tipo B",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "En el proceso de fusión de sociedades, qué consecuencia tiene el cierre provisional de la hoja abierta en el Registro Mercantil:",
+    "options": [
+     "La cancelación de oficio de los asientos de las sociedades extinguidas.",
+     "La interrupción temporal de la inscripción de los actos de las sociedades.",
+     "La inscripción de la declaración de las sociedades extinguidas de la inexistencia de obstáculos registrales para la fusión pretendida."
+    ],
+    "correct": 1,
+    "clave": "Interrupción temporal de la inscripción de actos de las sociedades.",
+    "apdo": "1.13",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Una sociedad domiciliada en Pontevedra quiere trasladar su domicilio social a Valencia. El Registro Mercantil de Pontevedra ha expedido certificación literal de todas las inscripciones de la sociedad para presentar en el Registro Mercantil de Valencia. Emitida la certificación:",
+    "options": [
+     "Se inscribirá la cancelación total de los asientos en el Registro de Pontevedra.",
+     "Se producirá el cierre del Registro durante el plazo de 6 meses transcurridos los cuales sin haber recibido del Registrador de Valencia el oficio de inscripción el Registrador de Pontevedra procederá de oficio a la reapertura mediante nueva diligencia.",
+     "Esta pierde su vigencia en el plazo de seis meses desde su expedición."
+    ],
+    "correct": 1,
+    "clave": "Cierre de la hoja 6 meses; si no llega el oficio de Valencia, reapertura de oficio.",
+    "apdo": "1.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Pedro Pérez, empresario individual, ha hipotecado en garantía de una deuda, con un ámbito objetivo presunto, su establecimiento mercantil dedicado a la venta de trajes de etiqueta. Es requisito que:",
+    "options": [
+     "Pedro Pérez mantenga el negocio de venta de trajes de etiqueta durante la duración de la hipoteca del establecimiento.",
+     "Pedro Pérez sea el propietario del local donde esté establecida la empresa.",
+     "Pedro Pérez mantenga en el establecimiento trajes de etiqueta en cantidad y valor igual o superior al que se haya determinado en la escritura de hipoteca."
+    ],
+    "correct": 0,
+    "clave": "Debe mantener la misma clase de comercio durante la hipoteca.",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Un agente de una compañía de seguros no está de acuerdo con la liquidación de las comisiones que ha realizado la entidad. Tras distintas conversaciones, no llegan a un acuerdo sobre el importe de las comisiones. El agente decide demandar a la entidad de seguros en reclamación de cantidad y propone como prueba el reconocimiento general de la contabilidad de la entidad de seguros. El Juez:",
+    "options": [
+     "Acordará la puesta a disposición de toda la documentación contable de la entidad asegurada.",
+     "No podrá acordar la prueba en los términos propuestos, pues por el interés que tiene el agente solo estaría legitimado para solicitar la exhibición de la contabilidad.",
+     "No podrá acordar la prueba de contabilidad, pues la contabilidad es secreta."
+    ],
+    "correct": 1,
+    "clave": "No cabe el reconocimiento general: solo la exhibición de lo relativo a la cuestión litigiosa.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Un socio que ostenta el 5% del capital social de una sociedad anónima, ha solicitado la impugnación de la modificación del artículo de los estatutos sociales relativo al régimen retributivo a los administradores sociales. Para evitar los perjuicios que puede ocasionar la demora en la resolución del conflicto, puede solicitar al Juzgado:",
+    "options": [
+     "La suspensión del acuerdo social impugnado.",
+     "La anotación preventiva de la demanda en el Registro Mercantil.",
+     "Que adopte un sistema alternativo de resolución de conflictos."
+    ],
+    "correct": 0,
+    "clave": "Solicitar la suspensión cautelar del acuerdo impugnado. 1.9 /",
+    "apdo": "6.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Si varias empresas del sector lácteo, dentro del mercado interno español, con un porcentaje relevante en el mercado aumentan los precios de sus productos al mismo tiempo y en los mismos porcentajes, tal actuación:",
+    "options": [
+     "Constituye siempre un caso de práctica concertada prohibida por la Ley de Defensa de la Competencia.",
+     "No constituirá una práctica concertada prohibida si el incremento se debe a una causa objetiva que afecta por igual a todas las empresas.",
+     "Constituye únicamente una práctica prohibida si afecta al mercado intracomunitario."
+    ],
+    "correct": 1,
+    "clave": "No es práctica prohibida si la subida obedece a una causa objetiva común.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "La imitación de las prestaciones o iniciativas empresariales cuando no estén protegidas por un derecho exclusivo:",
+    "options": [
+     "Está prohibida en general como un acto de competencia desleal.",
+     "Está considerada en principio lícita salvo que reúna determinadas características que permitan calificarla como desleal.",
+     "Está siempre permitida."
+    ],
+    "correct": 1,
+    "clave": "En principio lícita, salvo que concurran circunstancias de deslealtad.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "De los Juzgados de lo Mercantil y la aplicación privada del Derecho de Defensa de la Competencia cabe afirmar que:",
+    "options": [
+     "Los litigios que se plantean ante esos juzgados se referirán sobre conductas prohibidas, fundamentalmente a efectos de declarar la nulidad de actos, contratos o cláusulas contractuales que violen las prohibiciones legales y también para indemnizar los daños y perjuicios que puedan resultar de la realización de actuaciones prohibidas.",
+     "Tienen competencia sobre la autorización previa al control de las concentraciones y las ayudas públicas.",
+     "Las dos respuestas anteriores son erróneas."
+    ],
+    "correct": 0,
+    "clave": "Conocen de los arts. 101-102 TFUE y 1-2 LDC (nulidad y daños), no de concentraciones ni ayudas.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "En caso de infracción de un diseño industrial inscrito en la OEPM, el titular del diseño:",
+    "options": [
+     "Podrá plantear una acción de indemnización de daños y perjuicios frente a los infractores cuando en su actuación hubiera mediado culpa o negligencia.",
+     "Carece en todo caso de acción de indemnización de daños y perjuicios frente a quienes hayan importado objetos que incorporen el diseño protegido.",
+     "Carece en todo caso de acción de indemnización de daños y perjuicios frente a los responsables de la primera comercialización de los objetos infractores aun cuando les hubiera advertido fehacientemente de la existencia del derecho."
+    ],
+    "correct": 0,
+    "clave": "Indemnización cuando ha mediado culpa o negligencia.",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "A efectos de la aplicación de la ley de Defensa de la Competencia tiene la consideración de concentración empresarial:",
+    "options": [
+     "La fusión de varias empresas anteriormente independientes.",
+     "La creación de una empresa en participación y, en general, la adquisición del control conjunto sobre una o varias empresas, cuando éstas desempeñen de forma permanente las funciones de una entidad económica autónoma.",
+     "Tanto la delimitación recogida en a) como en b)."
+    ],
+    "correct": 2,
+    "clave": "Las dos: la fusión y la empresa en participación con plenas funciones.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "La empresa RIEGOS FERNÁNDEZ S.A. celebra un contrato de licencia para la fabricación y distribución de dispositivos de riego en la Comunidad andaluza, protegidos por la patente E 8904567, registrada con fecha de publicación de la concesión de 25 de marzo de 2009, a nombre de la empresa MULTISAN S.L., domiciliada en Barcelona. En relación con dicho contrato cabe afirmar que:",
+    "options": [
+     "Se presume que la licencia no es exclusiva, salvo pacto en contrario.",
+     "Se presume que la licencia es exclusiva, salvo pacto en contrario.",
+     "Ninguna de las respuestas enunciadas es correcta."
+    ],
+    "correct": 0,
+    "clave": "La licencia se presume no exclusiva.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La empresa FRAGOSAN S.A., con domicilio en Valencia, comienza a hacer un uso no autorizado de dicha patente, de modo que MULTISAN S.L. procede a demandarla. Para el conocimiento de dicha demanda será competente:",
+    "options": [
+     "Los Juzgados de lo Mercantil n.º 2 y 4 de Valencia.",
+     "Juzgados de lo Mercantil números 6, 7, 8, 9, 10 y 11 de Madrid.",
+     "Cualquier Juzgado de lo Mercantil a elección del demandante."
+    ],
+    "correct": 0,
+    "clave": "Los Juzgados de lo Mercantil especializados de Valencia. 3.7 /",
+    "apdo": "6.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Ejercitada la demanda por infracción de la patente, ésta es notificada a FRAGOSAN S.A. el día 20 de abril de 2023. Conforme a la normativa aplicable al supuesto, FRAGOSAN S.A. deberá contestar a la demanda:",
+    "options": [
+     "En el plazo de 20 días desde la notificación.",
+     "En el plazo de un mes desde la notificación.",
+     "En el plazo de dos meses desde la notificación."
+    ],
+    "correct": 2,
+    "clave": "En el plazo de dos meses. 3.7 /",
+    "apdo": "6.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "La empresa MONUMENTAL SA entró en concurso de acreedores el día 1 de enero de 2023. Con anterioridad a esa fecha otra empresa había demandado a MONUMENTAL SA en un procedimiento ordinario en el que le reclamaba una cantidad de dinero. En dicho procedimiento ordinario ya ha sido contestada la demanda, habiéndose señalado la audiencia previa para el día 29 de ese mismo mes de enero. ¿Qué efectos produce la entrada en concurso en el citado procedimiento declarativo?:",
+    "options": [
+     "El Juez que conoce del procedimiento declarativo debe suspender el procedimiento, remitiendo las actuaciones al Juez del concurso, para que se siga el procedimiento allí.",
+     "El Juez que conoce del procedimiento declarativo ordenará el archivo de todo lo actuado, careciendo de validez las actuaciones que se hayan practicado.",
+     "El procedimiento ordinario continuará sustanciándose ante el mismo tribunal que estuviere conociendo del mismo, hasta la firmeza de la Sentencia."
+    ],
+    "correct": 2,
+    "clave": "Continúa ante el mismo tribunal hasta la firmeza de la sentencia.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Ud. ha sido nombrado administrador concursal en el concurso de acreedores de la compañía FAJARDO S.A. y se está planteando el ejercicio, conforme a lo dispuesto en el Texto Refundido de la Ley Concursal, de la acción rescisoria concursal de determinadas operaciones llevadas a cabo por la mercantil. En este sentido, debe tener en cuenta que, conforme a la normativa vigente, no podrán ser objeto de rescisión:",
+    "options": [
+     "Las operaciones ordinarias de la actividad profesional o empresarial del deudor concursado realizadas en condiciones normales.",
+     "Las garantías constituidas a favor de los créditos de Derecho Público.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 2,
+    "clave": "Todas: actos ordinarios en condiciones normales y garantías del crédito público.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Una sociedad limitada “emergente” denominada “start-up” puede:",
+    "options": [
+     "Representar su capital social mediante anotaciones en cuenta.",
+     "Adquirir participaciones en autocartera, pero no más allá del 20% del capital social.",
+     "Las dos respuestas anteriores son correctas."
+    ],
+    "correct": 1,
+    "clave": "Autocartera hasta el 20 % del capital (no puede usar anotaciones en cuenta, propias de la S.A.).",
+    "apdo": "1.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Un contrato de renting de un vehículo, por definición:",
+    "options": [
+     "No contempla una opción de compra a la terminación del contrato.",
+     "Sí contempla una opción de compra a la finalización del contrato.",
+     "No asume los gastos de mantenimiento del vehículo."
+    ],
+    "correct": 0,
+    "clave": "No contempla opción de compra.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "El derecho de disposición sobre las mercancías recae:",
+    "options": [
+     "Sobre el cargador, salvo mención contraria en el contrato.",
+     "Sobre el transportista.",
+     "Sobre el destinatario."
+    ],
+    "correct": 0,
+    "clave": "Al cargador, salvo mención contraria.",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Si el asegurador incurriere en mora en el cumplimiento de la prestación, transcurridos dos años desde el siniestro, el interés no podrá ser inferior al:",
+    "options": [
+     "Tipo legal del dinero, más dos puntos.",
+     "20% anual.",
+     "Previsto en la Ley 3/2004, de lucha contra la morosidad."
+    ],
+    "correct": 1,
+    "clave": "No inferior al 20 % anual.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Las compras hechas en establecimientos se presumirán:",
+    "options": [
+     "Hechas al contado.",
+     "Hechas en efectivo.",
+     "Las dos respuestas anteriores son correctas."
+    ],
+    "correct": 0,
+    "clave": "Se presumen hechas al contado. 1.6 /",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 3,
+  "code": "S24",
+  "date": "Septiembre 2024",
+  "model": "Tipo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "La empresa Sport Vives, S.A. otorgó un poder a Julián Santiagués el 3 de mayo de 2022 que fue revocado el 14 de mayo de 2023, revocación que fue publicada el 9 de junio de 2023 en el BORME. Julián Santiagués ha comprado el 6 de junio de 2023, en nombre y por cuenta de Sport Vives, S.A. y sin conocimiento de ésta, una máquina de entrenamiento a Equipamientos Deportivos, S.L., que realizó la operación actuando de buena fe. En este supuesto:",
+    "options": [
+     "Sport Vives, S.A. no está obligada por la compraventa, pues el poder de Julián Santiagués deja de tener efectos desde el momento de su revocación esté o no inscrito en el Registro Mercantil.",
+     "Sport Vives, S.A. está obligado por la compraventa, pues en el momento de la compraventa no se había producido la publicación necesaria de la revocación en el BORME.",
+     "Sport Vives, S.A. no está obligado por la compraventa pues todos los actos inscritos en el Registro Mercantil se presumen conocidos por los terceros, aunque no hayan sido publicados en el BORME."
+    ],
+    "correct": 1,
+    "clave": "La sociedad queda obligada: la revocación aún no se había publicado y no era oponible. 1.4 /",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "D. Juan Luis de Asís ha arrendado, el 25 de enero de 2024, el negocio de cafetería que venía explotando a D.ª Celeste Ruiz. En este supuesto, la responsabilidad por las deudas generadas a partir del momento del contrato se asume por:",
+    "options": [
+     "Juan Luis de Asís, que sigue siendo el titular de la cafetería.",
+     "Celeste Ruiz, pues al contratar adquiere la condición de empresario.",
+     "Ambos, Juan Luis de Asís y Celeste Ruiz, pues los dos tienen la condición de empresario, uno como arrendador y la otra como arrendatario."
+    ],
+    "correct": 1,
+    "clave": "Responde la arrendataria, que pasa a ser la empresaria.",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "D. Severiano, que explota una zapatería, ha fallecido el 14 de febrero de 2024. Dicha zapatería forma parte del caudal hereditario a favor de su único hijo, Leodegario, que es menor de edad. En este caso,",
+    "options": [
+     "Leodegario podrá continuar la actividad, adquiriendo la condición de empresario si bien no podrá realizar la actividad por sí mismo.",
+     "Leodegario, al ser menor de edad, no cumple el requisito para ser empresario, por tanto, no puede continuar con el desarrollo de la actividad que ejercía su padre.",
+     "Leodegario será el titular de la zapatería si bien la condición de empresario la adquirirá quien le supla en el ejercicio de la actividad empresarial."
+    ],
+    "correct": 0,
+    "clave": "Puede continuarla: el menor es empresario, aunque ejerce por medio de su representante.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "La sociedad Luces Luminosas, S.A. ha adoptado en junta general celebrada el 25 de junio de 2022 un acuerdo por el que se acuerda la retribución de sus administradores. D. José Antonio Ruiz de Lis, socio fundador, con el 10% del capital social, quien no asistió a dicha Junta, no está de acuerdo con el acuerdo adoptado y presenta demanda de impugnación de acuerdos el 25 de julio de 2023 alegando el perjuicio causado al interés social en beneficio de terceros. Dicha demanda:",
+    "options": [
+     "Es extemporánea, pues la acción prescribe al año.",
+     "Está presentada en tiempo, pues la acción, al fundarse en la lesión del interés social, no caduca ni prescribe.",
+     "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Extemporánea: la acción caduca al año (la opción dice «prescribe») y no es contraria al orden público.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Juan Luis ha obtenido una licencia exclusiva sobre una patente. Dicha licencia fue inscrita debidamente en el Registro de Patentes, sin hacerse constar ninguna limitación. En caso de violación de los derechos derivados de la patente, Juan Luis:",
+    "options": [
+     "Está legitimado para iniciar en su propio nombre las acciones correspondientes.",
+     "No está legitimado, pero puede requerir al titular para que entable las acciones correspondientes.",
+     "Está legitimado para iniciar las acciones correspondientes, siempre que acredite la previa conformidad del titular de la marca que ha de intervenir necesariamente como parte o coadyuvante."
+    ],
+    "correct": 0,
+    "clave": "Sí, el licenciatario exclusivo inscrito está legitimado en su propio nombre.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En relación con las prácticas prohibidas por las normas nacionales y europeas de protección de la libre competencia, cabe afirmar que:",
+    "options": [
+     "Únicamente están prohibidas aquellas prácticas que supongan necesariamente un comportamiento paralelo, como por ejemplo la subida de precios.",
+     "Únicamente están prohibidas aquellas prácticas que se hayan sustentado en un acuerdo escrito, aunque reservado.",
+     "Están prohibidas las prácticas concertadas, es decir, las que no pueden ser explicadas sin una coordinación consciente entre las empresas implicadas."
+    ],
+    "correct": 2,
+    "clave": "Están prohibidas las prácticas concertadas: las que no se explican sin coordinación consciente.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "En relación con los actos desleales por confusión cabe afirmar que:",
+    "options": [
+     "Implican necesariamente y en todo caso la concurrencia de voluntad deliberada del que realiza el acto de crear confusión para que la competencia desleal exista.",
+     "La confusión puede referirse tanto a las prestaciones que se ofrecen como a la empresa que las ofrece, y puede venir originada por los signos distintivos utilizados; por la forma de presentación de los productos o servicios; por la publicidad que se realice, con mensajes copiados, publicidad y nombres de dominio.",
+     "Tanto lo afirmado en a) como b) es correcto."
+    ],
+    "correct": 1,
+    "clave": "No se exige voluntad deliberada: la confusión puede ser sobre prestaciones o sobre la empresa.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Don Pedro Mur ha ideado un novedoso diseño de gafas de sol. Se dirige a usted como abogado preguntándole acerca de la conveniencia del registro en la Oficina española (OEPM) o europea (EUIPO). ¿Cuál de las siguientes afirmaciones es correcta en relación con la respuesta a la consulta de Don Pedro?",
+    "options": [
+     "Los diseños -dibujos y modelos comunitarios concedidos por la EUIPO producen los mismos efectos en el conjunto del territorio de la UE y solo podrán ser registrados, transmitidos o anulados para el conjunto de la UE.",
+     "Los diseños -dibujos y modelos comunitarios se conceden unitariamente para toda la comunidad pero luego han de ser convalidados por las Oficinas de propiedad industrial de cada uno de los estados miembros de la UE para que surta efectos en ese Estado.",
+     "Tendría el mismo derecho exclusivo sobre su novedoso diseño tanto si decide registrarlo como si decidiera no hacerlo, con la misma duración temporal y de protección."
+    ],
+    "correct": 0,
+    "clave": "El diseño de la UE es unitario: produce efectos en toda la UE.",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "D.ª Gema Roler, que ha creado una empresa para la realización de programas de ordenador, se ha dirigido a dos especialistas muy buenos de otra empresa, Proftecnec, S.A., que se dedica a la misma actividad. Les ha propuesto que resuelvan inmediatamente sus contratos, antes del plazo fijado en ellos, y pasen a trabajar con ella en mejores condiciones económicas. En los contratos laborales previos existía una cláusula de no competencia posterior a la extinción. Teniendo en cuenta estos datos:",
+    "options": [
+     "Proftecnec, S.A. puede ejercitar acciones por competencia desleal contra D.ª Gema.",
+     "Proftecnec, S.A. puede solicitar a la Comisión Nacional de los Mercados y de la Competencia que sancione a D.ª Gema.",
+     "Las dos respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Puede ejercitar acciones por competencia desleal (inducción a la infracción contractual, art. 14 LCD).",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En el mismo supuesto de la pregunta anterior, Proftecnec, S.A.:",
+    "options": [
+     "Puede ejercitar una acción judicial pidiendo que D.ª Gema cese en sus actos de competencia desleal y deje de hacer ofrecimientos a sus trabajadores.",
+     "Puede solicitar a la Comisión Nacional de los Mercados y de la Competencia que condene a D.ª Gema a indemnizarle los daños y perjuicios, si algún trabajador hubiera incumplido el contrato.",
+     "Las dos respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Puede pedir judicialmente la cesación de los actos desleales. 2.7 /",
+    "apdo": "2.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "TOBRITAS es una marca registrada en México a nombre de APERITIVOS CHAPULTEPEC, S.A. de C.V., que goza de una gran notoriedad en relación con patatas fritas y otro tipo de snacks. Esta marca no está registrada en España. Agustín Fernández, nacional español que no tiene relación con la mercantil referida, solicita el registro de la marca TOBRITAS para la misma clase de productos en España. Ante esta situación, el titular de la marca mexicana:",
+    "options": [
+     "No podrá oponerse al registro del signo como marca en España en virtud del principio de territorialidad de las marcas.",
+     "Podrá oponerse al registro del signo como marca en España si demuestra que es notoriamente conocida en territorio español.",
+     "Únicamente podrá accionar contra D. Agustín por vía penal por apropiación indebida."
+    ],
+    "correct": 1,
+    "clave": "Puede oponerse si prueba que la marca es notoria en España.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "D. Juan Luis Pérez González es titular de la patente ES7654710 para un sistema específico de puertas para cámaras frigoríficas. Como consecuencia de su explotación, ha conseguido una serie de conocimientos específicos en relación con las condiciones de temperatura que le permiten fabricarlas de forma mucho más eficiente, si bien los mismos no estaban incluidos en la patente concedida, sin que ello impidiera su explotación. Con la intención de expandir su negocio, entra en contacto con REFRIGERADOS INDUSTRIALES, S.L. que está interesada en conseguir una licencia que le permita fabricar lícitamente el objeto de la patente. En esta situación el objeto de la licencia:",
+    "options": [
+     "Será únicamente la patente, por cuanto los secretos empresariales no son transmisibles.",
+     "Será necesariamente la patente junto con los conocimientos técnicos desarrollados que permiten una explotación de la patente más eficiente.",
+     "Será la patente y, en el caso de que así lo negocien las partes, los conocimientos técnicos desarrollados que permiten una explotación de la patente más eficiente."
+    ],
+    "correct": 2,
+    "clave": "La patente y, si así lo pactan, el know-how.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "EMBUTIDOS LA CASTELLANA, S.L. es declarada en concurso de acreedores mediante Auto dictado por Juzgado de lo Mercantil n.º 15 de Madrid. En el momento de declararse el concurso, estaba señalada la Audiencia Previa del juicio ordinario que la empresa REGALOS FERMÍN, S.L. había interpuesto reclamando el pago de 20.000 €, y que se tramita ante el Juzgado de Primera Instancia n.º 5 de Toledo. En relación con este procedimiento cabe afirmar que:",
+    "options": [
+     "Continuará sustanciándose ante el mismo tribunal hasta la firmeza de la sentencia.",
+     "El tribunal que conoce del procedimiento debe inhibirse a favor del juez del concurso.",
+     "Debe suspenderse el procedimiento y esperar a que la administración concursal reconozca o no el crédito en la lista de acreedores."
+    ],
+    "correct": 0,
+    "clave": "Continúa ante el mismo tribunal hasta la firmeza de la sentencia.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "EMBUTIDOS LA CASTELLANA, S.L. es declarada en concurso de acreedores mediante Auto dictado por Juzgado de lo Mercantil n.º 15 de Madrid. En el momento de declararse el concurso, estaba señalada la Audiencia Previa del juicio ordinario que la empresa REGALOS FERMÍN, S.L. había interpuesto reclamando el pago de 20.000 €, y que se tramita ante el Juzgado de Primera Instancia n.º 5 de Toledo. REGALOS FERMÍN, S.L. comunica su crédito a la administración concursal que procede a incluirlo en la lista de acreedores. No consta que el crédito esté garantizado de forma alguna. ¿Cómo se calificaría este crédito?",
+    "options": [
+     "Ordinario contingente sin cuantía.",
+     "Ordinario contingente en cuantía de 20.000 €,.",
+     "Subordinado."
+    ],
+    "correct": 0,
+    "clave": "Ordinario contingente sin cuantía.",
+    "apdo": "5.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Dentro del plazo establecido, el administrador concursal de EMBUTIDOS LA CASTELLANA, S.L., declarada en concurso de acreedores mediante Auto dictado por Juzgado de lo Mercantil n.º 15 de Madrid, presenta el informe preceptivo. Como anejos a dicho informe:",
+    "options": [
+     "Acompañará necesariamente el inventario de la masa activa, junto con la relación de los litigios en tramitación y la de las acciones de reintegración a ejercitar.",
+     "Acompañará necesariamente la lista de acreedores, junto con la relación de créditos contra la masa ya devengados y pendientes de pago, con expresión de los vencimientos respectivos.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 2,
+    "clave": "Todas: inventario con litigios y acciones de reintegración, y lista con créditos contra la masa.",
+    "apdo": "5.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "CARTULINAS AMARILLAS, S.L. adquiere de CARTONAJES ECOLÓGICOS, S.A. una partida de rollos de papel térmicos, que debido a su especial naturaleza han de ser manipulados bajo determinadas condiciones de temperatura. Si la puesta a disposición de la mercancía al comprador se ha de realizar en el puerto de Valencia (lugar de entrega) y no se ha pactado nada en el contrato, ¿quién asume los gastos hasta ese momento desde que sale de la fábrica de Elche?",
+    "options": [
+     "El Comprador.",
+     "El Vendedor.",
+     "A partes iguales."
+    ],
+    "correct": 1,
+    "clave": "Del vendedor (art. 338 CCom).",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "La sociedad start-up SEMICORCHEA, S.L., creada en enero de 2024, ha obtenido un préstamo participativo de uno de sus socios por importe de 30.000 €. Si el capital social es sólo de 3.000 €. ¿Si no hay más activos ni pasivos en la sociedad, podemos afirmar que la compañía está en causa de disolución?",
+    "options": [
+     "Sí, ya que este préstamo deja reducido el patrimonio neto a una cantidad inferior a la mitad del capital social.",
+     "No, ya que los préstamos participativos se consideran patrimonio neto (fondos propios) a estos efectos.",
+     "No, ya que la Ley de Start-up contempla una exención durante los tres primeros años para no incurrir en causa de disolución."
+    ],
+    "correct": 1,
+    "clave": "No: el préstamo participativo computa como patrimonio neto a estos efectos. 1.7 /",
+    "apdo": "1.10",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "La sociedad CUERDAS TENSAS, S.L.P. y PUÑO DE HIERRO, S.A. van a prestar fianza frente a la entidad TIERRA BATIDA, S.C.Cdto., en garantía solidaria de su socio común D. Alberto Tenis, por lo que, antes de firmar la póliza:",
+    "options": [
+     "Se debe aclarar si esa obligación es solidaria o mancomunada entre los cofiadores.",
+     "La responsabilidad siempre es solidaria entre los cofiadores.",
+     "Nunca cabe el beneficio de división entre los cofiadores."
+    ],
+    "correct": 0,
+    "clave": "Hay que aclarar si la obligación de los cofiadores es solidaria o mancomunada.",
+    "apdo": "4.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "D.ª Remedios Arsénico, residente en Fabero (León) firma una póliza de seguros de responsabilidad civil profesional con la aseguradora LA PREVISORA, S.A. fijando el foro judicial en Madrid.",
+    "options": [
+     "La cláusula de sumisión es válida por ser dispositiva y no imperativa.",
+     "La cláusula de sumisión es válida por no ser de aplicación las leyes de consumo.",
+     "Ninguna de las respuestas anteriores es válida."
+    ],
+    "correct": 2,
+    "clave": "Ninguna es válida: la cláusula de sumisión es nula (art. 24 LCS).",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "El Consejo de Administración de la sociedad TORRE DE MARFIL, S.L. convoca Junta General Extraordinaria conforme a los estatutos, y cuando quedan 6 días para la celebración el socio minoritario, BICARBONATO SÁDICO, S.A., con un 2% del capital social, solicita que se celebre con presencia de notario para que éste levante acta.",
+    "options": [
+     "El Consejo debe acceder a lo interesado.",
+     "El Consejo puede negarse a lo interesado.",
+     "El Consejo debe negarse a lo interesado."
+    ],
+    "correct": 1,
+    "clave": "El consejo puede negarse: en la SL hace falta el 5 % del capital.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 4,
+  "code": "F25-A",
+  "date": "Febrero 2025",
+  "model": "Primera semana · Tipo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Ernesto Valpuesta, administrador único de Ventanas y Cristales, S.L., está utilizando información confidencial de la empresa en su propio beneficio. Luis Enríquez, socio minoritario de la sociedad que ostenta un 5% del capital social, quiere entablar la acción social de responsabilidad contra Ernesto Valpuesta, por haber infringido el deber de lealtad que rige la actuación del administrador. Luis Enríquez podrá:",
+    "options": [
+     "Solicitar en junta general, aunque no conste en el orden del día, que se adopte un acuerdo para que la sociedad entable la acción de responsabilidad social contra Ernesto Valpuesta.",
+     "Ejercitar directamente la acción social de responsabilidad sin necesidad de someter la decisión a la junta general.",
+     "Ambas respuestas a) y b) son correctas."
+    ],
+    "correct": 2,
+    "clave": "Las dos: pedirlo en junta aunque no esté en el orden del día, o ejercer la acción directamente.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Manuel Bellavista trabaja para Cueros Vacunos, S.L. y para Zapaterías Reunidas, S.A. promoviendo personalmente y de forma continuada operaciones de venta de los productos de ambas sociedades, sin asumir el riesgo y ventura de las operaciones que realiza. Manuel Bellavista no tiene representación de las sociedades y ejerce su actividad fuera de sus locales donde ni siquiera tiene un puesto de trabajo. Manuel Bellavista es:",
+    "options": [
+     "Un auxiliar del empresario denominado dependiente.",
+     "Un colaborador del empresario denominado viajante de comercio.",
+     "Un agente comercial, titular de una organización empresarial autónoma."
+    ],
+    "correct": 2,
+    "clave": "Agente comercial, con organización autónoma (no viajante ni dependiente). 1.5 /",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Una sociedad ABC Luces, S.L. se dedica a la fabricación de lámparas y a su instalación. La sociedad decide vender su negocio de fabricación de lámparas a otra sociedad denominada Creaciones Luminosas, S.A., con la transmisión de cada uno de los activos y pasivos relacionados con esta actividad (maquinaria, inventario, contratos con proveedores y empleados, derechos, obligaciones...). Esa transmisión supone:",
+    "options": [
+     "Un cambio de titularidad de todos y cada uno de los activos y pasivos transmitidos según su propia naturaleza, aunque se realice la transmisión de esa parte de la empresa en un contrato único.",
+     "Un cambio de socios en la sociedad ABC Luces, S.L., al entrar los socios de Creaciones Luminosas, S.A.",
+     "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Cambio de titularidad de cada activo y pasivo según su naturaleza, aunque haya un único contrato.",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "En la junta general ordinaria de Bailes Zumba, S.L. se han adoptado varios acuerdos relacionados con el capital social. Los socios, suficientemente legitimados, han impugnado el acuerdo y han solicitado del Juzgado que se deje constancia de la interposición de la demanda en el Registro Mercantil. El Juzgado ha acordado la medida solicitada y ha entregado al Procurador de los socios un mandamiento para su presentación en el Registro Mercantil. El Registrador Mercantil:",
+    "options": [
+     "Practica una inscripción en la hoja abierta a la sociedad dejando constancia de la impugnación de los acuerdos.",
+     "Se lo devuelve al Procurador, porque las demandas no son objeto de ningún tipo de asiento en el Registro.",
+     "Practica una anotación preventiva en la hoja abierta a la sociedad, que permanecerá en vigor mientras persista la demanda."
+    ],
+    "correct": 2,
+    "clave": "Anotación preventiva de la demanda en la hoja de la sociedad. 1.9 /",
+    "apdo": "6.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "En el caso anterior, dictada sentencia se acuerda estimar la impugnación y se declaran nulos los acuerdos adoptados en la citada junta general. La sentencia no ha sido recurrida. La estimación de la demanda tiene como efectos en el Registro Mercantil:",
+    "options": [
+     "La inscripción de la sentencia junto con la cancelación de la inscripción tanto de los acuerdos impugnados como de los asientos posteriores que resulten contradictorios con ella.",
+     "La inscripción de la sentencia, pero no la cancelación de los acuerdos posteriores que tienen autonomía registral respecto a acuerdos anteriores.",
+     "Una anotación de suspensión de los acuerdos sociales anulados, lo que impide que con base en dichos acuerdos se adopten otros acuerdos."
+    ],
+    "correct": 0,
+    "clave": "Inscripción de la sentencia y cancelación de los acuerdos y de los asientos posteriores contradictorios.",
+    "apdo": "1.9 / 6.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Cinco empresas del sector lácteo, que representan el sesenta y dos por ciento de la cuota de mercado español de fabricación de leche, han llevado a cabo acuerdos, durante cinco años, en los que se venían pactando los precios de compra de la leche a los ganaderos. Esas empresas son tres españolas, una de ellas franco-belga y otra portuguesa, por lo que al menos dos de ellas operan a su vez en el mercado de Portugal y Francia. Partiendo de tal supuesto y, en aplicación de las normas protectoras de la competencia:",
+    "options": [
+     "Puede ocurrir que esos mismos hechos den lugar, por una parte, a un procedimiento judicial ante los Tribunales nacionales españoles, y por otra parte a un expediente de la Comisión de la Unión Europea; siendo que en tal caso la resolución judicial de los Tribunales nacionales no puede ser contraria a lo resuelto en la decisión de la Comisión.",
+     "Únicamente ha de dilucidarse el supuesto ante los tribunales nacionales o ante la autoridad nacional de competencia española, ya que las vías europea y nacional son alternativas, nunca coincidentes.",
+     "Únicamente ha de dilucidarse el supuesto ante la Comisión de la Unión Europea, ya que las vías europea y nacional son alternativas, predominando la Comisión si la totalidad de las empresas implicadas no operan exclusivamente en territorio español."
+    ],
+    "correct": 0,
+    "clave": "Puede haber a la vez un proceso ante los tribunales españoles y un expediente de la Comisión.",
+    "apdo": "2.1 / 2.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Un inventor tiene previsto solicitar el título de obtención vegetal de una variedad nueva, distinta, homogénea y estable. Usted como abogado le habría de asesorar correctamente acerca de que:",
+    "options": [
+     "Puede optar entre tener una protección europea o una protección española, nacional.",
+     "Puede beneficiarse de una protección por “obtención vegetal no registrada”, equiparable a la del dibujo o modelo europeo no registrado y por tres años, es decir, tendría el derecho a no ser copiado durante ese período.",
+     "Ha de solicitar la obtención en la Oficina de la EUIPO, ya que únicamente se gestiona de forma centralizada en dicho Organismo."
+    ],
+    "correct": 0,
+    "clave": "Puede optar entre la protección española y la europea.",
+    "apdo": "3.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "En relación con las normas protectoras de la libre competencia y las denominadas restricciones verticales de la competencia:",
+    "options": [
+     "Tienen importancia los pactos contractuales de exclusiva, en virtud de los cuales una o ambas partes del contrato se obligan a no aceptar de terceras personas o a no realizar para ellas las prestaciones que son objeto de la relación contractual.",
+     "Las restricciones verticales escapan de la aplicación de las normas protectoras en tanto que solo quedan previstas las denominadas restricciones horizontales, esto es, en el mismo sector de producción o distribución (entre competidores)",
+     "Únicamente queda reguladas en las normas nacionales, siendo que el Derecho de la UE se ocupa de las restricciones horizontales entre competidores."
+    ],
+    "correct": 0,
+    "clave": "Tienen importancia los pactos de exclusiva.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Según la Ley de Competencia Desleal:",
+    "options": [
+     "Los comportamientos previstos en ella tendrán la consideración de actos de competencia desleal siempre que se realicen en el mercado y con fines concurrenciales, presumiéndose la finalidad concurrencial del acto cuando, por las circunstancias en que se realice, se revele objetivamente idóneo para promover o asegurar la difusión en el mercado de las prestaciones propias o de un tercero.",
+     "Será de aplicación únicamente a actos respecto de una concreta operación comercial o contrato, siendo por tanto requisito de aplicación que llegue a celebrarse.",
+     "La ley será de aplicación a los empresarios o profesionales, mientras que no resultará de aplicación a cualesquiera otras personas que actúen en el mercado y no encajen dentro de la calificación de empresario y profesional que se deduce del Código de Comercio."
+    ],
+    "correct": 0,
+    "clave": "Actos en el mercado y con fines concurrenciales, que se presumen.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Dentro de los supuestos prohibidos por las normas protectoras de la libre competencia se recogen:",
+    "options": [
+     "Los supuestos referidos a la subordinación de la celebración de contratos a la aceptación, por los terceros contratantes, de prestaciones suplementarias que, por su naturaleza o según los usos de comercio, no guarden relación con el objeto de tales contratos (contratos vinculados), si esa actuación sea la consecuencia de un entendimiento entre varias empresas.",
+     "Únicamente los supuestos de restricciones verticales, por ejemplo, entre fabricante y distribuidor, es decir, cuando las empresas no se dedican a la misma actividad sino que están en escalones distintos del proceso productivo o de distribución.",
+     "Únicamente los supuestos de restricciones horizontales, entre competidores en el mismo sector de productos o servicios."
+    ],
+    "correct": 0,
+    "clave": "Los contratos vinculados, cuando resultan de un entendimiento entre empresas.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "En un proceso declarativo ordinario son codemandados AGUSTÍN FERNÁNDEZ RODRÍGUEZ y su hermano VICENTE FERNÁNDEZ RODRÍGUEZ. Ambos deciden articular sus contestaciones a la demanda por separado. Agustín contrata los servicios de Doña Susana Pérez Álvarez quien redacta una contestación a la demanda, la cual es copiada en buena medida sin su consentimiento por el abogado de Don Vicente. En tales circunstancias cabe afirmar que Doña Susana:",
+    "options": [
+     "No podrá demandar al abogado que copió su contestación a la demanda por no estar protegida por la Propiedad Intelectual.",
+     "Podrá accionar contra el abogado que copió su contestación a la demanda por infracción de la Propiedad Intelectual en la medida en que su escrito pueda ser considerado una obra original.",
+     "Podrá accionar contra el abogado que copió su contestación a la demanda por infracción de la Propiedad Intelectual con independencia de la originalidad de su escrito."
+    ],
+    "correct": 1,
+    "clave": "Puede accionar por propiedad intelectual si el escrito es una obra original.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La empresa DISEÑA TU ESPACIO S.L. ha diseñado una silla para niños de 3 a 5 años cuya particularidad es que toda la forma de la silla está ideada para que se pueda ir adaptando (mediante un sistema de piezas móviles) a la estatura del niño. Deseosa de obtener la máxima rentabilidad de su creación, solicita el registro de la forma de la silla como marca. Ante tal circunstancia cabe aventurar que:",
+    "options": [
+     "La marca será concedida por tener suficiente carácter distintivo.",
+     "La marca no será concedida por incurrir en una prohibición absoluta de registro.",
+     "La marca no será concedida por incurrir en una prohibición relativa de registro."
+    ],
+    "correct": 1,
+    "clave": "Prohibición absoluta: forma necesaria para obtener un resultado técnico.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "La empresa PADIDAS SPORT S.L. tiene registrada su marca PADIDAS para zapatillas de deporte en España y en Francia donde comercializa sus productos deportivos. La empresa DEPORTES IMPORT S.A., sociedad española dedicada a la importación y a la exportación de artículos deportivos, compra un lote de zapatillas PADIDAS que habían sido comercializados en Francia bajo la licencia de la empresa titular de la marca, y las vende en España a un comerciante mayorista que, a su vez, las distribuye a través de unos grandes almacenes. PADIDAS SPORT S.L. presenta una demanda frente a DEPORTES IMPORT S.A. por infracción de marca. Teniendo en cuenta las circunstancias expuestas cabe aventurar que:",
+    "options": [
+     "La demanda será estimada por cuanto el registro de la marca PADIDAS en España a nombre de PADIDAS SPORT S.L. determina que sea esta empresa la única legitimada para comercializar Zapatillas con esa marca en España.",
+     "La demanda será desestimada por cuanto nos encontramos ante un supuesto típico de aplicación del agotamiento europeo de la marca.",
+     "La demanda será desestimada porque PADIDAS SPORT S.L. debía haber ejercitado una acción de competencia desleal frente DEPORTES IMPORT S.A. en lugar de una acción por infracción de su marca."
+    ],
+    "correct": 1,
+    "clave": "Agotamiento europeo de la marca: la demanda se desestima.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "La mercantil TRANSPORTES LA PAJARITA VELOZ SL ha sido declarada en concurso voluntario de acreedores mediante Auto dictado por el Juzgado de lo mercantil n.º 17 de Madrid en el que se nombra administrador concursal al abogado Sr Pérez, quien acepta el cargo. Unos meses después de haber aceptado el cargo, el Sr. Pérez comprueba que la masa activa ha devenido insuficiente para atender los créditos contra la masa. Ante esta situación, el administrador concursal, con carácter general:",
+    "options": [
+     "Debe continuar con la actividad hasta que presente el informe y luego pedir la liquidación de la empresa.",
+     "Debe solicitar al juez del concurso la conclusión del concurso de acreedores.",
+     "Debe renunciar a su cargo, ya que la actividad empresarial no genera suficientes ingresos para pagar sus honorarios."
+    ],
+    "correct": 1,
+    "clave": "Solicitar al juez la conclusión del concurso.",
+    "apdo": "5.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "D. Jacinto Fernández Fernández, empresario individual dedicado al comercio al por menor, es declarado en concurso voluntario el 15 de noviembre de 2023. Por sentencia de divorcio de fecha 21 de septiembre de 2021 se le impuso la obligación de pagar una pensión alimenticia a sus dos hijos menores de edad en cuantía de 500 euros (250 euros por hijo) actualizables anualmente conforme a IPC, habiendo dejado de pagarla en junio de 2023 alegando dificultades económicas graves. Tras la declaración de concurso cabe afirmar que:",
+    "options": [
+     "El crédito por las pensiones impagadas al tiempo de la declaración del concurso debe calificarse como crédito concursal con privilegio especial, siendo consideradas las pensiones devengadas con posterioridad como crédito contra la masa.",
+     "Los créditos derivados de la pensión de alimentos que está obligado a pagar tienen consideración de créditos contra la masa, con independencia de que se hayan devengado antes o después de la declaración del concurso.",
+     "Los créditos derivados de la pensión de alimentos que está obligado a pagar tienen consideración de créditos concursales con privilegio especial, con independencia de que se hayan devengado antes o después de la declaración del concurso."
+    ],
+    "correct": 1,
+    "clave": "Créditos contra la masa, devengados antes o después de la declaración.",
+    "apdo": "5.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Qué debe incluir un contrato de distribución según la legislación española?",
+    "options": [
+     "La obligatoriedad de que el distribuidor venda exclusivamente productos del fabricante.",
+     "Las condiciones de exclusividad y territorio, si se establecen.",
+     "La obligación de que el distribuidor adquiera la totalidad de la producción del fabricante."
+    ],
+    "correct": 1,
+    "clave": "Las condiciones de exclusividad y territorio, si se establecen.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Según la legislación española, el agente tiene derecho a una indemnización si el contrato finaliza a instancias del principal sin causa justa, ¿cuál es la condición?",
+    "options": [
+     "Que la duración del contrato haya sido superior a 3 años, y el agente no haya incumplido sus obligaciones.",
+     "Que el agente haya creado una clientela importante para el principal y éste siga beneficiándose de ella.",
+     "Que el agente haya trabajado con exclusividad para el principal."
+    ],
+    "correct": 1,
+    "clave": "Que haya creado clientela de la que el principal siga beneficiándose.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "En los contratos de seguro, ¿quién es el obligado al pago de la prima?",
+    "options": [
+     "El beneficiario de la póliza.",
+     "El tomador del seguro, salvo que se haya pactado lo contrario.",
+     "El asegurado, en todo caso."
+    ],
+    "correct": 1,
+    "clave": "El tomador, salvo pacto.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Qué es la cláusula de reserva de dominio en la compraventa mercantil?",
+    "options": [
+     "Una cláusula que permite al comprador devolver el bien.",
+     "Una cláusula que retiene la propiedad del bien hasta el pago total del precio.",
+     "Una cláusula que exime al vendedor de responsabilidad."
+    ],
+    "correct": 1,
+    "clave": "Retiene la propiedad hasta el pago total del precio.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Qué tipo de contrato es el factoring?",
+    "options": [
+     "Contrato de arrendamiento de un vehículo sin opción de compra.",
+     "Contrato de cesión de créditos con o sin recurso.",
+     "Contrato de arrendamiento de un inmueble con opción de compra."
+    ],
+    "correct": 1,
+    "clave": "Cesión de créditos al factor, con o sin recurso.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 5,
+  "code": "F25-B",
+  "date": "Febrero 2025",
+  "model": "Segunda semana · Tipo B",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "La sociedad Mientras Tanto, S.L. constituida en 2015 con un capital de 10.000 euros, en el año 2019 aumentó su capital social a 50.000 euros. Este acuerdo no fue inscrito en el Registro Mercantil. Transcurrido tres años desde el aumento, los administradores han observado que el capital es excesivo para las necesidades de la sociedad y proponen su reducción a 20.000 euros para ajustarlo a la realidad económica de la empresa. La Junta General de socios ha decidido reducir el capital social a 20.000. Se presenta la escritura pública donde se recoge el acuerdo de reducción de 50.000 euros a 20.000 euros. El Registrador Mercantil al calificar al documento:",
+    "options": [
+     "Emitirá una nota de calificación negativa, indicando que existe un defecto insubsanable.",
+     "Emitirá una nota de calificación negativa, indicando que existe un defecto subsanable.",
+     "Procederá a la inscripción del nuevo capital social de 20.000 euros."
+    ],
+    "correct": 1,
+    "clave": "Calificación negativa por defecto subsanable: falta inscribir el aumento previo. 1.4 /",
+    "apdo": "6.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Natalia Bello ejerce como directora general de Limpiezas Gato, S.L. desde junio de 2020. En el tráfico firma como directora general en ejercicio de los poderes atribuidos por el consejo de administración de la sociedad en documento privado que nunca han sido elevados a escritura pública ni inscritos en el Registro Mercantil. En dichos poderes existe una limitación de las facultades de Natalia que no le permite realizar operaciones comerciales que excedan de 50.000 euros. En la feria de productos de limpieza de San Sebastián, Natalia, actuando en nombre de la sociedad, ha realizado con una sociedad de suministros para limpieza un contrato por valor de 55.000 euros. La sociedad Limpiezas Gato, S.L. puede:",
+    "options": [
+     "No aceptar el contrato, porque se han transgredido las facultades del poder otorgado a favor de Natalia.",
+     "Debe asumir la operación al tratarse de objetos comprendidos en el giro y tráfico de la empresa.",
+     "Ninguna de las anteriores respuestas es correcta, porque el poder para que tenga efectos debe estar inscrito en el Registro Mercantil."
+    ],
+    "correct": 1,
+    "clave": "La sociedad debe asumir el contrato: la limitación no inscrita no es oponible.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "La sociedad Restos Preciosos, S.A., que no cotiza en bolsa, adoptó un acuerdo en junta general que vulnera un principio configurador de la sociedad, la libre transmisibilidad, al fijar una cláusula estatutaria que hace prácticamente intransmisible las acciones a terceros ajenos a la sociedad. Silvestre Vengil, hermano de uno de los socios, ha adquirido el 0,5% de las acciones de la sociedad transcurridos dos años desde la adopción de ese acuerdo. Silvestre Vengil se plantea la posibilidad de impugnar dicho acuerdo. ¿Puede instar la acción de impugnación de acuerdos sociales?",
+    "options": [
+     "No, porque no está legitimado al haber adquirido la condición de socio después de adoptado el acuerdo.",
+     "Sí, porque para impugnar el acuerdo adoptado, que es contrario al orden público, no se requiere ni el porcentaje mínimo del 1% exigido a los socios ni el haber adquirido las acciones antes de la adopción del acuerdo para iniciar el procedimiento.",
+     "Sí porque está legitimado para impugnar el acuerdo, pero no prosperará porque la acción de impugnación está caducada."
+    ],
+    "correct": 1,
+    "clave": "Sí: contra acuerdos contrarios al orden público no hay umbral ni plazo.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "D. Justiniano Fénix es Magistrado en servicio activo. Su esposa D.ª Rosario Conde tiene una sociedad mercantil que se dedica al asesoramiento jurídico. En dicha sociedad D. Justiniano Fénix tiene una participación del 50%, pero no ejerce ningún cargo de administración. D. Justiniano Fénix:",
+    "options": [
+     "Está incurso en una causa de incompatibilidad sancionable administrativamente, pues no es compatible ostentar la condición de Magistrado con la de partícipe en una sociedad mercantil.",
+     "No está incurso en causa de incompatibilidad, pues participar en una sociedad mercantil no se puede catalogar como prohibición legal para el ejercicio del comercio.",
+     "No está incurso en causa de incompatibilidad, únicamente deberá inhibirse en casos que se puedan presentar en su jurisdicción relativos a la sociedad."
+    ],
+    "correct": 1,
+    "clave": "No incurre en incompatibilidad: ser mero socio no es ejercer el comercio.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Un socio de la sociedad Amigos Eternos, S.L. tiene interés legítimo, basado en su derecho de información, en conocer determinadas operaciones realizadas por la sociedad. Antes de decidir si plantea una cuestión litigiosa, quiere solicitar la exhibición de la documentación contable relativa a esas operaciones. El socio para poder a dicha información:",
+    "options": [
+     "Debe instar necesariamente un proceso judicial ante el Juzgado Mercantil y proponer la exhibición como prueba documental.",
+     "Puede pedir al Registro Mercantil que nombre un auditor experto ante el que se realice la exhibición de los libros.",
+     "Puede instar un expediente de jurisdicción voluntaria ante el Juzgado de lo Mercantil, para que, si se estima la solicitud, se ordene la exhibición de los libros en los aspectos concretos señalados."
+    ],
+    "correct": 2,
+    "clave": "Expediente de jurisdicción voluntaria ante el Juzgado de lo Mercantil. 1.3 /",
+    "apdo": "6.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Se tiene constancia de un pacto restrictivo de la competencia entre relevantes empresas españolas dedicadas a la distribución de piezas de recambio de coches, en virtud del cual se fija un precio mínimo para la venta de productos importados de otros países comunitarios. En tal caso:",
+    "options": [
+     "Ese pacto caería bajo la prohibición de la ley española, puesto que la restricción de la competencia se produce y tiene sus efectos en territorio español.",
+     "Ese pacto caería bajo la prohibición de las normas europeas, puesto que al fijar un precio mínimo para la venta de los productos importados, afecta al comercio entre Estados miembros de la Comunidad.",
+     "Tanto lo afirmado en a) como en b) es correcto, siendo que se trate de un supuesto de restricción a la competencia que caiga simultáneamente bajo la prohibición de las normas comunitarias y de las correspondientes normas nacionales."
+    ],
+    "correct": 2,
+    "clave": "Cae a la vez bajo la prohibición española y la europea.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "De la posición dominante cabe afirmar que:",
+    "options": [
+     "Puede corresponder a una empresa sola o a varias empresas distintas, pudiendo tratarse de varias empresas del mismo grupo.",
+     "Está prohibida por las normas de protección de la libre competencia españolas y europeas.",
+     "Exige una delimitación del mercado relevante, debiendo tomarse en consideración únicamente para ello un criterio objetivo (intercambiabilidad o sustituibilidad de los bienes o servicios desde el punto de vista de los consumidores o adquirentes, teniendo en cuenta en particular las propiedades, precio y uso de los productos o servicios), sin que resulte relevante ni el criterio temporal ni el geográfico."
+    ],
+    "correct": 0,
+    "clave": "Puede ser de una o de varias empresas, incluso del mismo grupo (lo prohibido es el abuso, no la posición).",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Un abogado encargado de la defensa de unos demandados dirige una carta en la que imputa a los demandantes la realización de actos de violación de derechos exclusivos:",
+    "options": [
+     "Cabría entender que no constituye un acto de denigración en tanto que esas manifestaciones han sido realizadas en el ejercicio legítimo de un derecho de defensa por lo que no concurren en las mismas la idoneidad o aptitud objetiva para menoscabar el crédito en el mercado.",
+     "Se considera un acto de competencia desleal por denigración en todo caso.",
+     "Se estaría ante un supuesto de práctica prohibida por la Ley de Defensa de la Competencia en todo caso."
+    ],
+    "correct": 0,
+    "clave": "No es denigración: ejercicio legítimo del derecho de defensa.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "En relación con los actos desleales por confusión, cabe afirmar que:",
+    "options": [
+     "La confusión puede referirse tanto a las prestaciones que se ofrecen como a la empresa que las ofrece, y puede darse lugar a ella por cualquier medio que resulte apto para que un cliente pueda confundirse: por los signos distintivos utilizados, cuando no están protegidos por la propiedad industrial; por la forma de presentación de los productos o servicios; o por la publicidad que se realice, con mensajes copiados, publicidad y nombres de dominio.",
+     "El riesgo de asociación por parte de los consumidores respecto de la procedencia de la prestación es suficiente para fundamentar la deslealtad de una práctica.",
+     "Tanto lo afirmado en a) como en b) es correcto."
+    ],
+    "correct": 2,
+    "clave": "Las dos afirmaciones son correctas.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Contra las falsas indicaciones de procedencia cabe:",
+    "options": [
+     "Únicamente la protección de la Competencia desleal.",
+     "Aparte de la protección general que las normas sobre competencia desleal otorgan contra las falsas indicaciones de procedencia, existe a nivel nacional y europeo una protección para las denominaciones de origen y las indicaciones geográficas protegidas.",
+     "Aparte de la protección general de las normas sobre competencia desleal, caben protecciones por las legislaciones nacionales, pero no a nivel europeo."
+    ],
+    "correct": 1,
+    "clave": "Además de la LCD, hay protección específica nacional y europea (DOP e IGP).",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "El MARQUÉS DE BRADOMÍN ha adquirido directamente de un afamado pintor contemporáneo un cuadro de grandes dimensiones para decorar el amplio salón de su villa palaciega en Burgos, reservándose el autor todos los derechos de explotación de la obra en cualquier modalidad. Requerido por el Ayuntamiento de Burgos para que se pueda exhibir el cuadro en una exposición de arte contemporáneo que se proyecta realizar en la citada localidad, el Marqués de Bradomín:",
+    "options": [
+     "Podrá prestar el cuadro para su exhibición pública por cuanto dispone de tal facultad por el mero hecho de haber adquirido el cuadro.",
+     "No podrá prestar el cuadro para su exhibición pública, salvo que cuente con el consentimiento del pintor.",
+     "Podrá encargar la realización de una reproducción de la obra para que sea exhibida en el Ayuntamiento, pero no podrá prestar el cuadro original para su exhibición."
+    ],
+    "correct": 1,
+    "clave": "Necesita el consentimiento del pintor, que se reservó la explotación (art. 56.2 LPI).",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La empresa PADIDAS SPORT S.L. tiene registrada su marca PADIDAS para zapatillas de deporte en España y en Francia. En ambos países comercializa sus productos deportivos a través de un sistema de distribución selectiva, por cuanto selecciona a sus distribuidores en virtud de una serie de criterios cualitativos. La empresa DEPORTES IMPORT S.A., sociedad española dedicada a la importación y a la exportación de artículos deportivos, logra adquirir un lote de zapatillas PADIDAS a un distribuidor francés autorizado para comercializar los productos en Francia, y las vende en España a un comerciante mayorista que, a su vez, las distribuye a través de unos grandes almacenes. PADIDAS SPORT S.L. presenta ante un juzgado de lo mercantil español una demanda frente a DEPORTES IMPORT S.A. por infracción de marca. Teniendo en cuenta las circunstancias expuestas cabe aventurar que:",
+    "options": [
+     "La demanda será estimada por cuanto el registro de la marca PADIDAS en España a nombre de PADIDAS SPORT S.L. determina que sea esta empresa la única legitimada para comercializar Zapatillas con esa marca en España.",
+     "La demanda será desestimada por cuanto nos encontramos ante un supuesto típico de aplicación del agotamiento europeo de la marca, salvo que se demuestre que la comercialización de las zapatillas en grandes almacenes afecta a la reputación de la marca.",
+     "La demanda será desestimada porque PADIDAS SPORT S.L. debía haber ejercitado en Francia una acción por infracción contractual frente al distribuidor autorizado francés por incumplimiento del contrato de distribución."
+    ],
+    "correct": 1,
+    "clave": "Agotamiento, salvo que se pruebe un perjuicio a la reputación de la marca.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "La empresa DISEÑA TU ESPACIO S.L. ha diseñado una silla para niños de 3 a 5 años que ha recibido numerosos premios internacionales porque la forma reviste una gran originalidad en su diseño, lo cual determina que la forma le dé un valor sustancial a la silla. Deseosa de obtener la máxima rentabilidad de su creación, solicita el registro de la forma de la silla como marca. Ante tal circunstancia cabe aventurar que:",
+    "options": [
+     "La marca será concedida por tener suficiente carácter distintivo.",
+     "La marca no será concedida por incurrir en una prohibición absoluta de registro.",
+     "La marca no será concedida por incurrir en una prohibición relativa de registro."
+    ],
+    "correct": 1,
+    "clave": "Prohibición absoluta: forma que da un valor sustancial al producto.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "D. Fernando Pérez González es administrador único de TRANSPORTES LA PAJARITA VELOZ S.L. A su juicio, si no se alcanza un plan de reestructuración con los acreedores, la sociedad no estará en condiciones de atender las obligaciones que venzan en los próximos dos años. Ante tales circunstancias:",
+    "options": [
+     "D. Fernando Pérez debe solicitar la declaración de concurso de la empresa que administra.",
+     "D. Fernando Pérez podrá comunicar al juzgado competente para la declaración del concurso la intención de iniciar de inmediato negociaciones con los acreedores de la empresa para alcanzar un plan de reestructuración que permita superar la situación en que se encuentra.",
+     "D. Fernando Pérez deberá esperar necesariamente a que se produzcan los impagos de deudas vencidas para solicitar la declaración de concurso de su empresa."
+    ],
+    "correct": 1,
+    "clave": "Puede comunicar al juzgado la apertura de negociaciones con los acreedores. 5.1 /",
+    "apdo": "5.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "La empresa AUTOMOCIÓN MANZANARES S.L. encarga a su abogado Vicente Jiménez que reclame a TRANSPORTES LA PAJARITA VELOZ S.L dos pagarés que no han sido atendidos a su vencimiento. Tras la reclamación extrajudicial, el letrado verifica que TRANSPORTES LA PAJARITA VELOZ S.L ha sido declarada en concurso de acreedores un mes después de que los pagarés fueran presentados al cobro y resultaran impagados. Ante tales circunstancias:",
+    "options": [
+     "El Sr. Jiménez debe presentar una demanda de juicio cambiario ante el juzgado que por turno corresponda para reclamar judicialmente el pago de los pagarés.",
+     "El Sr. Jiménez debe presentar una demanda de juicio cambiario necesariamente ante el juez del concurso para reclamar judicialmente el pago de los pagarés.",
+     "El Sr. Jiménez no podrá presentar una demanda de juicio cambiario para reclamar judicialmente el pago de los pagarés, sino que debe remitir a la administración concursal escrito de comunicación del crédito aportando los originales de los pagarés."
+    ],
+    "correct": 2,
+    "clave": "No cabe juicio cambiario: comunica el crédito a la administración concursal.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "En un contrato de distribución, si no se establece la duración, ¿cuál es la duración mínima según el Código de Comercio español?",
+    "options": [
+     "1 año.",
+     "6 meses.",
+     "No se establece una duración mínima."
+    ],
+    "correct": 2,
+    "clave": "No hay duración mínima.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "En un contrato de agencia, el agente no tiene derecho a:",
+    "options": [
+     "Recibir una compensación por su trabajo.",
+     "Actuar en nombre propio.",
+     "Realizar actividades ajenas a la actividad del principal."
+    ],
+    "correct": 1,
+    "clave": "A actuar en nombre propio.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "En el contrato de transporte por carretera, el transportista tiene la obligación de:",
+    "options": [
+     "Entregar la mercancía en el lugar de destino en el plazo pactado.",
+     "Solo realizar el transporte sin responsabilidad sobre la mercancía.",
+     "Asegurar la mercancía durante el trayecto a nombre del cargador."
+    ],
+    "correct": 0,
+    "clave": "Entregar la mercancía en destino en el plazo pactado.",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En un contrato de seguro en España, ¿qué pasa si no se paga la prima en el plazo establecido?",
+    "options": [
+     "El asegurado pierde automáticamente el derecho a la indemnización.",
+     "La aseguradora puede suspender la cobertura del seguro, aunque no lo anule.",
+     "El asegurado tiene un plazo adicional para pagar sin consecuencias."
+    ],
+    "correct": 1,
+    "clave": "La aseguradora puede suspender la cobertura.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Una sociedad anónima ha decidido realizar una ampliación de capital mediante la emisión de nuevas acciones. Los accionistas actuales tienen derecho de suscripción preferente. ¿Cuál de las siguientes afirmaciones sobre el derecho de suscripción preferente en una sociedad anónima es correcta?",
+    "options": [
+     "El derecho de suscripción preferente permite a los accionistas actuales vender sus acciones a otros accionistas antes de que se oferten a terceros.",
+     "El derecho de suscripción preferente otorga a los accionistas la posibilidad de adquirir nuevas acciones en proporción a su participación, antes de que se ofrezcan a otros inversores.",
+     "El derecho de suscripción preferente se aplica solo en las ampliaciones de capital en las que se ofrece un precio más bajo que el valor nominal de las acciones."
+    ],
+    "correct": 1,
+    "clave": "Adquirir las nuevas acciones en proporción a su participación, antes que terceros.",
+    "apdo": "1.10",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 6,
+  "code": "S25",
+  "date": "Septiembre 2025",
+  "model": "Tipo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Segismundo quiere abrir una zapatería y sabe que Basilio quiere cerrar la zapatería que explota desde hace años en un local arrendado a Rosaura. Tras las correspondientes negociaciones, acuerdan que Basilio ceda en arrendamiento el negocio a Segismundo. En este caso:",
+    "options": [
+     "Es necesario que el contrato de arrendamiento del local entre Basilio y Rosaura se extinga y Rosaura realice, sin poder oponerse, un nuevo contrato con Segismundo en virtud de la cesión del negocio.",
+     "Basilio ha de ceder, para que pueda llevarse a cabo el arrendamiento del negocio, el local a Segismundo, lo que puede realizar sin necesidad de contar con el consentimiento de Rosaura siempre que no existe cláusula de prohibición de cesión del local en el contrato de arrendamiento entre ellos.",
+     "No es posible realizar la cesión del negocio porque se requiere en este tipo de operaciones que el arrendador del negocio sea el propietario del local donde se lleva a cabo la explotación y Basilio no es propietario del local donde está instalada la zapatería."
+    ],
+    "correct": 1,
+    "clave": "Puede ceder el local sin consentimiento de la arrendadora si el contrato no lo prohíbe (art. 32 LAU).",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Donald ha concedido una licencia sobre su marca de camisetas de marinero a Pete. Dicha licencia está inscrita debidamente. Pete está vendiendo camisetas con dicha marca sin respetar las condiciones de calidad que se han fijado en el contrato. Para evitar esta situación de incumplimiento grave por el licenciatario, Donald:",
+    "options": [
+     "Ha de dirigirse necesariamente a los Juzgados de lo Penal y denunciar la infracción de marca cometida por Pete al hacer un uso fraudulento de la misma.",
+     "No puede emprender acciones legales en el ámbito del derecho de marcas, sino que debe solicitar la cancelación del registro de la licencia de marca y proceder a solicitar la indemnización de daños y perjuicios de acuerdo con las normas de contratos.",
+     "Puede solicitar medidas cautelares para proteger la marca, como la cesación de actos que violen la marca, la retención de productos infractores o el afianzamiento de los daños y perjuicios."
+    ],
+    "correct": 2,
+    "clave": "Puede ejercitar las acciones de marca y pedir medidas cautelares.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Orestes ha ejercitado la acción individual de responsabilidad civil contra su hermana Electra administradora única de la sociedad Mitos Griegos, S.A. al considerar que su actuación le produce un daño directo y personal ¿Es necesaria la intervención de Procurador en este procedimiento?",
+    "options": [
+     "Dependerá de la cuantía fijada en el procedimiento.",
+     "Sí, pues la intervención es preceptiva en los procedimientos por razón de la materia.",
+     "No, porque estas acciones se tramitan por el juicio verbal y no por el procedimiento ordinario."
+    ],
+    "correct": 0,
+    "clave": "Depende de la cuantía. 1.9 /",
+    "apdo": "6.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "El Consejo de Administración de la sociedad anónima, Testigos Leales, S.A, está formado por Mateo, Marcos y Pedro. Formuladas las cuentas anuales se han firmado únicamente por Pedro. ¿Es suficiente con su firma para depositar las cuentas en el Registro Mercantil?",
+    "options": [
+     "Sí, las cuentas podrán ser depositadas con la única firma de Pedro, pero deberá dejarse constancia en los documentos de la causa de la falta de la firma.",
+     "Sí, porque el depósito de las cuentas requiere la firma, al menos, de uno de los administradores de la sociedad.",
+     "Sí, siempre que vaya refrendada con la firma de la propia sociedad y sus socios."
+    ],
+    "correct": 0,
+    "clave": "Pueden depositarse, dejando constancia de la causa de la falta de firma. 1.3 /",
+    "apdo": "6.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "La sociedad Tres Tigres en un Trigal (TTD), Sociedad anónima, se dedica a tres actividades distintas: plantación de trigo, fabricación de pienso para animales y cuidado de campos agrícolas. Esta sociedad tiene tres directores generales, cada uno de ellos encargado de una actividad distinta. En la empresa de fabricación de piensos para animales se han tenido que realizar reparaciones extraordinarias de maquinaria. Los costes derivados de estas reparaciones son imputables y, por tanto, se han de asumir por:",
+    "options": [
+     "La empresa de fabricación de piensos para animales.",
+     "La sociedad Tres Tigres en un Trigal (TTD), S.A.",
+     "El Director General encargado de la actividad de fabricación de piensos para animales."
+    ],
+    "correct": 1,
+    "clave": "La sociedad, que es la empresaria: la «empresa» no tiene personalidad ni responde.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Es usted abogado de un despacho español y en una consulta general, informativa, en materia de protección de la libre competencia, usted ha de exponer que la Ley española de Defensa de la competencia:",
+    "options": [
+     "Establece un régimen de control de concentraciones en virtud del cual si se alcanzan ciertos umbrales hay que notificar previamente a la Comisión Nacional de los Mercados y la Competencia.",
+     "Dispone que sea el Ministerio de Economía y Hacienda español el que deba intervenir en todos los supuestos en materia de control de concentraciones.",
+     "Carece de régimen específico en materia de control de concentraciones, debiéndose aplicar en todo caso el régimen europeo en la materia."
+    ],
+    "correct": 0,
+    "clave": "Régimen propio de control previo con notificación a la CNMC si se superan los umbrales.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Cinco empresas del sector de fabricación de geles se han reunido en el marco de unas jornadas de distribución. Uno de ellos propone al resto compartir información económica del mercado relevante, de productos ecológicos y costes de envases. Usted, abogado de una de las empresas y asistente en la reunión, les advierte de que las conductas colusorias prohibidas de conformidad con la legislación española se refieren a:",
+    "options": [
+     "Únicamente los acuerdos escritos entre empresas que se encuentren en el mismo sector de la actividad.",
+     "Únicamente los acuerdos escritos verticales, es decir, aquéllos celebrados entre fabricantes y distribuidores, siempre que sean escritos o adoptados mediante votación al menos.",
+     "Todo acuerdo, decisión o recomendación colectiva o práctica concertada o conscientemente paralela que tenga por objeto, produzca o pueda producir el efecto de restringir la competencia."
+    ],
+    "correct": 2,
+    "clave": "Todo acuerdo, decisión, recomendación o práctica concertada o conscientemente paralela restrictiva, escrita o no.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "D. Pedro Catel y Dña. María Sur, formados como abogados pero que ahora desempeñan funciones de dirección empresarial en SOLTECH PREFORM, S.A., quieren proteger modos de proceder en su empresa de ingeniería industrial (Know How) relevantes para la eficacia de los procesos. Le consultan a usted acerca de si esos procesos se pueden proteger como secreto empresarial y si existen normas en nuestro país sobre esa materia. Usted, como abogado de la asesoría jurídica de la empresa, responde que en el ordenamiento español el régimen jurídico de los secretos empresariales:",
+    "options": [
+     "Está contenido únicamente en la Ley de Competencia desleal.",
+     "Está contenido en la Ley de Competencia Desleal y en la Ley de Secretos Empresariales, en el que las cuestiones procesales, como las normas que regulan las diligencias de comprobación de hechos y las medidas cautelares están previstas, con apoyo también en la Ley de Enjuiciamiento Civil y en la Ley de Patentes.",
+     "Está pendiente de incorporación al Derecho interno español, mediante la transposición de una Directiva europea."
+    ],
+    "correct": 1,
+    "clave": "LCD y Ley 1/2019 de Secretos Empresariales, con apoyo en la LEC y la Ley de Patentes.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Dña. Marisa Mur Kolt ha ideado una mesa para arquitectos, novedosa y muy original. Ha decidido no proceder aún a registrar su novedoso diseño. En tal caso:",
+    "options": [
+     "Su diseño carece de toda protección al no haber procedido a su registro.",
+     "Su diseño se beneficia del derecho a no ser copiado durante tres años si se cumplen los requisitos que el Reglamento europeo sobre la materia prevé para esta protección.",
+     "Su diseño se beneficia del mismo derecho que si hubiera decidido registrarlo, aunque solo durante un año."
+    ],
+    "correct": 1,
+    "clave": "Protección frente a la copia durante 3 años (diseño de la UE no registrado).",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "A la hora de valorar las actuaciones de una empresa española en el mercado español, respecto de sus competidores o incluso respecto de los consumidores, en definitiva, para valorar sus actos en el mercado, usted como abogado deberá considerar que La Ley de Competencia Desleal española:",
+    "options": [
+     "Contiene una cláusula general prohibitiva y una enumeración de algunos actos concretos de competencia desleal.",
+     "Contiene únicamente una cláusula general prohibitiva a fin de adaptarse a los nuevos actos que se van produciendo en el mercado, pero no una enumeración de grupos de actos.",
+     "Contiene una remisión a una Directiva europea en la que se contiene una lista en Anexo de los supuestos prohibidos per se, debiendo valorarse los restantes en atención a las circunstancias caso a caso."
+    ],
+    "correct": 0,
+    "clave": "Cláusula general prohibitiva más una enumeración de actos.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Ha sido nombrado administrador concursal en el concurso de acreedores de la compañía FAJARDO S.A. y se está planteando el ejercicio, conforme a lo dispuesto en la Ley Concursal, de la acción rescisoria concursal de determinadas operaciones llevadas a cabo por la mercantil. En este sentido, debe tener en cuenta que, conforme a la normativa vigente, no podrán ser objeto de rescisión:",
+    "options": [
+     "Las Operaciones ordinarias de la actividad profesional o empresarial del deudor concursado realizadas en condiciones normales.",
+     "Las garantías constituidas a favor de los créditos de Derecho Público.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 2,
+    "clave": "Todas: actos ordinarios en condiciones normales y garantías del crédito público.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La sociedad MIRAMAR S.L. solicitó al Banco Santander un préstamo por importe de 200.000 euros garantizado con una hipoteca sobre la nave industrial en la que MIRAMAR desarrolla su actividad. Tras varios meses sin hacer frente a las cuotas del préstamo, MIRAMAR es declarada en situación de concurso voluntario, debiendo al Banco Santander la cantidad de 150.000 euros. El Banco decide ejecutar la hipoteca, si bien la nave ha sido declarada por el juez del concurso como bien necesario para la continuidad de la actividad empresarial ¿En cuál de los siguientes momentos podrá iniciar el procedimiento de ejecución de la hipoteca?",
+    "options": [
+     "Desde que se dictó el Auto por el que se declaró a MIRAMAR en situación de concurso de acreedores.",
+     "Desde que trascurra un año desde la declaración de concurso sin que se hubiera producido la apertura de la liquidación.",
+     "Desde que se abra la liquidación."
+    ],
+    "correct": 1,
+    "clave": "Pasado un año sin abrir la liquidación.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "TRANSPORTES MARTÍNEZ SL es declarada en concurso de acreedores mediante Auto dictado por juzgado de lo mercantil n.º 15 de Madrid. En el momento de dictarse el Auto declarando el concurso, estaba señalada la Audiencia Previa del juicio ordinario que la empresa GASOLEOS DEL SUR SL había interpuesto contra TRANSPORTES MARTÍNEZ S.L. en reclamación de 150.000 euros debidos en virtud de un contrato de suministro firmado entre las partes, y que se tramita ante el Juzgado de Primera Instancia n.º 5 de Burgos. En relación con este procedimiento cabe afirmar que:",
+    "options": [
+     "El juzgado de Burgos debe suspender el procedimiento hasta la fecha de eficacia del convenio o, en caso de liquidación, hasta la conclusión del procedimiento.",
+     "Seguirá tramitándose ante el juez que venía conociendo del mismo.",
+     "Se acumulará de oficio al concurso."
+    ],
+    "correct": 1,
+    "clave": "Continúa ante el mismo tribunal hasta la firmeza de la sentencia.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "El Dr. JACINTO RINCÓN ha sido contratado por Laboratorios PHARMAPAN S.L. para desarrollar una importante investigación en el ámbito del tratamiento terapéutico del colesterol. Como resultado de dicha investigación, se desarrolla una composición química que promete importantes beneficios para el tratamiento de la enfermedad y que cumple los requisitos de patentabilidad. En dichas circunstancias:",
+    "options": [
+     "El derecho a la patente le corresponde a D. Jacinto Rincón, con independencia de que pueda cederlo al Laboratorio.",
+     "El derecho a la patente le corresponde a PHARMAPAN S.L. y D. Jacinto tendrá derecho a una remuneración suplementaria por el invento.",
+     "El derecho a la patente le corresponde a PHARMAPAN S.L. y D. Jacinto no tendrá derecho a una remuneración suplementaria, salvo en casos excepcionales."
+    ],
+    "correct": 2,
+    "clave": "La patente es del laboratorio, sin remuneración suplementaria salvo casos excepcionales.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "La Asociación ARTESANOS DE GUAREÑA decide solicitar el registro como marca colectiva de la denominación Artesanos de Guareña con fecha 4 de enero de 2019. Señale cuál de las siguientes opciones es correcta:",
+    "options": [
+     "La solicitud de la marca deberá acompañarse con el correspondiente reglamento de uso.",
+     "Dicho signo no puede ser registrado como marca por señalar la procedencia geográfica de los productos.",
+     "Una asociación de productores no puede solicitar una marca colectiva."
+    ],
+    "correct": 0,
+    "clave": "La solicitud de marca colectiva debe acompañarse del reglamento de uso.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "El Tribunal Supremo considera que le es de aplicación al Contrato de Distribución por analogía:",
+    "options": [
+     "Las mismas reglas que un contrato de agencia.",
+     "Algunas de las reglas del contrato de agencia.",
+     "Ninguna regla del contrato de agencia."
+    ],
+    "correct": 1,
+    "clave": "Algunas de las reglas del contrato de agencia.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Según la Ley de Contrato de Agencia, ¿es necesario preavisar la terminación del contrato de duración determinada?",
+    "options": [
+     "Sí, y siempre con un mes como mínimo a la fecha efectiva.",
+     "No. Siempre y cuando no se haya transformado en uno indefinido.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 1,
+    "clave": "No, salvo que se haya transformado en indefinido.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Cuando un tomador asegura con diversas compañías de seguro el mismo riesgo sobre el mismo interés y por el mismo periodo, éste deberá:",
+    "options": [
+     "Informar a cada compañía de la existencia de los otros contratos.",
+     "Informar sólo a la última compañía con la que se contrata, pero no a las anteriores.",
+     "Informar sólo a la primera compañía con la que se contrata, pero no a las posteriores."
+    ],
+    "correct": 0,
+    "clave": "Informar a cada compañía de los demás contratos.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En el ámbito del derecho mercantil, ¿cuál de las siguientes opciones no es una característica de la compraventa mercantil?",
+    "options": [
+     "La compraventa mercantil se realiza entre comerciantes o con intención de comerciar con el objeto comprado.",
+     "La compraventa mercantil siempre implica la transferencia de bienes muebles.",
+     "La compraventa mercantil está excluida de la regulación del Código Civil."
+    ],
+    "correct": 2,
+    "clave": "No es característica que esté excluida del Código Civil (se le aplica supletoriamente).",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Cuál de las siguientes afirmaciones describe mejor un contrato de leasing bajo derecho español?",
+    "options": [
+     "Un contrato por el cual una persona adquiere la propiedad de un bien inmueble a cambio de un pago único inicial y cuotas periódicas.",
+     "Un contrato que permite a una empresa arrendar bienes -inmuebles o muebles -a largo plazo, con la opción de compra al finalizar el contrato, pagando una cuota mensual que incluye el coste del bien, intereses y otros gastos.",
+     "Un contrato que permite a una persona alquilar un bien mueble, a corto plazo sin opción de compra."
+    ],
+    "correct": 1,
+    "clave": "Arrendamiento a largo plazo con opción de compra.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 7,
+  "code": "F26-A",
+  "date": "Febrero 2026",
+  "model": "Primera semana · Tipo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Nota sobre el original. En la pregunta 20, la opción b) habla de «Salario Mínimo Interprofesional»; la Ley 15/2009 dice IPREM. Se reproduce como en el original (ver su respuesta razonada). Juan Izquierdo, empresario individual, desarrolla la actividad de impresión de camisetas en un taller de su propiedad que dirige Anastasio Lucíndez. Juan Izquierdo ha fallecido el pasado mes de julio y su única heredera es su hija, Luisa Izquierdo, que tiene 12 años. La madre de Luisa es Magistrada del Tribunal Supremo. Si se quiere continuar con el negocio, Luisa Izquierdo como heredera:",
+    "options": [
+     "Se convierte en empresaria y puede ejercer el comercio.",
+     "Al no tener capacidad para ser empresaria, su madre (representante legal) ejercerá el comercio y, en consecuencia, se convierte en empresaria.",
+     "Es la nueva empresaria, pero para ejercer el comercio su madre deberá nombrar a un factor que desarrolle la actividad."
+    ],
+    "correct": 2,
+    "clave": "La niña es la empresaria; su madre, incompatible por ser magistrada, debe nombrar un factor.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Un socio minoritario de una sociedad anónima posee una participación en el capital social que le permite solicitar la convocatoria de la junta general. Su intención es entablar una acción en defensa del interés social de responsabilidad contra el administrador de la sociedad. El socio:",
+    "options": [
+     "No está legitimado ya que esta acción sólo se entabla por la sociedad, previo acuerdo de la junta general.",
+     "Está legitimado cuando los administradores no convocasen la junta general que haya solicitado con esa intención.",
+     "Está legitimado para ejercitar directamente la acción social."
+    ],
+    "correct": 1,
+    "clave": "Legitimado si los administradores no convocan la junta que solicitó.",
+    "apdo": "1.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Elías Ruste se dedica a promover operaciones mercantiles de forma continuada por cuenta de la sociedad Galletas Bizcochadas, S.A., a través de instalaciones y personal propios. Elías Ruste es:",
+    "options": [
+     "Un auxiliar del empresario denominado dependiente.",
+     "Un colaborador del empresario denominado viajante de comercio.",
+     "Un agente comercial."
+    ],
+    "correct": 2,
+    "clave": "Agente comercial, con organización autónoma (no viajante ni dependiente). 1.5 /",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "En una sociedad de responsabilidad limitada con dos administradores solidarios, falta la firma de uno de ellos en la formulación de las cuentas anuales. Aprobadas las cuentas por la sociedad:",
+    "options": [
+     "Las cuentas pueden depositarse, pero se deberá dejar constancia de la causa de la falta de la firma.",
+     "Las cuentas pueden depositarse, pero no es necesario dejar constancia de la causa de la falta de la firma al ser administradores solidarios.",
+     "Las cuentas no pueden depositarse pues la solidaridad requiere la firma de los dos administradores para que tengan validez."
+    ],
+    "correct": 0,
+    "clave": "Pueden depositarse, dejando constancia de la causa de la falta de firma. 1.3 /",
+    "apdo": "6.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Un empresario individual no inscrito en el Registro Mercantil es declarado en concurso de acreedores. ¿Se puede inscribir dicha resolución en el Registro Mercantil para dar publicidad a la situación del empresario?",
+    "options": [
+     "No, porque la inscripción del empresario individual es voluntaria y al no haberse inscrito no existe hoja abierta donde practicar la inscripción de la declaración de concurso.",
+     "Sí, aunque, con carácter previo, se procederá a la inscripción del empresario individual en virtud de un mandamiento judicial, que deberá contener las circunstancias necesarias para dicha inscripción.",
+     "Ninguna de las respuestas es correcta."
+    ],
+    "correct": 1,
+    "clave": "Sí, previa inscripción del empresario en virtud de mandamiento judicial. 1.4 /",
+    "apdo": "5.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Se acaban de fusionar dos sociedades y usted como abogado de una de ellas ha detectado que, entre la documentación facilitada, se encuentran algunos documentos que podrían suponer prácticas colusorias. Informa a sus clientes de que:",
+    "options": [
+     "Existen normas de clemencia y que, en virtud de ellas, se puede producir la exoneración del pago de multas o se reducen éstas dependiendo del grado de colaboración de la empresa denunciante, especialmente de si la denunciante es la primera que lo hace o si se trata de una colaboración posterior a una denuncia anterior de otra empresa, pero con aportación de pruebas o informes valiosos para la investigación de las conductas sancionables.",
+     "Existen normas de clemencia que están previstas en el Derecho de la UE, pero no en el Derecho interno español.",
+     "Existen normas de clemencia previstas en Derecho de la UE y en el Derecho español, pero en su caso, al existir una fusión, no podrá acogerse a ellas."
+    ],
+    "correct": 0,
+    "clave": "Hay programas de clemencia en la UE y en España: exención o reducción de multas.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Se le plantea a usted como abogado si las normas de Defensa de la Competencia se aplican o no a las Administraciones públicas. Y, en relación con esa cuestión, cabe afirmar que:",
+    "options": [
+     "Para que el comportamiento de un órgano de las Administraciones Públicas pueda ser fiscalizado desde la perspectiva de la LDC, debe estar actuando en el mercado como un operador económico, lo cual no ocurre en los supuestos en que está ejerciendo sus potestades públicas; en estos casos hay que acudir a la vía contencioso-administrativa.",
+     "La LDC se aplica a la Administración pública como si fuera un operador más en todos los supuestos.",
+     "Existe una Ley equivalente a la LDC para las Administraciones públicas, en el ámbito de la UE."
+    ],
+    "correct": 0,
+    "clave": "Solo cuando la Administración actúa como operador económico; si ejerce potestades, vía contencioso-administrativa.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Cuatro empresas del sector de geles alimenticios y suplementos para deportistas, que representan el cincuenta y ocho por ciento de la cuota de mercado español de esos productos, han llevado a cabo acuerdos, durante tres años, en los que se venían pactando precios máximos e información sobre incremento de envases respecto del contenido neto. Esas empresas son una española, otra italiana y dos francesas. Partiendo de tal supuesto y, en aplicación de las normas protectoras de la competencia:",
+    "options": [
+     "Puede ocurrir que esos mismos hechos den lugar, por una parte, a un procedimiento judicial ante los Tribunales nacionales españoles, y por otra parte a un expediente de la Comisión de la Unión Europea.",
+     "Únicamente ha de dilucidarse el supuesto ante la Comisión de la Unión Europea, ya que las vías europea y nacional son alternativas.",
+     "El supuesto quedaría exento de ilicitud en tanto que las cuotas repartidas por territorios quedan por debajo de los mínimos para ser objeto de inspección."
+    ],
+    "correct": 0,
+    "clave": "Puede haber a la vez un proceso ante los tribunales españoles y un expediente de la Comisión.",
+    "apdo": "2.1 / 2.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Un inventor tiene previsto solicitar el título de obtención vegetal de una variedad nueva, distinta, homogénea y estable. En tal caso:",
+    "options": [
+     "Puede beneficiarse de una protección por “obtención vegetal no registrada”, equiparable a la del dibujo o modelo europeo no registrado y por tres años, es decir, tendría el derecho a no ser copiado durante ese período.",
+     "Ha de solicitar la obtención en la Oficina de la EUIPO, ya que únicamente se gestiona de forma centralizada en dicho Organismo.",
+     "Las dos respuestas anteriores son erróneas."
+    ],
+    "correct": 2,
+    "clave": "Las dos son erróneas: no existe obtención vegetal «no registrada» ni la tramita la EUIPO.",
+    "apdo": "3.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Una empresa de fabricación de barros cubre-canas afirma en su publicidad que está clínicamente probado que no solo será eficaz temporalmente, sino que modifica el pelo revirtiendo el proceso. En materia de actos de engaño tal (artículo 5 Ley de Competencia Desleal), ¿qué elemento debe concurrir necesariamente para juzgar ese supuesto?",
+    "options": [
+     "Que exista intención del empresario que realiza el acto de inducir a error.",
+     "Que el acto sea apto para inducir a error al consumidor medio.",
+     "Que el competidor del empresario haya sufrido una pérdida económica."
+    ],
+    "correct": 1,
+    "clave": "Basta la aptitud para inducir a error al consumidor medio.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "D. FERNANDO JIMÉNEZ, socio único y administrador de la mercantil VOLARE, S.L.U., saca a la venta un vehículo volador infantil de juguete, denominado MOONDRON, que a pesar de ser novedoso no ha sido patentado, por considerar que prefiere mantener en secreto la invención que permite su funcionamiento, en la medida en que tal información le otorga una ventaja competitiva por no ser fácilmente accesible para sus competidores. D. MARCOS VICENTE, ingeniero que ha creado una empresa competidora, desarrolla un tiempo después de forma independiente un juguete que comercializa con la marca FLY LIGHT que está basado en la misma tecnología que el comercializado por VOLARE S.L.U. ¿Cómo define la Ley 1/2019 de Secretos Empresariales la conducta de D. MARCOS?",
+    "options": [
+     "Como una conducta lícita.",
+     "Como una conducta ilícita, que debe dar lugar a la indemnización de daños y perjuicios que la comercialización de FLY LIGHT hubiese podido producir a VOLARE, S.L.U.",
+     "Como una conducta ilícita presunta porque juega la presunción iuris tantum de copia por parte de D. MARCOS."
+    ],
+    "correct": 0,
+    "clave": "Conducta lícita: creación independiente.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "El 28 de septiembre de 2022 la empresa CALCETINES LA PAJARITA S.A. ejercita la acción de cesación por infracción de su marca LA PAJARITA, registrada en la OEPM con fecha 25.09.1985 para distintos productos de la clase 25, frente a la mercantil MORENO S.A. (cuya marca denominativa PAJARITA FELIZ fue registrada el 21.05.1991), por entender que existe riesgo de confusión entre las marcas, dado que ambos signos son semejantes y son utilizados en relación con productos idénticos o semejantes (calcetines, bufandas, ropa deportiva). Ante esta situación la demandada:",
+    "options": [
+     "Podrá excepcionar la caducidad por falta de uso si considera que el derecho de la demandante ha decaído por tal causa.",
+     "No podrá excepcionar la caducidad por falta de uso, pero podrá reconvenir solicitando la declaración de nulidad de la marca LA PAJARITA.",
+     "Necesariamente tendrá que solicitar primeramente la nulidad de la marca anterior ante la OEPM, solicitando que el procedimiento por infracción quede en suspenso."
+    ],
+    "correct": 0,
+    "clave": "La demandada puede excepcionar la caducidad por falta de uso (art. 41.2 LM).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "D. GONZALO VICENTE, arquitecto de notable prestigio, acude a su despacho en busca de asesoramiento porque ha tenido constancia de que SUELO Y VUELO S.L.P., despacho de arquitectos de su misma ciudad, está dirigiendo la construcción de un edificio inteligente cuyo proyecto es prácticamente idéntico a un proyecto desarrollado por él que no había concluido por haberse dedicado a finalizar otro encargo, y considera que se está infringiendo su propiedad intelectual. En estas circunstancias, como abogado Ud. le podría indicar que:",
+    "options": [
+     "Con independencia de lo que pueda probar, en ningún caso tendrá acción con fundamento en la Ley de Propiedad Intelectual frente al despacho de arquitectos por cuanto las obras arquitectónicas no son protegidas por el derecho de autor.",
+     "Con independencia de lo que pueda probar, en ningún caso tendrá acción con fundamento en la Ley de Propiedad Intelectual porque ésta únicamente protege las obras acabadas.",
+     "Las dos respuestas anteriores son incorrectas."
+    ],
+    "correct": 2,
+    "clave": "Las dos son incorrectas: las obras arquitectónicas se protegen aunque no estén acabadas.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "El Dr. RAÚL BENAVENTE ha sido contratado por Laboratorios MULTISAN S.L. para desarrollar una importante investigación en el ámbito del tratamiento terapéutico del colesterol. Como resultado de dicha investigación, se desarrolla una composición química que promete importantes beneficios para el tratamiento de la enfermedad y que cumple los requisitos de patentabilidad. En dichas circunstancias:",
+    "options": [
+     "El derecho a la patente le corresponde a MULTISAN S.L. y D. RAÚL tendrá derecho a una remuneración suplementaria por el invento.",
+     "El derecho a la patente le corresponde a MULTISAN S.L. y D. RAÚL no tendrá derecho a una remuneración suplementaria, salvo en casos excepcionales.",
+     "El derecho a la patente le corresponde conjuntamente a D. RAÚL y a MULTISAN S.L."
+    ],
+    "correct": 1,
+    "clave": "La patente es del laboratorio, sin remuneración suplementaria salvo casos excepcionales.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Por la administración concursal de la empresa COMPRADORES DE GANGAS, SA se presenta su informe dentro del plazo establecido legalmente. Como quiera que uno de los acreedores manifiesta tener un crédito contra la concursada de 2.000.000 euros y solo le reconocen un crédito por importe de 5.000 euros, decide impugnar la lista de acreedores. Dicha impugnación se tramitará:",
+    "options": [
+     "Por los trámites del Juicio ordinario, dada la cuantía.",
+     "Por los trámites del incidente concursal.",
+     "Por los trámites del Juicio verbal, con las particularidades previstas en la Ley Concursal."
+    ],
+    "correct": 1,
+    "clave": "Por el incidente concursal.",
+    "apdo": "5.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "En relación con el régimen de la mora en las obligaciones mercantiles, ¿cuál es el efecto de la mora automática en el pago de las obligaciones empresariales conforme a la Ley 3/2004?",
+    "options": [
+     "El deudor solo incurre en mora si media requerimiento del acreedor, independientemente del plazo pactado.",
+     "El deudor incurre automáticamente en mora transcurridos 30 días desde la recepción de las mercancías o prestación del servicio, sin necesidad de interpelación del acreedor, salvo pacto en contrario dentro de los límites legales.",
+     "La mora requiere siempre notificación fehaciente del acreedor al deudor, incluso en transacciones entre empresas."
+    ],
+    "correct": 1,
+    "clave": "Mora automática a los 30 días desde la recepción, sin interpelación.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Una empresa de telecomunicaciones incluye en sus contratos una cláusula que establece: \"La empresa podrá modificar unilateralmente las tarifas con un preaviso de 7 días\". Según la Ley 7/1998 sobre Condiciones Generales de la Contratación, ¿qué consideración jurídica merece esta cláusula?",
+    "options": [
+     "Es válida siempre que se comunique efectivamente al consumidor con 7 días de antelación.",
+     "Puede ser considerada abusiva por limitar los derechos del adherente de forma desproporcionada y contraria a la buena fe, siendo susceptible de control judicial de incorporación y contenido.",
+     "Es plenamente válida al tratarse de un contrato mercantil entre empresas."
+    ],
+    "correct": 1,
+    "clave": "Puede ser abusiva: control judicial de incorporación y de contenido.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Según la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI), en la contratación electrónica, ¿en qué momento se entiende celebrado el contrato cuando ambas partes son empresarios que no utilizan medios electrónicos para contratar habitualmente?",
+    "options": [
+     "Cuando el aceptante conoce la aceptación del oferente.",
+     "Cuando el oferente conoce la aceptación del aceptante, salvo pacto en contrario.",
+     "Cuando el aceptante envía la aceptación de la oferta."
+    ],
+    "correct": 1,
+    "clave": "Cuando el oferente conoce la aceptación, salvo pacto.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En un contrato de compraventa mercantil internacional de mercaderías regido por la Convención de Viena de 1980, el comprador recibe la mercancía y detecta vicios ocultos. ¿En qué plazo debe examinar la mercancía y denunciar los defectos al vendedor para conservar sus derechos?",
+    "options": [
+     "Debe examinar la mercancía en el plazo más breve posible atendidas las circunstancias y comunicar los defectos al vendedor en un plazo razonable desde que los descubrió o debió descubrirlos, en todo caso dentro de los dos años siguientes a la entrega.",
+     "Dispone de un plazo de seis meses desde la entrega para el examen y denuncia.",
+     "El plazo es de 30 días naturales desde la recepción para ambas actuaciones."
+    ],
+    "correct": 0,
+    "clave": "Plazo razonable, con un máximo de 2 años desde la entrega (Convención de Viena).",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Conforme a la Ley 15/2009 del Contrato de Transporte Terrestre de Mercancías, ¿cuál es la responsabilidad del porteador por pérdidas o averías de las mercancías transportadas cuando NO existe dolo o culpa grave?",
+    "options": [
+     "Responsabilidad ilimitada por el valor real de la mercancía.",
+     "Responsabilidad limitada a un tercio del Salario Mínimo Interprofesional por kilogramo de peso bruto de mercancía perdida o averiada, salvo que se haya declarado el valor de las mercancías y se haya abonado el suplemento correspondiente.",
+     "No existe responsabilidad alguna salvo pacto expreso."
+    ],
+    "correct": 1,
+    "clave": "Limitada a un tercio por kg (la ley dice IPREM, el enunciado SMI), salvo declaración de valor.",
+    "apdo": "4.4",
+    "marks": "R",
+    "razonada": "La opción b) contiene un error del propio enunciado: el límite de la LCTTM es un tercio del IPREM/día por kilogramo, no del Salario Mínimo Interprofesional. Aun así, es la respuesta correcta, porque su estructura es la de la ley (límite de un tercio por kilo de peso bruto, salvo declaración de valor con su suplemento) y las otras dos opciones (responsabilidad ilimitada o inexistente) son claramente falsas. Grado de seguridad: alto."
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 8,
+  "code": "F26-B",
+  "date": "Febrero 2026",
+  "model": "Segunda semana · Tipo B",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "En una sentencia de calificación de concurso como culpable se inhabilita a D. Facundo Orondo a administrar bienes ajenos durante un periodo de 3 años, así como para representar a cualquier persona durante el mismo periodo. Transcurrido el primer año, abre un negocio de venta de electrodomésticos:",
+    "options": [
+     "D. Facundo tendrá la consideración de empresario.",
+     "La apertura del negocio será nula y las operaciones realizadas no tendrán validez.",
+     "Las dos respuestas anteriores son correctas."
+    ],
+    "correct": 0,
+    "clave": "Tendrá la consideración de empresario y sus actos son válidos (la inhabilitación no anula el negocio).",
+    "apdo": "1.2 / 5.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Un empresario individual ha nombrado Director General de su fábrica a un trabajador para que se encargue de su gestión. Se considera que tiene poder suficiente para ejercer las funciones que implica el nombramiento:",
+    "options": [
+     "Solamente cuando se le otorgue un poder expreso y escrito por el empresario individual.",
+     "Simplemente por la apariencia generada con su actuación.",
+     "Cuando se inscriba el poder singular que le permita realizar las operaciones propias del giro de la empresa en el Registro Mercantil."
+    ],
+    "correct": 1,
+    "clave": "Tiene poder por la apariencia generada con su actuación.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "La petición de la exhibición de la documentación contable de la sociedad por un socio con interés legítimo en conocer determinadas operaciones realizadas con aquélla se debe realizar:",
+    "options": [
+     "Necesariamente una vez abierto el proceso judicial correspondiente ante el Juzgado Mercantil del domicilio de la sociedad.",
+     "Ante el Registrador Mercantil.",
+     "Mediante un expediente de jurisdicción voluntaria ante el Juzgado de lo Mercantil."
+    ],
+    "correct": 2,
+    "clave": "Expediente de jurisdicción voluntaria ante el Juzgado de lo Mercantil. 1.3 /",
+    "apdo": "6.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "La propietaria de un local donde ella misma explota un restaurante ha decidido arrendar este negocio a una sociedad de restauración. Ello supone:",
+    "options": [
+     "Un arrendamiento de local de negocio.",
+     "Un arrendamiento de empresa.",
+     "Un arrendamiento de los elementos que conforman el negocio y la transmisión del local."
+    ],
+    "correct": 1,
+    "clave": "Es un arrendamiento de empresa.",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "D. Justo Leal, que representa el 5% del capital social de una sociedad anónima, ha impugnado un acuerdo de nombramiento de administradores al no adoptarse con el quórum exigido y tratarse de una persona inhabilitada. Este acuerdo puede afectar a la marcha normal de la sociedad ya que al actuar el administrador en nombre de la sociedad puede causar un real perjuicio. Para evitar los daños que puedan derivarse durante el proceso de impugnación, D. Justo Leal puede:",
+    "options": [
+     "Solicitar judicialmente una medida cautelar de suspensión del acuerdo impugnado.",
+     "Solicitar la anotación de la demanda en el Registro Mercantil.",
+     "Solicitar el cierre registral de la hoja de la sociedad."
+    ],
+    "correct": 0,
+    "clave": "Solicitar la suspensión cautelar del acuerdo impugnado. 1.9 /",
+    "apdo": "6.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Tres empresas de la construcción con una cuota de mercado importante en el mercado español, en relación con la fabricación de placas de hormigón para instalación en construcción quieren realizar acuerdos de colaboración entre ellas. Le plantean a usted como abogado cuestiones a propósito del régimen aplicable. Con carácter general, les informa en primer lugar de que, en relación con las prácticas prohibidas por las normas nacionales y europeas de protección de la libre competencia, cabe afirmar que:",
+    "options": [
+     "Únicamente están prohibidas aquellas prácticas que supongan necesariamente un comportamiento paralelo, como por ejemplo la subida de precios.",
+     "Únicamente están prohibidas aquellas prácticas que se hayan sustentado en un acuerdo escrito, aunque reservado.",
+     "Están prohibidas las prácticas concertadas, es decir, las que no pueden ser explicadas sin una coordinación consciente entre las empresas implicadas."
+    ],
+    "correct": 2,
+    "clave": "Están prohibidas las prácticas concertadas: las que no se explican sin coordinación consciente.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Un despacho de abogados está empleando un modelo de negocio similar al que era empleado en su despacho anterior, aunque tiene dudas de si esa imitación es o no conforme a Derecho. Con carácter general, cabe entender que, de conformidad con la Ley de Competencia Desleal y en relación con los actos de imitación de las prestaciones ajenas:",
+    "options": [
+     "La imitación es siempre y en todo caso ilícita.",
+     "La imitación es siempre lícita si va acompañada de una autorización previa de la CNMC.",
+     "Será ilícita por desleal en el supuesto en que infrinja un derecho exclusivo para crear confusión entre la clientela sobre la procedencia empresarial de los productos o servicios o para crear riesgo de asociación o dar lugar a la explotación de la reputación ajena."
+    ],
+    "correct": 2,
+    "clave": "Desleal si genera confusión, riesgo de asociación o aprovechamiento de la reputación ajena.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "“Aspetcomol, S.A.” ostenta una cuota del 59 % del mercado español de estructuras metálicas para andamiajes de construcción ¿Qué tipo de conductas dirigidas a sus distribuidores constituirían un abuso de posición dominante?",
+    "options": [
+     "Imposiciones directas o indirectas de precios u otras condiciones comerciales o de servicios (de transacción) no equitativas.",
+     "El tratamiento discriminatorio a terceros contratantes, así como la suscripción obligatoria de contratos vinculados.",
+     "Tanto las conductas recogidas en “a” como en “b”."
+    ],
+    "correct": 2,
+    "clave": "Las dos: precios no equitativos, discriminación y contratos vinculados son abusivos.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "En relación con las indicaciones de procedencia:",
+    "options": [
+     "Se tiene prevista su protección, a nivel de la UE, únicamente para las Denominaciones de Origen, pero no a las Indicaciones Geográficas Protegidas, puesto que éstas son previstas en las legislaciones nacionales exclusivamente.",
+     "Se protegen, a nivel de la UE, los nombres de los productos que proceden de regiones concretas y tienen cualidades específicas o gozan de una reputación vinculada al territorio de producción y pueden ser DOP (denominaciones geográficas protegidas) e IGP (Indicaciones geográficas protegidas).",
+     "Se protege, a nivel de la UE y vía diseño industrial, únicamente la forma de los productos, pero no existe ningún régimen que permita proteger su nombre."
+    ],
+    "correct": 1,
+    "clave": "La UE protege tanto las DOP como las IGP.",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En virtud de las acciones de cesación contempladas en la Ley de Competencia Desleal:",
+    "options": [
+     "La sentencia podrá ordenar la cesación de la conducta, la remoción de los efectos como si la conducta no hubiera tenido lugar (por ejemplo, retirada de los productos del mercado y de la publicidad), así como imponer medidas accesorias (por ejemplo, la publicación de la sentencia).",
+     "La sentencia únicamente ha de ceñirse a ordenar la cesación de la conducta.",
+     "La sentencia no podrá en ningún caso ser publicada por afectar a la reputación empresarial."
+    ],
+    "correct": 0,
+    "clave": "Cesación, remoción de efectos y medidas accesorias como la publicación de la sentencia.",
+    "apdo": "2.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "La empresa RIEGOS FERNÁNDEZ S.A. celebra un contrato de licencia exclusiva para la fabricación y distribución de dispositivos de riego en la Comunidad andaluza, protegidos por la patente E 8904567, registrada con fecha de publicación de la concesión de 25 de marzo de 2009, a nombre de la empresa MULTISAN S.L., domiciliada en Barcelona. En relación con dicho contrato cabe afirmar que:",
+    "options": [
+     "MULTISAN S.L. solamente podrá fabricar y distribuir los dispositivos objeto de su patente en la Comunidad andaluza si se ha reservado en el contrato tal posibilidad.",
+     "MULTISAN S.L. debe abstenerse de fabricar y distribuir los dispositivos objeto de su patente en la Comunidad andaluza sin que quepa pacto en contrario.",
+     "MULTISAN S.L. podrá fabricar y distribuir los dispositivos objeto de su patente en la Comunidad andaluza sin que quepa pacto en contrario."
+    ],
+    "correct": 0,
+    "clave": "El titular solo puede fabricar en el territorio de la licencia exclusiva si se lo reservó.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La empresa RIEGOS FERNÁNDEZ S.A., licenciataria en exclusiva para la Comunidad andaluza de la patente E 8904567, registrada a nombre de la empresa MULTISAN S.L., comienza a fabricar y distribuir activamente los productos protegidos por la patente en la Comunidad del País Vasco. Ante tal situación:",
+    "options": [
+     "MULTISAN S.L. no tendrá ninguna acción frente a RIEGOS FERNÁNDEZ S.A. por cuanto ésta está explotando lícitamente la patente en virtud de la patente concedida.",
+     "MULTISAN S.L. podrá ejercitar frente a RIEGOS FERNÁNDEZ S.A. no solamente la acción derivada del incumplimiento del contrato, sino también la acción por infracción de la patente.",
+     "MULTISAN S.A. estará obligada a renegociar el contrato para obtener una remuneración mayor por la explotación de la patente por RIEGOS FERNÁNDEZ en el País Vasco."
+    ],
+    "correct": 1,
+    "clave": "Acción por incumplimiento contractual y por infracción de la patente.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "En el supuesto de que MULTISAN S.L. ejercitara la acción por infracción de su patente frente a RIEGOS FERNÁNDEZ S.A., conforme a la normativa aplicable, la demandada deberá contestar a la demanda:",
+    "options": [
+     "En el plazo de 20 días desde la notificación.",
+     "En el plazo de un mes desde la notificación.",
+     "En el plazo de dos meses desde la notificación."
+    ],
+    "correct": 2,
+    "clave": "En el plazo de dos meses. 3.7 /",
+    "apdo": "6.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "La empresa MONUMENTAL SA entró en concurso de acreedores el día 1 de enero de 2023. Con anterioridad a esa fecha otra empresa había demandado a MONUMENTAL SA en un procedimiento ordinario en el que le reclamaba una cantidad de dinero. En dicho procedimiento ordinario ya ha sido contestada la demanda, habiéndose señalado la audiencia previa para el día 29 de ese mismo mes de enero. ¿Qué efectos produce la entrada en concurso en el citado procedimiento declarativo?:",
+    "options": [
+     "El Juez que conoce del procedimiento declarativo debe suspender el procedimiento, remitiendo las actuaciones al Juez del concurso, para que se siga el procedimiento allí.",
+     "El Juez que conoce del procedimiento declarativo ordenará el archivo de todo lo actuado, careciendo de validez las actuaciones que se hayan practicado.",
+     "El procedimiento ordinario continuará sustanciándose ante el mismo tribunal que estuviere conociendo del mismo, hasta la firmeza de la Sentencia."
+    ],
+    "correct": 2,
+    "clave": "Continúa ante el mismo tribunal hasta la firmeza de la sentencia.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Ud. ha sido nombrado administrador concursal en el concurso de acreedores de la compañía FAJARDO S.A. y se está planteando el ejercicio, conforme a lo dispuesto en el Texto Refundido de la Ley Concursal, de la acción rescisoria concursal de determinadas operaciones llevadas a cabo por la mercantil. En este sentido, debe tener en cuenta que, conforme a la normativa vigente, no podrán ser objeto de rescisión:",
+    "options": [
+     "Las operaciones ordinarias de la actividad profesional o empresarial del deudor concursado realizadas en condiciones normales.",
+     "Las garantías constituidas a favor de los créditos de Derecho Público.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 2,
+    "clave": "Todas: actos ordinarios en condiciones normales y garantías del crédito público.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Respecto al anatocismo o capitalización de intereses en las operaciones mercantiles, ¿cuál de las siguientes afirmaciones es correcta según el Código de Comercio?",
+    "options": [
+     "Los intereses vencidos y no pagados pueden generar nuevos intereses solo si media pacto expreso posterior al vencimiento y siempre que se trate de intereses adeudados al menos por un año completo.",
+     "Está absolutamente prohibido en el ámbito mercantil para evitar la usura.",
+     "Se permite libremente sin restricciones en todas las operaciones mercantiles."
+    ],
+    "correct": 0,
+    "clave": "Solo con pacto expreso posterior y sobre intereses de al menos un año (art. 317 CCom).",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "En relación con el control de incorporación de las condiciones generales, ¿cuál de los siguientes requisitos NO está expresamente previsto en la Ley 7/1998?",
+    "options": [
+     "Que las condiciones generales hayan sido redactadas de forma clara, concreta y sencilla.",
+     "Que el adherente haya tenido oportunidad real de conocer su existencia y contenido en el momento de la celebración del contrato.",
+     "Que las condiciones generales hayan sido previamente registradas en el Registro de Condiciones Generales de la Contratación del Ministerio de Justicia."
+    ],
+    "correct": 2,
+    "clave": "El registro previo de las condiciones generales no es requisito de incorporación.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Una empresa española desea comercializar productos online. Conforme a la LSSI, ¿cuál de las siguientes informaciones NO está obligada a proporcionar al destinatario antes de iniciar el procedimiento de contratación electrónica?",
+    "options": [
+     "Los distintos trámites que deben seguirse para celebrar el contrato y los medios técnicos para identificar y corregir errores.",
+     "El balance económico de los tres últimos ejercicios de la empresa.",
+     "Las lenguas en las que podrá formalizarse el contrato."
+    ],
+    "correct": 1,
+    "clave": "El balance de los tres últimos ejercicios no es información obligatoria.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En relación con el contrato de suministro mercantil, entendido como aquel por el cual una parte se obliga a realizar a favor de otra una serie de entregas periódicas de bienes, ¿cuál es su naturaleza jurídica predominante según la doctrina y jurisprudencia españolas?",
+    "options": [
+     "Es un único contrato de compraventa con ejecución periódica o tracto sucesivo, no múltiples compraventas independientes.",
+     "Son múltiples compraventas independientes que pueden rescindirse individualmente sin afectar a las demás.",
+     "Es un contrato atípico que no guarda relación con la compraventa mercantil."
+    ],
+    "correct": 0,
+    "clave": "Un único contrato de tracto sucesivo.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "La Ley 12/1992 del Contrato de Agencia establece como causa legal de extinción del contrato de agencia la muerte del agente. En tal supuesto, ¿qué derecho corresponde a los herederos del agente?",
+    "options": [
+     "Derecho a continuar la relación contractual en sustitución del agente fallecido si son empresarios.",
+     "Derecho a percibir la indemnización por clientela o, en su caso, la compensación por clientela que hubiera correspondido al agente, así como las comisiones devengadas hasta el fallecimiento.",
+     "No tienen derecho a indemnización alguna, al tratarse de un contrato intuitu personae que se extingue automáticamente."
+    ],
+    "correct": 1,
+    "clave": "Indemnización o compensación por clientela y comisiones devengadas.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 9,
+  "code": "S26",
+  "date": "Septiembre 2026",
+  "model": "Tipo A",
+  "rule": "20 preguntas 3 opciones 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "El 15 de marzo de 2026, la junta general de una sociedad anónima ha decidido cesar a su administrador único, Abelardo Bello y nombrar a Eloisa Almendro nueva administradora única. Este acuerdo se eleva a escritura pública el 20 de marzo de 2026. Sin embargo, dicha escritura no se presenta en el Registro Mercantil hasta el 15 de mayo de 2026, a las 12.00 horas, obteniendo el correspondiente asiento de presentación. Durante este período se descubre que Abelardo (administrador cesado) aprovechando que su cargo seguía vigente en el Registro presentó una escritura de ampliación de capital en nombre de la sociedad el 10 de mayo de 2026, obteniendo el correspondiente asiento de presentación. El Registrador Mercantil al calificar la escritura de 15 de mayo de 2026 observa que ya consta en el libro registral el asiento de presentación de la ampliación de capital firmada por el administrador cesado. Le consultan cómo debe actuar el Registrador Mercantil:",
+    "options": [
+     "Debe inscribir primero la ampliación de capital presentada por aplicación del principio de prioridad.",
+     "Debe suspender la inscripción de la ampliación de capital e inscribir preferentemente el cese y nombramiento de administrador.",
+     "Debe inscribir la escritura de cese y nombramiento, quedando la ampliación de capital convalidada automáticamente porque el Registro Mercantil garantiza la fe pública registral de los terceros que acudieron a la ampliación de capital, estando obligada la sociedad a pasar por dicho aumento."
+    ],
+    "correct": 0,
+    "clave": "Principio de prioridad: se inscribe primero lo presentado antes. 1.4 /",
+    "apdo": "6.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Sofía Lifuentes transmitió su empresa de restauración y catering a Carlos Solares el 28 de febrero de 2026. En el contrato se transmitía la totalidad del negocio por un precio de 150.000 euros. Tres meses después de asumir el negocio, Carlos, se entera de que Sofía ha abierto un nuevo restaurante de catering a 500 metros del anterior y captado activamente a los clientes de la antigua base de datos. Carlos decide demandar a Sofía por competencia desleal. Le consultan sobre la viabilidad de la acción:",
+    "options": [
+     "La demanda no prosperará porque el principio de libertad de empresa permite a Sofía volver a iniciar un negocio si no se pactó lo contrario.",
+     "La demanda puede prosperar porque Carlos tiene derecho a exigir que Sofía cese su actividad competidora por el deber implícito de abstención de competencia derivado de la buena fe contractual.",
+     "La demanda prosperará, pues la transmisión genera una prohibición legal e indefinida para que el vendedor vuelva a dedicarse al mismo sector económico en la misma provincia."
+    ],
+    "correct": 1,
+    "clave": "Puede prosperar: deber implícito de no competencia del vendedor, por buena fe.",
+    "apdo": "1.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "La sociedad Lecturas Filosóficas, S.A. tiene como objeto social la edición y compraventa de libros. Lucas, trabajador, nombrado gerente general, ejerce públicamente la dirección del negocio firmando facturas y gestionando al personal, pero sin tener un poder formal otorgado en escritura pública e inscrito en el Registro Mercantil. Lucas ha firmado un contrato con un proveedor para la compra de una partida de libros por valor de 50.000 euros en nombre de Lecturas Filosóficas, S.A. ¿Está obligada la sociedad a cumplir con el contrato firmado por Lucas?",
+    "options": [
+     "No está obligada, ya que al no existir un poder notarial inscrito en el Registro Mercantil a favor de Lucas el contrato es nulo.",
+     "Está obligada, aunque no exista un poder notarial inscrito en el Registro Mercantil a favor de Lucas pues éste actúa como factor notorio.",
+     "Está obligada siempre que ratifique el contrato realizado por Lucas."
+    ],
+    "correct": 1,
+    "clave": "La sociedad está obligada: es un factor notorio.",
+    "apdo": "1.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "La sociedad Cálculos y Algoritmos, S.A. ha realizado a finales de diciembre de 2025 un gasto de reparación de ordenadores de la oficina por un coste de 800 euros que se pagará en enero de 2026 y ha prestado un servicio sobre un programa de gestión de almacenes cuya factura por importe de 3000 euros se cobrará el 25 de enero de 2026. El contable no ha realizado ningún apunte contable en el ejercicio 2025. ¿Debería haber realizado algún apunte contable relacionado con estas operaciones en el ejercicio 2025?",
+    "options": [
+     "No, porque al no haberse realizado ningún pago ni cobro, el reflejo tanto del gasto como del ingreso deben reflejarse en el ejercicio 2026.",
+     "Se debería haber registrado el gasto de reparación, pero el ingreso no se puede registrar hasta que se pague.",
+     "Se deberían haber registrado tanto el gasto como el ingreso, pues ambos se han producido y perfeccionado en el ejercicio 2025, independientemente de cuando se paguen o se cobren."
+    ],
+    "correct": 2,
+    "clave": "Principio de devengo: gasto e ingreso se registran en el ejercicio en que se producen.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "La empresa biotecnológica INNOVAMEJOR, S.A, es titular de una patente nacional sobre un principio activo farmacéutico en España. El 1 de junio de 2024, otorgó una licencia exclusiva sobre dicha patente a los laboratorios FARMA-LINDES S.L. para su fabricación y comercialización en todo el territorio español. En febrero de 2026, FARMA-LINDES S.L. detecta que un competidor, GENÉRICOS S.A, está importando y comercializando en España un medicamento que copia de forma idéntica el principio activo protegido por la patente, vulnerando gravemente sus derechos comerciales exclusivos. Ante esta situación, FARMA-LINDES S.L. requiere fehacientemente (por burofax) a la titular de la patente para que interponga de inmediato una demanda por violación de patente contra GENÉRICOS S.A. Sin embargo, transcurren seis meses sin que el titular de la patente ejercite ninguna acción legal ni responda al requerimiento. ¿Está legitimado procesalmente el licenciatario exclusivo FARMA-LINDES S.L. para interponer la demanda por violación de patente en su propio nombre contra GENÉRICOS S.A?",
+    "options": [
+     "No, en ningún caso. La legitimación activa para ejercitar acciones por violación de una patente corresponde única y exclusivamente al titular registral de la misma.",
+     "Sí, el licenciatario exclusivo puede interponer la acción en su propio nombre directamente y desde el primer día en que detecte la infracción, ya que la exclusividad le transmite de forma automática todas las acciones de defensa, sin necesidad de requerir previamente al titular.",
+     "Sí está plenamente legitimado, el licenciatario exclusivo puede ejercitar en su propio nombre las acciones de defensa si, tras requerir fehacientemente al titular de la patente para que las entable él mismo, este no lo hace en el plazo de tres meses."
+    ],
+    "correct": 2,
+    "clave": "Legitimado en su nombre si el titular, requerido, no actúa en tres meses.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En relación con el control de concentraciones de empresas en los sistemas europeo y español de protección de la libre competencia, cabe afirmar que:",
+    "options": [
+     "En el sistema europeo constituyen un supuesto de restricción de la competencia idéntico al de las prácticas colusorias, mientras que en el sistema español se consideran restricciones de la competencia autónomas que han de quedar sujetas a control, aunque de modo diferente a las colusiones.",
+     "En el supuesto español queda prohibida la intervención del Consejo de ministros nacional en atención a criterios de interés general distintos de la protección de la libre competencia.",
+     "Ambos sistemas coinciden en imponer una obligación de notificación previa de las concentraciones sujetas a control, en un caso a la Comisión europea y en otro a la Comisión Nacional de los Mercados y la Competencia."
+    ],
+    "correct": 2,
+    "clave": "Ambos sistemas exigen la notificación previa (a la Comisión o a la CNMC).",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "El derecho sobre un diseño registrado confiere a su titular la facultad de:",
+    "options": [
+     "Impedir únicamente la fabricación del producto incorporando el diseño.",
+     "Impedir a terceros, sin su consentimiento, fabricar, ofrecer, comercializar, importar, exportar o utilizar productos que incorporen el diseño o produzcan la misma impresión general en el usuario informado.",
+     "Impedir cualquier uso de formas geométricas similares, con independencia de la impresión general que produzcan."
+    ],
+    "correct": 1,
+    "clave": "Impedir a terceros fabricar, ofrecer, comercializar, importar… productos con el diseño o la misma impresión general.",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Las empresas A, B, C, D y F, cuya actividad consiste en la fabricación de cemento, en España, competidoras entre ellas, por tanto, se reúnen ocho veces al año para intercambiar información sobre precios y acordar márgenes de beneficios mínimos. De dichas reuniones no se levanta acta ni se firman acuerdos. Tal actuación ¿cómo podría ser considerada jurídicamente?",
+    "options": [
+     "Sería una actuación lícita en tanto que no se firme un contrato o acuerdo por escrito.",
+     "Se estaría ante una práctica prohibida por el artículo 1 de la Ley de Defensa de la Competencia, aunque los acuerdos sean verbales.",
+     "Únicamente se estaría ante una práctica prohibida si cada una de las empresas de forma individual ostenta más del 15 por ciento del mercado nacional y, al menos una, ostentara una posición dominante."
+    ],
+    "correct": 1,
+    "clave": "Prohibida por el art. 1 LDC aunque los acuerdos sean verbales.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "En relación con las indicaciones geográficas, cabe afirmar que:",
+    "options": [
+     "Se emplean diferentes acrónimos como son DOP para denominación de origen protegida (alimentos y vinos), IGP para indicación geográfica protegida (alimentos y vinos) y, finalmente, IG para indicación geográfica (bebidas espirituosas y vinos aromatizados)",
+     "El régimen es únicamente nacional, ya que está conectado con la geografía de un Estado.",
+     "Tanto lo afirmado en a) como en b) es correcto."
+    ],
+    "correct": 0,
+    "clave": "La a) es correcta (DOP, IGP e IG); el régimen no es solo nacional.",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Para la protección de los diseños de la UE, un diseño debe ser nuevo y tener carácter singular. En relación con esta protección cabe afirmar que:",
+    "options": [
+     "Hay dos tipos de diseños de la UE: diseño de la UE no registrado; y diseño de la UE registrado.",
+     "Los tipos señalados en a) tienen la misma protección con la única diferencia de que el diseño no registrado se protege por un tiempo menor.",
+     "Está previsto que ha de optarse por la protección de diseño industrial o por derecho de autor, no pudiendo superponerse en ningún caso ambas protecciones."
+    ],
+    "correct": 0,
+    "clave": "Hay dos tipos: el registrado y el no registrado.",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "TOBRITAS es una marca registrada en México a nombre de APERITIVOS CHAPULTEPEC S.A de C.V., que goza de una gran notoriedad en relación con patatas fritas y otro tipo de snacks. Esta marca no está registrada en España. Agustín Fernández, nacional español que no tiene relación con la mercantil referida, solicita el registro de la marca TOBRITAS para la misma clase de productos en España. Ante esta situación, el titular de la marca mexicana:",
+    "options": [
+     "No podrá oponerse al registro del signo como marca en España en virtud del principio de territorialidad de las marcas.",
+     "Podrá oponerse al registro del signo como marca en España si demuestra que es notoriamente conocida en territorio español.",
+     "Únicamente podrá accionar contra D. Agustín por vía penal por apropiación indebida."
+    ],
+    "correct": 1,
+    "clave": "Puede oponerse si prueba que la marca es notoria en España.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "D. Juan Luis Pérez González es titular de la patente ES7654710 para un sistema específico de puertas para cámaras frigoríficas. Como consecuencia de su explotación, ha conseguido una serie de conocimientos específicos en relación con las condiciones de temperatura que le permiten fabricarlas de forma mucho más eficiente, si bien los mismos no estaban incluidos en la patente concedida, sin que ello impida su explotación. Con la intención de expandir su negocio, entra en contacto con REFRIGERADOS INDUSTRIALES S.L. que está interesada en conseguir una licencia que le permita fabricar lícitamente el objeto de la patente. En esta situación el objeto de la licencia:",
+    "options": [
+     "Será únicamente la patente, por cuanto los secretos empresariales no son transmisibles.",
+     "Será necesariamente la patente junto con los conocimientos técnicos desarrollados que permiten una explotación de la patente más eficiente.",
+     "Será la patente y, en el caso de que así lo negocien las partes, los conocimientos técnicos desarrollados que permiten una explotación de la patente más eficiente."
+    ],
+    "correct": 2,
+    "clave": "La patente y, si así lo pactan, el know-how.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "EMBUTIDOS LA CASTELLANA S.L. es declarada en concurso de acreedores mediante Auto dictado por Juzgado de lo Mercantil n.º 15 de Madrid. En el momento de declararse el concurso, estaba señalada la Audiencia Previa del juicio ordinario que la empresa REGALOS FERMÍN S.L. había interpuesto reclamando el pago de 20.000 €, y que se tramita ante el Juzgado de Primera Instancia n.º 5 de Toledo. En relación con este procedimiento cabe afirmar que:",
+    "options": [
+     "Continuará sustanciándose ante el mismo tribunal hasta la firmeza de la sentencia.",
+     "El tribunal que conoce del procedimiento debe inhibirse a favor del juez del concurso.",
+     "Debe suspenderse el procedimiento y esperar a que la administración concursal reconozca o no el crédito en la lista de acreedores."
+    ],
+    "correct": 0,
+    "clave": "Continúa ante el mismo tribunal hasta la firmeza de la sentencia.",
+    "apdo": "5.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "EMBUTIDOS LA CASTELLANA S.L. es declarada en concurso de acreedores mediante Auto dictado por Juzgado de lo Mercantil n.º 15 de Madrid. En el momento de declararse el concurso, estaba señalada la Audiencia Previa del juicio ordinario que la empresa REGALOS FERMÍN S.L. había interpuesto reclamando el pago de 20.000 €, y que se tramita ante el Juzgado de Primera Instancia n.º 5 de Toledo. REGALOS FERMÍN S.L. comunica su crédito a la administración concursal que procede a incluirlo en la lista de acreedores. No consta que el crédito esté garantizado de forma alguna. ¿Cómo se calificaría este crédito?",
+    "options": [
+     "Ordinario contingente sin cuantía.",
+     "Ordinario contingente en cuantía de 20.000 €.",
+     "Subordinado."
+    ],
+    "correct": 0,
+    "clave": "Ordinario contingente sin cuantía.",
+    "apdo": "5.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Dentro del plazo establecido, el administrador concursal de EMBUTIDOS LA CASTELLANA S.L., declarada en concurso de acreedores mediante Auto dictado por Juzgado de lo Mercantil n.º 15 de Madrid, presenta el informe preceptivo. Como anejos a dicho informe:",
+    "options": [
+     "Acompañará necesariamente el inventario de la masa activa, junto con la relación de los litigios en tramitación y la de las acciones de reintegración a ejercitar.",
+     "Acompañará necesariamente la lista de acreedores, junto con la relación de créditos contra la masa ya devengados y pendientes de pago, con expresión de los vencimientos respectivos.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 2,
+    "clave": "Todas: inventario con litigios y acciones de reintegración, y lista con créditos contra la masa.",
+    "apdo": "5.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Qué característica esencial distingue la compraventa mercantil de la civil según el Código de Comercio?",
+    "options": [
+     "La compraventa mercantil siempre requiere escritura pública para su validez.",
+     "En la compraventa mercantil al menos una de las partes ha de ser comerciante y la cosa objeto del contrato debe ser un bien mueble adquirido para revender.",
+     "La compraventa mercantil solo puede celebrarse entre empresarios domiciliados en distinta provincia."
+    ],
+    "correct": 1,
+    "clave": "Un comerciante y un bien mueble adquirido para revender.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "¿Qué característica esencial distingue al agente comercial del distribuidor en los contratos de distribución?",
+    "options": [
+     "El agente actúa en nombre propio y por cuenta propia, asumiendo el riesgo económico de las operaciones.",
+     "El agente actúa en nombre y/o por cuenta del principal, sin asumir el riesgo de las operaciones, mientras que el distribuidor compra las mercancías para revenderlas por cuenta propia.",
+     "El agente siempre goza de exclusividad territorial, al contrario que el distribuidor."
+    ],
+    "correct": 1,
+    "clave": "El agente actúa por cuenta del principal sin riesgo; el distribuidor compra para revender.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "En el contrato de seguro, ¿cuál es la diferencia entre el tomador del seguro y el asegurado?",
+    "options": [
+     "No existe diferencia jurídica: ambos términos designan siempre a la misma persona.",
+     "El tomador es quien suscribe el contrato y asume la obligación de pagar la prima, mientras que el asegurado es la persona cuyo interés o cuya vida queda cubierta, pudiendo ser personas distintas.",
+     "El tomador es la entidad aseguradora y el asegurado es quien abona la prima."
+    ],
+    "correct": 1,
+    "clave": "El tomador contrata y paga la prima; el asegurado es el titular del interés.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Cuál es la norma principal que regula el contrato de transporte terrestre de mercancías por carretera en el ámbito interno español?",
+    "options": [
+     "Exclusivamente el Código de Comercio de 1885 en sus arts. 349 a 379.",
+     "La Ley 15/2009, de 11 de noviembre, del contrato de transporte terrestre de mercancías (LCTTM).",
+     "El Convenio CMR de 1956, que se aplica tanto al transporte nacional como al internacional."
+    ],
+    "correct": 1,
+    "clave": "La Ley 15/2009 (LCTTM).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Qué es el contrato de factoring?",
+    "options": [
+     "Un contrato por el que una empresa cede sus créditos comerciales a una entidad financiera (factor), que se encarga de su gestión y anticipa su importe, asumiendo o no el riesgo de insolvencia del deudor cedido.",
+     "Un contrato de préstamo a largo plazo garantizado con hipoteca inmobiliaria a favor de la entidad prestamista.",
+     "Un contrato por el que un banco emite cheques certificados a favor de terceros designados por el cliente."
+    ],
+    "correct": 0,
+    "clave": "Cesión de créditos al factor, con o sin recurso.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ }
+]

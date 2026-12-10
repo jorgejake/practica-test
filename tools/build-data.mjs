@@ -59,9 +59,10 @@ for (const subj of Object.values(SUBJECTS)) {
         order.push(q.id);
       } else {
         // Misma pregunta en otra convocatoria: se guarda el orden de opciones de este examen si cambia.
-        const perm = it.options.map((o) => q.o.indexOf(o));
+        const nk = (o) => o.toLowerCase().replace(/[^a-z0-9áéíóúüñ]/g, '');
+        const perm = it.options.map((o) => q.o.findIndex((x) => nk(x) === nk(o)));
         if (perm.some((p) => p < 0)) fail(`${subj.id} ${ex.code} ${it.n}: opciones no casan con ${q.id}`);
-        if (q.o[q.c] !== it.options[it.correct]) fail(`${subj.id} ${ex.code} ${it.n}: respuesta distinta a ${q.id}`);
+        if (perm[it.correct] !== q.c) fail(`${subj.id} ${ex.code} ${it.n}: respuesta distinta a ${q.id}`);
         order.push(perm.every((p, i) => p === i) ? q.id : [q.id, perm]);
       }
       q.src.push([ex.code, it.n]);
@@ -71,7 +72,7 @@ for (const subj of Object.values(SUBJECTS)) {
       id: ex.code,
       title: `${mes} ${anio}`,
       sub: ex.model,
-      penalty: /Error −0,25/.test(ex.rule) ? 0.25 : 0,
+      penalty: +((ex.rule.match(/Error −(0,\d+)/) || [, '0'])[1].replace(',', '.')),
       main: 20,
       q: order,
     });

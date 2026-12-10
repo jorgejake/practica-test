@@ -1,6 +1,6 @@
 // Guarda la app entera en el dispositivo para que funcione sin conexión.
 // VERSION la reescribe tools/build-data.mjs cuando cambia cualquier archivo.
-const VERSION = 'c12f075e3c';
+const VERSION = '72c2e2bdc7';
 const CACHE = `practica-${VERSION}`;
 const ASSETS = [
   './',
@@ -16,6 +16,7 @@ const ASSETS = [
   'data/civil.json',
   'data/procesal.json',
   'data/pec.json',
+  'data/mercantil.json',
   'icons/icon-180.png',
   'icons/icon-192.png',
   'icons/icon-512.png',

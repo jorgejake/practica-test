@@ -151,6 +151,6 @@ export function scoreExam(exam, byId) {
     else if (a === byId.get(it.id).c) ok++;
     else bad++;
   });
-  const nota = Math.max(0, ok * (exam.pts || 0.5) - bad * exam.penalty);
+  const nota = Math.max(0, Math.round((ok * (exam.pts || 0.5) - bad * exam.penalty) * 100) / 100);
   return { ok, bad, blank, nota };
 }

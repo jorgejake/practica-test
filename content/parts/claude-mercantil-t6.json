@@ -1,0 +1,254 @@
+[
+ {
+  "id": "m-t6-6.1-01",
+  "apdo": "6.1",
+  "stem": "El abogado de Construcciones Albar, S.L. necesita acreditar ante un tribunal, de forma fehaciente, quiénes figuran inscritos como administradores de la sociedad demandada. ¿Qué debe solicitar al Registro Mercantil?",
+  "options": [
+    "Una nota simple informativa, que tiene el mismo valor probatorio que la certificación.",
+    "Una certificación, único medio para acreditar fehacientemente el contenido de los asientos.",
+    "Una copia del BORME, que sustituye a cualquier publicidad emitida por el Registro."
+  ],
+  "correct": 1,
+  "clave": "Publicidad formal (arts. 23 CCom y 77 y ss. RRM): la certificación es el único medio para acreditar fehacientemente el contenido de los asientos. La nota simple solo tiene valor informativo, y el BORME no sustituye a la certificación.",
+  "pagina": 156,
+  "cita": "la certificación es el único medio para acreditar fehacientemente el contenido de los asientos"
+ },
+ {
+  "id": "m-t6-6.1-02",
+  "apdo": "6.1",
+  "stem": "En la organización del Registro Mercantil, ¿qué órgano tiene la sección de denominaciones y publica el BORME?",
+  "options": [
+    "El Registro Mercantil Central, con sede en Madrid.",
+    "La Dirección General de Seguridad Jurídica y Fe Pública.",
+    "El Registro Mercantil provincial del domicilio social."
+  ],
+  "correct": 0,
+  "clave": "Hay un Registro Mercantil en cada capital de provincia, a cargo de Registradores que dependen del Ministerio de Justicia a través de la DGSJFP, y el Registro Mercantil Central, en Madrid, que tiene la sección de denominaciones y publica el BORME. Ni la DGSJFP ni los registros provinciales tienen esa función.",
+  "pagina": 156,
+  "cita": "el Registro Mercantil Central, en Madrid, que tiene la sección de denominaciones y publica el BORME."
+ },
+ {
+  "id": "m-t6-6.2-01",
+  "apdo": "6.2",
+  "stem": "Hierros del Norte, S.L. recibe una nota de calificación negativa sobre su escritura de modificación de estatutos. Decide no pedir calificación sustitutoria y recurrir ante la DGSJFP. ¿En qué plazo debe interponer el recurso?",
+  "options": [
+    "En los 15 días siguientes a la notificación de la calificación.",
+    "En los 2 meses siguientes a la notificación de la calificación.",
+    "En el plazo de 1 mes desde la notificación de la calificación."
+  ],
+  "correct": 2,
+  "clave": "El recurso gubernativo ante la DGSJFP es potestativo y se interpone en 1 mes desde la notificación; la DGSJFP resuelve en 3 meses con silencio negativo. Los 15 días son de la calificación sustitutoria (art. 19 bis LH) y los 2 meses, de la impugnación directa ante el Juzgado de lo Mercantil por juicio verbal.",
+  "pagina": 160,
+  "cita": "Recurso ante la DGSJFP: 1 mes; la DGSJFP resuelve en 3 meses, y el silencio es negativo."
+ },
+ {
+  "id": "m-t6-6.2-02",
+  "apdo": "6.2",
+  "stem": "El Registrador inscribe el nombramiento de un nuevo administrador de Olivares del Sur, S.A. Un socio, con interés legítimo, considera que la inscripción no debió practicarse. ¿Qué vía tiene?",
+  "options": [
+    "Impugnar el asiento ante la jurisdicción civil, pidiendo que se declare su nulidad o inexactitud.",
+    "Interponer recurso gubernativo ante la DGSJFP en el plazo de 1 mes desde la inscripción.",
+    "Pedir una calificación sustitutoria a otro Registrador en los 15 días siguientes a la inscripción."
+  ],
+  "correct": 0,
+  "clave": "La calificación positiva no es recurrible en vía registral: los asientos están bajo la salvaguarda de los tribunales y solo cabe impugnar el asiento ante la jurisdicción civil. El recurso ante la DGSJFP y la calificación sustitutoria son remedios frente a la calificación negativa.",
+  "pagina": 159,
+  "cita": "Quien tenga interés legítimo solo puede impugnar el asiento ante la jurisdicción civil, pidiendo que se declare su nulidad o inexactitud."
+ },
+ {
+  "id": "m-t6-6.2-03",
+  "apdo": "6.2",
+  "stem": "Tras una calificación negativa, Lucía Prieto interpuso recurso ante la DGSJFP. La Dirección General no ha resuelto ni notificado nada. ¿De qué plazo dispone para impugnar judicialmente la desestimación?",
+  "options": [
+    "De 2 meses desde la interposición del recurso, por juicio ordinario.",
+    "De 5 meses y un día desde la interposición del recurso, por juicio verbal.",
+    "De 3 meses desde la interposición del recurso, por juicio verbal."
+  ],
+  "correct": 1,
+  "clave": "Art. 328 LH: la impugnación de la resolución de la DGSJFP se tramita por juicio verbal ante el Juzgado (Sección) de lo Mercantil de la capital de provincia del Registro, en 2 meses desde la notificación de la resolución expresa o, si hay silencio, en 5 meses y un día desde la interposición. Los 3 meses son el plazo de la DGSJFP para resolver, y el proceso no es ordinario.",
+  "pagina": 160,
+  "cita": "en caso de silencio, 5 meses y un día desde la interposición del recurso."
+ },
+ {
+  "id": "m-t6-6.3-01",
+  "apdo": "6.3",
+  "stem": "La junta general de Talleres Mendaro, S.L. aprueba las cuentas anuales el 20 de junio. ¿Hasta cuándo puede presentarlas a depósito dentro de plazo?",
+  "options": [
+    "Hasta el 20 de agosto.",
+    "Hasta el 20 de noviembre.",
+    "Hasta el 20 de julio."
+  ],
+  "correct": 2,
+  "clave": "Arts. 279-284 LSC: el depósito se hace dentro del mes siguiente a la aprobación de las cuentas por la junta. Fuera de plazo se admite, pero con nota de presentación fuera de plazo. Los 5 meses son la vigencia del asiento de presentación del depósito, no el plazo para presentarlo.",
+  "pagina": 161,
+  "cita": "Si la junta se celebra el 30 de junio, el depósito puede hacerse hasta el 30 de julio."
+ },
+ {
+  "id": "m-t6-6.3-02",
+  "apdo": "6.3",
+  "stem": "Pinturas Lavín, S.A. no ha depositado las cuentas del ejercicio cerrado el 31 de diciembre de 2024, y la falta no se debe a que la junta no las haya aprobado. En marzo de 2026 presenta varias escrituras en el Registro Mercantil. ¿Cuál de ellas puede inscribirse?",
+  "options": [
+    "La dimisión de su administrador único.",
+    "Un aumento de capital por aportaciones dinerarias.",
+    "El traslado del domicilio social dentro del municipio."
+  ],
+  "correct": 0,
+  "clave": "Cierre registral provisional (art. 282 LSC; art. 378 RRM): pasado un año desde el cierre del ejercicio sin depósito, no se inscribe ningún documento de la sociedad, salvo, entre otros, el cese o dimisión de administradores, la revocación o renuncia de poderes, la disolución y nombramiento de liquidadores, los asientos ordenados por la autoridad y el propio depósito. El aumento de capital y el traslado de domicilio quedan bloqueados.",
+  "pagina": 161,
+  "cita": "los títulos relativos al cese o dimisión de administradores, gerentes, directores generales o liquidadores"
+ },
+ {
+  "id": "m-t6-6.3-03",
+  "apdo": "6.3",
+  "stem": "Marta Ugalde tiene el 6 % del capital de Carpintería Ugalde, S.L., sociedad no obligada a auditarse. Cerrado el ejercicio el 31 de diciembre, quiere que un auditor revise las cuentas de ese ejercicio y aún no se ha nombrado ninguno. ¿Qué puede hacer?",
+  "options": [
+    "Pedir al Juzgado de lo Mercantil que nombre auditor, dentro del año siguiente al cierre.",
+    "Pedir al Registrador Mercantil del domicilio que nombre auditor, en 3 meses desde el cierre.",
+    "Nada: para pedir auditor se exige representar al menos el 10 % del capital."
+  ],
+  "correct": 1,
+  "clave": "Art. 265.2 LSC: en las sociedades no obligadas a auditarse, los socios que representen al menos el 5 % del capital pueden pedir al Registrador Mercantil del domicilio que nombre un auditor, en 3 meses desde el cierre del ejercicio, siempre que no se haya nombrado ya uno. Los honorarios los paga la sociedad.",
+  "pagina": 163,
+  "cita": "los socios que representen al menos el 5 % del capital pueden pedir al Registrador Mercantil del domicilio que nombre un auditor"
+ },
+ {
+  "id": "m-t6-6.4-01",
+  "apdo": "6.4",
+  "stem": "Textiles Brisa, S.L., con domicilio en Sevilla y titular de una marca de la Unión Europea, quiere demandar por infracción de esa marca a una empresa con domicilio en Bilbao. ¿Qué órgano es competente?",
+  "options": [
+    "El Juzgado de lo Mercantil de Bilbao, domicilio del demandado.",
+    "El Juzgado de lo Mercantil de Sevilla, domicilio del demandante.",
+    "Los Juzgados de lo Mercantil de Alicante, como Tribunales de Marcas de la UE."
+  ],
+  "correct": 2,
+  "clave": "Para las marcas y diseños de la UE son competentes los Juzgados de lo Mercantil de Alicante, como Tribunales de Marcas de la UE, con competencia exclusiva en toda España (también si se acumulan acciones sobre una marca de la UE y una nacional). No rige el fuero del domicilio de ninguna de las partes.",
+  "pagina": 165,
+  "cita": "los Juzgados de lo Mercantil de Alicante, como Tribunales de Marcas de la UE, con competencia exclusiva en toda España"
+ },
+ {
+  "id": "m-t6-6.4-02",
+  "apdo": "6.4",
+  "stem": "En 2026, Andrés Llorente quiere reclamar a una compañía aérea una compensación por la cancelación de su vuelo y la pérdida de su equipaje. ¿Qué órgano es competente?",
+  "options": [
+    "El Juzgado (Sección) de Primera Instancia.",
+    "El Juzgado (Sección) de lo Mercantil, por ser Derecho aéreo.",
+    "La sección mercantil de la Audiencia Provincial, en única instancia."
+  ],
+  "correct": 0,
+  "clave": "La LO 7/2022 sacó de la competencia de los Juzgados de lo Mercantil las reclamaciones de los pasajeros (equipaje, denegación de embarque, cancelación o retraso) y las pasó a Primera Instancia. El Derecho aéreo sigue siendo mercantil salvo estas reclamaciones. La Audiencia en única instancia conoce de los recursos contra resoluciones de la OEPM.",
+  "pagina": 164,
+  "cita": "Derecho marítimo y Derecho aéreo, salvo las reclamaciones de los pasajeros, que pasaron a Primera Instancia en 2022"
+ },
+ {
+  "id": "m-t6-6.4-03",
+  "apdo": "6.4",
+  "stem": "Rosa Quintana, profesora asalariada sin actividad empresarial, está en insolvencia y quiere solicitar su concurso de acreedores. Tras la LO 7/2022, ¿qué órgano es competente?",
+  "options": [
+    "El Juzgado de Primera Instancia de su domicilio, por no ser empresaria.",
+    "El Juzgado de lo Mercantil, cualquiera que sea la condición del deudor.",
+    "El Registrador Mercantil, mediante expediente de jurisdicción voluntaria."
+  ],
+  "correct": 1,
+  "clave": "La LO 7/2022 atribuyó a los Juzgados de lo Mercantil el concurso de la persona natural no empresaria, que antes era de Primera Instancia. El concurso corresponde al juez de lo mercantil cualquiera que sea la condición civil o mercantil del deudor. El Registrador no tramita concursos.",
+  "pagina": 163,
+  "cita": "atribuye a los Juzgados de lo Mercantil el concurso de la persona natural no empresaria, que antes correspondía a los de Primera Instancia"
+ },
+ {
+  "id": "m-t6-6.4-04",
+  "apdo": "6.4",
+  "stem": "Hierros del Norte, S.L., con domicilio en Bilbao, quiere demandar por competencia desleal a Aceros Levante, S.L., que tiene su domicilio social en Valencia y su único establecimiento en Castellón. ¿Qué fuero territorial se aplica?",
+  "options": [
+    "El del domicilio social del demandado: Juzgado de lo Mercantil de Valencia.",
+    "El del domicilio del demandante: Juzgado de lo Mercantil de Bilbao.",
+    "El del establecimiento del demandado: Juzgado de lo Mercantil de Castellón."
+  ],
+  "correct": 2,
+  "clave": "Art. 52.1.12.º LEC: en competencia desleal es competente el juzgado del lugar donde el demandado tenga su establecimiento; solo en su defecto, el de su domicilio; y si no lo tiene en España, el del lugar de la conducta o de sus efectos. El domicilio del actor no es fuero.",
+  "pagina": 165,
+  "cita": "el lugar donde el demandado tenga su establecimiento; en su defecto, su domicilio"
+ },
+ {
+  "id": "m-t6-6.5-01",
+  "apdo": "6.5",
+  "stem": "Un acuerdo de Bodegas Irati, S.A., contrario a los estatutos pero no al orden público, se adoptó en junta el 10 de marzo de 2025, se inscribió y se publicó en el BORME el 20 de abril de 2025. ¿Desde cuándo se computa el plazo de caducidad de un año para impugnarlo?",
+  "options": [
+    "Desde su publicación en el BORME, el 20 de abril de 2025.",
+    "Desde su adopción en junta, el 10 de marzo de 2025.",
+    "No se computa: la acción de impugnación no está sujeta a caducidad."
+  ],
+  "correct": 0,
+  "clave": "Art. 205 LSC: la acción caduca en 1 año, que se computa desde la adopción del acuerdo; si se adoptó por escrito, desde la recepción de la copia del acta; y si está inscrito, desde su oponibilidad, es decir, la publicación en el BORME. Solo los acuerdos contrarios al orden público no caducan.",
+  "pagina": 167,
+  "cita": "y si está inscrito, desde su oponibilidad (la publicación en el BORME)."
+ },
+ {
+  "id": "m-t6-6.5-02",
+  "apdo": "6.5",
+  "stem": "Jaime Olmos es socio desde hace años de Distribuciones Cierzo, S.A., sociedad no cotizada, con el 0,5 % del capital; los estatutos no rebajan el porcentaje legal. Quiere impugnar él solo un acuerdo contrario a los estatutos, que no vulnera el orden público. ¿Está legitimado?",
+  "options": [
+    "Sí, porque cualquier socio puede impugnar los acuerdos contrarios a los estatutos.",
+    "No, porque se exige representar, individual o conjuntamente, al menos el 1 % del capital.",
+    "No, porque para impugnar se exige representar al menos el 5 % del capital."
+  ],
+  "correct": 1,
+  "clave": "Art. 206 LSC: están legitimados los socios que lo fueran antes del acuerdo y representen, individual o conjuntamente, al menos el 1 % del capital (0,1 % en las cotizadas), salvo que los estatutos fijen menos. Cualquier socio solo puede impugnar los acuerdos contrarios al orden público. El 5 % es el umbral para pedir la suspensión cautelar en las no cotizadas.",
+  "pagina": 166,
+  "cita": "los socios que lo fueran antes del acuerdo y representen, individual o conjuntamente, al menos el 1 % del capital"
+ },
+ {
+  "id": "m-t6-6.5-03",
+  "apdo": "6.5",
+  "stem": "Muebles Arga, S.L. demanda a un competidor por actos de competencia desleal, pero se limita a reclamar 9.000 € de indemnización, sin ejercitar ninguna otra acción. ¿Por qué cauce se tramita la demanda?",
+  "options": [
+    "Por el juicio ordinario por razón de la materia, cualquiera que sea la cuantía.",
+    "Por el juicio ordinario, porque la cuantía supera los 6.000 €.",
+    "Por el juicio verbal, porque se tramita por razón de la cuantía."
+  ],
+  "correct": 2,
+  "clave": "Art. 249.1.4.º LEC: las demandas de competencia desleal van por el ordinario por razón de la materia, salvo que versen exclusivamente sobre reclamaciones de cantidad, en cuyo caso se tramitan por la cuantía: verbal hasta 15.000 € (RDL 6/2023) y ordinario solo si se superan los 15.000 €. Con 9.000 € corresponde el verbal.",
+  "pagina": 166,
+  "cita": "salvo que versen exclusivamente sobre reclamaciones de cantidad, en cuyo caso se tramitan por la cuantía"
+ },
+ {
+  "id": "m-t6-6.5-04",
+  "apdo": "6.5",
+  "stem": "Laboratorios Ébano, S.L. es licenciataria no exclusiva de una patente y descubre que un tercero la está infringiendo. ¿Puede ejercitar la acción por infracción?",
+  "options": [
+    "Sí, previo requerimiento al titular y transcurridos 3 meses de espera.",
+    "Sí, directamente y sin requisito previo, igual que el licenciatario exclusivo.",
+    "No, solo están legitimados el titular inscrito y el licenciatario exclusivo."
+  ],
+  "correct": 0,
+  "clave": "Art. 117 LP: están legitimados el titular inscrito y el licenciatario exclusivo; el licenciatario no exclusivo también, pero previo requerimiento al titular y espera de 3 meses.",
+  "pagina": 168,
+  "cita": "el titular inscrito y el licenciatario exclusivo; el no exclusivo, previo requerimiento y espera de 3 meses"
+ },
+ {
+  "id": "m-t6-6.6-01",
+  "apdo": "6.6",
+  "stem": "Suministros Ría, S.L. quiere reclamar a un cliente 25.000 € de facturas impagadas mediante un proceso monitorio. ¿Necesita Procurador para presentar la petición inicial?",
+  "options": [
+    "Sí, porque la cantidad reclamada supera los 2.000 €.",
+    "No, la petición inicial del monitorio no lo exige.",
+    "Sí, porque la reclamación es de materia mercantil."
+  ],
+  "correct": 1,
+  "clave": "Art. 23.2 LEC: no es preceptivo el Procurador en la petición inicial del proceso monitorio, sea cual sea la cuantía. El límite de 2.000 € se refiere a los juicios verbales, y la naturaleza mercantil de la deuda no altera la regla.",
+  "pagina": 170,
+  "cita": "Procurador: preceptivo, salvo en el verbal de hasta 2.000 €, el monitorio inicial, la personación como acreedor en el concurso y las medidas urgentes."
+ },
+ {
+  "id": "m-t6-6.6-02",
+  "apdo": "6.6",
+  "stem": "Distribuciones Sur, S.L. es acreedora en el concurso de Mármoles Ortiz, S.A. Quiere comunicar su crédito y, además, impugnar el inventario presentado por la administración concursal. ¿Necesita Procurador?",
+  "options": [
+    "No, porque en el concurso los acreedores nunca necesitan Procurador.",
+    "Sí, para todas sus actuaciones, incluida la mera comunicación del crédito.",
+    "Solo para la impugnación; la mera comunicación del crédito no lo exige."
+  ],
+  "correct": 2,
+  "clave": "Arts. 510-513 TRLC: los acreedores necesitan Procurador para cualquier actuación salvo comunicar créditos, asistir a la junta y examinar documentos. Por eso la comunicación no lo exige, pero la impugnación del inventario sí.",
+  "pagina": 169,
+  "cita": "los acreedores necesitan Procurador para cualquier actuación salvo comunicar créditos, asistir a la junta y examinar documentos"
+ }
+]

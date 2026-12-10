@@ -1,0 +1,394 @@
+[
+  {
+    "id": "m-t1a-1.1-01",
+    "apdo": "1.1",
+    "stem": "Sobre la empresa, entendida como organización de medios destinada a producir o distribuir bienes o servicios para el mercado, es correcto afirmar que:",
+    "options": [
+      "Tiene personalidad jurídica propia, distinta de la del empresario que la explota.",
+      "Carece de personalidad jurídica y puede transmitirse, es decir, cambiar de empresario.",
+      "Carece de personalidad jurídica y no puede transmitirse separada de su titular."
+    ],
+    "correct": 1,
+    "clave": "La empresa no es sujeto de derecho: es un conjunto organizado de elementos, cada uno con su régimen, y puede cambiar de titular. El sujeto que adquiere derechos y responde es siempre el empresario. Por eso fallan tanto la personalidad propia como la intransmisibilidad.",
+    "pagina": 7,
+    "cita": "La empresa no tiene personalidad jurídica. Es un conjunto organizado de elementos,"
+  },
+  {
+    "id": "m-t1a-1.1-02",
+    "apdo": "1.1",
+    "stem": "Según la interpretación actual que equipara comerciante y empresario mercantil, ¿cuál de los siguientes sujetos queda fuera del estatuto del comerciante?",
+    "options": [
+      "Una cooperativa que desarrolla realmente una actividad empresarial.",
+      "Una fundación que produce bienes o servicios para el mercado.",
+      "Una abogada que ejerce personalmente su profesión con su cualificación."
+    ],
+    "correct": 2,
+    "clave": "Quedan fuera los profesionales liberales, que ejercen personalmente y con una cualificación académica o profesional (y, tradicionalmente, agricultores, ganaderos y artesanos). En cambio, cooperativas, mutuas, sociedades civiles e incluso fundaciones y asociaciones que producen para el mercado sí se consideran empresarios.",
+    "pagina": 8,
+    "cita": "los profesionales liberales, que ejercen personalmente y con una cualificación académica"
+  },
+  {
+    "id": "m-t1a-1.1-03",
+    "apdo": "1.1",
+    "stem": "Marta, emprendedora persona física, quiere que su vivienda habitual quede a salvo de las deudas de su actividad empresarial acogiéndose a la figura del emprendedor de responsabilidad limitada (Ley 14/2013). ¿Qué debe hacer?",
+    "options": [
+      "Inscribirse en el Registro Mercantil, formular y depositar cuentas y hacer constar su condición de «ERL» en la documentación.",
+      "Constituir sobre la vivienda una hipoteca de establecimiento mercantil inscrita en el Registro de Bienes Muebles.",
+      "Otorgar ante notario una declaración de exclusión de la vivienda, sin necesidad de inscribirse en ningún registro."
+    ],
+    "correct": 0,
+    "clave": "El ERL (arts. 7-11 Ley 14/2013) puede excluir su vivienda habitual, dentro de los límites de valor legales, de las deudas empresariales. Para ello debe inscribirse en el Registro Mercantil (y la exclusión, en el de la Propiedad), formular y depositar cuentas y hacer constar «ERL» en su documentación. La hipoteca de establecimiento es otra figura y no limita la responsabilidad.",
+    "pagina": 8,
+    "cita": "debe inscribirse en el Registro Mercantil (y la exclusión, en el de la Propiedad), formular y depositar cuentas y hacer constar su condición"
+  },
+  {
+    "id": "m-t1a-1.2-01",
+    "apdo": "1.2",
+    "stem": "Andrés, de 16 años, no ha heredado ningún negocio, pero quiere abrir una tienda de bicicletas y que sus padres, como representantes legales, la gestionen en su nombre. ¿Es posible?",
+    "options": [
+      "Sí, porque el menor puede ejercer el comercio a través de sus representantes legales.",
+      "Sí, siempre que sus padres nombren un factor que se ponga al frente de la tienda.",
+      "No, porque el menor solo puede continuar el comercio que ejercían sus padres o causantes."
+    ],
+    "correct": 2,
+    "clave": "El art. 5 CCom permite a menores y personas con medidas de apoyo continuar, a través de sus representantes, el comercio que ejercían sus padres o causantes, pero no iniciar una actividad. El nombramiento de factor está previsto para cuando el representante es incapaz o incompatible, no para permitir el inicio.",
+    "pagina": 9,
+    "cita": "el comercio que ejercían sus padres o causantes. Lo que no pueden es iniciar una actividad."
+  },
+  {
+    "id": "m-t1a-1.2-02",
+    "apdo": "1.2",
+    "stem": "Gonzalo, juez en servicio activo, abre por su cuenta una tienda de vinos y celebra varios contratos con proveedores. ¿Qué consecuencias tiene su actuación?",
+    "options": [
+      "Adquiere la condición de empresario y sus contratos son válidos, sin perjuicio de las sanciones que procedan.",
+      "Sus contratos son nulos de pleno derecho por infringir la incompatibilidad del art. 14 CCom.",
+      "No adquiere la condición de empresario, aunque los contratos celebrados con los proveedores son válidos."
+    ],
+    "correct": 0,
+    "clave": "Los jueces en servicio activo están incursos en la incompatibilidad del art. 14 CCom, pero quien comercia pese a la prohibición no pierde la condición de empresario ni sus actos son nulos: queda sometido al estatuto del empresario y a las sanciones administrativas o disciplinarias que correspondan.",
+    "pagina": 10,
+    "cita": "el que comercia pese a la prohibición no pierde la condición de empresario ni sus actos son nulos."
+  },
+  {
+    "id": "m-t1a-1.2-03",
+    "apdo": "1.2",
+    "stem": "Ignacio, factor de Ferretería Ebro, S.L., abre por su cuenta y sin autorización otra ferretería en la misma ciudad. ¿Qué consecuencia tiene la infracción de esta prohibición de competencia?",
+    "options": [
+      "Una sanción administrativa, como en las incompatibilidades de los arts. 13 y 14 CCom.",
+      "La responsabilidad civil de Ignacio frente a la sociedad, no una sanción pública.",
+      "La nulidad de los contratos que Ignacio celebre en su propia ferretería."
+    ],
+    "correct": 1,
+    "clave": "Las prohibiciones de competencia (factores y dependientes, art. 288 CCom; socios colectivos; administradores; agentes; transmitente de la empresa) protegen el interés de una persona concreta, no el interés público. Su infracción genera responsabilidad civil frente al protegido, no sanciones públicas ni nulidad.",
+    "pagina": 10,
+    "cita": "Su infracción genera responsabilidad civil frente al protegido, no sanciones públicas."
+  },
+  {
+    "id": "m-t1a-1.2-04",
+    "apdo": "1.2",
+    "stem": "Rocío, empresaria individual, vive en Toledo, pero su único establecimiento, una tienda de ropa, está en Madrid. ¿Qué Registro Mercantil es competente para legalizar sus libros?",
+    "options": [
+      "El de Madrid, donde tiene su establecimiento.",
+      "El de Toledo, donde tiene su domicilio particular.",
+      "El Registro Mercantil Central, por ser empresaria individual."
+    ],
+    "correct": 0,
+    "clave": "El domicilio del empresario individual es el lugar donde ejerce su actividad (su establecimiento), no su domicilio particular. Ese domicilio determina el juez y el Registro Mercantil competentes, también para la legalización de libros. El Registro Central es meramente informativo.",
+    "pagina": 11,
+    "cita": "el lugar donde ejerce su actividad, es decir, donde tiene su establecimiento, no su domicilio particular."
+  },
+  {
+    "id": "m-t1a-1.3-01",
+    "apdo": "1.3",
+    "stem": "Desde la Ley 14/2013, ¿cómo y cuándo deben legalizarse los libros obligatorios del empresario?",
+    "options": [
+      "En papel y en blanco, antes de empezar a utilizarlos, en el Registro Mercantil del domicilio.",
+      "Telemáticamente, ya cumplimentados, en los seis meses siguientes al cierre del ejercicio.",
+      "Telemáticamente, ya cumplimentados, antes de que pasen cuatro meses desde el cierre del ejercicio."
+    ],
+    "correct": 2,
+    "clave": "La legalización (art. 27 CCom) se hace en el Registro Mercantil del domicilio, telemáticamente y a posteriori, con los libros ya cumplimentados en soporte electrónico, antes de que pasen cuatro meses desde el cierre. Ya no se legalizan libros en blanco. Seis meses es el plazo de aprobación de cuentas por la junta.",
+    "pagina": 11,
+    "cita": "telemáticamente y a posteriori, ya cumplimentados en soporte electrónico, antes de que pasen cuatro meses desde el cierre del ejercicio"
+  },
+  {
+    "id": "m-t1a-1.3-02",
+    "apdo": "1.3",
+    "stem": "Ramón, empresario individual, fallece y sus hijos heredan el negocio y deciden cerrarlo. ¿Qué ocurre con los libros de contabilidad de Ramón?",
+    "options": [
+      "La obligación de conservarlos se extingue con la muerte del empresario.",
+      "Sus herederos deben conservarlos durante 6 años desde el último asiento.",
+      "Sus herederos deben conservarlos durante 4 años desde el fallecimiento."
+    ],
+    "correct": 1,
+    "clave": "Los libros se conservan 6 años desde el último asiento (art. 30 CCom). Si el empresario cesa, la obligación pasa a sus herederos si fallece (o a los liquidadores en las sociedades). Cuatro meses es el plazo de legalización, no de conservación.",
+    "pagina": 11,
+    "cita": "Conservación: 6 años desde el último asiento (art. 30). Si el empresario cesa, la obligación pasa a sus herederos (si fallece)"
+  },
+  {
+    "id": "m-t1a-1.3-03",
+    "apdo": "1.3",
+    "stem": "Lucía tiene el 6 % del capital de Conservas Atlánticas, S.L., sociedad no obligada a auditarse y que no ha nombrado auditor voluntariamente. El ejercicio cerró el 31 de diciembre y el 20 de febrero Lucía pide al Registrador que nombre un auditor. ¿Prosperará su petición?",
+    "options": [
+      "Sí, porque representa al menos el 5 % del capital y la pide en los 3 meses siguientes al cierre.",
+      "No, porque para pedir el nombramiento hace falta representar al menos el 10 % del capital.",
+      "No, porque en las sociedades no obligadas solo la junta general puede nombrar auditor."
+    ],
+    "correct": 0,
+    "clave": "Art. 265.2 LSC: en las sociedades no obligadas a auditarse, los socios que representen al menos el 5 % del capital pueden pedir al Registrador que nombre auditor dentro de los 3 meses siguientes al cierre del ejercicio, salvo que ya se hubiera nombrado auditor voluntariamente antes del cierre.",
+    "pagina": 14,
+    "cita": "los socios que representen al menos el 5 % del capital pueden pedir al Registrador que nombre auditor dentro de los 3 meses siguientes al cierre del ejercicio"
+  },
+  {
+    "id": "m-t1a-1.4-01",
+    "apdo": "1.4",
+    "stem": "Transportes Iruña, S.L., domiciliada en Pamplona, necesita acreditar fehacientemente en un pleito quién es su administrador inscrito. ¿Dónde debe pedir la certificación?",
+    "options": [
+      "En el Registro Mercantil Central, que centraliza los datos de todos los registros.",
+      "En el Registro Mercantil de Pamplona, que es el registro territorial de su domicilio.",
+      "En el BORME, mediante certificación de la publicación del nombramiento."
+    ],
+    "correct": 1,
+    "clave": "El Registro Mercantil Central es meramente informativo: solo expide notas informativas sobre los datos de los registros territoriales. Las certificaciones, único medio de acreditar fehacientemente el contenido de los asientos, las expiden los registradores territoriales del domicilio.",
+    "pagina": 15,
+    "cita": "Solo expide notas informativas sobre los datos de los registros territoriales. Certificaciones de esos asientos solo las expiden los registradores territoriales."
+  },
+  {
+    "id": "m-t1a-1.4-02",
+    "apdo": "1.4",
+    "stem": "¿Cuál es, como regla general, la vigencia del asiento de presentación en el Registro Mercantil?",
+    "options": [
+      "1 mes, salvo el de depósito de cuentas, que dura 3 meses.",
+      "6 meses, salvo el de depósito de cuentas, que dura 1 año.",
+      "2 meses, salvo el de depósito de cuentas, que dura 5 meses."
+    ],
+    "correct": 2,
+    "clave": "El asiento de presentación se practica en el Libro Diario con día, hora y minuto, y su vigencia es de 2 meses, salvo el de depósito de cuentas, que dura 5 meses. Su fecha es la de la inscripción a todos los efectos.",
+    "pagina": 16,
+    "cita": "Vigencia: 2 meses, salvo el de depósito de cuentas, que dura 5 meses."
+  },
+  {
+    "id": "m-t1a-1.4-03",
+    "apdo": "1.4",
+    "stem": "La revocación del poder de Elena, apoderada general de Hierros del Norte, S.L., se publica en el BORME el 2 de marzo. El 10 de marzo Elena vende en nombre de la sociedad a Metales Sur, S.A., que prueba que no pudo conocer la revocación. ¿Puede la sociedad oponerle la revocación?",
+    "options": [
+      "No, porque la operación se hizo dentro de los 15 días siguientes a la publicación y el tercero prueba que no pudo conocerla.",
+      "Sí, porque desde la publicación en el BORME la revocación es oponible a todos los terceros sin excepción.",
+      "Sí, porque la revocación era oponible desde su inscripción, con independencia de su publicación."
+    ],
+    "correct": 0,
+    "clave": "Art. 21 CCom: los actos inscritos son oponibles a terceros de buena fe desde su publicación en el BORME, con una excepción: las operaciones realizadas dentro de los 15 días siguientes a la publicación, si el tercero prueba que no pudo conocer el acto. La oponibilidad nace con la publicación, no con la inscripción.",
+    "pagina": 19,
+    "cita": "Excepción: las operaciones realizadas dentro de los 15 días siguientes a la publicación, si el tercero prueba que no pudo conocer el acto."
+  },
+  {
+    "id": "m-t1a-1.5-01",
+    "apdo": "1.5",
+    "stem": "Sergio, factor de Ferretería Ebro, S.L., compra en nombre propio una partida de herramientas del giro de la ferretería. Si no se le paga, ¿contra quién puede dirigirse el vendedor?",
+    "options": [
+      "Solo contra Sergio, porque contrató en su propio nombre.",
+      "Contra Sergio y contra la sociedad, porque se presume que actuó por cuenta de ella.",
+      "Solo contra la sociedad, porque el factor nunca queda obligado personalmente."
+    ],
+    "correct": 1,
+    "clave": "Si el factor contrata en nombre propio queda obligado él directamente, pero si el contrato se hizo por cuenta del principal (lo que se presume cuando es del giro de la empresa), el tercero puede dirigirse contra ambos (art. 287 CCom).",
+    "pagina": 21,
+    "cita": "Pero si el contrato se hizo por cuenta del principal (lo que se presume cuando es del giro de la empresa), el tercero puede dirigirse contra ambos"
+  },
+  {
+    "id": "m-t1a-1.5-02",
+    "apdo": "1.5",
+    "stem": "Emilio, empresario individual, fallece. Clara, factora de su establecimiento con poder inscrito, sigue contratando con proveedores al día siguiente. ¿Qué ocurre con su poder?",
+    "options": [
+      "Se extingue automáticamente con la muerte del empresario que lo otorgó.",
+      "Subsiste solo si los herederos lo ratifican en el plazo de un mes.",
+      "Subsiste, porque el poder del factor no se extingue por la muerte del empresario."
+    ],
+    "correct": 2,
+    "clave": "El poder de los auxiliares dependientes no se extingue por la muerte del empresario (art. 290 CCom). Se extingue por revocación, enajenación del establecimiento o renuncia, muerte o inhabilitación del factor. No hay plazo de ratificación por los herederos.",
+    "pagina": 20,
+    "cita": "el poder no se extingue por la muerte del empresario (art. 290)."
+  },
+  {
+    "id": "m-t1a-1.5-03",
+    "apdo": "1.5",
+    "stem": "Pablo es mancebo encargado de vender en el almacén abierto al público de Muebles Sella, S.L. Un cliente le paga a él el precio de una mesa y Pablo se queda el dinero. ¿Ha pagado bien el cliente?",
+    "options": [
+      "Sí, porque el mancebo que vende en un almacén público está autorizado para cobrar el precio.",
+      "No, porque el mancebo solo puede cobrar si su poder consta inscrito en el Registro Mercantil.",
+      "No, porque el cobro del precio corresponde en exclusiva al empresario o a su factor."
+    ],
+    "correct": 0,
+    "clave": "Art. 294 CCom: el mancebo encargado de vender en un almacén público está autorizado para cobrar el precio de lo vendido. El poder de dependientes y mancebos no es inscribible: se rige por la publicidad de hecho.",
+    "pagina": 22,
+    "cita": "el mancebo encargado de vender en un almacén público está autorizado para cobrar el precio de lo vendido (art. 294)."
+  },
+  {
+    "id": "m-t1a-1.5-04",
+    "apdo": "1.5",
+    "stem": "Supermercados Duero, S.L. quiere limitar las facultades de su dependiente Tomás, que hasta ahora concertaba ventas del giro con los clientes. ¿Qué debe hacer para que la limitación sea eficaz frente a terceros?",
+    "options": [
+      "Inscribir la limitación en el Registro Mercantil y publicarla en el BORME.",
+      "Darle publicidad de hecho expresa, porque el poder del dependiente no es inscribible.",
+      "Comunicársela por escrito a Tomás, sin necesidad de ninguna otra publicidad."
+    ],
+    "correct": 1,
+    "clave": "El poder de dependientes y mancebos (arts. 292-295 CCom) no es inscribible: se rige por la publicidad de hecho, de modo que suprimirlo o limitarlo exige publicidad de hecho expresa. La inscripción y publicación en el BORME es el régimen del poder del factor.",
+    "pagina": 22,
+    "cita": "su poder no es inscribible: se rige por la publicidad de hecho, de modo que suprimirlo o limitarlo exige publicidad de hecho expresa"
+  },
+  {
+    "id": "m-t1a-1.6-01",
+    "apdo": "1.6",
+    "stem": "Hierros del Norte, S.L. vende su fábrica de tornillos a Aceros Cantábricos, S.A. mediante un contrato único que incluye un préstamo bancario pendiente. ¿Qué se necesita para que Aceros Cantábricos asuma esa deuda frente al banco?",
+    "options": [
+      "Basta con notificar la transmisión al banco, como en la cesión de créditos.",
+      "Basta con incluir la deuda en el inventario detallado del contrato de compraventa.",
+      "Hace falta el consentimiento del banco acreedor para la asunción de la deuda."
+    ],
+    "correct": 2,
+    "clave": "En la transmisión de la empresa no hay régimen legal unitario: cada elemento se transmite según su régimen propio. Para los créditos basta notificar al deudor (arts. 347-348 CCom), pero la asunción de deudas exige el consentimiento del acreedor (art. 1205 CC). El inventario del contrato vincula a las partes, no al acreedor.",
+    "pagina": 23,
+    "cita": "notificación al deudor para los créditos (arts. 347-348 CCom; arts. 1526 y ss. CC), consentimiento del acreedor para la asunción de deudas"
+  },
+  {
+    "id": "m-t1a-1.6-02",
+    "apdo": "1.6",
+    "stem": "Imprenta Sol, S.L. transmite su negocio de artes gráficas, con toda su plantilla, a Gráficas Luna, S.A. ¿Cómo se responde de las obligaciones laborales anteriores a la transmisión?",
+    "options": [
+      "Solidariamente cedente y cesionario durante 3 años (art. 44 ET).",
+      "Solo el cedente, porque las deudas nacieron antes de la transmisión.",
+      "Solidariamente cedente y cesionario durante 1 año (art. 44 ET)."
+    ],
+    "correct": 0,
+    "clave": "La transmisión de la empresa produce sucesión de empresa (art. 44 ET), con responsabilidad solidaria de cedente y cesionario durante 3 años por las obligaciones laborales anteriores.",
+    "pagina": 24,
+    "cita": "con responsabilidad solidaria de cedente y cesionario durante 3 años por las obligaciones laborales anteriores."
+  },
+  {
+    "id": "m-t1a-1.6-03",
+    "apdo": "1.6",
+    "stem": "Teresa constituye en escritura pública una hipoteca sobre su librería, establecimiento mercantil, en garantía de un préstamo, pero la hipoteca nunca llega a inscribirse. ¿Qué situación tiene el acreedor?",
+    "options": [
+      "Tiene todos los derechos de la ley desde la escritura; la inscripción solo da oponibilidad.",
+      "No tiene los derechos de la ley, porque la inscripción en el Registro de Bienes Muebles es constitutiva.",
+      "No tiene los derechos de la ley hasta que la hipoteca se inscriba en el Registro Mercantil."
+    ],
+    "correct": 1,
+    "clave": "La hipoteca de establecimiento mercantil (arts. 19-26 LHMPSD) exige escritura pública e inscripción en el Registro de Bienes Muebles, que es constitutiva: sin inscripción, el acreedor no tiene los derechos de la ley. El registro competente no es el Mercantil.",
+    "pagina": 25,
+    "cita": "escritura pública e inscripción en el Registro de Bienes Muebles, que es constitutiva. Sin inscripción, el acreedor no tiene los derechos de la ley."
+  },
+  {
+    "id": "m-t1a-1.6-04",
+    "apdo": "1.6",
+    "stem": "En la hipoteca del establecimiento de Ferretería Ebro, S.L. se pactó expresamente incluir las mercaderías. Meses después, las existencias han disminuido un 30 % respecto del valor fijado en la escritura y no se han repuesto. ¿Qué puede hacer el acreedor?",
+    "options": [
+      "Nada, porque las mercaderías nunca forman parte del ámbito de esta hipoteca.",
+      "Solo exigir que se repongan, sin poder dar por vencida la deuda.",
+      "Dar por vencida anticipadamente la deuda por la disminución no repuesta."
+    ],
+    "correct": 2,
+    "clave": "En el ámbito expreso (por pacto), las mercaderías y materias primas quedan incluidas y el deudor debe mantenerlas en cantidad y valor igual o superior al fijado en la escritura. Una disminución del 25 % no repuesta permite el vencimiento anticipado; aquí es del 30 %.",
+    "pagina": 26,
+    "cita": "una disminución del 25 % no repuesta permite el vencimiento anticipado"
+  },
+  {
+    "id": "m-t1a-1.6-05",
+    "apdo": "1.6",
+    "stem": "Valentín arrienda su panadería, como empresa en funcionamiento, a Horno Dorado, S.L. En el almacén hay harina y otras materias primas. ¿Qué tratamiento reciben esos bienes en el arrendamiento?",
+    "options": [
+      "Se pacta que el arrendatario los adquiera y devuelva otros en igual cantidad y valor al terminar.",
+      "Quedan necesariamente excluidos del contrato y el arrendador debe retirarlos antes de la entrega.",
+      "Se arriendan como el resto de elementos y deben devolverse los mismos al terminar el contrato."
+    ],
+    "correct": 0,
+    "clave": "Los bienes fungibles (mercaderías, materias primas) no pueden arrendarse, porque se consumen con el uso. Por eso se pacta que el arrendatario los adquiera y que al terminar devuelva otros en igual cantidad y valor.",
+    "pagina": 25,
+    "cita": "se pacta que el arrendatario los adquiera y que al terminar el contrato devuelva otros en igual cantidad y valor."
+  },
+  {
+    "id": "m-t1a-1.6-06",
+    "apdo": "1.6",
+    "stem": "Amparo compra un reloj en la joyería abierta al público de un comerciante inscrito. Después se descubre que el reloj había sido robado a Benito. ¿Puede Benito recuperarlo de Amparo?",
+    "options": [
+      "Sí, mediante la acción reivindicatoria, aunque debe reembolsarle el precio pagado.",
+      "No, porque es irreivindicable; Benito conserva sus acciones contra el vendedor.",
+      "Sí, siempre que ejercite la acción reivindicatoria dentro del año siguiente al robo."
+    ],
+    "correct": 1,
+    "clave": "Art. 85 CCom: la compra de mercaderías en almacenes o tiendas abiertos al público causa prescripción de derecho a favor del comprador. Es irreivindicable, salvo la acción civil o penal del despojado contra el vendedor. La tienda del comerciante inscrito se reputa abierta al público (art. 86).",
+    "pagina": 26,
+    "cita": "es irreivindicable, salvo la acción civil o penal del despojado contra el vendedor."
+  },
+  {
+    "id": "m-t1a-1.7-01",
+    "apdo": "1.7",
+    "stem": "Un proveedor de Hermanos Ruiz, Sociedad Colectiva, no ha cobrado una factura y quiere demandar directamente a Pedro, socio colectivo, sin reclamar antes a la sociedad. ¿Puede hacerlo?",
+    "options": [
+      "Sí, porque el socio colectivo responde solidariamente con la sociedad desde el principio.",
+      "No, porque el socio colectivo solo responde hasta el importe de su aportación.",
+      "No, porque la responsabilidad del socio colectivo es subsidiaria: después de la sociedad."
+    ],
+    "correct": 2,
+    "clave": "En la sociedad colectiva todos los socios responden personal, subsidiaria (después de la sociedad), ilimitada y solidariamente (arts. 127 y 237 CCom). La solidaridad es entre los socios, pero su responsabilidad es subsidiaria respecto de la sociedad. Responder hasta la aportación es propio del comanditario.",
+    "pagina": 27,
+    "cita": "todos los socios responden personal, subsidiaria (después de la sociedad), ilimitada y solidariamente"
+  },
+  {
+    "id": "m-t1a-1.7-02",
+    "apdo": "1.7",
+    "stem": "Los fundadores de Logística Meseta, S.L. aportan a la sociedad una nave industrial en lugar de dinero. ¿Qué exige la ley respecto de esta aportación no dineraria?",
+    "options": [
+      "Un informe de experto independiente nombrado por el Registrador Mercantil.",
+      "No hace falta informe de experto; los fundadores responden solidariamente de su realidad y valor durante 5 años.",
+      "No hace falta informe de experto; los fundadores responden solidariamente de su realidad y valor durante 3 años."
+    ],
+    "correct": 1,
+    "clave": "En la SL las aportaciones no dinerarias no necesitan informe de experto, pero los fundadores y adquirentes responden solidariamente de su realidad y valor durante 5 años (arts. 73-76 LSC). El informe de experto nombrado por el Registrador es propio de la SA (art. 67 LSC).",
+    "pagina": 28,
+    "cita": "Los fundadores y adquirentes responden solidariamente de su realidad y valor durante 5 años"
+  },
+  {
+    "id": "m-t1a-1.7-03",
+    "apdo": "1.7",
+    "stem": "Diseños Brisa, S.L. se constituyó con 500 € de capital, al amparo de la Ley 18/2022. Este ejercicio ha obtenido beneficios. ¿Qué obligación tiene respecto de ellos?",
+    "options": [
+      "Destinar a reserva legal al menos el 10 % del beneficio hasta que la reserva alcance el 20 % del capital.",
+      "Destinar a reserva legal al menos el 20 % del beneficio hasta que reserva y capital sumen 3.000 €.",
+      "Aplicar todo el beneficio a ampliar el capital hasta 3.000 € antes de repartir dividendos."
+    ],
+    "correct": 1,
+    "clave": "Desde la Ley 18/2022 («Crea y Crece») el capital mínimo de la SL es 1 €, pero mientras sea inferior a 3.000 € debe destinarse a reserva legal al menos el 20 % del beneficio hasta que reserva y capital sumen 3.000 €. Además, en la liquidación los socios responden solidariamente de la diferencia hasta 3.000 € si el patrimonio no basta.",
+    "pagina": 29,
+    "cita": "debe destinarse a reserva legal al menos el 20 % del beneficio hasta que reserva y capital sumen 3.000 €"
+  },
+  {
+    "id": "m-t1a-1.8-01",
+    "apdo": "1.8",
+    "stem": "La escritura de constitución de Huertas del Jalón, S.L. se otorgó en marzo de 2025 y en abril de 2026 todavía nadie ha solicitado su inscripción. ¿En qué situación se encuentra la sociedad?",
+    "options": [
+      "Es una sociedad irregular y cualquier socio puede instar su disolución.",
+      "Sigue siendo una sociedad en formación hasta que se solicite la inscripción.",
+      "Es nula de pleno derecho y los socios deben otorgar una nueva escritura."
+    ],
+    "correct": 0,
+    "clave": "La sociedad es irregular cuando se verifica la voluntad de no inscribir o transcurre un año desde el otorgamiento sin solicitar la inscripción (arts. 39-40 LSC). Se le aplican las normas de la colectiva o de la civil, y cualquier socio puede instar la disolución y exigir su cuota de liquidación.",
+    "pagina": 31,
+    "cita": "cuando transcurre un año desde el otorgamiento sin solicitar la inscripción."
+  },
+  {
+    "id": "m-t1a-1.8-02",
+    "apdo": "1.8",
+    "stem": "Para la constitución de Cerámicas Teruel, S.A., con aportaciones dinerarias, ¿cómo deben acreditarse ante el notario esas aportaciones?",
+    "options": [
+      "Con la manifestación de los fundadores, que responden solidariamente de la realidad de las aportaciones.",
+      "Con certificación bancaria del depósito, con una antigüedad no superior a 6 meses respecto de la escritura.",
+      "Con certificación bancaria del depósito, con una antigüedad no superior a 2 meses respecto de la escritura."
+    ],
+    "correct": 2,
+    "clave": "Las aportaciones dinerarias se acreditan con certificación bancaria del depósito a nombre de la sociedad, de antigüedad no superior a 2 meses respecto de la escritura (art. 62 LSC). La sustitución por la manifestación de los fundadores, que responden solidariamente, solo cabe en la SL (art. 62.2).",
+    "pagina": 30,
+    "cita": "certificación bancaria del depósito a nombre de la sociedad, con una antigüedad no superior a 2 meses respecto de la escritura"
+  }
+]

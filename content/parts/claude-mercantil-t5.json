@@ -1,0 +1,450 @@
+[
+ {
+  "id": "m-t5-5.1-01",
+  "apdo": "5.1",
+  "stem": "Tras la reforma de la Ley 16/2022, ¿en qué Libro del Texto Refundido de la Ley Concursal se regulan la comunicación de apertura de negociaciones y los planes de reestructuración?",
+  "options": [
+   "En el Libro I, junto al concurso de acreedores.",
+   "En el Libro II, dedicado al Derecho preconcursal.",
+   "En el Libro IV, junto a las normas de Derecho internacional privado."
+  ],
+  "correct": 1,
+  "clave": "El TRLC se estructura así: Libro I, concurso de acreedores; Libro II, Derecho preconcursal (comunicación de negociaciones y planes de reestructuración); Libro III, procedimiento especial de microempresas; Libro IV, Derecho internacional privado.",
+  "pagina": 133,
+  "cita": "Libro II: el Derecho preconcursal, con la comunicación de negociaciones y los planes de"
+ },
+ {
+  "id": "m-t5-5.1-02",
+  "apdo": "5.1",
+  "stem": "El administrador de Lácteos Ribera, S.L. prevé que en los 3 meses siguientes la sociedad no podrá cumplir regular y puntualmente sus obligaciones, aunque hoy todavía las atiende. ¿Qué situación es y qué consecuencias tiene?",
+  "options": [
+   "Insolvencia inminente: puede pedir el concurso voluntario o acudir al preconcurso, pero no tiene deber de solicitarlo.",
+   "Insolvencia actual: debe solicitar el concurso dentro de los 2 meses siguientes.",
+   "Probabilidad de insolvencia: solo puede acudir al preconcurso, y no cabe solicitar el concurso."
+  ],
+  "correct": 0,
+  "clave": "La insolvencia inminente (art. 2.3 TRLC) es prever que en los 3 meses siguientes no se podrán cumplir regular y puntualmente las obligaciones. Permite el preconcurso o el concurso voluntario (solo a instancia del deudor), sin deber de solicitarlo. El deber de 2 meses nace con la insolvencia actual; la probabilidad de insolvencia mira a los próximos 2 años.",
+  "pagina": 133,
+  "cita": "Preconcurso o concurso voluntario (solo a instancia del deudor). No hay deber de solicitarlo"
+ },
+ {
+  "id": "m-t5-5.2-01",
+  "apdo": "5.2",
+  "stem": "Gráficas Duero, S.A. comunicó al juzgado el inicio de negociaciones con sus acreedores para alcanzar un plan de reestructuración. Un mes después, un proveedor impagado presenta solicitud de concurso necesario contra ella. ¿Qué ocurrirá con esa solicitud?",
+  "options": [
+   "Se admitirá a trámite si el proveedor representa más del 50 % del pasivo.",
+   "Se admitirá, pero su tramitación quedará en suspenso hasta que pase un año.",
+   "No se admitirá mientras dure el plazo de 3 meses de protección de la comunicación."
+  ],
+  "correct": 2,
+  "clave": "Durante los 3 meses siguientes a la comunicación de negociaciones no se admiten solicitudes de concurso necesario (art. 610 TRLC). El 50 % del pasivo es la mayoría de acreedores que puede pedir la prórroga de otros 3 meses (art. 607); el año es el plazo para hacer una nueva comunicación (art. 609).",
+  "pagina": 135,
+  "cita": "sobre el concurso: durante esos 3 meses no se admiten solicitudes de concurso necesario (art. 610)"
+ },
+ {
+  "id": "m-t5-5.2-02",
+  "apdo": "5.2",
+  "stem": "En el plan de reestructuración de Hierros del Norte, S.L., los créditos con garantía real forman una clase propia. ¿Qué mayoría del pasivo de esa clase se necesita para que la clase apruebe el plan?",
+  "options": [
+   "Más de 2/3 del pasivo de la clase.",
+   "3/4 del pasivo de la clase.",
+   "La mayoría simple del pasivo de la clase."
+  ],
+  "correct": 1,
+  "clave": "Según el art. 629 TRLC, cada clase aprueba el plan con más de 2/3 de su pasivo, pero la clase de créditos con garantía real necesita 3/4. La mayoría simple aparece en el arrastre entre clases, referida al número de clases, no al pasivo de una clase.",
+  "pagina": 135,
+  "cita": "cada clase lo aprueba con más de 2/3 del pasivo de la clase; en la clase de garantía real, con 3/4."
+ },
+ {
+  "id": "m-t5-5.3-01",
+  "apdo": "5.3",
+  "stem": "Inversiones Ébano, S.L. compró hace 4 meses, mediante cesión, un crédito ya vencido contra Muebles Alcor, S.A., que está en insolvencia actual. Inversiones Ébano quiere solicitar el concurso necesario de Muebles Alcor. ¿Está legitimada?",
+  "options": [
+   "No, porque adquirió el crédito vencido, inter vivos y a título singular, en los 6 meses anteriores.",
+   "Sí, porque cualquier acreedor está legitimado para pedir el concurso necesario.",
+   "Sí, siempre que funde la solicitud en alguno de los hechos reveladores de la insolvencia."
+  ],
+  "correct": 0,
+  "clave": "El art. 3.2 TRLC niega legitimación al acreedor que, en los 6 meses anteriores, adquirió el crédito por actos inter vivos y a título singular después de su vencimiento. Ni la regla general de legitimación de los acreedores ni la alegación de un hecho revelador salvan esa exclusión.",
+  "pagina": 137,
+  "cita": "dentro de los 6 meses anteriores, haya adquirido el crédito por actos inter vivos y a título singular después de su vencimiento"
+ },
+ {
+  "id": "m-t5-5.3-02",
+  "apdo": "5.3",
+  "stem": "El administrador único de Construcciones Lera, S.L. conoció el 1 de marzo que la sociedad no podía cumplir regularmente sus obligaciones exigibles. ¿Hasta cuándo tiene para solicitar el concurso sin incumplir el deber legal?",
+  "options": [
+   "Hasta el 1 de abril, porque dispone de 1 mes.",
+   "Hasta el 1 de junio, porque dispone de 3 meses.",
+   "Hasta el 1 de mayo, porque dispone de 2 meses."
+  ],
+  "correct": 2,
+  "clave": "El art. 5 TRLC obliga al deudor a solicitar el concurso dentro de los 2 meses siguientes a la fecha en que conoció o debió conocer su insolvencia actual. Incumplirlo es presunción de culpabilidad (art. 444) y, en las sociedades de capital, genera responsabilidad de los administradores por las deudas posteriores.",
+  "pagina": 137,
+  "cita": "El deudor debe solicitar el concurso dentro de los 2 meses siguientes a la fecha en que conoció o debió conocer su insolvencia actual."
+ },
+ {
+  "id": "m-t5-5.3-03",
+  "apdo": "5.3",
+  "stem": "Cítricos Turia, S.L., que administra sus intereses desde Valencia, trasladó su domicilio social a Madrid 4 meses antes de solicitar su propio concurso. ¿Qué juzgado es territorialmente competente?",
+  "options": [
+   "El Juzgado de lo Mercantil de Madrid, porque el COMI se presume en el domicilio social.",
+   "El Juzgado de lo Mercantil de Valencia, porque el cambio de domicilio en los 6 meses anteriores es ineficaz.",
+   "El de Primera Instancia de Valencia, porque el deudor solicita su propio concurso."
+  ],
+  "correct": 1,
+  "clave": "Es competente el juez del lugar del centro de intereses principales (arts. 44-45 TRLC). En las personas jurídicas se presume que es el domicilio social, pero es ineficaz el cambio de domicilio hecho en los 6 meses anteriores a la solicitud. La competencia objetiva es siempre del Juzgado de lo Mercantil.",
+  "pagina": 138,
+  "cita": "En las personas jurídicas se presume que el COMI es el domicilio social, pero es ineficaz el cambio de domicilio realizado en los 6 meses anteriores a la solicitud."
+ },
+ {
+  "id": "m-t5-5.4-01",
+  "apdo": "5.4",
+  "stem": "Muebles Alcor, S.A. ha sido declarada en concurso voluntario y el auto no dice nada especial sobre las facultades patrimoniales de la deudora. ¿Cuál es su situación?",
+  "options": [
+   "Queda sustituida por la administración concursal en la administración y disposición de su patrimonio.",
+   "Conserva plenamente sus facultades hasta que se abra la fase de liquidación.",
+   "Conserva sus facultades, pero sus actos requieren la autorización o conformidad de la administración concursal."
+  ],
+  "correct": 2,
+  "clave": "En el concurso voluntario la regla es la intervención (art. 106 TRLC): el deudor conserva la administración y disposición, sometida a autorización o conformidad de la administración concursal. La suspensión (sustitución) es la regla del concurso necesario y se produce siempre con la apertura de la liquidación (art. 413).",
+  "pagina": 140,
+  "cita": "concurso voluntario: intervención. El deudor conserva la administración y disposición de su patrimonio, pero sus actos requieren la autorización o conformidad de la administración concursal"
+ },
+ {
+  "id": "m-t5-5.4-02",
+  "apdo": "5.4",
+  "stem": "Tras la declaración de su concurso voluntario con intervención de facultades, Paula Ruiz, empresaria individual, vende una furgoneta de su negocio sin autorización ni conformidad de la administración concursal. ¿Qué régimen tiene esa venta?",
+  "options": [
+   "Es nula de pleno derecho y no cabe convalidarla.",
+   "Es anulable a instancia de la administración concursal.",
+   "Es válida, aunque podrá rescindirse si perjudica a la masa."
+  ],
+  "correct": 1,
+  "clave": "Los actos realizados en contra de la limitación de facultades son anulables a instancia de la administración concursal (art. 109 TRLC) y no pueden inscribirse en los registros mientras no se convaliden o confirmen. No son nulos de pleno derecho, y la rescisión concursal se refiere a actos anteriores a la declaración.",
+  "pagina": 140,
+  "cita": "Actos en contra de la limitación: son anulables a instancia de la administración concursal"
+ },
+ {
+  "id": "m-t5-5.4-03",
+  "apdo": "5.4",
+  "stem": "Antes de la declaración de concurso de Talleres Vigo, S.L., la Agencia Tributaria había acordado en vía de apremio el embargo de un local que la sociedad no utiliza en su actividad. ¿Puede continuar ese procedimiento tras la declaración?",
+  "options": [
+   "Sí, porque el embargo se acordó antes de la declaración y el bien no es necesario para la actividad.",
+   "No, porque desde la declaración todos los apremios administrativos en tramitación se suspenden sin excepción.",
+   "Solo si la Agencia Tributaria lo reinicia como ejecución ante el juez del concurso."
+  ],
+  "correct": 0,
+  "clave": "Desde la declaración no pueden iniciarse ejecuciones ni apremios, y los que están en curso se suspenden (arts. 142-144 TRLC). Excepción: los procedimientos administrativos de ejecución con embargo ya acordado antes de la declaración pueden continuar si los bienes no son necesarios para la continuidad de la actividad.",
+  "pagina": 141,
+  "cita": "los procedimientos administrativos de ejecución con embargo ya acordado antes de la declaración"
+ },
+ {
+  "id": "m-t5-5.4-04",
+  "apdo": "5.4",
+  "stem": "Declarado el concurso de Aceites Montoro, S.L., se suspende con carácter general el devengo de intereses de los créditos. ¿Cuáles de los siguientes siguen devengándolos?",
+  "options": [
+   "Los créditos de Derecho público, por su propio régimen.",
+   "Los créditos ordinarios reconocidos en la lista con cuantía fija.",
+   "Los créditos con garantía real, hasta donde alcance la garantía."
+  ],
+  "correct": 2,
+  "clave": "El art. 152 TRLC suspende el devengo de intereses, salvo los de los créditos con garantía real hasta donde alcance la garantía y los salariales, que devengan el interés legal. Ni los créditos públicos ni los ordinarios están exceptuados.",
+  "pagina": 141,
+  "cita": "suspensión del devengo de intereses (art. 152), salvo los de los créditos con garantía real hasta donde alcance la garantía"
+ },
+ {
+  "id": "m-t5-5.4-05",
+  "apdo": "5.4",
+  "stem": "El contrato de suministro entre Gasóleos del Sur, S.L. y Transportes Martínez, S.L. permite al proveedor resolverlo si el cliente es declarado en concurso. Declarado el concurso de Transportes Martínez, sin otro incumplimiento, el proveedor quiere resolver. ¿Puede hacerlo?",
+  "options": [
+   "Sí, pero la indemnización que corresponda se pagará con cargo a la masa.",
+   "No: la cláusula que permite resolver por la sola declaración de concurso se tiene por no puesta.",
+   "Sí, si el juez del concurso lo autoriza por no ser un contrato necesario."
+  ],
+  "correct": 1,
+  "clave": "Las cláusulas ipso facto se tienen por no puestas (art. 160 TRLC): la declaración de concurso no afecta por sí sola a la vigencia de los contratos con obligaciones recíprocas (art. 156). La resolución cabe por incumplimiento, no por el mero concurso.",
+  "pagina": 142,
+  "cita": "se tienen por no puestas las cláusulas que establezcan la facultad de resolución o la extinción del contrato por la sola declaración de concurso"
+ },
+ {
+  "id": "m-t5-5.4-06",
+  "apdo": "5.4",
+  "stem": "Un préstamo de Hierros del Norte, S.L. venció anticipadamente por impago antes de su declaración de concurso. ¿Hasta qué antigüedad de ese vencimiento puede la administración concursal rehabilitarlo, satisfaciendo las cantidades debidas?",
+  "options": [
+   "Si venció en los 2 años anteriores a la declaración.",
+   "Si venció en los 6 meses anteriores a la declaración.",
+   "Si venció en los 3 meses anteriores a la declaración."
+  ],
+  "correct": 2,
+  "clave": "Según los arts. 166-167 TRLC, la administración concursal puede rehabilitar los préstamos y los contratos de adquisición a plazos vencidos por impago en los 3 meses anteriores a la declaración, pagando lo debido. Los 2 años son el período sospechoso de la rescisión concursal.",
+  "pagina": 142,
+  "cita": "de préstamo y de adquisición a plazos de bienes muebles o inmuebles vencidos por impago en los 3 meses anteriores a la declaración"
+ },
+ {
+  "id": "m-t5-5.4-07",
+  "apdo": "5.4",
+  "stem": "Dieciocho meses antes de su declaración de concurso, Envases Sella, S.L. donó una carretilla elevadora a una fundación sin relación con la sociedad. La administración concursal quiere rescindir la donación. ¿Qué tiene que probar?",
+  "options": [
+   "Nada sobre el perjuicio: en los actos a título gratuito se presume sin admitir prueba en contrario.",
+   "El perjuicio para la masa y la intención fraudulenta de la deudora.",
+   "El perjuicio, porque se presume solo en actos con personas especialmente relacionadas."
+  ],
+  "correct": 0,
+  "clave": "Son rescindibles los actos perjudiciales de los 2 años anteriores, aunque no haya intención fraudulenta (art. 226 TRLC). Los actos de disposición a título gratuito (salvo liberalidades de uso) tienen presunción iuris et de iure de perjuicio (art. 227). La presunción iuris tantum (art. 228) es la de los actos onerosos con personas especialmente relacionadas.",
+  "pagina": 143,
+  "cita": "iuris et de iure (art. 227): no admiten prueba en contrario. Son: los actos de disposición a título gratuito, salvo las liberalidades de uso"
+ },
+ {
+  "id": "m-t5-5.5-01",
+  "apdo": "5.5",
+  "stem": "Bodegas Arlanza, S.L. tenía en depósito, en sus naves, 2.000 botellas propiedad de Vinos Ribera, S.A., sin derecho de uso, garantía ni retención sobre ellas. Declarado el concurso de Bodegas Arlanza, ¿qué puede hacer Vinos Ribera?",
+  "options": [
+   "Comunicar a la administración concursal un crédito por el valor de las botellas.",
+   "Nada, porque las botellas figuran en el inventario y forman parte de la masa activa.",
+   "Solicitar la separación y que se le entreguen las botellas."
+  ],
+  "correct": 2,
+  "clave": "Los bienes de propiedad ajena en poder del concursado, sobre los que este no tiene derecho de uso, garantía o retención, se entregan a sus titulares a solicitud de estos (arts. 239-240 TRLC); el depósito es el ejemplo típico. Incluir un bien en el inventario no atribuye su titularidad.",
+  "pagina": 144,
+  "cita": "Los bienes de propiedad ajena que se encuentren en poder del concursado, y sobre los que este no tenga derecho de uso, garantía o retención"
+ },
+ {
+  "id": "m-t5-5.5-02",
+  "apdo": "5.5",
+  "stem": "En el concurso de Cárnicas Tormes, S.A. el juez autoriza la venta de una unidad productiva a Alimentación Duero, S.L., sociedad sin relación con la concursada que no asume deuda alguna. ¿Responde la adquirente de las deudas anteriores?",
+  "options": [
+   "Sí, de todas las deudas vinculadas a la unidad productiva adquirida.",
+   "No, salvo la sucesión de empresa a efectos laborales y de Seguridad Social, que el juez puede limitar.",
+   "No responde de ninguna deuda anterior, tampoco laboral ni de Seguridad Social."
+  ],
+  "correct": 1,
+  "clave": "En la venta de unidades productivas (arts. 215-224 TRLC) el adquirente no responde de las deudas anteriores, salvo que las asuma expresamente o sea persona especialmente relacionada. Excepción: hay sucesión de empresa a efectos laborales y de Seguridad Social, aunque el juez puede limitarla en los términos legales.",
+  "pagina": 144,
+  "cita": "Excepción: sí hay sucesión de empresa a efectos laborales y de Seguridad Social, aunque el juez puede limitarla"
+ },
+ {
+  "id": "m-t5-5.6-01",
+  "apdo": "5.6",
+  "stem": "Suministros Lira, S.L. comunica su crédito a la administración concursal de su cliente cuatro meses después de publicarse en el BOE el extracto del auto de declaración. Salvo excepciones, ¿qué ocurre con su crédito?",
+  "options": [
+   "Queda excluido definitivamente de la masa pasiva.",
+   "Se reconoce como ordinario, pero sin derecho de voto en la junta.",
+   "Puede incluirse en la lista definitiva, pero como subordinado."
+  ],
+  "correct": 2,
+  "clave": "El plazo de comunicación es de 1 mes desde la publicación del extracto en el BOE (arts. 255-257 TRLC). La comunicación tardía no excluye el crédito: puede incluirse en la lista definitiva, pero como subordinado, salvo excepciones (art. 268). Los créditos comunicados tarde encabezan la lista de subordinados del art. 281.",
+  "pagina": 145,
+  "cita": "Si se comunica tarde, el crédito puede incluirse en la lista definitiva, pero como subordinado, salvo excepciones"
+ },
+ {
+  "id": "m-t5-5.6-02",
+  "apdo": "5.6",
+  "stem": "Un acreedor de Cerámicas Baena, S.A. no está conforme con la clasificación de su crédito en la lista de acreedores. ¿En qué plazo puede impugnarla?",
+  "options": [
+   "En 10 días desde la notificación del informe de la administración concursal.",
+   "En 1 mes desde la publicación del extracto del auto en el BOE.",
+   "En 2 meses desde la aceptación del administrador concursal."
+  ],
+  "correct": 0,
+  "clave": "La impugnación del inventario y de la lista se hace en el plazo de 10 días desde la notificación del informe y se tramita por el incidente concursal, cualquiera que sea la cuantía (arts. 297-300 TRLC). El mes es el plazo de comunicación de créditos; los 2 meses, el plazo del informe.",
+  "pagina": 145,
+  "cita": "plazo de 10 días desde la notificación del informe; se tramita por el cauce del incidente concursal"
+ },
+ {
+  "id": "m-t5-5.6-03",
+  "apdo": "5.6",
+  "stem": "Lucía Montes acepta el cargo de administradora concursal de Textiles Alba, S.L. ¿De qué plazo dispone para presentar su informe, si no hay prórroga?",
+  "options": [
+   "1 mes desde la publicación del extracto del auto en el BOE.",
+   "2 meses desde la aceptación del cargo.",
+   "3 meses desde la fecha del auto de declaración."
+  ],
+  "correct": 1,
+  "clave": "El informe de la administración concursal se presenta en 2 meses desde la aceptación, prorrogables por causa justificada (arts. 289-293 TRLC). El mes desde el BOE es el plazo de los acreedores para comunicar sus créditos.",
+  "pagina": 145,
+  "cita": "plazo: 2 meses desde la aceptación, prorrogable por causa justificada;"
+ },
+ {
+  "id": "m-t5-5.6-04",
+  "apdo": "5.6",
+  "stem": "A Jorge, empleado de Imprenta Sorolla, S.L., se le deben los salarios de los últimos 30 días de trabajo efectivo anteriores a la declaración de concurso, por un importe inferior al doble del SMI. ¿Cómo se califica ese crédito?",
+  "options": [
+   "Como crédito contra la masa.",
+   "Como crédito concursal con privilegio general.",
+   "Como crédito concursal con privilegio especial."
+  ],
+  "correct": 0,
+  "clave": "Los salarios de los últimos 30 días de trabajo efectivo anteriores a la declaración, en cuantía que no supere el doble del SMI, son créditos contra la masa (art. 242 TRLC) y, en caso de insuficiencia de masa, se pagan los primeros (art. 250). El privilegio general (art. 280) es para los créditos laborales que no sean contra la masa.",
+  "pagina": 146,
+  "cita": "los salarios de los últimos 30 días de trabajo efectivo anteriores a la declaración, en cuantía que no supere el doble del SMI"
+ },
+ {
+  "id": "m-t5-5.6-05",
+  "apdo": "5.6",
+  "stem": "La Agencia Tributaria tiene contra Logística Esla, S.L., declarada en concurso, un crédito tributario de 40.000 € que no goza de privilegio especial ni de otro privilegio general. ¿Qué parte de ese crédito tiene privilegio general?",
+  "options": [
+   "El importe íntegro de 40.000 €.",
+   "Ninguna, porque el crédito público es siempre ordinario.",
+   "Hasta el 50 % de su importe, es decir, 20.000 €."
+  ],
+  "correct": 2,
+  "clave": "El art. 280 TRLC da privilegio general a los créditos tributarios, de la Seguridad Social y demás de Derecho público que no tengan privilegio especial ni general, hasta el 50 % de su importe.",
+  "pagina": 147,
+  "cita": "los créditos tributarios y de la Seguridad Social y demás de Derecho público que no tengan privilegio especial ni general, hasta el 50 % de su importe"
+ },
+ {
+  "id": "m-t5-5.6-06",
+  "apdo": "5.6",
+  "stem": "Ernesto Gil, administrador único de Carpintería Gil, S.L., prestó 30.000 € a la sociedad un año antes de que fuera declarada en concurso. ¿Cómo se clasificará su crédito?",
+  "options": [
+   "Como ordinario, a cobrar a prorrata con los demás.",
+   "Como subordinado, por ser persona especialmente relacionada con la concursada.",
+   "Como privilegiado general, por tratarse de financiación de la sociedad."
+  ],
+  "correct": 1,
+  "clave": "Son subordinados (art. 281 TRLC) los créditos de las personas especialmente relacionadas con el concursado, entre ellas los administradores (presunciones del art. 283). Se pagan después de los ordinarios.",
+  "pagina": 148,
+  "cita": "los créditos de las personas especialmente relacionadas con el concursado: el cónyuge y los parientes, los socios con más del 5 % o el 10 %, los administradores"
+ },
+ {
+  "id": "m-t5-5.7-01",
+  "apdo": "5.7",
+  "stem": "Calzados Elda, S.L. presenta una propuesta de convenio con una espera de 8 años para el pasivo ordinario. ¿Qué mayoría se necesita para aceptarla?",
+  "options": [
+   "El 65 % del pasivo ordinario.",
+   "La mitad del pasivo ordinario.",
+   "Que el pasivo que vote a favor supere al que vote en contra."
+  ],
+  "correct": 0,
+  "clave": "Según el art. 376 TRLC, la regla general es la mitad del pasivo ordinario; si la propuesta es poco gravosa (quitas de hasta 1/5, esperas de hasta 5 años) basta con más votos a favor que en contra; si es muy gravosa (esperas de 5 a 10 años, quitas superiores a la mitad, conversión de deuda), el 65 % del pasivo ordinario.",
+  "pagina": 149,
+  "cita": "si es muy gravosa (esperas de 5 a 10 años, quitas superiores a la mitad, conversión de deuda, etc.): el 65 % del pasivo ordinario."
+ },
+ {
+  "id": "m-t5-5.7-02",
+  "apdo": "5.7",
+  "stem": "En el concurso de Plásticos Ebro, S.A., además de la deudora, ¿qué acreedores pueden presentar una propuesta de convenio?",
+  "options": [
+   "Los acreedores cuyos créditos superen la mitad de la masa pasiva.",
+   "Cualquier acreedor reconocido en la lista, sea cual sea su crédito.",
+   "Los acreedores cuyos créditos superen una quinta parte de la masa pasiva."
+  ],
+  "correct": 2,
+  "clave": "La propuesta de convenio puede presentarla el deudor (incluso de forma anticipada, con la solicitud) y los acreedores cuyos créditos superen 1/5 de la masa pasiva (arts. 315 y 337 TRLC).",
+  "pagina": 148,
+  "cita": "Los acreedores cuyos créditos superen una quinta parte (1/5) de la masa pasiva también pueden presentarla"
+ },
+ {
+  "id": "m-t5-5.8-01",
+  "apdo": "5.8",
+  "stem": "En el concurso de Hilaturas Béjar, S.L. se aprueba un convenio con una quita del 25 % y una espera de 2 años. ¿Se abrirá la sección de calificación?",
+  "options": [
+   "Sí, porque la sección de calificación se abre en todo concurso.",
+   "No, porque el convenio no es gravoso: ni la quita supera 1/3 ni la espera 3 años.",
+   "Sí, porque la quita supera una quinta parte de los créditos."
+  ],
+  "correct": 1,
+  "clave": "La sección sexta se abre siempre que se abra la liquidación y, en el convenio, solo si es gravoso: quita superior a 1/3 o espera superior a 3 años (art. 446 TRLC). Un convenio con quita del 25 % y espera de 2 años no alcanza ninguno de los dos umbrales. La quinta parte es el umbral de la propuesta poco gravosa a efectos de mayorías.",
+  "pagina": 150,
+  "cita": "en el convenio, solo si es gravoso: quita superior a 1/3 o espera superior a 3 años."
+ },
+ {
+  "id": "m-t5-5.8-02",
+  "apdo": "5.8",
+  "stem": "La sentencia que califica como culpable el concurso de Promociones Arga, S.L. declara afectado a su administrador. ¿Durante cuánto tiempo puede quedar inhabilitado para administrar bienes ajenos y representar a cualquier persona?",
+  "options": [
+   "Durante un período de 2 a 15 años.",
+   "Durante un período de 1 a 10 años.",
+   "Durante un período de 5 a 20 años."
+  ],
+  "correct": 0,
+  "clave": "La sentencia de calificación culpable (art. 455 TRLC) inhabilita a las personas afectadas para administrar bienes ajenos y representar a cualquier persona durante 2 a 15 años, además de la pérdida de derechos como acreedores, la devolución de bienes, la indemnización y, en la liquidación, la posible condena a la cobertura del déficit.",
+  "pagina": 151,
+  "cita": "inhabilitación de las personas afectadas para administrar bienes ajenos y representar a cualquier persona durante un período de 2 a 15 años"
+ },
+ {
+  "id": "m-t5-5.9-01",
+  "apdo": "5.9",
+  "stem": "Andrés obtiene la exoneración del pasivo insatisfecho, que alcanza a un préstamo bancario del que su hermana Elena era fiadora. ¿Puede el banco reclamar a Elena?",
+  "options": [
+   "No, porque la exoneración del deudor principal extingue también la fianza.",
+   "Solo si Andrés vuelve a mejorar de fortuna en los 3 años siguientes.",
+   "Sí, porque la exoneración no afecta a los fiadores, que siguen obligados."
+  ],
+  "correct": 2,
+  "clave": "La exoneración no afecta a los codeudores, fiadores y avalistas, que siguen obligados frente al acreedor (arts. 490-492 ter TRLC). La mejora de fortuna en 3 años es causa de revocación de la exoneración del propio deudor (art. 493), no presupuesto para reclamar al fiador.",
+  "pagina": 152,
+  "cita": "la exoneración no afecta a los codeudores, fiadores y avalistas, que siguen obligados frente al acreedor"
+ },
+ {
+  "id": "m-t5-5.9-02",
+  "apdo": "5.9",
+  "stem": "Marina, deudora de buena fe que pide por primera vez la exoneración del pasivo insatisfecho, debe 8.000 € a la Agencia Tributaria. ¿Qué importe de esa deuda puede exonerarse?",
+  "options": [
+   "6.500 €: íntegros los primeros 5.000 € y el 50 % del resto.",
+   "Los 8.000 €, porque no supera el límite de 10.000 €.",
+   "Nada, porque los créditos de Derecho público no son exonerables."
+  ],
+  "correct": 0,
+  "clave": "Los créditos de Derecho público no son exonerables, con una excepción (art. 489 TRLC): las deudas con la AEAT (y las de la Seguridad Social) pueden exonerarse hasta 10.000 €, íntegramente los primeros 5.000 € y al 50 % el resto, una sola vez en la vida. Con 8.000 €: 5.000 + 1.500 = 6.500 €.",
+  "pagina": 152,
+  "cita": "las deudas con la AEAT pueden exonerarse hasta 10.000 €, íntegramente los primeros 5.000 € y al 50 % el resto"
+ },
+ {
+  "id": "m-t5-5.10-01",
+  "apdo": "5.10",
+  "stem": "Muebles Atlántico, S.A. tiene su centro de intereses principales en Vigo y un establecimiento en Oporto. Abierto en España el procedimiento principal de insolvencia, ¿qué alcance tendría un procedimiento abierto en Portugal?",
+  "options": [
+   "Ninguno, porque el procedimiento principal impide abrir otros en la UE.",
+   "Sería secundario y sus efectos se limitarían a los bienes situados en Portugal.",
+   "Sería un segundo procedimiento principal con efectos sobre todos los bienes."
+  ],
+  "correct": 1,
+  "clave": "Según el Reglamento (UE) 2015/848, el procedimiento principal se abre en el Estado del COMI y tiene efectos universales; en el Estado donde el deudor tenga un establecimiento cabe un procedimiento secundario o territorial limitado a los bienes situados allí, coordinado con el principal.",
+  "pagina": 153,
+  "cita": "se abren en el Estado donde el deudor tiene un establecimiento; sus efectos se limitan a los bienes situados en ese Estado"
+ },
+ {
+  "id": "m-t5-5.10-02",
+  "apdo": "5.10",
+  "stem": "Un tribunal italiano abre el procedimiento principal de insolvencia de Moda Lombarda, S.p.A., que tiene bienes en España. ¿Cómo se reconoce en España la resolución de apertura?",
+  "options": [
+   "Mediante exequatur, conforme al Libro IV del TRLC.",
+   "Mediante homologación por el Juzgado de lo Mercantil del lugar de los bienes.",
+   "Automáticamente, sin exequatur, salvo que sea contraria al orden público."
+  ],
+  "correct": 2,
+  "clave": "Dentro de la UE rige el Reglamento (UE) 2015/848: la resolución de apertura se reconoce automáticamente en los demás Estados miembros, sin exequatur, salvo contrariedad con el orden público. El exequatur del Libro IV del TRLC es para procedimientos de fuera de la UE.",
+  "pagina": 153,
+  "cita": "Reconocimiento automático de la resolución de apertura en los demás Estados miembros, sin necesidad de exequatur, salvo que sea contrario al orden público."
+ },
+ {
+  "id": "m-t5-5.11-01",
+  "apdo": "5.11",
+  "stem": "En la fase común del concurso de Talleres Nervión, S.L. se dicta sentencia que desestima el incidente de impugnación de la lista promovido por un acreedor. ¿Cómo puede este combatirla?",
+  "options": [
+   "Formulando protesta y reproduciendo la cuestión en la apelación contra la siguiente resolución apelable.",
+   "Interponiendo de inmediato recurso de apelación ante la Audiencia Provincial.",
+   "Interponiendo recurso de reposición ante el propio juez del concurso."
+  ],
+  "correct": 0,
+  "clave": "Contra las sentencias de los incidentes de la fase común o de convenio no cabe apelación inmediata: hay que formular protesta y reproducir la cuestión en la apelación contra la siguiente resolución apelable (apelación diferida, arts. 544-551 TRLC). La reposición es para providencias y autos.",
+  "pagina": 154,
+  "cita": "contra las sentencias de los incidentes de la fase común o de convenio no cabe apelación inmediata"
+ },
+ {
+  "id": "m-t5-5.11-02",
+  "apdo": "5.11",
+  "stem": "Recambios Sil, S.L. comunicó su crédito en el concurso de un cliente sin abogado ni procurador. Ahora quiere impugnar la lista de acreedores. ¿Qué postulación necesita?",
+  "options": [
+   "Ninguna, porque los acreedores actúan en el concurso sin abogado ni procurador.",
+   "Abogado y procurador, igual que para promover un incidente.",
+   "Solo abogado, porque el procurador únicamente se exige al deudor."
+  ],
+  "correct": 1,
+  "clave": "Los acreedores pueden comunicar créditos, asistir y votar en la junta y examinar documentos sin abogado ni procurador; para cualquier otra actuación, como impugnar la lista o promover un incidente, necesitan abogado y procurador (arts. 510-513 TRLC).",
+  "pagina": 154,
+  "cita": "Para cualquier otra actuación, como impugnar la lista o promover un incidente, necesitan abogado y procurador"
+ }
+]

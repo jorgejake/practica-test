@@ -1,0 +1,240 @@
+[
+  {
+    "id": "m-t4a-4.1-01",
+    "apdo": "4.1",
+    "stem": "Aceros Bilbaínos, S.A. debía pagar a un proveedor el 15 de marzo, fecha fijada en un contrato mercantil. No paga y el proveedor no le reclama nada hasta mayo. Según el art. 63 CCom, ¿desde cuándo está Aceros Bilbaínos en mora?",
+    "options": [
+      "Desde que el proveedor le interpele judicial o notarialmente.",
+      "Desde el 16 de marzo, sin necesidad de interpelación.",
+      "Desde que transcurran 10 días desde el vencimiento."
+    ],
+    "correct": 1,
+    "clave": "Art. 63 CCom: en los contratos con día señalado, la mora se produce al día siguiente del vencimiento sin interpelación (dies interpellat pro homine). La interpelación judicial o la intimación notarial solo se exigen en los contratos sin día señalado; los 10 días son el plazo del art. 62 para exigir obligaciones sin plazo.",
+    "pagina": 100,
+    "cita": "en los contratos con día señalado para su cumplimiento, la mora se produce al día siguiente del vencimiento, sin necesidad de interpelación"
+  },
+  {
+    "id": "m-t4a-4.1-02",
+    "apdo": "4.1",
+    "stem": "Conforme al art. 62 CCom, una obligación mercantil sin plazo señalado que solo produce acción ordinaria es exigible:",
+    "options": [
+      "A los 10 días de contraída.",
+      "Al día siguiente de contraída.",
+      "A los 30 días de contraída."
+    ],
+    "correct": 0,
+    "clave": "Art. 62 CCom: las obligaciones sin plazo son exigibles a los 10 días si solo producen acción ordinaria, y al día siguiente si llevan aparejada ejecución. Los 30 días son el plazo supletorio de pago de la Ley 3/2004, no el del art. 62.",
+    "pagina": 100,
+    "cita": "son exigibles a los 10 días de contraídas si solo producen acción ordinaria, y al día siguiente si llevan aparejada ejecución"
+  },
+  {
+    "id": "m-t4a-4.1-03",
+    "apdo": "4.1",
+    "stem": "Maderas del Cinca, S.L. vende tablones a Muebles Ribera, S.L., que paga con retraso. Maderas del Cinca no ha pedido nada por los gastos de cobro. Según la Ley 3/2004, ¿qué puede exigir por este concepto?",
+    "options": [
+      "Nada, porque no lo pidió expresamente al reclamar.",
+      "Solo los costes de cobro que acredite haber soportado.",
+      "Una cantidad fija de 40 €, más los costes acreditados que la superen."
+    ],
+    "correct": 2,
+    "clave": "Art. 8 Ley 3/2004: el acreedor tiene derecho a una cantidad fija de 40 € sin necesidad de petición expresa, y además a los costes de cobro debidamente acreditados que superen esa cantidad. No depende de petición previa ni se limita a lo acreditado.",
+    "pagina": 101,
+    "cita": "el acreedor tiene derecho a una cantidad fija de 40 €, sin necesidad de petición expresa, más los demás costes de cobro debidamente acreditados"
+  },
+  {
+    "id": "m-t4a-4.1-04",
+    "apdo": "4.1",
+    "stem": "En un contrato de suministro con condiciones generales, una condición particular negociada fija un plazo de entrega de 15 días, pero la condición general aplicable, más favorable para el adherente, fija 10 días. Según el art. 6 LCGC, ¿qué plazo rige?",
+    "options": [
+      "El de 15 días, porque la condición particular prevalece siempre.",
+      "El de 10 días, porque la condición general es más beneficiosa.",
+      "Ninguno: la contradicción hace nula la cláusula y se aplica el CCom."
+    ],
+    "correct": 1,
+    "clave": "Art. 6 LCGC: las condiciones particulares prevalecen sobre las generales, salvo que las generales sean más beneficiosas para el adherente. La prevalencia de la particular no es absoluta, y la contradicción no provoca nulidad: se resuelve por esta regla y, en caso de duda, contra el predisponente.",
+    "pagina": 102,
+    "cita": "prevalencia de las condiciones particulares sobre las generales, salvo que las generales sean más beneficiosas"
+  },
+  {
+    "id": "m-t4a-4.1-05",
+    "apdo": "4.1",
+    "stem": "Recambios Tajo, S.L., con sede en Toledo, compra por la plataforma web de Software Ebro, S.A., establecida en Zaragoza, una licencia para su negocio. No han pactado nada sobre el lugar de celebración. Según el art. 29 LSSI, ¿dónde se entiende celebrado el contrato?",
+    "options": [
+      "En Zaragoza, lugar en que está establecido el prestador de servicios.",
+      "En Toledo, lugar de establecimiento del adquirente.",
+      "En el lugar desde el que se envió la aceptación electrónica."
+    ],
+    "correct": 0,
+    "clave": "Art. 29 LSSI: entre empresarios, salvo pacto, el contrato se entiende celebrado en el lugar en que esté establecido el prestador de servicios. La residencia habitual del adquirente solo rige cuando este es consumidor.",
+    "pagina": 103,
+    "cita": "entre empresarios: salvo pacto, el lugar en que esté establecido el prestador de servicios."
+  },
+  {
+    "id": "m-t4a-4.2-01",
+    "apdo": "4.2",
+    "stem": "Ferretería Lozano, S.L. compra para revender un lote de taladros. Dos meses después de la entrega descubre un defecto interno que no era apreciable al recibirlos y reclama al vendedor por la vía del art. 342 CCom. ¿Prosperará la reclamación?",
+    "options": [
+      "Sí, porque los vicios ocultos pueden reclamarse en 6 meses.",
+      "Sí, porque dispone de un plazo razonable de hasta 2 años.",
+      "No, porque debía reclamar en los 30 días siguientes a la entrega."
+    ],
+    "correct": 2,
+    "clave": "Art. 342 CCom: en la compraventa mercantil, los vicios internos u ocultos deben reclamarse dentro de los 30 días siguientes a la entrega; pasado ese plazo se pierde toda acción. No hay un plazo de 6 meses, y el plazo razonable con el tope de 2 años es el de la CISG.",
+    "pagina": 105,
+    "cita": "el comprador debe reclamar dentro de los 30 días siguientes a la entrega. Pasado ese plazo, pierde toda acción contra el vendedor."
+  },
+  {
+    "id": "m-t4a-4.2-02",
+    "apdo": "4.2",
+    "stem": "En una compraventa mercantil de mercancías entregadas embaladas, ¿de qué plazo dispone el comprador, desde la recepción, para reclamar por falta de cantidad o defecto de calidad (art. 336 CCom)?",
+    "options": [
+      "De 4 días.",
+      "De 24 horas.",
+      "De 30 días."
+    ],
+    "correct": 0,
+    "clave": "Art. 336 CCom: si las mercancías se entregaron enfardadas o embaladas, el comprador tiene 4 días desde la recepción para reclamar por falta de cantidad o defecto de calidad, salvo caso fortuito o vicio propio. Las 24 horas son el plazo supletorio de entrega (art. 337) y los 30 días, el de los vicios ocultos (art. 342).",
+    "pagina": 105,
+    "cita": "tiene 4 días desde la recepción para reclamar por falta de cantidad o defecto de calidad (art. 336)"
+  },
+  {
+    "id": "m-t4a-4.2-03",
+    "apdo": "4.2",
+    "stem": "Distribuciones Arlanza, S.L. compra para revender 500 cajas de aceite sin pactar plazo de entrega. Según el art. 337 CCom, ¿cuándo debe el vendedor entregarlas?",
+    "options": [
+      "Cuando el comprador lo requiera, en un plazo razonable.",
+      "Dentro de las 24 horas siguientes al contrato.",
+      "Dentro de los 10 días siguientes al contrato."
+    ],
+    "correct": 1,
+    "clave": "Art. 337 CCom: la entrega debe hacerse en el plazo pactado o, si no se pactó, dentro de las 24 horas siguientes al contrato. Los 10 días corresponden a la exigibilidad de las obligaciones sin plazo del art. 62, que aquí cede ante la regla especial.",
+    "pagina": 105,
+    "cita": "debe hacerse en el plazo pactado o, si no se pactó, dentro de las 24 horas siguientes al contrato (art. 337)"
+  },
+  {
+    "id": "m-t4a-4.2-04",
+    "apdo": "4.2",
+    "stem": "Granos del Duero, S.A. vende a una harinera 20 toneladas de trigo a granel, sin identificar con marcas ni separar del resto de su almacén. Antes de pesarlas, una inundación fortuita destruye el almacén. ¿Quién soporta la pérdida?",
+    "options": [
+      "La harinera, porque el contrato ya estaba perfeccionado.",
+      "Ambas partes por mitad, al tratarse de caso fortuito.",
+      "Granos del Duero, porque la venta se hizo por peso y la cosa no estaba especificada."
+    ],
+    "correct": 2,
+    "clave": "Art. 334 CCom: el riesgo sigue siendo del vendedor si la venta se hizo por número, peso o medida o si la cosa no está especificada con marcas o señales. La regla del art. 333 (riesgo del comprador una vez puestas las mercancías a su disposición) no se aplica aquí, y la ley no reparte la pérdida.",
+    "pagina": 106,
+    "cita": "el riesgo sigue siendo del vendedor si la venta se hizo por número, peso o medida, o si la cosa no está especificada con marcas o señales"
+  },
+  {
+    "id": "m-t4a-4.2-05",
+    "apdo": "4.2",
+    "stem": "Cerámicas Onda, S.A. vende azulejos a un importador de Boston en condiciones «CIF Boston, Incoterms® 2020». El buque sufre una tormenta en alta mar y la mercancía se daña. ¿Quién soporta el riesgo?",
+    "options": [
+      "El vendedor, porque paga el flete y el seguro hasta Boston.",
+      "El comprador, porque el riesgo pasó con la mercancía a bordo en el puerto de embarque.",
+      "El vendedor, porque el riesgo no pasa hasta la descarga en destino."
+    ],
+    "correct": 1,
+    "clave": "En los términos «C» (CPT, CIP, CFR, CIF) el riesgo se transmite en origen, aunque el vendedor pague el transporte hasta destino: en CIF pasa con la mercancía a bordo en el puerto de embarque. Pagar flete y seguro no traslada el riesgo; la entrega en destino es propia de los términos «D».",
+    "pagina": 110,
+    "cita": "el riesgo se transmite en origen, pero el vendedor paga el transporte hasta destino: el punto de riesgo y el punto de gastos no coinciden."
+  },
+  {
+    "id": "m-t4a-4.3-01",
+    "apdo": "4.3",
+    "stem": "Vinos Rioja Alta, S.A. encarga a Tomás, comisionista, la venta de un lote de vino. Tomás lo vende en su propio nombre a Hostelería Getafe, S.L., que no paga. ¿Puede Vinos Rioja Alta reclamar directamente el precio a Hostelería Getafe?",
+    "options": [
+      "No: el comisionista queda obligado con el tercero, y el comitente no tiene acción frente a este.",
+      "Sí, porque el comisionista actúa siempre por cuenta del comitente.",
+      "Sí, pero solo si Tomás había cobrado una comisión de garantía."
+    ],
+    "correct": 0,
+    "clave": "Art. 246 CCom: en la comisión indirecta (en nombre propio) el comisionista queda obligado directamente con el tercero y el comitente no tiene acción frente a este, ni este frente al comitente. Que actúe por cuenta ajena no cambia esa relación externa; la comisión de garantía (art. 272) solo hace al comisionista asumir la insolvencia del tercero.",
+    "pagina": 112,
+    "cita": "queda obligado directamente con el tercero, y el comitente no tiene acción frente a este, ni este frente al comitente (art. 246)"
+  },
+  {
+    "id": "m-t4a-4.3-02",
+    "apdo": "4.3",
+    "stem": "Lucía Ferrer fue agente de Cosméticos Albor, S.L. durante 18 meses. El contrato incluía, por escrito, un pacto de no competencia para después de su extinción. ¿Cuál es su duración máxima según el art. 20 LCA?",
+    "options": [
+      "2 años desde la extinción.",
+      "1 año desde la extinción.",
+      "6 meses desde la extinción."
+    ],
+    "correct": 1,
+    "clave": "Art. 20 LCA: el pacto de limitación de la competencia debe constar por escrito y dura como máximo 2 años desde la extinción, o 1 año si el contrato duró menos de 2. Como duró 18 meses, el máximo es 1 año; los 6 meses son el tope del preaviso del art. 25.",
+    "pagina": 113,
+    "cita": "duración máxima de 2 años desde la extinción, o de 1 año si el contrato duró menos de 2"
+  },
+  {
+    "id": "m-t4a-4.3-03",
+    "apdo": "4.3",
+    "stem": "Textiles Bermeo, S.A. quiere poner fin al contrato de agencia por tiempo indefinido que la une con Andrés Soler desde hace 4 años, sin que este haya incumplido. Si no se ha pactado otra cosa, ¿qué preaviso por escrito debe darle?",
+    "options": [
+      "1 mes, cualquiera que sea la duración.",
+      "6 meses, por ser el máximo legal.",
+      "4 meses, a razón de 1 mes por año de vigencia."
+    ],
+    "correct": 2,
+    "clave": "Art. 25 LCA: en el contrato indefinido, el preaviso es de 1 mes por cada año de vigencia, con un máximo de 6 meses; si dura menos de un año, 1 mes. Con 4 años de vigencia corresponden 4 meses; los 6 meses son solo el tope.",
+    "pagina": 114,
+    "cita": "1 mes por cada año de vigencia; con un máximo de 6 meses; si el contrato dura menos de un año, el preaviso es de 1 mes."
+  },
+  {
+    "id": "m-t4a-4.3-04",
+    "apdo": "4.3",
+    "stem": "El contrato de agencia de Rosa Vidal con Lácteos Pasiego, S.A. se extingue el 1 de marzo. El 20 de abril Lácteos Pasiego cierra un pedido que se debe principalmente a las gestiones de Rosa durante la vigencia. ¿Tiene Rosa derecho a comisión?",
+    "options": [
+      "No, porque el acto se concluyó después de la extinción.",
+      "Sí, porque se concluyó dentro de los 3 meses siguientes a la extinción.",
+      "Sí, pero solo si tenía exclusiva sobre esa zona."
+    ],
+    "correct": 1,
+    "clave": "Art. 13 LCA: el agente tiene derecho a comisión por actos concluidos tras la extinción si se deben principalmente a su actividad durante la vigencia y se concluyen dentro de los 3 meses siguientes. La exclusiva de zona es un criterio del art. 12 para actos concluidos durante la vigencia.",
+    "pagina": 113,
+    "cita": "se devenga si el acto se debe principalmente a la actividad del agente durante la vigencia y se concluye dentro de los 3 meses siguientes a la extinción"
+  },
+  {
+    "id": "m-t4a-4.3-05",
+    "apdo": "4.3",
+    "stem": "Tras diez años como agente de Calzados Elda, S.L., Javier Ruiz, que ha creado una clientela importante, decide denunciar el contrato porque ha recibido una oferta mejor de otro empresario. ¿Tiene derecho a la indemnización por clientela?",
+    "options": [
+      "Sí, porque la clientela que aportó sigue beneficiando al empresario.",
+      "Sí, limitada a la media anual de remuneraciones de los últimos 5 años.",
+      "No, porque la denuncia del agente no se funda en causas imputables al empresario ni en su edad, invalidez o enfermedad."
+    ],
+    "correct": 2,
+    "clave": "Art. 30 LCA: no hay indemnización por clientela ni por inversiones cuando el agente denuncia el contrato, salvo que se funde en circunstancias imputables al empresario o en la edad, invalidez o enfermedad del agente. Aportar clientela no basta; la media de 5 años es solo el tope de cuantía cuando hay derecho.",
+    "pagina": 114,
+    "cita": "cuando el agente denuncia el contrato, salvo que la denuncia se funde en circunstancias imputables al empresario o en la edad, invalidez o enfermedad del agente"
+  },
+  {
+    "id": "m-t4a-4.3-06",
+    "apdo": "4.3",
+    "stem": "Electrodomésticos Sur, S.L., distribuidora de un fabricante durante años, reclama indemnización por clientela tras la extinción del contrato. Según la STS 2580/2023, ¿sobre qué base se calcula, tomando como orientación el art. 28 LCA?",
+    "options": [
+      "Sobre el margen bruto de reventa del distribuidor.",
+      "Sobre las comisiones que habría cobrado como agente.",
+      "Sobre los beneficios netos del distribuidor (margen neto)."
+    ],
+    "correct": 2,
+    "clave": "STS 2580/2023: en la distribución, la indemnización por clientela se calcula con el art. 28 LCA como criterio orientador, pero sobre los beneficios netos del distribuidor, no sobre el margen bruto. El distribuidor no cobra comisiones: su remuneración es el margen de reventa.",
+    "pagina": 116,
+    "cita": "pero sobre los beneficios netos del distribuidor (el margen neto), no sobre el margen bruto"
+  },
+  {
+    "id": "m-t4a-4.3-07",
+    "apdo": "4.3",
+    "stem": "Pastelerías Dulcinea, S.L., franquiciadora, va a firmar un contrato de franquicia con Marta Gil. ¿Con qué antelación mínima debe entregarle por escrito la información precontractual?",
+    "options": [
+      "20 días hábiles antes de la firma o del pago de cualquier cantidad.",
+      "14 días naturales antes de la firma del contrato.",
+      "1 mes antes de la inscripción en el Registro de Franquiciadores."
+    ],
+    "correct": 0,
+    "clave": "Art. 62 Ley 7/1996 y RD 201/2010: el franquiciador debe entregar por escrito la información precontractual al menos 20 días hábiles antes de la firma o del pago de cualquier cantidad. Los 14 días naturales son el desistimiento del consumidor en ventas a distancia, y el Registro de Franquiciadores es meramente informativo desde la Ley 20/2013.",
+    "pagina": 117,
+    "cita": "al menos 20 días hábiles antes de la firma o del pago de cualquier cantidad."
+  }
+]

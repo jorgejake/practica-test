@@ -9,6 +9,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SUBJECTS = [
   { id: 'civil', file: 'raw/ex-civil-raw.txt', nOpts: 3, perExam: 20 },
   { id: 'procesal', file: 'raw/ex-proc-raw.txt', nOpts: 4, perExam: 22 },
+  { id: 'mercantil', file: 'raw/ex-merc-raw.txt', nOpts: 3, perExam: 20 },
 ];
 
 const HY = '‐'; // guion de corte de línea que usa el PDF
@@ -98,7 +99,7 @@ function parseQuestions(lines, cfg) {
   let buf = [];
   let q = null;
   for (const l of lines) {
-    if (/^MÓDULO \d/.test(l) || /^PREGUNTAS DE RESERVA/.test(l) || /^BLOQUE \d/.test(l)) continue;
+    if (/^MÓDULO \d/.test(l) || /^PREGUNTAS DE RESERVA/.test(l) || /^BLOQUE \d/.test(l) || /^TEMA \d · /.test(l)) continue;
     if (/^\d{1,2}$/.test(l)) {
       q = { n: +l, stem: joinLines(buf), options: [] };
       qs.push(q); buf = [];
@@ -127,7 +128,7 @@ function parseAnswers(lines) {
   const apdoRe = /^((?:\d\.\d{1,2}|—)(?: [·/] \d\.\d{1,2})*)((?: [MNR])*)$/;
   const tailRe = /^(.*\S) ((?:\d\.\d{1,2}|—)(?: [·/] \d\.\d{1,2})*)((?: [MNR])*)$/;
   for (const l of lines.slice(start + 1)) {
-    if (/^MÓDULO \d/.test(l) || /^PREGUNTAS DE RESERVA/.test(l)) continue;
+    if (/^MÓDULO \d/.test(l) || /^PREGUNTAS DE RESERVA/.test(l) || /^TEMA \d · /.test(l)) continue;
     if (/Exámenes 2024–2026$/.test(l) || /^Respuestas del examen \d/.test(l)) continue;
     let m;
     if ((m = l.match(/^(\d{1,2}) ([a-d]) (.+)$/)) && (!row || +m[1] === row.n + 1)) {
@@ -205,7 +206,8 @@ function parseExam(ex, cfg) {
 }
 
 let bad = 0;
-for (const cfg of SUBJECTS) {
+const only = process.argv.slice(2);
+for (const cfg of SUBJECTS.filter((c) => !only.length || only.includes(c.id))) {
   const exams = parseSubject(cfg);
   console.log(`\n== ${cfg.id}: ${exams.length} exámenes`);
   for (const e of exams) {

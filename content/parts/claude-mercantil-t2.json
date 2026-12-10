@@ -1,0 +1,464 @@
+[
+ {
+  "id": "m-t2-2.1-01",
+  "apdo": "2.1",
+  "stem": "¿Qué criterio determina si a una conducta restrictiva de la competencia se le aplican, además de la LDC, los arts. 101 y 102 TFUE?",
+  "options": [
+   "Que alguna de las empresas implicadas tenga su domicilio en otro Estado miembro.",
+   "Que la conducta pueda afectar al comercio entre Estados miembros.",
+   "Que la cuota conjunta de las empresas en el mercado de la UE supere el 30 %."
+  ],
+  "correct": 1,
+  "clave": "Ambos sistemas coexisten y el criterio que los delimita es la posible afectación al comercio intracomunitario: si existe, se aplica el Derecho de la UE además del nacional; si no, solo el nacional. No depende del domicilio de las empresas ni de un umbral de cuota.",
+  "pagina": 48,
+  "cita": "El criterio que los delimita es la posible afectación al comercio entre Estados miembros"
+ },
+ {
+  "id": "m-t2-2.1-02",
+  "apdo": "2.1",
+  "stem": "Dos fabricantes, uno español y otro portugués, celebran un acuerdo de cooperación que puede afectar al comercio entre Estados miembros, pero que reúne los requisitos de exención del art. 101.3 TFUE. ¿Puede la CNMC prohibirlo aplicando únicamente el art. 1 LDC?",
+  "options": [
+   "No: el Derecho nacional no puede prohibir acuerdos que el art. 101 TFUE permite por estar exentos.",
+   "Sí: el Derecho nacional siempre puede ser más estricto que el europeo con cualquier conducta.",
+   "Sí, siempre que imponga una sola multa para no vulnerar el principio non bis in idem."
+  ],
+  "correct": 0,
+  "clave": "Según la doctrina de la «doble barrera» (art. 3 Reglamento 1/2003), el Derecho nacional no puede prohibir acuerdos que el art. 101 TFUE permite (por estar exentos o por no restringir la competencia). Solo puede ser más estricto con las conductas unilaterales, no con los acuerdos.",
+  "pagina": 49,
+  "cita": "el Derecho nacional no puede prohibir acuerdos que el art. 101 TFUE permite (por estar exentos o por no restringir la competencia)"
+ },
+ {
+  "id": "m-t2-2.1-03",
+  "apdo": "2.1",
+  "stem": "Varias empresas, todas españolas, se reparten clientes únicamente dentro del territorio español. Sus abogados sostienen que, al limitarse a un solo Estado, el acuerdo nunca puede afectar al comercio entre Estados miembros. ¿Es correcto?",
+  "options": [
+   "Sí: un acuerdo limitado a un solo Estado queda siempre fuera de los arts. 101 y 102 TFUE.",
+   "Sí, salvo que alguna de las empresas exporte directamente a otro Estado miembro.",
+   "No: un acuerdo limitado a un solo Estado puede consolidar barreras nacionales y afectar a ese comercio."
+  ],
+  "correct": 2,
+  "clave": "La «afectación» se interpreta en sentido amplio (Directrices de 2004): basta una influencia directa o indirecta, real o potencial, e incluye la compartimentación de mercados nacionales, porque un acuerdo limitado a un solo Estado puede consolidar barreras nacionales. Eso sí, debe ser apreciable.",
+  "pagina": 49,
+  "cita": "incluye la compartimentación de mercados nacionales: un acuerdo limitado a un solo Estado puede consolidar barreras nacionales"
+ },
+ {
+  "id": "m-t2-2.2-01",
+  "apdo": "2.2",
+  "stem": "Los gerentes de tres distribuidoras de gasóleo competidoras se comprometen de palabra, en una comida, a no rebajar sus tarifas por debajo de un precio común. No firman nada y reconocen que el compromiso no les obliga jurídicamente. A efectos del art. 1 LDC:",
+  "options": [
+   "No hay acuerdo prohibido, porque falta un pacto escrito y jurídicamente vinculante.",
+   "Hay un acuerdo prohibido, porque basta un concierto de voluntades aunque sea verbal y no vinculante.",
+   "Solo habría infracción si alguna de las distribuidoras tuviera posición dominante."
+  ],
+  "correct": 1,
+  "clave": "El concepto de acuerdo es antiformalista: cualquier concierto de voluntades, escrito o verbal, expreso o tácito, aunque no sea jurídicamente vinculante (un «pacto entre caballeros»). La posición dominante es requisito del abuso (art. 2), no de las colusiones (art. 1).",
+  "pagina": 50,
+  "cita": "cualquier concierto de voluntades, escrito o verbal, expreso o tácito, aunque no sea jurídicamente vinculante"
+ },
+ {
+  "id": "m-t2-2.2-02",
+  "apdo": "2.2",
+  "stem": "Cuatro fabricantes de envases competidores se envían cada trimestre, a través de una hoja compartida, sus costes y márgenes previstos para el trimestre siguiente, sin pactar precio alguno. Esta conducta:",
+  "options": [
+   "Es en sí misma una práctica restrictiva, porque se intercambia información sensible entre competidores.",
+   "Es lícita mientras no se acredite que los fabricantes han fijado después un precio común.",
+   "Solo es ilícita si la información se comparte con los distribuidores de los fabricantes."
+  ],
+  "correct": 0,
+  "clave": "Los apuntes señalan que el intercambio de información sensible (precios, márgenes, costes futuros) entre competidores es en sí mismo una práctica restrictiva: no hace falta probar un pacto posterior de precios.",
+  "pagina": 50,
+  "cita": "El intercambio de información sensible (precios, márgenes, costes futuros) entre competidores es en sí mismo una práctica restrictiva."
+ },
+ {
+  "id": "m-t2-2.2-03",
+  "apdo": "2.2",
+  "stem": "Dos empresas firman un acuerdo de producción conjunta que restringe la competencia, pero creen que mejora la producción y beneficia a los usuarios. ¿Qué deben hacer para acogerse a la exención del art. 1.3 LDC?",
+  "options": [
+   "Solicitar a la CNMC una autorización previa, sin la cual el acuerdo es nulo.",
+   "Acreditar que cumplen al menos uno de los cuatro requisitos legales.",
+   "Nada previo: la exención opera por ley, pero si la invocan deben probar los cuatro requisitos."
+  ],
+  "correct": 2,
+  "clave": "Desde el Reglamento 1/2003 el sistema es de excepción legal, sin autorización previa. Los cuatro requisitos (mejora de la producción o distribución, participación equitativa de los usuarios, restricciones indispensables, no eliminación de la competencia) son acumulativos, y la empresa que invoca la exención debe probarla.",
+  "pagina": 51,
+  "cita": "Desde el Reglamento 1/2003 no hay autorización previa: el sistema es de excepción legal."
+ },
+ {
+  "id": "m-t2-2.2-04",
+  "apdo": "2.2",
+  "stem": "Bebidas del Cierzo, S.A., con un 18 % de cuota, impone a sus distribuidores, cuya cuota tampoco supera el 30 %, una cláusula de no competencia de siete años. Según el Reglamento (UE) 2022/720 de restricciones verticales:",
+  "options": [
+   "La cláusula está exenta, porque ambas cuotas son inferiores al 30 %.",
+   "La cláusula no está exenta, porque las de no competencia de más de 5 años no lo están.",
+   "La cláusula está exenta solo si la autoriza previamente la Comisión Europea."
+  ],
+  "correct": 1,
+  "clave": "El Reglamento 2022/720 exige que las cuotas de proveedor y comprador no superen el 30 % y que no haya restricciones especialmente graves; además, las cláusulas de no competencia de más de 5 años no están exentas. No hay autorización previa de la Comisión.",
+  "pagina": 51,
+  "cita": "Las cláusulas de no competencia de más de 5 años no están exentas"
+ },
+ {
+  "id": "m-t2-2.2-05",
+  "apdo": "2.2",
+  "stem": "Dos pequeñas imprentas competidoras, que suman un 6 % del mercado, acuerdan aplicar las mismas tarifas mínimas. Alegan que se trata de una conducta de menor importancia (art. 5 LDC). ¿Tienen razón?",
+  "options": [
+   "No: la fijación de precios es una restricción especialmente grave que nunca se beneficia de esa regla.",
+   "Sí: entre competidores basta con que la cuota conjunta no supere el 10 %.",
+   "Sí, siempre que cada una de ellas no supere individualmente el 15 % del mercado."
+  ],
+  "correct": 0,
+  "clave": "La regla de minimis (cuota conjunta no superior al 10 % entre competidores; 15 % de cada una entre no competidores) nunca alcanza a las restricciones especialmente graves: precios, reparto de mercados, limitación de producción. Por eso no basta con estar por debajo del umbral.",
+  "pagina": 52,
+  "cita": "Nunca se benefician las restricciones especialmente graves: precios, reparto de mercados, limitación de producción…"
+ },
+ {
+  "id": "m-t2-2.2-06",
+  "apdo": "2.2",
+  "stem": "Grúas Levante, S.A. tiene el 64 % del mercado español de alquiler de grúas torre. Respecto de su posición dominante, cabe afirmar que:",
+  "options": [
+   "Con esa cuota ya comete una infracción del art. 2 LDC, aunque no realice ninguna conducta abusiva.",
+   "La cuota es irrelevante: la posición dominante solo se aprecia por las barreras de entrada.",
+   "Con una cuota superior al 50 % se presume la posición dominante, pero solo se prohíbe su explotación abusiva."
+  ],
+  "correct": 2,
+  "clave": "Por encima del 50 % se presume la posición dominante (jurisprudencia AKZO), junto con otros indicios como las barreras de entrada. Pero ser dominante es lícito: lo prohibido es su explotación abusiva.",
+  "pagina": 52,
+  "cita": "cuota de mercado (por encima del 50 % se presume, según la jurisprudencia AKZO), barreras de entrada, poder financiero, integración vertical"
+ },
+ {
+  "id": "m-t2-2.2-07",
+  "apdo": "2.2",
+  "stem": "Logística Meseta, S.L. ejecuta una concentración sujeta a control antes de obtener la autorización de la CNMC. Según el art. 62 LDC, esa conducta es una infracción:",
+  "options": [
+   "Muy grave, como las conductas de los arts. 1 y 2 LDC.",
+   "Leve, como la notificación tardía de una concentración.",
+   "Grave, como la obstrucción a la labor de la CNMC."
+  ],
+  "correct": 2,
+  "clave": "Son graves los actos desleales del art. 3 LDC, ejecutar una concentración sin autorización y obstruir a la CNMC. Las muy graves son las conductas de los arts. 1 y 2 LDC (y 101 y 102 TFUE); las leves, notificar tarde o no notificar cuando la CNMC lo requiere.",
+  "pagina": 53,
+  "cita": "graves: actos desleales del art. 3, ejecutar una concentración sin autorización y obstruir a la CNMC"
+ },
+ {
+  "id": "m-t2-2.2-08",
+  "apdo": "2.2",
+  "stem": "En un cártel de fabricantes de piensos, una empresa obtuvo la exención de la multa por ser la primera en aportar pruebas. Después, otras dos empresas aportan elementos de valor añadido significativo: primero Granjas Altas, S.L. y luego Piensos Ribera, S.A. ¿Qué reducción puede obtener Piensos Ribera?",
+  "options": [
+   "Entre el 30 y el 50 % del importe de la multa.",
+   "Entre el 20 y el 30 % del importe de la multa.",
+   "La exención total, si coopera plenamente."
+  ],
+  "correct": 1,
+  "clave": "La exención solo corresponde a la primera empresa que aporta pruebas (arts. 65-66 LDC). Las que aportan después valor añadido significativo obtienen reducciones: 30-50 % la primera (Granjas Altas), 20-30 % la segunda (Piensos Ribera) y hasta un 20 % las siguientes.",
+  "pagina": 54,
+  "cita": "30-50 % la primera, 20-30 % la segunda y hasta un 20 % las siguientes."
+ },
+ {
+  "id": "m-t2-2.3-01",
+  "apdo": "2.3",
+  "stem": "Un Estado miembro concede a una empresa naval una ayuda que no estaba exenta de notificación, sin haberla notificado a la Comisión. Según el régimen de la UE:",
+  "options": [
+   "La ayuda es válida, porque la notificación posterior subsana la omisión.",
+   "Solo procede una multa al Estado, sin consecuencias para la empresa beneficiaria.",
+   "Es una ayuda ilegal que puede obligar a reembolsar lo percibido, con intereses."
+  ],
+  "correct": 2,
+  "clave": "El art. 108 TFUE obliga a notificar los proyectos de ayuda, que no pueden ejecutarse antes de la autorización (standstill). Las ayudas ilegales (no notificadas) pueden obligar a reembolsar lo percibido, con intereses.",
+  "pagina": 54,
+  "cita": "Las ayudas ilegales (no notificadas) pueden obligar a reembolsar lo percibido, con intereses."
+ },
+ {
+  "id": "m-t2-2.3-02",
+  "apdo": "2.3",
+  "stem": "Según el Reglamento (UE) 2023/2831, aplicable desde el 1 de enero de 2024, ¿cuál es el umbral general de las ayudas de minimis?",
+  "options": [
+   "300.000 € por empresa en un período de 3 años.",
+   "200.000 € por empresa en tres ejercicios fiscales.",
+   "750.000 € por empresa en un período de 3 años."
+  ],
+  "correct": 0,
+  "clave": "El nuevo Reglamento 2023/2831 eleva el umbral a 300.000 € por empresa en un período móvil de 3 años. Los 200.000 € en tres ejercicios fiscales eran del antiguo Reglamento 1407/2013; los 750.000 € son el límite del Reglamento 2023/2832 para servicios de interés económico general.",
+  "pagina": 55,
+  "cita": "el umbral pasa a 300.000 € por empresa en un período de 3 años"
+ },
+ {
+  "id": "m-t2-2.4-01",
+  "apdo": "2.4",
+  "stem": "Ferretería Cantábrica, S.A. (90 M€ de volumen de negocios en España) va a adquirir el control exclusivo de Suministros Duero, S.L. (150 M€ en España). La operación no tiene dimensión europea. Según el umbral de volumen del art. 8 LDC:",
+  "options": [
+   "No hay obligación de notificar, porque solo se alcanza el umbral si el conjunto supera 500 M€.",
+   "Debe notificarse a la CNMC, porque el conjunto supera 240 M€ y ambas partícipes superan 60 M€.",
+   "Debe notificarse a la Comisión Europea, porque el conjunto supera 240 M€."
+  ],
+  "correct": 1,
+  "clave": "El art. 8 LDC obliga a notificar si el volumen de negocios en España del conjunto supera 240 M€ y al menos dos partícipes superan individualmente 60 M€ en España (aquí 240 M€ y 90 y 150 M€). Sin dimensión europea, la autoridad es la CNMC, no la Comisión.",
+  "pagina": 56,
+  "cita": "en España del conjunto > 240 M€, siempre que al menos dos partícipes superen individualmente los 60 M€ en España"
+ },
+ {
+  "id": "m-t2-2.4-02",
+  "apdo": "2.4",
+  "stem": "En el procedimiento de control de concentraciones ante la CNMC (art. 36.2 LDC), ¿cuánto dura la primera fase?",
+  "options": [
+   "Un mes.",
+   "Tres meses.",
+   "Veinticinco días hábiles."
+  ],
+  "correct": 0,
+  "clave": "La primera fase dura un mes y termina con autorización (con o sin compromisos), archivo o paso a segunda fase, que dura tres meses. Los 25 días hábiles (ampliables a 35) son la fase 1 del procedimiento de la UE.",
+  "pagina": 56,
+  "cita": "primera fase: un mes. Termina con autorización (con o sin compromisos), archivo o paso a segunda fase"
+ },
+ {
+  "id": "m-t2-2.4-03",
+  "apdo": "2.4",
+  "stem": "La CNMC, en segunda fase, prohíbe la concentración entre dos grandes grupos farmacéuticos. Las empresas alegan que la operación es necesaria para la salud pública. ¿Qué vía prevé la LDC?",
+  "options": [
+   "Ninguna: la LDC prohíbe que el Gobierno intervenga por criterios distintos de la competencia.",
+   "Las empresas pueden pedir directamente al Consejo de Ministros, en tres meses, que revise la decisión.",
+   "El Ministro de Economía puede elevarla en 15 días al Consejo de Ministros, que decide en un mes."
+  ],
+  "correct": 2,
+  "clave": "El art. 60 LDC permite la intervención del Consejo de Ministros solo si, en segunda fase, la CNMC prohíbe la operación o la subordina a compromisos o condiciones. Es el Ministro de Economía quien puede elevarla, en 15 días; el Consejo decide en un mes y puede autorizar por razones de interés general como la salud pública (art. 10.4).",
+  "pagina": 56,
+  "cita": "El Ministro de Economía puede, en 15 días, elevarla al Consejo de Ministros, que decide en un mes"
+ },
+ {
+  "id": "m-t2-2.5-01",
+  "apdo": "2.5",
+  "stem": "En un pleito ante un Juzgado de lo Mercantil sobre la nulidad de un contrato de distribución por infringir el art. 101 TFUE, ¿quién puede intervenir como amicus curiae (art. 15 bis LEC)?",
+  "options": [
+   "La Comisión Europea y la CNMC.",
+   "Solo el Ministerio Fiscal, en defensa del interés público.",
+   "Solo la CNMC, porque la Comisión carece de competencia ante jueces nacionales."
+  ],
+  "correct": 0,
+  "clave": "En la aplicación privada del Derecho de la competencia, la Comisión y la CNMC pueden intervenir como amicus curiae (art. 15 bis LEC). El Ministerio Fiscal no aparece en esta función en los apuntes.",
+  "pagina": 57,
+  "cita": "Como amicus curiae pueden intervenir la Comisión y la CNMC (art. 15 bis LEC)."
+ },
+ {
+  "id": "m-t2-2.5-02",
+  "apdo": "2.5",
+  "stem": "Transportes Oria, S.L. quiere reclamar los daños sufridos por un cártel de fabricantes de camiones. ¿Cuál es el plazo de prescripción de la acción de daños del art. 74 LDC?",
+  "options": [
+   "Un año desde que el perjudicado conoció el daño.",
+   "Tres años desde que cesó la infracción.",
+   "Cinco años desde que cesó la infracción y el demandante conoció o pudo conocer la conducta, el daño y el infractor."
+  ],
+  "correct": 2,
+  "clave": "La acción de daños por infracciones de la competencia prescribe a los 5 años (art. 74 LDC) desde que cesó la infracción y el demandante conoció o pudo conocer la conducta, el daño y la identidad del infractor. Se interrumpe si una autoridad inicia una investigación. El año y los tres años corresponden a las acciones de competencia desleal (art. 35 LCD).",
+  "pagina": 58,
+  "cita": "Prescripción: 5 años (art. 74) desde que cesó la infracción y el demandante conoció o pudo conocer la conducta"
+ },
+ {
+  "id": "m-t2-2.5-03",
+  "apdo": "2.5",
+  "stem": "Marta compró una furgoneta a un concesionario, que a su vez la había adquirido a un fabricante sancionado por participar en un cártel. Marta quiere reclamar el sobrecoste al fabricante. ¿Está legitimada?",
+  "options": [
+   "Sí: está legitimada cualquier persona perjudicada, sea comprador directo o indirecto.",
+   "No: solo el concesionario, como comprador directo, puede reclamar al fabricante.",
+   "Solo si antes demanda al concesionario y este no puede pagar."
+  ],
+  "correct": 0,
+  "clave": "En las acciones de daños de los arts. 71-81 LDC la legitimación corresponde a cualquier persona perjudicada, ya sea comprador directo o indirecto. Además, se presume que el comprador indirecto soportó el sobrecoste si prueba la infracción, el sobrecoste y su adquisición.",
+  "pagina": 58,
+  "cita": "Legitimación: cualquier persona perjudicada, ya sea comprador directo o indirecto."
+ },
+ {
+  "id": "m-t2-2.6-01",
+  "apdo": "2.6",
+  "stem": "La CNMC sancionó a varias navieras por un cártel y la resolución es firme. En la posterior acción de daños ante un tribunal español (art. 75 LDC):",
+  "options": [
+   "La existencia de la infracción es irrefutable, pero el actor debe acreditar el daño y su cuantía.",
+   "La resolución vincula al juez tanto en la existencia de la infracción como en la cuantía del daño.",
+   "La resolución solo crea una presunción de infracción que admite prueba en contrario."
+  ],
+  "correct": 0,
+  "clave": "La infracción constatada por resolución firme de una autoridad o tribunal españoles es irrefutable en la acción de daños ante tribunales españoles, pero la vinculación alcanza a la existencia de la infracción, no al daño ni a su cuantía. La mera presunción iuris tantum es para resoluciones de otro Estado miembro (art. 75.2).",
+  "pagina": 58,
+  "cita": "Esta vinculación alcanza a la existencia de la infracción, no al daño ni a su cuantía"
+ },
+ {
+  "id": "m-t2-2.6-02",
+  "apdo": "2.6",
+  "stem": "Una autoridad de competencia italiana declaró, por resolución firme, la existencia de un cártel. Una empresa española perjudicada demanda ante un Juzgado de lo Mercantil español. ¿Qué valor tiene esa resolución?",
+  "options": [
+   "Ninguno: el juez español solo queda vinculado por resoluciones españolas o de la Comisión.",
+   "Crea una presunción de que la infracción existe, salvo prueba en contrario.",
+   "La infracción se considera irrefutable, igual que si la hubiera declarado la CNMC."
+  ],
+  "correct": 1,
+  "clave": "Según el art. 75.2 LDC, la infracción constatada por resolución firme de otro Estado miembro crea una presunción, salvo prueba en contrario, de que existe. El carácter irrefutable se reserva a las resoluciones firmes de autoridades o tribunales españoles (art. 75.1).",
+  "pagina": 58,
+  "cita": "la constatada por resolución firme de otro Estado miembro crea una presunción, salvo prueba en contrario, de que la infracción existe"
+ },
+ {
+  "id": "m-t2-2.7-01",
+  "apdo": "2.7",
+  "stem": "Una cadena hotelera difunde que el programa de reservas de Softur, S.L. pierde los datos de los clientes. Softur demanda por competencia desleal y la cadena alega que no son competidores, pues una se dedica a la hostelería y la otra al software. ¿Prospera la alegación?",
+  "options": [
+   "Sí: la LCD exige que sujeto activo y pasivo compitan en el mismo mercado.",
+   "Sí, salvo que Softur pruebe que la cadena pretende entrar en el mercado del software.",
+   "No: la aplicación de la LCD no puede supeditarse a la existencia de una relación de competencia."
+  ],
+  "correct": 2,
+  "clave": "El ámbito subjetivo de la LCD (art. 3) alcanza a empresarios, profesionales y cualesquiera otras personas que participen en el mercado, y su aplicación no puede supeditarse a la existencia de una relación de competencia entre el sujeto activo y el pasivo.",
+  "pagina": 60,
+  "cita": "Su aplicación no puede supeditarse a la existencia de una relación de competencia entre el sujeto activo y el pasivo."
+ },
+ {
+  "id": "m-t2-2.7-02",
+  "apdo": "2.7",
+  "stem": "Cada vez que Modas Albor, S.L. lanza una colección, un competidor la copia de forma sistemática con el fin de impedir que Albor se afirme en el mercado, yendo más allá de una respuesta natural del mercado. Los diseños no están protegidos por ningún derecho exclusivo. Esa conducta:",
+  "options": [
+   "Es lícita, porque rige el principio de libre imitación de lo no protegido.",
+   "Es desleal como imitación sistemática encaminada a obstaculizar al competidor.",
+   "Solo puede combatirse si Albor registra antes los diseños como diseño industrial."
+  ],
+  "correct": 1,
+  "clave": "La imitación de prestaciones no protegidas es libre (art. 11.1 LCD), pero es desleal la imitación sistemática de las prestaciones e iniciativas de un competidor encaminada a impedir u obstaculizar su afirmación en el mercado cuando excede de una respuesta natural del mercado (art. 11.3). No hace falta un derecho exclusivo.",
+  "pagina": 61,
+  "cita": "es imitación sistemática de las prestaciones e iniciativas de un competidor encaminada a impedir u obstaculizar su afirmación en el mercado"
+ },
+ {
+  "id": "m-t2-2.7-03",
+  "apdo": "2.7",
+  "stem": "El gerente de Cerrajería Norte, S.L. difunde entre los clientes de un competidor datos ciertos sobre las creencias religiosas y la vida privada del dueño de este. Demandado por denigración, alega que todo lo dicho es exacto y verdadero. ¿Le sirve esa defensa?",
+  "options": [
+   "No: las manifestaciones sobre creencias o vida privada nunca se consideran pertinentes.",
+   "Sí: la exactitud y veracidad de lo dicho excluye siempre la deslealtad.",
+   "Sí, siempre que sea el demandante quien no logre probar la falsedad."
+  ],
+  "correct": 0,
+  "clave": "La exceptio veritatis exige que las manifestaciones sean exactas, verdaderas y pertinentes (art. 9 LCD), y nunca son pertinentes las referidas a la nacionalidad, las creencias o la ideología, la vida privada u otras circunstancias estrictamente personales. Además, la carga de probar la exactitud corresponde al demandado.",
+  "pagina": 62,
+  "cita": "Nunca se consideran pertinentes las que se refieran a la nacionalidad, las creencias o la ideología, la vida privada"
+ },
+ {
+  "id": "m-t2-2.7-04",
+  "apdo": "2.7",
+  "stem": "Gestoría Duero, S.L. convence a un cliente de una gestoría competidora para que no renueve su contrato cuando venza, ofreciéndole mejores tarifas, sin engaño ni uso de secretos ni ánimo de expulsar al competidor del mercado. ¿Es desleal (art. 14 LCD)?",
+  "options": [
+   "Sí: toda inducción a dejar de contratar con un competidor es desleal.",
+   "Sí, porque supone inducir a infringir un deber contractual básico.",
+   "No: la inducción a la terminación regular solo es desleal si concurren circunstancias como engaño, secretos o intención de eliminar al competidor."
+  ],
+  "correct": 2,
+  "clave": "El art. 14 LCD distingue: es desleal inducir a infringir deberes contractuales básicos; pero la inducción a la terminación regular de un contrato solo es desleal si tiene por objeto difundir o explotar un secreto empresarial, va acompañada de engaño, busca eliminar a un competidor u otras circunstancias análogas. No renovar al vencimiento no infringe el contrato.",
+  "pagina": 62,
+  "cita": "La inducción a la terminación regular de un contrato, o el aprovechamiento en beneficio propio o ajeno de una infracción contractual ajena, solo es desleal cuando:"
+ },
+ {
+  "id": "m-t2-2.7-05",
+  "apdo": "2.7",
+  "stem": "Un supermercado vende un detergente por debajo de su precio de coste durante una campaña. ¿Cuándo será desleal esa venta según el art. 17 LCD?",
+  "options": [
+   "Siempre, porque toda venta bajo coste falsea la competencia.",
+   "Solo si induce a error sobre el nivel de precios del establecimiento, desacredita un producto ajeno o busca eliminar a competidores.",
+   "Solo si el supermercado tiene posición dominante en el mercado de detergentes."
+  ],
+  "correct": 1,
+  "clave": "La fijación de precios es libre y la venta a pérdida solo es desleal si puede inducir a error sobre el nivel de precios de otros productos del establecimiento, desacredita la imagen de un producto o establecimiento ajenos o forma parte de una estrategia para eliminar competidores. No se exige posición dominante.",
+  "pagina": 63,
+  "cita": "La fijación de precios es libre. La venta bajo coste solo es desleal si:"
+ },
+ {
+  "id": "m-t2-2.7-06",
+  "apdo": "2.7",
+  "stem": "Conservas Ría, S.L. vende casi toda su producción a una gran cadena de distribución, sin alternativa equivalente. Tras doce años de relación, la cadena le comunica por correo electrónico que deja de comprarle al día siguiente, sin que haya habido incumplimiento ni fuerza mayor. Según el art. 16 LCD:",
+  "options": [
+   "Es lícito, porque nadie está obligado a mantener una relación comercial indefinida.",
+   "Solo sería desleal si la cadena tuviera posición dominante en el mercado.",
+   "Es desleal la ruptura brusca sin un preaviso escrito y preciso de al menos 6 meses."
+  ],
+  "correct": 2,
+  "clave": "En el marco de la explotación de la dependencia económica (art. 16.2 y 16.3 LCD), es desleal la ruptura brusca de relaciones comerciales sin un preaviso escrito y preciso de al menos 6 meses, salvo incumplimiento grave o fuerza mayor. La posición dominante es concepto de la LDC, no requisito de este acto desleal.",
+  "pagina": 64,
+  "cita": "sin un preaviso escrito y preciso de al menos 6 meses, salvo incumplimiento grave o fuerza mayor"
+ },
+ {
+  "id": "m-t2-2.7-07",
+  "apdo": "2.7",
+  "stem": "Lácteos Prado, S.A. publica un anuncio en el que compara, con datos verificables, el precio por litro de su yogur natural con el del yogur natural de una marca competidora, a la que nombra. ¿Es lícita esa publicidad?",
+  "options": [
+   "No: la publicidad que menciona a un competidor identificado está prohibida.",
+   "Sí, si la comparación es objetiva y se refiere a características esenciales y verificables como el precio.",
+   "Solo si el competidor aludido presta antes su consentimiento por escrito."
+  ],
+  "correct": 1,
+  "clave": "La publicidad comparativa (art. 10 LCD) está permitida si compara bienes con la misma finalidad, de forma objetiva y sobre características esenciales, pertinentes, verificables y representativas (entre ellas, el precio), y no es engañosa, denigratoria ni confusoria. No requiere consentimiento del competidor.",
+  "pagina": 64,
+  "cita": "la comparación es objetiva y se refiere a características esenciales, pertinentes, verificables y representativas (entre ellas, el precio)"
+ },
+ {
+  "id": "m-t2-2.8-01",
+  "apdo": "2.8",
+  "stem": "Ópticas Sella, S.L. conoció en marzo de 2025 que un competidor, a quien identificó entonces, venía realizando actos de confusión. ¿De qué plazo dispone para ejercitar las acciones de competencia desleal (art. 35 LCD)?",
+  "options": [
+   "Un año desde que pudo ejercitarlas y conoció al autor, y en todo caso tres años desde que finalizó la conducta.",
+   "Cinco años desde que finalizó la conducta, sea cual sea el momento en que la conoció.",
+   "Dos años desde que pudo ejercitarlas, sin otro límite."
+  ],
+  "correct": 0,
+  "clave": "Las acciones de competencia desleal prescriben en un año desde que pudieron ejercitarse y el legitimado conoció a la persona que realizó el acto, y en todo caso a los tres años desde la finalización de la conducta. Los cinco años son de la acción de daños por infracción del Derecho de defensa de la competencia (art. 74 LDC).",
+  "pagina": 66,
+  "cita": "un año desde el momento en que pudieron ejercitarse y el legitimado tuvo conocimiento de la persona que realizó el acto"
+ },
+ {
+  "id": "m-t2-2.8-02",
+  "apdo": "2.8",
+  "stem": "Un fabricante ha difundido, sin saberlo, información engañosa sobre el producto de un competidor, creyéndola cierta tras un error ajeno y sin culpa por su parte. ¿Qué acción no podrá prosperar frente a él?",
+  "options": [
+   "La de cesación de la conducta.",
+   "La de rectificación de las informaciones engañosas.",
+   "La de resarcimiento de daños y perjuicios."
+  ],
+  "correct": 2,
+  "clave": "La acción de resarcimiento de daños y perjuicios (art. 32.1 LCD) exige dolo o culpa del agente. Las acciones 1.ª a 4.ª (declarativa, cesación, remoción y rectificación) no exigen culpa.",
+  "pagina": 65,
+  "cita": "De resarcimiento de daños y perjuicios, si ha intervenido dolo o culpa del agente. Las acciones 1.ª a 4.ª, en cambio, no exigen culpa."
+ },
+ {
+  "id": "m-t2-2.8-03",
+  "apdo": "2.8",
+  "stem": "Un comercial de Seguros Atalaya, S.A., en el ejercicio de sus funciones, difunde entre clientes afirmaciones denigratorias sobre una aseguradora competidora. ¿Frente a quién puede dirigirse la acción de competencia desleal (art. 34 LCD)?",
+  "options": [
+   "Únicamente frente al comercial, como autor material de la conducta.",
+   "Frente a Seguros Atalaya, porque si la realizan trabajadores en el ejercicio de sus funciones responde el principal.",
+   "Únicamente frente a la asociación profesional a la que pertenezca Seguros Atalaya."
+  ],
+  "correct": 1,
+  "clave": "La legitimación pasiva alcanza a quien realiza u ordena la conducta o coopera en ella; si la realizan trabajadores o colaboradores en el ejercicio de sus funciones, responde el principal (art. 34 LCD).",
+  "pagina": 66,
+  "cita": "si la realizan trabajadores o colaboradores en el ejercicio de sus funciones, responde el principal"
+ },
+ {
+  "id": "m-t2-2.9-01",
+  "apdo": "2.9",
+  "stem": "Juguetes Brisa, S.L. emite en horario infantil un anuncio que incita a los niños a comprar un juguete aprovechando su inexperiencia. Según el art. 3 de la Ley General de Publicidad, esa publicidad:",
+  "options": [
+   "Es ilícita, y por tanto también desleal conforme al art. 18 LCD.",
+   "Es lícita si el producto anunciado es apto para menores.",
+   "Solo es ilícita si contiene información falsa sobre el juguete."
+  ],
+  "correct": 0,
+  "clave": "El art. 3 LGP considera ilícita la publicidad dirigida a menores que les incite a la compra explotando su inexperiencia, con independencia de que la información sea veraz. El art. 18 LCD reputa desleal la publicidad ilícita.",
+  "pagina": 67,
+  "cita": "la dirigida a menores que les incite a la compra explotando su inexperiencia"
+ },
+ {
+  "id": "m-t2-2.9-02",
+  "apdo": "2.9",
+  "stem": "Una campaña publicitaria utiliza el cuerpo de la mujer como mero objeto. Además de los legitimados por la LCD, ¿quién puede ejercitar acciones frente a ella según el art. 6 LGP?",
+  "options": [
+   "Únicamente el Jurado de Autocontrol, cuyas resoluciones vinculan a todos los anunciantes.",
+   "El Ministerio de Igualdad, los organismos autonómicos, las asociaciones de defensa de la mujer y el Ministerio Fiscal.",
+   "Solo las empresas competidoras del anunciante perjudicadas por la campaña."
+  ],
+  "correct": 1,
+  "clave": "Frente a la publicidad que atenta contra la dignidad de la mujer están además legitimados el Ministerio de Igualdad, los organismos autonómicos, las asociaciones de defensa de la mujer y el Ministerio Fiscal (art. 6 LGP). Las resoluciones del Jurado de Autocontrol solo vinculan a los adheridos.",
+  "pagina": 67,
+  "cita": "Frente a la publicidad que atenta contra la dignidad de la mujer están además legitimados el Ministerio de Igualdad"
+ }
+]
