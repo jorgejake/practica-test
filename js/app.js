@@ -933,6 +933,8 @@ function paint(r, enter) {
   if (session) { session.just = false; session.leaving = false; }
   examJust = false;
   document.body.classList.toggle('is-run', !!r.run);
+  if (r.subject) document.documentElement.dataset.subject = r.subject;
+  else delete document.documentElement.dataset.subject;
   if (r.subject) $view.dataset.subject = r.subject;
   else delete $view.dataset.subject;
   // El panel de explicación es fijo: la página deja debajo el hueco justo para poder leerlo todo.

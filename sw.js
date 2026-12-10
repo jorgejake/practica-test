@@ -1,6 +1,6 @@
 // Guarda la app entera en el dispositivo para que funcione sin conexión.
 // VERSION la reescribe tools/build-data.mjs cuando cambia cualquier archivo.
-const VERSION = '72c2e2bdc7';
+const VERSION = 'ea8e5ed70c';
 const CACHE = `practica-${VERSION}`;
 const ASSETS = [
   './',

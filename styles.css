@@ -1,14 +1,22 @@
 /* Práctica · estilos
    Aspecto de app de iOS: fondo agrupado, tarjetas, listas con flecha, botones cápsula y el azul del sistema como único acento. */
 
+/* Colores de la luz del fondo, registrados para que el cambio de asignatura funda en vez de saltar. */
+@property --sa { syntax: '<color>'; inherits: true; initial-value: transparent; }
+@property --sb { syntax: '<color>'; inherits: true; initial-value: transparent; }
+@property --sc { syntax: '<color>'; inherits: true; initial-value: transparent; }
+
 :root {
   color-scheme: light dark;
   --bg: #eef1f7;
   --scene:
-    radial-gradient(120% 60% at 0% 0%, rgb(0 122 255 / 0.2), transparent 60%),
-    radial-gradient(90% 50% at 100% 28%, rgb(90 200 250 / 0.26), transparent 62%),
-    radial-gradient(110% 55% at 30% 100%, rgb(0 122 255 / 0.14), transparent 60%),
+    radial-gradient(120% 60% at 0% 0%, var(--sa), transparent 60%),
+    radial-gradient(90% 50% at 100% 28%, var(--sb), transparent 62%),
+    radial-gradient(110% 55% at 30% 100%, var(--sc), transparent 60%),
     #eef1f7;
+  --sa: rgb(0 122 255 / 0.2);
+  --sb: rgb(90 200 250 / 0.26);
+  --sc: rgb(0 122 255 / 0.14);
   --card: rgb(255 255 255 / 0.6);
   --raised: rgb(255 255 255 / 0.9);
   --sheet-bg: rgb(248 250 254 / 0.95);
@@ -60,10 +68,13 @@
   :root {
     --bg: #05070d;
     --scene:
-      radial-gradient(120% 60% at 0% 0%, rgb(10 132 255 / 0.34), transparent 60%),
-      radial-gradient(90% 50% at 100% 30%, rgb(64 200 224 / 0.2), transparent 62%),
-      radial-gradient(110% 55% at 30% 100%, rgb(10 90 200 / 0.26), transparent 60%),
+      radial-gradient(120% 60% at 0% 0%, var(--sa), transparent 60%),
+      radial-gradient(90% 50% at 100% 30%, var(--sb), transparent 62%),
+      radial-gradient(110% 55% at 30% 100%, var(--sc), transparent 60%),
       #05070d;
+    --sa: rgb(10 132 255 / 0.34);
+    --sb: rgb(64 200 224 / 0.2);
+    --sc: rgb(10 90 200 / 0.26);
     --card: rgb(255 255 255 / 0.085);
     --raised: rgb(96 100 114 / 0.7);
     --sheet-bg: rgb(26 29 38 / 0.95);
@@ -298,7 +309,7 @@ button.banner { width: 100%; border: 0; text-align: left; }
 /* Superficies translúcidas sobre un fondo con luz: desenfocan lo que tienen detrás,
    llevan un borde claro y un brillo en el canto superior. */
 
-body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: var(--scene); }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: var(--scene); transition: --sa 0.6s ease, --sb 0.6s ease, --sc 0.6s ease; }
 
 .card, .opt, .fb, .sheet, .nav-btn, .chip, .btn-tinted, #toast {
   border: 1px solid var(--glass-edge);
@@ -464,3 +475,23 @@ a.row, button.row { --lift: 1.012; }
 .field input { width: 100%; box-sizing: border-box; min-height: 2.75rem; padding: 0 0.875rem; border: 0; border-radius: 0.75rem; background: var(--fill); color: var(--label); font: inherit; font-size: 1.0625rem; }
 .field input:focus { outline: 2px solid var(--tint); outline-offset: 0; }
 .login .btn { margin-top: 0.25rem; }
+
+/* ---------- tono de cada asignatura ---------- */
+/* Civil se queda con el azul del sistema; las demás llevan su propio acento y la luz del fondo a juego.
+   En el inicio, cada tarjeta lleva su acento; dentro de una asignatura, toda la pantalla. */
+@media (prefers-color-scheme: light) {
+  [data-subject="procesal"] { --tint: #5856d6; --tint-press: #4644b0; --tint-text: #4a48c4; --tint-soft: rgb(88 86 214 / 0.12); }
+  [data-subject="pec"] { --tint: #0088a8; --tint-press: #006f8a; --tint-text: #00728e; --tint-soft: rgb(0 136 168 / 0.12); }
+  [data-subject="mercantil"] { --tint: #a34bd0; --tint-press: #8a3bb2; --tint-text: #8a3bb8; --tint-soft: rgb(163 75 208 / 0.12); }
+  :root[data-subject="procesal"] { --sa: rgb(88 86 214 / 0.2); --sb: rgb(150 140 250 / 0.24); --sc: rgb(88 86 214 / 0.14); }
+  :root[data-subject="pec"] { --sa: rgb(0 160 190 / 0.2); --sb: rgb(90 210 230 / 0.26); --sc: rgb(0 136 168 / 0.14); }
+  :root[data-subject="mercantil"] { --sa: rgb(163 75 208 / 0.18); --sb: rgb(240 120 200 / 0.18); --sc: rgb(140 70 220 / 0.14); }
+}
+@media (prefers-color-scheme: dark) {
+  [data-subject="procesal"] { --tint: #5e5ce6; --tint-press: #4b49c4; --tint-text: #9a98ff; --tint-soft: rgb(94 92 230 / 0.22); }
+  [data-subject="pec"] { --tint: #1ea8c8; --tint-press: #1890ad; --tint-text: #64d2ff; --tint-soft: rgb(30 168 200 / 0.22); }
+  [data-subject="mercantil"] { --tint: #b55ae6; --tint-press: #9d48cc; --tint-text: #d68cff; --tint-soft: rgb(181 90 230 / 0.22); }
+  :root[data-subject="procesal"] { --sa: rgb(94 92 230 / 0.34); --sb: rgb(150 120 240 / 0.2); --sc: rgb(60 50 180 / 0.26); }
+  :root[data-subject="pec"] { --sa: rgb(30 160 200 / 0.32); --sb: rgb(64 210 230 / 0.2); --sc: rgb(0 100 140 / 0.26); }
+  :root[data-subject="mercantil"] { --sa: rgb(181 90 230 / 0.3); --sb: rgb(240 100 190 / 0.14); --sc: rgb(110 50 190 / 0.26); }
+}
