@@ -72,5 +72,11 @@ for (let i = 0; i < lines.length; i++) {
     if (j >= lines.length || heading(lines[j])) break;
   }
 }
+// Notas que el extractor no recoge bien o que la fe de erratas obliga a matizar.
+const MANUAL = {
+  'S24 12': 'El objeto de la licencia será la patente y, si así lo negocian las partes, los conocimientos técnicos desarrollados. Salvo pacto, el licenciante debe poner a disposición del licenciatario el know-how necesario para una adecuada explotación (art. 84.1 LP); aquí la patente se explota sin esos conocimientos, que solo la hacen más eficiente, así que solo se incluyen si se pacta. Los secretos empresariales son transmisibles y licenciables (Ley 1/2019), pero no se incluyen necesariamente.',
+};
+MANUAL['S26 12'] = MANUAL['S24 12'];
+Object.assign(notes, MANUAL);
 writeFileSync('content/notas-mercantil.json', JSON.stringify(notes, null, 1));
 console.log(`${boxes} recuadros, ${paras} notas, ${Object.keys(notes).length} preguntas cubiertas`);

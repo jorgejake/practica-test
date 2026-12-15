@@ -494,12 +494,12 @@
   "apdo": "1.10",
   "stem": "Lucía Ferrer, accionista con el 15 % de Editorial Brisa, S.A., se entera de que la junta ha aprobado un aumento de capital en el que las nuevas acciones se desembolsarán compensando créditos que varios acreedores tienen contra la sociedad. Quiere ejercitar su derecho de suscripción preferente. ¿Puede hacerlo?",
   "options": [
-   "Sí, en el plazo mínimo de 14 días desde el anuncio de la oferta en el BORME.",
+   "Sí, en el plazo mínimo de un mes desde el anuncio de la oferta en el BORME.",
    "No, porque el derecho de preferencia no existe en los aumentos por compensación de créditos.",
    "Sí, pero solo si los administradores emiten un informe que justifique el interés social."
   ],
   "correct": 1,
-  "clave": "Arts. 304-308 LSC: el derecho de suscripción o asunción preferente solo existe en los aumentos con aportaciones dinerarias; no en los aumentos con aportaciones no dinerarias ni por compensación de créditos. Los 14 días son el plazo mínimo de ejercicio cuando el derecho existe, y el informe de los administradores sobre el interés social se exige para excluirlo.",
+  "clave": "Arts. 304-308 LSC: el derecho de suscripción o asunción preferente solo existe en los aumentos con aportaciones dinerarias; no en los aumentos con aportaciones no dinerarias ni por compensación de créditos. El mes desde el anuncio en el BORME es el plazo mínimo de ejercicio cuando el derecho existe (art. 305.2; 14 días en las cotizadas), y el informe de los administradores sobre el interés social se exige para excluirlo.",
   "pagina": 38,
   "cita": "No existe en los aumentos con aportaciones no dinerarias ni por compensación de créditos."
  },
@@ -1381,7 +1381,7 @@
    "Solo se presumiría realizada durante la relación si se hubiera solicitado en los 3 meses siguientes a su fin."
   ],
   "correct": 0,
-  "clave": "Art. 19.2 LP: se presume que una invención para la que se solicita patente en el año siguiente a la extinción de la relación se realizó durante esta. Los 3 meses son el plazo del trabajador para informar de la invención (art. 18), no el de la presunción.",
+  "clave": "Art. 19.2 LP: se presume que una invención para la que se solicita patente en el año siguiente a la extinción de la relación se realizó durante esta. Los 3 meses no son el plazo de la presunción: son los que tiene el empresario para decidir si asume la invención una vez informado (art. 18.2); el trabajador debe informar en un mes (art. 18.1).",
   "pagina": 86,
   "cita": "se presume que una invención para la que se solicita patente en el año siguiente a la extinción de la relación se realizó durante esta"
  },
