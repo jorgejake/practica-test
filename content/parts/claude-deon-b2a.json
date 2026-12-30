@@ -1,0 +1,407 @@
+[
+  {
+    "id": "d-b2a-7.1-01",
+    "apdo": "7.1",
+    "stem": "Laura tiene el título profesional de Abogado y está incorporada a su Colegio como no ejerciente. Se dedica a redactar contratos para empresas y quiere presentarse en su papel de carta como «abogada». ¿Puede hacerlo?",
+    "options": [
+      "Sí, porque el título profesional expedido por el Ministerio de Justicia basta para usar la denominación.",
+      "Sí, siempre que se limite al asesoramiento y no intervenga ante juzgados y tribunales.",
+      "No, porque la denominación corresponde en exclusiva a quienes estén incorporados a un Colegio como ejercientes.",
+      "No, salvo que la Junta de Gobierno de su Colegio la autorice expresamente a utilizarla."
+    ],
+    "correct": 2,
+    "clave": "Art. 4.2 EGAE: la denominación de abogada y abogado corresponde en exclusiva a quienes estén incorporados a un Colegio de la Abogacía como ejercientes. No basta el título (a), no depende del tipo de actividad (b) ni de una autorización de la Junta (d).",
+    "pagina": 48,
+    "cita": "Corresponde en exclusiva la denominación de abogada y abogado a quienes se encuentren incorporados a un Colegio de la Abogacía como ejercientes"
+  },
+  {
+    "id": "d-b2a-7.2-01",
+    "apdo": "7.2",
+    "stem": "La Junta de Gobierno del Colegio de la Abogacía de X deniega a Sergio su incorporación por una causa insubsanable. Sergio presenta entonces su solicitud en el Colegio de Y. ¿Qué ocurrirá?",
+    "options": [
+      "No podrá incorporarse, porque esa denegación impide incorporarse a otro Colegio y se comunica al CGAE para su traslado a todos.",
+      "El Colegio de Y deberá admitirle, porque los Colegios no pueden denegar el ingreso por causas apreciadas por otro Colegio.",
+      "Podrá incorporarse al Colegio de Y, porque la denegación solo produce efectos en el ámbito territorial del Colegio de X.",
+      "Solo podrá incorporarse si el Consejo General de la Abogacía Española revoca antes la resolución del Colegio de X."
+    ],
+    "correct": 0,
+    "clave": "Las solicitudes las resuelve la Junta de Gobierno por resolución motivada y recurrible. La denegación por causa insubsanable (o no subsanada) impide incorporarse a otro Colegio y se comunica al CGAE para su traslado a todos los Colegios. No tiene efecto meramente territorial (c) ni el otro Colegio está obligado a admitirle (b).",
+    "pagina": 49,
+    "cita": "La denegación por causa insubsanable (o no subsanada) impide incorporarse a otro Colegio; se comunica al CGAE"
+  },
+  {
+    "id": "d-b2a-7.3-01",
+    "apdo": "7.3",
+    "stem": "Rocío, abogada colegiada en Madrid, interviene en un juicio en Sevilla y durante la vista comete una posible infracción deontológica. ¿Qué Colegio será competente para el expediente disciplinario?",
+    "options": [
+      "El Colegio de Madrid, porque es el de su colegiación y el único que ejerce potestad disciplinaria sobre ella.",
+      "El Consejo General de la Abogacía Española, porque la infracción se cometió fuera del ámbito de su Colegio.",
+      "El Colegio de Sevilla, aunque la sanción que imponga solo surtirá efectos en el ámbito de ese Colegio.",
+      "El Colegio de Sevilla, y la sanción que imponga surtirá efectos en todos los Colegios de España."
+    ],
+    "correct": 3,
+    "clave": "Art. 14.3 EGAE: en las actuaciones en el ámbito de otro Colegio, el abogado queda sujeto a sus normas y régimen disciplinario; ese Colegio es competente para el expediente (art. 120 EGAE) y la sanción surte efectos en todos los Colegios de España (art. 134.2 EGAE). No es el de origen (a) ni el CGAE (b), y la sanción no es territorial (c).",
+    "pagina": 49,
+    "cita": "Ese Colegio protegerá su libertad e independencia y será competente para los expedientes disciplinarios"
+  },
+  {
+    "id": "d-b2a-7.3-02",
+    "apdo": "7.3",
+    "stem": "Andrés tiene su despacho principal en Zaragoza y otro secundario en Huesca, y quiere llevar asuntos en toda España. ¿Dónde debe colegiarse?",
+    "options": [
+      "En Zaragoza y en Huesca, porque tiene que estar colegiado en cada lugar en el que tenga abierto despacho.",
+      "Solo en Zaragoza, porque basta incorporarse al Colegio del domicilio profesional único o principal para ejercer en todo el Estado.",
+      "En el Colegio que elija libremente, siempre que comunique a los demás Colegios cada actuación en su territorio.",
+      "En Zaragoza, y además deberá habilitarse en cada Colegio en cuyo territorio vaya a intervenir."
+    ],
+    "correct": 1,
+    "clave": "Colegiación única (Ley 2/1974; art. 7.1 EGAE): basta incorporarse a un solo Colegio, el del domicilio profesional único o principal, para ejercer en todo el Estado. No se exige colegiación múltiple (a) y el art. 14.2 EGAE prohíbe exigir comunicación o habilitación (c, d).",
+    "pagina": 49,
+    "cita": "basta incorporarse a un solo Colegio, el del domicilio profesional único o principal, para ejercer en todo el Estado"
+  },
+  {
+    "id": "d-b2a-7.4-01",
+    "apdo": "7.4",
+    "stem": "El abogado Gonzalo incurre en una causa de incompatibilidad, cesa en la abogacía, pero deja pasar el plazo sin formalizar su baja como ejerciente. ¿Qué puede hacer la Junta de Gobierno de su Colegio?",
+    "options": [
+      "Nada, porque la baja como ejerciente es un acto voluntario que solo puede solicitar el propio colegiado.",
+      "Darle de baja definitiva como colegiado, sin necesidad de expediente, al haberse incumplido el plazo de treinta días.",
+      "Suspenderle cautelarmente, pasando automáticamente a no ejerciente, e incoar un expediente disciplinario.",
+      "Requerirle para que lo comunique a los órganos jurisdiccionales ante los que tenga asuntos en trámite."
+    ],
+    "correct": 2,
+    "clave": "Quien incurra en incompatibilidad debe cesar de inmediato en una de las actividades; si cesa en la abogacía, formalizará su baja como ejerciente en el plazo máximo de quince días ante la Junta de Gobierno. Si no lo hace, la Junta podrá suspenderle cautelarmente (pasa automáticamente a no ejerciente) e incoar expediente disciplinario. El plazo no es de treinta días (b).",
+    "pagina": 50,
+    "cita": "Junta podrá suspenderle cautelarmente, pasando automáticamente a no ejerciente, e incoar expediente disciplinario."
+  },
+  {
+    "id": "d-b2a-7.4-02",
+    "apdo": "7.4",
+    "stem": "Según el art. 2.5 de la Ley de Colegios Profesionales, que respeta el art. 18 EGAE, ¿qué norma puede establecer restricciones al ejercicio conjunto de la abogacía con otras profesiones?",
+    "options": [
+      "Solo una norma con rango de ley.",
+      "El Estatuto General de la Abogacía, por sí solo.",
+      "El Código Deontológico aprobado por el CGAE.",
+      "Los estatutos particulares de cada Colegio."
+    ],
+    "correct": 0,
+    "clave": "Las incompatibilidades del art. 18 EGAE respetan la reserva de ley del art. 2.5 LCP: las restricciones al ejercicio conjunto de profesiones solo pueden establecerse por ley. Por eso sigue vigente, por ejemplo, la incompatibilidad del auditor (Ley 22/2015). El EGAE (real decreto), el CDAE o los estatutos colegiales no bastan.",
+    "pagina": 50,
+    "cita": "las restricciones al ejercicio conjunto de profesiones solo pueden establecerse por ley"
+  },
+  {
+    "id": "d-b2a-7.4-03",
+    "apdo": "7.4",
+    "stem": "Inés, abogada, y Tomás, procurador, constituyen una sociedad profesional que presta a la vez servicios de abogacía y de procura. Tomás, que también tiene el título de Abogado, quiere asumir además la defensa en algunos asuntos de la sociedad. ¿Puede hacerlo?",
+    "options": [
+      "Sí, porque desde la Ley 15/2021 cualquier socio de una sociedad mixta puede ejercer las dos profesiones.",
+      "Sí, siempre que en ese asunto asuma la defensa y la representación de una misma parte.",
+      "No, porque una sociedad profesional no puede prestar a la vez servicios de abogacía y de procura.",
+      "No, porque la sociedad puede ser mixta, pero cada socio ejerce solo su profesión y la incompatibilidad personal se mantiene."
+    ],
+    "correct": 3,
+    "clave": "El art. 23.3 LEC declara incompatible el ejercicio simultáneo de abogacía y procura. La Ley 15/2021 permite que una sociedad profesional preste ambos servicios (DA 8.ª Ley 2/2007), por lo que (c) es falsa, pero cada socio ejerce solo su profesión (a falsa); no hay excepción por representar y defender a la misma parte (b).",
+    "pagina": 50,
+    "cita": "pero cada socio ejerce solo su profesión: la incompatibilidad del ejercicio simultáneo por una misma persona se mantiene"
+  },
+  {
+    "id": "d-b2a-7.5-01",
+    "apdo": "7.5",
+    "stem": "El despacho de la abogada Begoña se anuncia en redes sociales con el lema «Reclamaciones sin coste alguno para usted», aunque después cobra honorarios a todos sus clientes. ¿Es correcta esta conducta?",
+    "options": [
+      "Sí, porque la publicidad de los abogados es libre y el lema no incita directamente al pleito.",
+      "No, porque ofrecer servicios aparentemente gratuitos que confunden a los consumidores es contrario a la lealtad profesional.",
+      "No, porque los abogados no pueden anunciarse en redes sociales, sino solo en guías y directorios profesionales.",
+      "Sí, siempre que la Junta de Gobierno de su Colegio haya autorizado previamente el contenido del anuncio."
+    ],
+    "correct": 1,
+    "clave": "La publicidad es libre (art. 19 EGAE, art. 6 CDAE), pero el art. 7.3 CDAE considera contraria a la lealtad profesional la oferta de servicios aparentemente gratuitos que confundan a los consumidores. No hay prohibición de medio (c) ni autorización previa del Colegio (d).",
+    "pagina": 51,
+    "cita": "la utilización de terceros como medio para eludir las obligaciones deontológicas y la oferta de servicios aparentemente gratuitos que confundan a los consumidores"
+  },
+  {
+    "id": "d-b2a-7.5-02",
+    "apdo": "7.5",
+    "stem": "El abogado Víctor paga a una gestoría una cantidad por cada cliente que le deriva, pero no informa de ello a esos clientes. ¿Es correcta su actuación según el Código Deontológico vigente?",
+    "options": [
+      "Sí, porque el art. 18 CDAE permite pagar comisiones a terceros sin más requisitos desde el código de 2019.",
+      "Sí, siempre que la comisión no supere el diez por ciento de los honorarios de cada asunto.",
+      "No, porque solo puede pagar compensaciones por enviarle clientes si informa al cliente de esa circunstancia.",
+      "No, porque un abogado nunca puede pagar comisiones a terceros por haberle enviado clientes."
+    ],
+    "correct": 2,
+    "clave": "Art. 18 CDAE (2019): no se podrá pagar, exigir ni aceptar comisiones ni otra compensación a terceros por enviar o recomendar clientes, salvo que se informe al cliente. Sin esa información la conducta es incorrecta. La prohibición absoluta (d) era la regla del código anterior; no hay límite del 10 % (b).",
+    "pagina": 51,
+    "cita": "ningún otro tipo de compensación a terceros por haberle enviado un cliente o recomendado a posibles clientes futuros, salvo que se informe al cliente de esta circunstancia"
+  },
+  {
+    "id": "d-b2a-7.5-03",
+    "apdo": "7.5",
+    "stem": "¿Cuál es el régimen de la publicidad de los servicios de abogacía según el EGAE y el CDAE?",
+    "options": [
+      "Es libre, con pleno respeto a la legislación de publicidad, competencia y competencia desleal, al EGAE y a los códigos.",
+      "Requiere autorización previa del Colegio, que controla que el contenido sea objetivo, veraz y digno.",
+      "Es libre, sin otros límites que los de la legislación general de publicidad aplicable a cualquier empresa.",
+      "Está prohibida, salvo la inclusión de los datos del despacho en guías y directorios colegiales."
+    ],
+    "correct": 0,
+    "clave": "La publicidad es libre (art. 19 EGAE y art. 6 CDAE) con pleno respeto a la legislación de publicidad, defensa de la competencia y competencia desleal, al EGAE y a los códigos; el art. 20 EGAE añade límites deontológicos (independencia, dignidad, secreto…), por lo que (c) se queda corta. No hay autorización previa (b) ni prohibición (d).",
+    "pagina": 50,
+    "cita": "Publicidad libre (art. 19 EGAE y art. 6 CDAE), con pleno respeto a la legislación de publicidad"
+  },
+  {
+    "id": "d-b2a-7.6-01",
+    "apdo": "7.6",
+    "stem": "Pablo y Elena, abogados, son cada uno titular de su propio despacho, pero comparten local y emiten sus minutas bajo la denominación común «P&E Abogados». ¿Cómo se califica su forma de ejercicio?",
+    "options": [
+      "Ejercicio individual, porque compartir locales y medios no hace perder la condición de titular de un despacho.",
+      "Colaboración profesional, porque cada uno actúa por sustitución o delegación del despacho del otro.",
+      "Sociedad profesional, constituida automáticamente por el uso de la denominación común.",
+      "Se presume ejercicio colectivo, porque actúan públicamente bajo una denominación común y emiten minutas con ella."
+    ],
+    "correct": 3,
+    "clave": "Arts. 40 y 42 EGAE: se presume ejercicio colectivo cuando los abogados actúan públicamente bajo denominación común o emiten documentos, facturas o minutas con ella. Compartir local solo mantiene el ejercicio individual si no hay identificación conjunta ante los clientes (a). La sociedad profesional exige inscripción constitutiva (c).",
+    "pagina": 52,
+    "cita": "se presume ejercicio colectivo cuando los abogados actúan públicamente bajo una denominación común o emiten documentos, facturas o minutas con ella"
+  },
+  {
+    "id": "d-b2a-7.6-02",
+    "apdo": "7.6",
+    "stem": "Carmen colabora por cuenta propia con el despacho de Jaime mediante un pacto escrito. Jaime le encarga un asunto y le indica que no necesita saber quién es el cliente. ¿Es correcto?",
+    "options": [
+      "Sí, porque en la colaboración profesional el cliente lo es del despacho y el colaborador actúa bajo sus instrucciones.",
+      "No, porque la colaboradora debe conocer la identidad del cliente y cumplir con él todos sus deberes.",
+      "Sí, siempre que Carmen haga constar en sus escritos que actúa por sustitución del despacho de Jaime.",
+      "No, porque la colaboración profesional solo es válida si se ha comunicado previamente a la Junta de Gobierno."
+    ],
+    "correct": 1,
+    "clave": "Art. 36 EGAE: la colaboración profesional se pacta por escrito; el colaborador actúa con plena independencia y libertad, debe conocer la identidad del cliente y cumplir con él todos sus deberes, y hará constar que actúa por sustitución o delegación. Hacerlo constar (c) no suple conocer al cliente; no se exige comunicación a la Junta (d).",
+    "pagina": 51,
+    "cita": "El colaborador actúa con plena independencia y libertad, debe conocer la identidad del cliente y cumplir con él todos sus deberes"
+  },
+  {
+    "id": "d-b2a-7.6-03",
+    "apdo": "7.6",
+    "stem": "Tres abogados constituyen una sociedad profesional que adopta la forma de sociedad civil. ¿Qué inscripción necesita según el art. 8 de la Ley de Sociedades Profesionales?",
+    "options": [
+      "Inscripción constitutiva en el Registro Mercantil y en el Registro de Sociedades Profesionales del Colegio de su domicilio social.",
+      "Solo la inscripción en el Registro de Sociedades Profesionales del Colegio, al no tratarse de una sociedad mercantil.",
+      "Ninguna, porque las sociedades civiles no tienen acceso al Registro Mercantil ni necesitan registro colegial.",
+      "Inscripción declarativa en el Registro Mercantil, que puede hacerse después de iniciar la actividad."
+    ],
+    "correct": 0,
+    "clave": "Art. 8 LSP: inscripción constitutiva en el Registro Mercantil (incluso las sociedades civiles) y en el Registro de Sociedades Profesionales del Colegio de su domicilio social. La forma civil no excluye el Registro Mercantil (b, c) y la inscripción no es meramente declarativa (d).",
+    "pagina": 52,
+    "cita": "inscripción constitutiva en el Registro Mercantil (incluso sociedades civiles) y en el Registro de Sociedades Profesionales del Colegio de su domicilio social"
+  },
+  {
+    "id": "d-b2a-8.1-01",
+    "apdo": "8.1",
+    "stem": "¿Cuáles son los principios fundamentales del ejercicio de la Abogacía?",
+    "options": [
+      "Honradez, probidad, rectitud, lealtad, diligencia y veracidad.",
+      "Independencia, imparcialidad, legalidad y buena fe procesal.",
+      "Independencia, libertad, dignidad e integridad, y secreto profesional.",
+      "Libertad de defensa, igualdad de armas, contradicción y publicidad."
+    ],
+    "correct": 2,
+    "clave": "Los principios fundamentales son independencia, libertad, dignidad e integridad y respeto del secreto profesional. Honradez, probidad, rectitud, lealtad, diligencia y veracidad (a) son virtudes que derivan de ellos. La imparcialidad (b) es propia del juez.",
+    "pagina": 54,
+    "cita": "Principios fundamentales: independencia, libertad, dignidad e integridad, y respeto del secreto profesional."
+  },
+  {
+    "id": "d-b2a-8.2-01",
+    "apdo": "8.2",
+    "stem": "La letrada Nuria advierte que, por las presiones de un importante cliente empresarial, ya no puede actuar con total independencia en un pleito que tiene en curso. ¿Qué debe hacer según el art. 2 CDAE?",
+    "options": [
+      "Seguir las instrucciones del cliente, porque la estrategia de la defensa corresponde a quien hace el encargo.",
+      "Pedir autorización a la Junta de Gobierno de su Colegio para poder continuar en la defensa.",
+      "Comunicarlo al juzgado y continuar en el asunto hasta que se dicte sentencia.",
+      "Cesar en el asunto, evitando en todo caso la indefensión del cliente."
+    ],
+    "correct": 3,
+    "clave": "Art. 2 CDAE: la independencia permite rechazar instrucciones contrarias al propio criterio y obliga a cesar cuando no se pueda actuar con total independencia, evitando en todo caso la indefensión del cliente. La forma y estrategia de la defensa son competencia del abogado (a); no hace falta autorización colegial (b).",
+    "pagina": 54,
+    "cita": "obliga a cesar cuando no se pueda actuar con total independencia, evitando en todo caso la indefensión del cliente"
+  },
+  {
+    "id": "d-b2a-8.3-01",
+    "apdo": "8.3",
+    "stem": "En un recurso de apelación, el letrado Óscar critica con dureza la sentencia de instancia, calificando su motivación de incoherente y contraria a la prueba practicada, sin referirse en ningún momento a la persona de la jueza. ¿Es correcta su conducta?",
+    "options": [
+      "No, porque cualquier crítica a una resolución judicial atenta contra la dignidad del órgano que la dictó.",
+      "Sí, porque se permite criticar las resoluciones y el ejercicio de la función jurisdiccional si la crítica no afecta a las personas.",
+      "Sí, pero solo porque la crítica se hace por escrito; formulada oralmente en una vista no estaría amparada.",
+      "No, y al tratarse de una crítica a un órgano judicial la vía penal es preferente a la disciplinaria."
+    ],
+    "correct": 1,
+    "clave": "La libertad de expresión del abogado se valora en su contexto forense: puede criticar las resoluciones y el ejercicio de las funciones jurisdiccionales siempre que la crítica no afecte a las personas. El límite es el insulto o la descalificación ad hominem gratuitos (art. 3.3 CDAE). Ampara lo oral y lo escrito (art. 17 LODD) y la vía disciplinaria es preferente a la penal salvo delito (d).",
+    "pagina": 55,
+    "cita": "se permite criticar las resoluciones y el ejercicio de las funciones jurisdiccionales o de defensa, siempre que la crítica no afecte a las personas"
+  },
+  {
+    "id": "d-b2a-8.4-01",
+    "apdo": "8.4",
+    "stem": "El letrado Hugo remite al abogado de la parte contraria una carta con una oferta de pago, haciendo constar expresamente que actúa con mandato representativo de su cliente. Fracasada la negociación, ¿puede el abogado contrario aportar esa carta al juicio?",
+    "options": [
+      "Sí, porque el secreto no alcanza a las comunicaciones en que el abogado interviene con mandato representativo y así lo hace constar.",
+      "No, porque todas las comunicaciones entre abogados están amparadas por el secreto profesional sin excepción.",
+      "Solo si lo autoriza la Junta de Gobierno del Colegio, por tratarse de correspondencia entre letrados.",
+      "Solo si el cliente de Hugo presta su consentimiento expreso a la aportación."
+    ],
+    "correct": 0,
+    "clave": "Art. 22.1 y 23 EGAE, art. 16.3 LODD, art. 5.3 CDAE: el secreto no ampara las comunicaciones, escritos y documentos en que el abogado intervenga con mandato representativo del cliente y así lo haga constar expresamente. Por eso (b) es demasiado absoluta y no hace falta autorización de la Junta (c) ni del cliente (d).",
+    "pagina": 56,
+    "cita": "No ampara las actuaciones distintas de las propias del ejercicio profesional ni, en especial, las comunicaciones, escritos y documentos en que intervenga con mandato representativo"
+  },
+  {
+    "id": "d-b2a-8.4-02",
+    "apdo": "8.4",
+    "stem": "Javier, sin que lo sepa su abogada Clara, graba con el móvil una reunión de negociación en la que interviene el abogado de la parte contraria, y entrega la grabación a Clara para que la aporte al juicio. ¿Puede Clara aportarla?",
+    "options": [
+      "Sí, porque la regla sobre grabaciones solo vincula a los abogados, no a los clientes que graban por su cuenta.",
+      "Sí, porque fue el cliente quien grabó y Clara no tuvo conocimiento previo de la grabación.",
+      "No, porque también están amparadas por el secreto las grabaciones del cliente en que interviene el abogado contrario.",
+      "No, salvo que el propio Javier autorice expresamente por escrito su aportación al procedimiento."
+    ],
+    "correct": 2,
+    "clave": "Las conversaciones en que intervienen abogados solo pueden grabarse con previa advertencia y conformidad de todos (art. 22.3 EGAE, art. 5.4 CDAE), y también están amparadas por el secreto las grabaciones hechas por el cliente sin conocimiento de su abogado en que intervenga el abogado contrario. La autorización del propio cliente no basta (d).",
+    "pagina": 56,
+    "cita": "También están amparadas las grabaciones hechas por el cliente sin conocimiento de su abogado de conversaciones en que intervenga el abogado contrario"
+  },
+  {
+    "id": "d-b2a-8.4-03",
+    "apdo": "8.4",
+    "stem": "Ramiro, antiguo cliente de la letrada Elisa, la autoriza expresamente a revelar en un procedimiento determinados hechos que solo le afectan a él y que ella conoció por su actuación profesional. ¿Puede Elisa revelarlos?",
+    "options": [
+      "No, porque el secreto profesional es absoluto y no puede ser dispensado por nadie.",
+      "Sí, pero solo si además lo autoriza la Junta de Gobierno de su Colegio.",
+      "No, porque al haber finalizado la relación profesional el cliente ya no puede disponer del secreto.",
+      "Sí, queda relevada respecto de lo que solo afecte al cliente, interpretando la autorización de forma estricta."
+    ],
+    "correct": 3,
+    "clave": "Art. 22.6 EGAE: el abogado queda relevado del secreto sobre lo que solo afecte al cliente si este lo autoriza expresamente; la excepción se interpreta de forma estricta. No hace falta autorización colegial (b), que se reserva a la causa grave, y el secreto no es absoluto (a).",
+    "pagina": 57,
+    "cita": "Se queda relevado sobre lo que solo afecte al cliente si este lo autoriza expresamente"
+  },
+  {
+    "id": "d-b2a-8.4-04",
+    "apdo": "8.4",
+    "stem": "Lorena es asociada en un despacho colectivo y no interviene en un asunto que lleva su compañera, pero conoce por una conversación en el despacho información confidencial del cliente. ¿Está obligada por el secreto profesional respecto de esa información?",
+    "options": [
+      "No, porque el secreto solo vincula al abogado que tiene encomendado el asunto.",
+      "Sí, porque en un despacho colectivo el secreto vincula a todos sus miembros.",
+      "No, salvo que haya firmado con el despacho un pacto expreso de confidencialidad.",
+      "Sí, pero solo mientras el asunto siga en trámite y su compañera lo lleve."
+    ],
+    "correct": 1,
+    "clave": "Art. 22.4 EGAE y arts. 5.6 y 5.7 CDAE: en un despacho colectivo el secreto vincula a todos sus miembros, y el abogado debe hacerlo respetar a colaboradores, asociados y personal. No depende de un pacto (c) y no tiene límite temporal (d).",
+    "pagina": 56,
+    "cita": "En un despacho colectivo, el secreto vincula a todos sus miembros; el abogado debe hacerlo respetar a colaboradores, asociados y personal"
+  },
+  {
+    "id": "d-b2a-8.4-05",
+    "apdo": "8.4",
+    "stem": "Paula consulta al abogado Diego sobre su posible divorcio y le cuenta su situación económica. Una semana después, el marido de Paula pide a Diego que le represente en ese mismo divorcio. ¿Qué debe hacer Diego?",
+    "options": [
+      "No aceptar el encargo, porque mantuvo con la parte adversa una consulta sobre el mismo asunto que afecta al secreto.",
+      "Aceptarlo, porque Paula no llegó a encargarle el asunto ni a firmar una hoja de encargo.",
+      "Aceptarlo, siempre que se comprometa a no utilizar la información recibida de Paula.",
+      "Aceptarlo solo si Paula, informada, no se opone expresamente en un plazo razonable."
+    ],
+    "correct": 0,
+    "clave": "Art. 5.11 CDAE: no se aceptará un encargo si se mantuvo con la parte adversa una entrevista para una consulta sobre el mismo asunto que afecte al secreto. Es irrelevante que no llegara a haber encargo (b) y no basta el compromiso de no usar la información (c) ni la falta de oposición (d).",
+    "pagina": 57,
+    "cita": "No se aceptará un encargo si se mantuvo con la parte adversa una entrevista para una consulta sobre el mismo asunto que afecte al secreto"
+  },
+  {
+    "id": "d-b2a-8.4-06",
+    "apdo": "8.4",
+    "stem": "El letrado Marcos recibe un correo electrónico del abogado de la parte contraria con una propuesta de acuerdo y, sin consultarle, se lo reenvía tal cual a su cliente. ¿Es correcta su actuación?",
+    "options": [
+      "Sí, porque el cliente tiene derecho a conocer íntegramente todas las propuestas que se le hacen.",
+      "Sí, porque el secreto solo impide aportar esos correos a los Tribunales, no facilitarlos al cliente.",
+      "No, porque no puede reenviar correos de otros abogados sin su consentimiento expreso.",
+      "No, salvo que el correo se reenvíe cifrado y con aviso de confidencialidad."
+    ],
+    "correct": 2,
+    "clave": "Art. 21 CDAE: en las comunicaciones electrónicas no se reenvían correos o mensajes de otros abogados sin su consentimiento expreso. Además, el abogado no puede aportar a los Tribunales ni facilitar a su cliente las comunicaciones con el abogado contrario sin su autorización (art. 23 EGAE, art. 5.3 CDAE), por lo que (b) es falsa.",
+    "pagina": 57,
+    "cita": "no reenviar correos o mensajes de otros abogados sin su consentimiento expreso"
+  },
+  {
+    "id": "d-b2a-8.4-07",
+    "apdo": "8.4",
+    "stem": "Un antiguo cliente demanda al abogado Ramón por responsabilidad civil profesional. Para defenderse, Ramón quiere utilizar información que conoció durante el encargo. ¿Puede hacerlo?",
+    "options": [
+      "No, porque el secreto permanece tras cesar en el servicio al cliente, sin excepción alguna.",
+      "Solo si obtiene previamente la autorización de la Junta de Gobierno por causa grave.",
+      "Sí, y puede aportar también sin restricción las cartas cruzadas con el abogado contrario.",
+      "Sí, el art. 5.9 CDAE permite usarla para su propia defensa, salvo la correspondencia entre abogados."
+    ],
+    "correct": 3,
+    "clave": "Entre las excepciones al secreto, el art. 5.9 CDAE permite su uso en una información previa, un expediente disciplinario o para la propia defensa en una reclamación de responsabilidad penal, civil o deontológica, salvo la correspondencia entre abogados (c falsa). No requiere autorización de la Junta (b), reservada a la causa grave.",
+    "pagina": 57,
+    "cita": "Uso en el marco de una información previa, un expediente disciplinario o para la propia defensa en una reclamación de responsabilidad penal, civil o deontológica"
+  },
+  {
+    "id": "d-b2a-8.5-01",
+    "apdo": "8.5",
+    "stem": "Lucía se incorpora como abogada interna a la asesoría jurídica de una empresa industrial. ¿En qué régimen presta sus servicios según el art. 39 EGAE?",
+    "options": [
+      "En la relación laboral especial del RD 1331/2006, propia de los abogados que trabajan en despachos.",
+      "En relación laboral común, con contrato escrito que respete su libertad, independencia y secreto y exprese si es en exclusividad.",
+      "En un arrendamiento de servicios mercantil, porque la abogacía es incompatible con el trabajo por cuenta ajena.",
+      "En relación laboral común, pero sin quedar sujeta a los principios deontológicos de la profesión."
+    ],
+    "correct": 1,
+    "clave": "Art. 39 EGAE: el abogado de empresa ejerce en relación laboral común (Estatuto de los Trabajadores), con contrato escrito que respete la libertad, independencia y secreto profesional, y exprese si es en exclusividad; se le aplican los principios fundamentales de la profesión (d falsa). El RD 1331/2006 (a) es para despachos.",
+    "pagina": 58,
+    "cita": "Art. 39 EGAE: ejercicio en relación laboral común, con contrato escrito que respete la libertad, independencia y secreto profesional, y exprese si es en exclusividad."
+  },
+  {
+    "id": "d-b2a-8.6-01",
+    "apdo": "8.6",
+    "stem": "Un juzgado acuerda el registro del despacho de la abogada Silvia en una investigación penal. Silvia quiere que alguien vele por el secreto profesional durante el registro. ¿Qué prevé el art. 24 EGAE?",
+    "options": [
+      "Que el Decano del Colegio, o quien le sustituya o designe, asista al registro a petición de la interesada.",
+      "Que el Presidente del Consejo General de la Abogacía Española asista a todos los registros de despachos.",
+      "Que el Decano asista al registro, pero solo si el juez lo acuerda de oficio en la resolución que lo ordena.",
+      "Que el Ministerio Fiscal asista de oficio para garantizar que el registro se limita al ilícito investigado."
+    ],
+    "correct": 0,
+    "clave": "Art. 24 EGAE: los Decanos (o quienes les sustituyan o designen) asistirán, a petición del interesado, a los registros en el despacho de un abogado y a la revisión de documentos y archivos intervenidos, velando por el secreto y por que se limiten al ilícito que los motivó. No es el CGAE (b) ni depende del juez (c).",
+    "pagina": 59,
+    "cita": "los Decanos (o quienes les sustituyan o designen) asistirán, a petición del interesado, a los registros en el despacho de un abogado"
+  },
+  {
+    "id": "d-b2a-8.6-02",
+    "apdo": "8.6",
+    "stem": "Durante una vista, el magistrado se dirige reiteradamente a la letrada Amparo en tono despectivo y sin la consideración debida a su función. ¿Qué puede hacer Amparo según el art. 58.2 EGAE?",
+    "options": [
+      "Nada, porque el art. 58.2 EGAE solo ampara al abogado cuando se coarta su libertad o independencia.",
+      "Formular una queja directamente ante el Consejo General de la Abogacía Española, que adoptará las medidas oportunas.",
+      "Hacerlo constar ante el propio juzgado y dar cuenta a la Junta de Gobierno, que si estima fundada la queja adoptará medidas activas.",
+      "Solicitar la suspensión de la vista hasta que el superior jerárquico del magistrado resuelva su protesta."
+    ],
+    "correct": 2,
+    "clave": "Art. 58.2 EGAE: si el abogado considera que la autoridad, juez o tribunal coarta su independencia o libertad o no guarda la consideración debida a su función, podrá hacerlo constar ante el propio juzgado o tribunal y dar cuenta a la Junta de Gobierno, que si estimare fundada la queja adoptará medidas activas de amparo. No es el CGAE (b) ni hay protesta ante superior jerárquico con suspensión (d).",
+    "pagina": 59,
+    "cita": "o que no guarda la consideración debida a su función, podrá hacerlo constar ante el propio juzgado o tribunal y dar cuenta a la Junta de Gobierno"
+  },
+  {
+    "id": "d-b2a-8.6-03",
+    "apdo": "8.6",
+    "stem": "Según el art. 542.2 LOPJ, ¿quién debe amparar a los abogados en su libertad de expresión y defensa en su actuación ante los juzgados y tribunales?",
+    "options": [
+      "El Consejo General de la Abogacía Española.",
+      "El Consejo General del Poder Judicial.",
+      "El Ministerio de Justicia, a instancia del Colegio.",
+      "Los propios juzgados y tribunales."
+    ],
+    "correct": 3,
+    "clave": "Art. 542.2 LOPJ: ante los juzgados y tribunales los abogados son libres e independientes y serán amparados por aquellos (los propios juzgados y tribunales) en su libertad de expresión y defensa. El amparo colegial (Junta de Gobierno, art. 58.2 EGAE) es complementario; no corresponde al CGAE, al CGPJ ni al Ministerio.",
+    "pagina": 58,
+    "cita": "Art. 542.2 y 3 LOPJ (amparo de la libertad de expresión y defensa por los juzgados y tribunales; secreto)."
+  }
+]

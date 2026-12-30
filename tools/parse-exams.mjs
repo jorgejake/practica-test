@@ -6,10 +6,30 @@ import { dirname, join } from 'node:path';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
+// Deontología F26-B 2: el original rotula las opciones «a, c, d, d′». Se pasan a a-b-c-d y se quita la nota.
+function fixDeon(t) {
+  const out = t.replace(/\r\n/g, '\n')
+    .replace(/Nota sobre el original\. En la pregunta 2 del original[^\n]*\n[^\n]*«d′»\.\n/, '')
+    .replace(/(\nc\)\n(?:\.\n)*Moral son aquellas normas[\s\S]*?\n)d\)(\n(?:\.\n)*La moral no aspira[\s\S]*?\n)d′\)/, (m, a, b) => a.replace('\nc)', '\nb)') + 'c)' + b + 'd)')
+    .replaceAll('2 d′', '2 d');
+  if (out.includes('d′)')) throw new Error('fixDeon: no se pudo normalizar F26-B 2');
+  return out;
+}
+
+// MASC: el módulo 1 numera 2.1-2.3 y 3-6 igual que otros módulos; en la app llevan delante «M1·».
+// Los rangos («3.3 a 3.6») se quedan con el primero.
+function mapMasc(apdo, mod) {
+  const toks = apdo.split(/ [·/] /).map((t) => t.split(' a ')[0]);
+  return toks.map((t) => (mod === 1 && /^(?:2\.\d|[3-6])$/.test(t) ? 'M1·' + t : t)).join(' · ');
+}
+
 const SUBJECTS = [
   { id: 'civil', file: 'raw/ex-civil-raw.txt', nOpts: 3, perExam: 20 },
   { id: 'procesal', file: 'raw/ex-proc-raw.txt', nOpts: 4, perExam: 22 },
   { id: 'mercantil', file: 'raw/ex-merc-raw.txt', nOpts: 3, perExam: 20 },
+  { id: 'masc', file: 'raw/ex-masc-raw.txt', nOpts: 4, perExam: 20, mapApdo: mapMasc },
+  { id: 'deon', file: 'raw/ex-deon-raw.txt', nOpts: 4, perExam: 20, fix: fixDeon },
+  { id: 'hab', file: 'raw/ex-hab-raw.txt', nOpts: 4, perExam: 20 },
 ];
 
 const HY = '‐'; // guion de corte de línea que usa el PDF
@@ -42,7 +62,8 @@ function stripFooter(lines) {
 const notSheet = (l) => !(/^Hoja de respuestas/.test(l) || /^(\d{1,2} a b c( d)? ?)+$/.test(l) || /^Aciertos\b/.test(l) || /^Reserva\b/.test(l) || /^anula alguna\.$/.test(l) || /^En blanco 0$/.test(l) || /^Nota\. Este examen reproduce/.test(l));
 
 function parseSubject(cfg) {
-  const pages = splitPages(readFileSync(join(ROOT, cfg.file), 'utf8')).map(stripFooter);
+  const raw = readFileSync(join(ROOT, cfg.file), 'utf8');
+  const pages = splitPages(cfg.fix ? cfg.fix(raw) : raw).map(stripFooter);
   const exams = [];
   let cur = null; // examen en curso
   let mode = null; // 'q' | 'a' | 'r'
@@ -98,8 +119,11 @@ function parseQuestions(lines, cfg) {
   const qs = [];
   let buf = [];
   let q = null;
+  let note = false; // «Nota sobre el original…»: aviso del cuaderno, no parte del enunciado
   for (const l of lines) {
-    if (/^MÓDULO \d/.test(l) || /^PREGUNTAS DE RESERVA/.test(l) || /^BLOQUE \d/.test(l) || /^TEMA \d · /.test(l)) continue;
+    if (/^Nota sobre el original\./.test(l)) note = true;
+    if (note) { if (/\.$/.test(l)) note = false; continue; }
+    if (/^MÓDULO (?:\d|[IVX]+) · /.test(l) || /^PREGUNTAS DE RESERVA/.test(l) || /^BLOQUE \d/.test(l) || /^TEMA \d · /.test(l)) continue;
     if (/^\d{1,2}$/.test(l)) {
       q = { n: +l, stem: joinLines(buf), options: [] };
       qs.push(q); buf = [];
@@ -125,14 +149,24 @@ function parseAnswers(lines) {
   for (const m of grid.matchAll(/(?:^|\s)(\d{1,2}) ([a-d])(?=\s|$)/g)) gridMap[+m[1]] = m[2];
   const rows = [];
   let row = null;
-  const apdoRe = /^((?:\d\.\d{1,2}|—)(?: [·/] \d\.\d{1,2})*)((?: [MNR])*)$/;
-  const tailRe = /^(.*\S) ((?:\d\.\d{1,2}|—)(?: [·/] \d\.\d{1,2})*)((?: [MNR])*)$/;
+  // Apartados: «1.4», «I.2», «3», «3.3 a 3.6», «1.2 / 6.3» o «—». En la cola de la clave solo se aceptan
+  // los que no se confunden con texto: un número suelto, solo tras punto o paréntesis y sin «art.» delante.
+  const T = String.raw`(?:[IVX]+(?:\.\d{1,2})?|\d{1,2}(?:\.\d{1,2})?|—)`;
+  const LIST = `${T}(?: (?:[·/]|a) ${T})*`;
+  const T2 = String.raw`(?<![Aa]rts?\. )(?:[IVX]+\.\d{1,2}|\d{1,2}\.\d{1,2}|—|(?<=[.)] )\d{1,2})`;
+  const apdoRe = new RegExp(`^(${LIST})((?: [MNR])*)$`);
+  const tailRe = new RegExp(`^(.*\\S) (${T2}(?: (?:[·/]|a) ${T})*)((?: [MNR])*)$`);
+  let afterFooter = false;
+  let mod = null;
   for (const l of lines.slice(start + 1)) {
-    if (/^MÓDULO \d/.test(l) || /^PREGUNTAS DE RESERVA/.test(l) || /^TEMA \d · /.test(l)) continue;
-    if (/Exámenes 2024–2026$/.test(l) || /^Respuestas del examen \d/.test(l)) continue;
+    if (/^MÓDULO (?:\d|[IVX]+) · /.test(l)) { mod = l.split(" ")[1]; mod = /^\d$/.test(mod) ? +mod : mod; continue; }
+    if (/^PREGUNTAS DE RESERVA/.test(l) || /^TEMA \d · /.test(l)) continue;
+    if (/Exámenes 2024–2026$/.test(l) || /^Respuestas del examen \d/.test(l)) { afterFooter = true; continue; }
+    if (afterFooter && /^\d+$/.test(l)) { afterFooter = false; continue; }
+    afterFooter = false;
     let m;
     if ((m = l.match(/^(\d{1,2}) ([a-d]) (.+)$/)) && (!row || +m[1] === row.n + 1)) {
-      row = { n: +m[1], letter: m[2], clave: [], apdo: null, marks: '' };
+      row = { n: +m[1], letter: m[2], clave: [], apdo: null, marks: '', mod };
       rows.push(row);
       let rest = m[3];
       const t = rest.match(tailRe);
@@ -186,8 +220,11 @@ function parseExam(ex, cfg) {
     let razonada = null;
     if (reasoned[q.n]) {
       let t = reasoned[q.n].text;
+      const short = (s) => s.replace(/^(?:al|el|la)\s+/i, '').slice(0, 30);
       if (t.startsWith(q.stem)) t = t.slice(q.stem.length).trim();
-      else problems.push(`pregunta ${q.n}: la razonada no empieza por el enunciado`);
+      // Enunciado largo recortado con «…» al principio de la razonada.
+      else if (short(t) === short(q.stem) && t.includes('… ')) t = t.slice(t.indexOf('… ') + 2).trim();
+      else if (!/^(El manual|Se elige|La [a-d]\))/.test(t)) problems.push(`pregunta ${q.n}: la razonada no empieza por el enunciado`);
       razonada = t;
       if (reasoned[q.n].letter !== r.letter) problems.push(`pregunta ${q.n}: letra razonada distinta`);
     }
@@ -197,7 +234,7 @@ function parseExam(ex, cfg) {
       options: q.options,
       correct: 'abcd'.indexOf(r.letter),
       clave: r.clave,
-      apdo: r.apdo === '—' ? null : r.apdo,
+      apdo: r.apdo === '—' ? null : cfg.mapApdo ? cfg.mapApdo(r.apdo, r.mod) : r.apdo,
       marks: r.marks,
       razonada,
     };

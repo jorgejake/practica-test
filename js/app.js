@@ -152,7 +152,7 @@ function toast(html, ms = 2600) {
 /* ---------- datos ---------- */
 
 async function loadData() {
-  const ids = ['civil', 'procesal', 'pec', 'mercantil'];
+  const ids = ['civil', 'procesal', 'pec', 'mercantil', 'masc', 'deon', 'hab'];
   const all = await Promise.all(ids.map((id) => fetch(`data/${id}.json`).then((r) => {
     if (!r.ok) throw new Error(r.status);
     return r.json();
@@ -194,7 +194,7 @@ function topicsOf(d) {
 }
 const pool = (d) => E.inScope(d.questions);
 const topicQs = (d, topicId) => pool(d).filter((q) => (topicId === 'x' ? !q.t : q.t === topicId));
-const topicLabel = (d, t) => (t.id === 'x' ? 'Fuera de programa' : `${d.unit} ${t.id}`);
+const topicLabel = (d, t) => (t.id === 'x' ? 'Fuera de programa' : /^[IVX]+$/.test(t.id) ? 'Complemento' : `${d.unit} ${t.id}`);
 const learningIn = (qs) => qs.filter((q) => state.prog[q.id] && state.prog[q.id].b < E.MASTERED).length;
 
 function scopePool(scope) {
@@ -231,14 +231,22 @@ function refLine(d, q) {
   if (!q.a) return '<p class="fb-ref">Bloque que ya no entra en examen. Los apuntes no lo tratan.</p>';
   const a = d.apdo.get(q.a);
   const extra = q.a2 ? ` (también ${q.a2.join(', ')})` : '';
-  return `<p class="fb-ref">${icon('book')}<span>Apuntes ${esc(q.a)}${extra} · ${esc(a.title)} · ${q.p ? 'pág.' : 'desde la pág.'} ${q.p || a.page}</span></p>`;
+  return `<p class="fb-ref">${icon('book')}<span>${q.p || a.page ? 'Apuntes' : 'Apartado'} ${esc(q.a)}${extra} · ${esc(a.title)}${q.p || a.page ? ` · ${q.p ? 'pág.' : 'desde la pág.'} ${q.p || a.page}` : ''}</span></p>`;
 }
+
+/** Qué significan las marcas M y R en el cuaderno de exámenes de cada asignatura (si difiere de Civil). */
+const MARKS = {
+  masc: { M: 'Fuera del material: la respuesta no está en la documentación del equipo docente.', R: 'Respuesta razonada: el material no la resuelve de forma literal y no hay solucionario oficial.' },
+  deon: { M: 'Fuera del manual de 2026: la respuesta sale del manual anterior o de la norma.', R: 'Respuesta razonada: ni el manual ni los apuntes la resuelven de forma literal y no hay solucionario oficial.' },
+  hab: { M: 'Fuera de los manuales: la respuesta sale del texto de la ley (sobre todo LEC y LECrim).', R: 'Respuesta razonada: ni los libros ni los apuntes la resuelven de forma literal y no hay solucionario oficial.' },
+};
 
 /** Explicación de una pregunta: la misma al acertar y al fallar. */
 function explanation(d, q) {
   const notes = [];
-  if (q.m?.includes('M')) notes.push('Fuera de doctrina: la respuesta sale de la ley, no de los documentos del curso.');
-  if (q.m?.includes('R')) notes.push('Respuesta razonada: no hay solucionario oficial y la ley no la resuelve de forma literal.');
+  const mark = MARKS[d.id] || {};
+  if (q.m?.includes('M')) notes.push(mark.M || 'Fuera de doctrina: la respuesta sale de la ley, no de los documentos del curso.');
+  if (q.m?.includes('R')) notes.push(mark.R || 'Respuesta razonada: no hay solucionario oficial y la ley no la resuelve de forma literal.');
   if (q.k === 'c') notes.push('Escrita por Claude a partir de los apuntes. Si dudas, compruébala en la página citada.');
   return `<p class="fb-clave">${esc(q.e)}</p>
     ${q.n ? `<p class="fb-more">${esc(q.n)}</p>` : ''}

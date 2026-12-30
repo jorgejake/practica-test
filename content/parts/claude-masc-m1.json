@@ -1,0 +1,617 @@
+[
+ {
+  "id": "a-m1-1.1-01",
+  "apdo": "1.1",
+  "stem": "Según la definición del art. 3 de la Directiva 2008/52/CE, el procedimiento de mediación puede iniciarse:",
+  "options": [
+   "Únicamente por las partes, ya que la mediación es siempre voluntaria.",
+   "Por las partes o sugerido por un órgano jurisdiccional, pero nunca ordenado por este.",
+   "Por las partes, sugerido u ordenado por un órgano jurisdiccional o prescrito por el Derecho de un Estado miembro.",
+   "Por las partes o a propuesta del propio mediador, cuando aprecie que el conflicto es mediable."
+  ],
+  "correct": 2,
+  "clave": "El art. 3 de la Directiva 2008/52/CE dice que el procedimiento «puede ser iniciado por las partes, sugerido u ordenado por un órgano jurisdiccional o prescrito por el Derecho de un Estado miembro». La voluntariedad se refiere a intentar el acuerdo, no impide que un juez o la ley lo ordenen; el mediador no lo inicia por su cuenta.",
+  "pagina": 5,
+  "cita": "Este procedimiento puede ser iniciado por las partes, sugerido u ordenado por un órgano jurisdiccional o prescrito por el Derecho de un Estado miembro"
+ },
+ {
+  "id": "a-m1-1.1-02",
+  "apdo": "1.1",
+  "stem": "Lauroba señala que la Ley 5/2012 recoge las coordenadas básicas de la Directiva 2008/52, pero que en su redacción original omitió un calificativo. ¿Cuál?",
+  "options": [
+   "«Procedimiento estructurado».",
+   "«Voluntariamente».",
+   "«Por sí mismas».",
+   "«Con la intervención de un mediador»."
+  ],
+  "correct": 0,
+  "clave": "La LMACM omitió en su redacción original el calificativo «procedimiento estructurado», con el que la Directiva quería decir que la mediación no es la intervención de cualquier tercero, sino una intervención con estructura, principios y metodología. La LO 1/2025 lo añade («a través de un procedimiento estructurado»). Las demás expresiones sí figuran en el art. 1 de la Ley 5/2012.",
+  "pagina": 5,
+  "cita": "La LMACM recoge las coordenadas básicas de la Directiva pero, en su redacción original, omitió el calificativo «procedimiento estructurado»"
+ },
+ {
+  "id": "a-m1-1.1-03",
+  "apdo": "1.1",
+  "stem": "¿Qué norma contiene la definición «de máximos» de la mediación como «el procedimiento no jurisdiccional de carácter voluntario y confidencial que se dirige a facilitar la comunicación entre las personas»?",
+  "options": [
+   "La Ley 5/2012, de mediación en asuntos civiles y mercantiles, art. 1.",
+   "La Ley catalana 15/2009, de mediación en el ámbito del derecho privado, art. 1.",
+   "La Directiva 2008/52/CE, art. 3.",
+   "El Código de conducta europeo para mediadores de 2004."
+  ],
+  "correct": 1,
+  "clave": "La definición «de máximos» es la del art. 1 de la Ley catalana 15/2009 (LMADP), que añade la asistencia de una persona mediadora imparcial y neutral y pone el acento en «gestionar». La Ley 5/2012 habla de «medio de solución de controversias»; la Directiva, de «procedimiento estructurado»; el Código de conducta, de un conflicto de intereses resuelto con la asistencia de un tercero.",
+  "pagina": 5,
+  "cita": "Definición «de máximos»: «el procedimiento no jurisdiccional de carácter voluntario y confidencial que se dirige a facilitar la comunicación entre las personas"
+ },
+ {
+  "id": "a-m1-1.1-04",
+  "apdo": "1.1",
+  "stem": "¿Qué autor sostiene que, frente al juicio, el arbitraje o la negociación, que son situaciones duales, la mediación es una situación «triangular», y que «la mediación es un no poder»?",
+  "options": [
+   "Grover, Grosch y Olczak (1996).",
+   "Folger y Taylor (1992).",
+   "Reina, Valero y Altaba (2001).",
+   "Six (1997)."
+  ],
+  "correct": 3,
+  "clave": "Es Six (1997): la mediación implica necesariamente un tercero estrictamente independiente y «es un no poder». Grover, Grosch y Olczak la definen como intervención de una tercera parte neutral que capacita a los contendientes; Folger y Taylor, como alternativa a la violencia, la autoayuda o el litigio; Reina, Valero y Altaba son la fuente del resumen de Gizagune.",
+  "pagina": 6,
+  "cita": "la mediación es una situación «triangular»: implica necesariamente un tercero estrictamente independiente. «La mediación es un no poder»"
+ },
+ {
+  "id": "a-m1-1.1-05",
+  "apdo": "1.1",
+  "stem": "Dos socios, Andrés y Beatriz, discuten qué vía usar para resolver su conflicto. ¿Cuál de las siguientes es un medio heterocompositivo?",
+  "options": [
+   "La conciliación, porque el conciliador puede proponer soluciones.",
+   "La transacción.",
+   "La mediación con intervención de un mediador profesional.",
+   "El arbitraje, que termina con un laudo obligatorio."
+  ],
+  "correct": 3,
+  "clave": "En los heterocompositivos un tercero imparcial impone la solución: arbitraje (laudo obligatorio) y proceso judicial. La conciliación sigue siendo autocompositiva aunque el conciliador pueda proponer, porque las partes aceptan o no; la mediación y la transacción también son autocompositivas.",
+  "pagina": 6,
+  "cita": "Heterocompositivos: un tercero imparcial impone la solución: arbitraje (laudo obligatorio) y proceso judicial."
+ },
+ {
+  "id": "a-m1-1.2-01",
+  "apdo": "1.2",
+  "stem": "¿Cuál de las siguientes mediaciones entra en el ámbito de aplicación de la Ley 5/2012 (art. 2)?",
+  "options": [
+   "La mediación entre un trabajador y su empresa por un despido.",
+   "La mediación entre dos sociedades de distintos Estados de la UE sobre derechos disponibles.",
+   "La mediación entre un consumidor y una compañía telefónica por una factura.",
+   "La mediación entre un particular y un ayuntamiento por una licencia."
+  ],
+  "correct": 1,
+  "clave": "El art. 2 de la Ley 5/2012 la aplica a asuntos civiles o mercantiles, incluidos los transfronterizos, sobre derechos disponibles. Excluye expresamente la mediación penal, la mediación con las Administraciones públicas, la laboral y la de consumo.",
+  "pagina": 9,
+  "cita": "Excluye la mediación penal, la mediación con las Administraciones públicas, la mediación laboral y la mediación en materia de consumo."
+ },
+ {
+  "id": "a-m1-1.2-02",
+  "apdo": "1.2",
+  "stem": "El RD 980/2013, que desarrolla la Ley 5/2012, fija la formación específica del mediador en:",
+  "options": [
+   "40 horas.",
+   "50 horas.",
+   "100 horas.",
+   "20 horas."
+  ],
+  "correct": 2,
+  "clave": "El texto vigente del RD 980/2013 fija 100 horas; un borrador había barajado 40. Las 20 horas son la formación continua cada 5 años, y las 50 horas eran las del proyecto de RD que criticó Aznar Gómez.",
+  "pagina": 9,
+  "cita": "formación del mediador (se debatió entre 40 horas en un borrador y las 100 horas del texto vigente)"
+ },
+ {
+  "id": "a-m1-1.2-03",
+  "apdo": "1.2",
+  "stem": "¿Cuál fue la primera ley autonómica de mediación familiar en España?",
+  "options": [
+   "La Ley gallega 4/2001.",
+   "La ley valenciana de 2001, que incluyó los conflictos de la empresa familiar.",
+   "La Ley catalana 1/2001, de 15 de marzo, de mediación familiar.",
+   "La Ley cántabra 1/2011."
+  ],
+  "correct": 2,
+  "clave": "La primera fue la de Cataluña, Ley 1/2001, de 15 de marzo, aprobada por unanimidad y limitada a conflictos de pareja y de potestad sobre hijos comunes. Las siguientes (valenciana, canaria, asturiana) ampliaron supuestos; la cántabra de 2011 pretende un ámbito integral.",
+  "pagina": 9,
+  "cita": "La primera fue la de Cataluña, Ley 1/2001, de 15 de marzo, de mediación familiar"
+ },
+ {
+  "id": "a-m1-1.2-04",
+  "apdo": "1.2",
+  "stem": "Según Gonzalo Quiroga, ¿qué norma fue la primera en introducir en España la mediación obligatoria?",
+  "options": [
+   "La Ley catalana 9/2020, de 31 de julio.",
+   "La Ley cántabra 1/2011.",
+   "La Ley catalana 15/2009, de mediación en el ámbito del derecho privado.",
+   "La Ley 5/2012, de mediación en asuntos civiles y mercantiles."
+  ],
+  "correct": 0,
+  "clave": "La Ley catalana 9/2020, que modifica el libro segundo del Código civil catalán y la Ley 15/2009, fue la primera en introducir la mediación obligatoria. La cántabra de 2011 destaca por su ámbito integral; la 15/2009, por salir de lo familiar.",
+  "pagina": 10,
+  "cita": "Cataluña, Ley 9/2020, de 31 de julio (modifica el libro segundo del Código civil catalán y la Ley 15/2009): la primera en introducir en España la mediación obligatoria"
+ },
+ {
+  "id": "a-m1-1.2-05",
+  "apdo": "1.2",
+  "stem": "¿Qué Recomendación del Consejo de Europa se dedicó a la mediación familiar y distinguió entre un mediador imparcial con las partes y neutral respecto del resultado?",
+  "options": [
+   "La Recomendación R (98) 1, de 21-1-1998.",
+   "La Recomendación 12/1986.",
+   "La Recomendación (99) 19.",
+   "La Recomendación 10/2002."
+  ],
+  "correct": 0,
+  "clave": "La R (98) 1 trata la mediación familiar, impulsó numerosas iniciativas estatales y autonómicas y distingue imparcialidad (con las partes) y neutralidad (con el resultado). La 12/1986 buscaba reducir la sobrecarga de los tribunales; la (99) 19 es penal; la 10/2002, civil y la de «mayor calado».",
+  "pagina": 7,
+  "cita": "Recomendación R (98) 1, de 21-1-1998 Mediación familiar. Impulso inmediato de numerosas iniciativas estatales"
+ },
+ {
+  "id": "a-m1-1.2-06",
+  "apdo": "1.2",
+  "stem": "El estudio «Rebooting the Mediation Directive» (2014) denuncia la «paradoja de la mediación en la UE». ¿En qué consiste?",
+  "options": [
+   "En que se usa mucho, pero casi nunca termina en acuerdo.",
+   "En que los Estados la regulan con detalle, pero los jueces no derivan asuntos.",
+   "En que funciona en asuntos nacionales, pero no en los transfronterizos.",
+   "En que, pese a sus ventajas probadas, se usa en menos del 1 % de los casos civiles y mercantiles."
+  ],
+  "correct": 3,
+  "clave": "El estudio (De Palo) denuncia que, pese a sus ventajas probadas, la mediación se usa en menos del 1 % de los casos civiles y mercantiles, y propone una mediación obligatoria «mitigada». El informe de la Comisión de 2016 lo atribuye a la falta de cultura de mediación.",
+  "pagina": 8,
+  "cita": "pese a sus ventajas probadas, se usa en menos del 1 % de los casos civiles y mercantiles, y propone una mediación obligatoria «mitigada»"
+ },
+ {
+  "id": "a-m1-1.3-01",
+  "apdo": "1.3",
+  "stem": "¿Cuál de los siguientes NO figura entre los principios que recoge la Ley 5/2012 en sus arts. 6 a 10?",
+  "options": [
+   "Voluntariedad y libre disposición.",
+   "Igualdad de las partes e imparcialidad de los mediadores.",
+   "Lealtad, buena fe y respeto mutuo de las partes.",
+   "Debate contradictorio e inmediatez."
+  ],
+  "correct": 3,
+  "clave": "Los arts. 6 a 10 de la Ley 5/2012 recogen: voluntariedad y libre disposición; igualdad de las partes e imparcialidad de los mediadores; neutralidad; confidencialidad; y lealtad, buena fe y respeto mutuo. El debate contradictorio y la inmediatez figuran en el art. 10 de la ley vasca de mediación familiar.",
+  "pagina": 10,
+  "cita": "La Ley 5/2012 (arts. 6 a 10) recoge: voluntariedad y libre disposición; igualdad de las partes e imparcialidad de los mediadores; neutralidad; confidencialidad"
+ },
+ {
+  "id": "a-m1-1.3-02",
+  "apdo": "1.3",
+  "stem": "Una ley obliga a las partes a asistir a una sesión informativa de mediación antes de demandar. ¿Contradice eso el principio de voluntariedad?",
+  "options": [
+   "Sí, porque la voluntariedad impide cualquier obligación de acudir a la mediación.",
+   "No, porque modula la libertad de acogerse al procedimiento; la libertad de desistir no admite modulaciones.",
+   "No, porque modula la libertad de desistir, que es la única vertiente que admite excepciones.",
+   "Sí, salvo que las partes hubieran pactado antes una cláusula de sumisión a mediación."
+  ],
+  "correct": 1,
+  "clave": "La voluntariedad tiene doble vertiente: libertad para acogerse al procedimiento y libertad para desistir en cualquier momento. Solo la primera admite modulaciones que no contradicen el principio (obligación de acudir en algunos casos o de asistir a una sesión informativa; cláusulas de sumisión). La de desistir, nunca.",
+  "pagina": 10,
+  "cita": "Solo la primera vertiente (nunca la segunda) admite modulaciones que no contradicen el principio"
+ },
+ {
+  "id": "a-m1-1.3-03",
+  "apdo": "1.3",
+  "stem": "Rosa no acude a la sesión informativa de mediación a la que fue citada y después es demandada. En el proceso, ¿puede saberse que fue ella la que no asistió?",
+  "options": [
+   "Sí: qué parte no asistió a la sesión informativa no es información confidencial y el juez podrá valorar la actitud de cada parte.",
+   "No: la confidencialidad cubre todo lo relativo a la mediación desde la solicitud de inicio.",
+   "Solo si Rosa lo dispensa expresamente y por escrito.",
+   "Solo si lo solicita un juez del orden penal por resolución motivada."
+  ],
+  "correct": 0,
+  "clave": "Art. 17 LMACM: no es confidencial la información de qué parte no asistió a la sesión informativa, porque esta no forma parte propiamente del procedimiento; el juez podrá valorar la actitud de cada parte. La dispensa escrita y la petición del juez penal son las excepciones a la confidencialidad de lo tratado en la mediación.",
+  "pagina": 11,
+  "cita": "No es confidencial la información de qué parte no asistió a la sesión informativa (art. 17 LMACM)"
+ },
+ {
+  "id": "a-m1-1.3-04",
+  "apdo": "1.3",
+  "stem": "¿Qué ley faculta expresamente al mediador para proponer soluciones, que las partes aceptan o no libremente, como excepción a la neutralidad?",
+  "options": [
+   "La Ley catalana 15/2009 (art. 6.2).",
+   "La Ley 5/2012 (art. 13).",
+   "La Ley gallega 4/2001 (art. 7.2).",
+   "La ley vasca de mediación familiar (art. 10)."
+  ],
+  "correct": 2,
+  "clave": "La excepción legal es la Ley gallega 4/2001, art. 7.2. La Ley catalana (art. 6.2) solo dice que el mediador «no puede imponer» ninguna solución, lo que deja abierto que pueda sugerirlas, pero no lo faculta expresamente. El art. 10 de la ley vasca enumera principios.",
+  "pagina": 11,
+  "cita": "Excepción legal: la Ley gallega 4/2001 (art. 7.2) faculta al mediador para proponer soluciones, que las partes aceptan o no libremente."
+ },
+ {
+  "id": "a-m1-1.3-05",
+  "apdo": "1.3",
+  "stem": "La Ley catalana de mediación en el ámbito del derecho privado agrupa los cuatro principios nucleares en dos pares. ¿Cuáles considera propios de la tarea del mediador?",
+  "options": [
+   "La voluntariedad y la confidencialidad.",
+   "La confidencialidad y la imparcialidad.",
+   "La imparcialidad y la neutralidad.",
+   "La neutralidad y la buena fe."
+  ],
+  "correct": 2,
+  "clave": "La LMADP agrupa los cuatro principios nucleares así: voluntariedad y confidencialidad, identificadores del proceso; imparcialidad y neutralidad, propios de la tarea del mediador. La buena fe no es uno de los cuatro nucleares.",
+  "pagina": 10,
+  "cita": "La LMADP los agrupa en dos: voluntariedad y confidencialidad, identificadores del proceso; imparcialidad y neutralidad, propios de la tarea del mediador."
+ },
+ {
+  "id": "a-m1-1.4-01",
+  "apdo": "1.4",
+  "stem": "Tomás, mediador inscrito en el registro del Ministerio de Justicia, quiere mantener su condición. Además de su formación inicial de 100 horas, ¿qué formación continua debe acreditar?",
+  "options": [
+   "100 horas cada 5 años.",
+   "20 horas cada 5 años.",
+   "20 horas cada año.",
+   "50 horas cada 3 años."
+  ],
+  "correct": 1,
+  "clave": "Según los apuntes (art. 11 Ley 5/2012 y RD 980/2013), la formación específica es de 100 horas y la formación continua de 20 horas cada 5 años. Además se exige título universitario oficial o de FP superior, seguro de responsabilidad civil e inscripción en el registro.",
+  "pagina": 12,
+  "cita": "(100 horas según el RD 980/2013; formación continua de 20 horas cada 5 años)"
+ },
+ {
+  "id": "a-m1-1.4-02",
+  "apdo": "1.4",
+  "stem": "Durante una mediación, la mediadora Elena empieza a sospechar que una de las partes es incapaz de decidir por sí misma. ¿Qué debe hacer?",
+  "options": [
+   "Continuar y equilibrar la desigualdad, como haría ante una coacción entre las partes.",
+   "Proponer ella la solución más equilibrada para proteger a esa parte.",
+   "Derivarla y suspender o terminar el proceso.",
+   "Pedir al abogado de esa parte que decida en su nombre."
+  ],
+  "correct": 2,
+  "clave": "Entre los dilemas éticos (Alés): si el mediador sospecha que una parte es incapaz de decidir, debe derivarla y suspender o terminar el proceso. Equilibrar la desigualdad es la respuesta ante coacción entre partes; proponer la solución contradice la neutralidad, y el acuerdo debe salir de las partes.",
+  "pagina": 12,
+  "cita": "si sospecha que una parte es incapaz de decidir, debe derivarla y suspender o terminar el proceso"
+ },
+ {
+  "id": "a-m1-M1-2.1-01",
+  "apdo": "M1·2.1",
+  "stem": "En una mediación entre dos hermanos, el mediador Iñaki pregunta a uno de ellos: «¿Cómo crees que esta situación está afectando a tu hermana pequeña?». ¿Qué tipo de pregunta utiliza?",
+  "options": [
+   "Una pregunta cerrada, para confirmar una hipótesis previa.",
+   "Una pregunta circular descriptiva, que explora comportamientos.",
+   "Una pregunta de clarificación propia de la escucha activa.",
+   "Una pregunta circular reflexiva, con efecto generativo."
+  ],
+  "correct": 3,
+  "clave": "Las preguntas circulares son de tres tipos: descriptivas (exploran comportamientos: «¿qué hace Ana mientras…?»), reflexivas (interacción facilitadora, efecto generativo: «¿cómo crees que esta situación está afectando a…?») y las que abren nuevas vías. La cerrada limita a sí o no.",
+  "pagina": 13,
+  "cita": "reflexivas (interacción facilitadora, efecto generativo: «¿cómo crees que esta situación está afectando a Aitor?»)"
+ },
+ {
+  "id": "a-m1-M1-2.1-02",
+  "apdo": "M1·2.1",
+  "stem": "En la teoría de la comunicación que se aplica a la técnica de legitimar, la respuesta que transmite al otro «tú para mí no existes», considerada la peor, se denomina:",
+  "options": [
+   "Desconfirmación.",
+   "Rechazo.",
+   "Invalidación.",
+   "Confirmación negativa."
+  ],
+  "correct": 0,
+  "clave": "Hay confirmación (se acepta al interlocutor y su contenido), desconfirmación («tú para mí no existes», la peor) y rechazo (se acepta al interlocutor pero no el contenido). La invalidación es lo contrario de la empatía («no deberías estar triste»).",
+  "pagina": 13,
+  "cita": "desconfirmación («tú para mí no existes», la peor) y rechazo (se acepta al interlocutor pero no el contenido)"
+ },
+ {
+  "id": "a-m1-M1-2.2-01",
+  "apdo": "M1·2.2",
+  "stem": "Carmen sostiene que el conflicto con su socio empezó cuando él dejó de contestar sus correos; él afirma que empezó cuando ella cambió las cuentas sin consultarle. ¿Qué concepto de la teoría de la comunicación humana (Watzlawick) describe esta situación?",
+  "options": [
+   "La metacomunicación.",
+   "La puntuación de la secuencia de los hechos.",
+   "El paralenguaje.",
+   "La connotación positiva."
+  ],
+  "correct": 1,
+  "clave": "La puntuación de la secuencia de los hechos consiste en que cada parte sitúa el comienzo del conflicto en un punto distinto; está ligada a la circularidad. La metacomunicación es la comunicación sobre la comunicación; el paralenguaje es ritmo, entonación y cadencia; la connotación positiva es una técnica del mediador.",
+  "pagina": 14,
+  "cita": "la puntuación de la secuencia de los hechos (cada parte sitúa el comienzo del conflicto en un punto distinto; ligado a la circularidad)"
+ },
+ {
+  "id": "a-m1-M1-2.2-02",
+  "apdo": "M1·2.2",
+  "stem": "Según Lederach, ¿cómo evoluciona el lenguaje de las partes a lo largo del proceso de mediación?",
+  "options": [
+   "Pasa del «nosotros» al «yo/tú», porque cada parte aprende a defender sus intereses.",
+   "Pasa del lenguaje de los intereses al de las posiciones jurídicas.",
+   "Pasa del «yo/tú» al «nosotros».",
+   "Pasa del lenguaje emocional al lenguaje técnico-jurídico."
+  ],
+  "correct": 2,
+  "clave": "En el proceso (Lederach), el lenguaje pasa del «yo/tú» al «nosotros». El mediador ayuda a pasar de las posiciones a los intereses, necesidades y valores (no al revés) y de la comunicación adversarial a un diálogo constructivo.",
+  "pagina": 14,
+  "cita": "En el proceso (Lederach), el lenguaje pasa del «yo/tú» al «nosotros»."
+ },
+ {
+  "id": "a-m1-M1-2.3-01",
+  "apdo": "M1·2.3",
+  "stem": "¿Qué enfoque sobre la mediación advierte que, sin reglas ni garantías procesales, la mediación puede agravar los desequilibrios de poder y privatizar problemas de interés público?",
+  "options": [
+   "La corriente crítica o «historia de la opresión» (Fiss, Nader).",
+   "La teoría de la satisfacción (Roger Fisher).",
+   "La teoría de la justicia social (Wahrhafting, Carl Moore).",
+   "La teoría de la transformación (Bush y Folger)."
+  ],
+  "correct": 0,
+  "clave": "La corriente crítica («historia de la opresión»), de Fiss y Nader, sostiene que sin garantías procesales la parte más débil pierde y los poderosos pueden «dividir y conquistar». La satisfacción destaca los resultados gana-gana; la justicia social, la cohesión comunitaria; la transformación, el cambio de los individuos.",
+  "pagina": 15,
+  "cita": "Sin reglas ni garantías procesales, la mediación puede agravar los desequilibrios de poder; la parte más débil pierde"
+ },
+ {
+  "id": "a-m1-M1-2.3-02",
+  "apdo": "M1·2.3",
+  "stem": "En el modelo Harvard, el MAAN, punto de apoyo para desatascar la negociación, es:",
+  "options": [
+   "El Mínimo Aceptable en un Acuerdo Negociado.",
+   "La Mejor Alternativa a un Acuerdo Negociado.",
+   "El Método de Acuerdo Asistido y Neutral.",
+   "La Mediación Asistida por Abogados Negociadores."
+  ],
+  "correct": 1,
+  "clave": "MAAN es la Mejor Alternativa a un Acuerdo Negociado, uno de los siete elementos de Fisher y Ertel (intereses, opciones, alternativas, legitimidad, comunicación, relación y compromiso).",
+  "pagina": 15,
+  "cita": "alternativas (el MAAN: Mejor Alternativa a un Acuerdo Negociado, punto de apoyo para desatascar)"
+ },
+ {
+  "id": "a-m1-M1-2.3-03",
+  "apdo": "M1·2.3",
+  "stem": "Un centro de mediación trabaja con el modelo circular-narrativo. ¿Cómo se realiza la pre-reunión?",
+  "options": [
+   "La hace el propio mediador con ambas partes juntas, para fijar las reglas.",
+   "La hace el propio mediador con cada parte por separado, para conocer su historia.",
+   "La hace una persona distinta del mediador, con las partes por separado.",
+   "La hacen los abogados de las partes, que trasladan después la información al mediador."
+  ],
+  "correct": 2,
+  "clave": "En el modelo circular-narrativo (Sara Cobb, Suares) la pre-reunión la hace una persona distinta del mediador, con las partes por separado, para evitar prejuicios y la «colonización de las narrativas»; explica el proceso, la confidencialidad, los honorarios y los tiempos.",
+  "pagina": 15,
+  "cita": "pre-reunión (la hace una persona distinta del mediador, con las partes por separado, para evitar prejuicios y la «colonización de las narrativas»"
+ },
+ {
+  "id": "a-m1-M1-2.3-04",
+  "apdo": "M1·2.3",
+  "stem": "Sobre el mito de que en el enfoque transformativo «el mediador está inactivo», Folger y Fariña (2021) responden que:",
+  "options": [
+   "Es cierto: el mediador solo observa y deja que las partes decidan todo.",
+   "Es cierto en las sesiones conjuntas, pero no en las individuales.",
+   "Es falso, porque el mediador dirige a las partes y propone arreglos cuando se bloquean.",
+   "Es falso: el mediador «sigue proactivamente», refleja, resume y pregunta; estar inactivo sería una infracción grave."
+  ],
+  "correct": 3,
+  "clave": "El mediador transformativo «sigue proactivamente» a las partes, sin dirigirlas: refleja, resume, pregunta; estar inactivo sería una infracción grave. Tampoco dirige ni propone arreglos (dirigir es, además, lo que alarga el proceso).",
+  "pagina": 16,
+  "cita": "«Sigue proactivamente»: refleja, resume, pregunta; estar inactivo sería una infracción grave."
+ },
+ {
+  "id": "a-m1-M1-2.3-05",
+  "apdo": "M1·2.3",
+  "stem": "Según Folger y Fariña, ¿qué papel tiene el acuerdo en el enfoque transformativo?",
+  "options": [
+   "Ninguno: el modelo renuncia a los acuerdos y apenas los alcanza.",
+   "Será importante si las partes así lo consideran; no es el objetivo del mediador, y se alcanzan acuerdos en torno al 70 % de los casos.",
+   "Es el objetivo principal del mediador, como en el modelo Harvard.",
+   "Es importante solo en los casos de familia; en los demás se alcanza en torno al 30 %."
+  ],
+  "correct": 1,
+  "clave": "El mito «el acuerdo no es importante» es falso: será importante si las partes así lo consideran; no es el objetivo del mediador, pero no lo desconoce, y se alcanzan acuerdos en torno al 70 % de los casos. El enfoque no es solo para familia.",
+  "pagina": 16,
+  "cita": "Será importante si las partes así lo consideran; no es el objetivo del mediador, pero no lo desconoce. Se alcanzan acuerdos en torno al 70 % de los casos."
+ },
+ {
+  "id": "a-m1-M1-2.3-06",
+  "apdo": "M1·2.3",
+  "stem": "¿Qué modelo de mediación concibe el conflicto como un obstáculo a la satisfacción de intereses, con una comunicación lineal, y recibe la crítica de la centralidad del acuerdo?",
+  "options": [
+   "El modelo transformativo.",
+   "El modelo circular-narrativo.",
+   "El modelo Harvard.",
+   "La teoría de la justicia social."
+  ],
+  "correct": 2,
+  "clave": "El modelo Harvard (tradicional lineal) es una negociación por intereses asistida por un tercero: el conflicto es algo negativo a resolver, la comunicación es lineal y se le critica la centralidad del acuerdo. El transformativo ve el conflicto como oportunidad; el circular-narrativo busca acuerdo y modificar relaciones.",
+  "pagina": 15,
+  "cita": "Concibe el conflicto como un obstáculo a la satisfacción de intereses, algo negativo a resolver."
+ },
+ {
+  "id": "a-m1-M1-3-01",
+  "apdo": "M1·3",
+  "stem": "La institución de mediación recibe la solicitud de inicio de Lucía, pero no intenta comunicarse con la otra parte. ¿Qué ocurre con el plazo de prescripción, según el art. 4 LMACM?",
+  "options": [
+   "Queda interrumpido en todo caso hasta la firma del acta final.",
+   "Se reanuda si en 15 días naturales no se intenta la comunicación con la otra parte.",
+   "Se reanuda si en 30 días hábiles no se celebra la sesión informativa.",
+   "No llegó a interrumpirse, porque solo la primera reunión produce ese efecto."
+  ],
+  "correct": 1,
+  "clave": "La solicitud interrumpe la prescripción o suspende la caducidad desde que consta su recepción por el mediador o la institución; los plazos se reanudan si en 15 días naturales no se intenta la comunicación con la otra parte (o si en 15 días desde la recepción de la propuesta no hay primera reunión ni respuesta escrita).",
+  "pagina": 18,
+  "cita": "los plazos se reanudan si en 15 días naturales no se intenta la comunicación con la otra parte"
+ },
+ {
+  "id": "a-m1-M1-3-02",
+  "apdo": "M1·3",
+  "stem": "Ricardo y Sonia alcanzaron un acuerdo en una mediación extrajudicial, sin derivación judicial alguna, y lo elevaron a escritura pública. ¿Qué juzgado es competente para ejecutarlo (art. 26 Ley 5/2012)?",
+  "options": [
+   "El juzgado del lugar de firma del acuerdo.",
+   "El juzgado del domicilio del mediador.",
+   "El juzgado del domicilio del ejecutante.",
+   "El tribunal que habría conocido del pleito de no haberse mediado."
+  ],
+  "correct": 0,
+  "clave": "Art. 26: si hubo derivación judicial, es competente el tribunal que derivó; si no, el juzgado del lugar de firma del acuerdo (art. 545 LEC). La escritura pública lo convierte en título ejecutivo (art. 517.2 LEC).",
+  "pagina": 20,
+  "cita": "si hubo derivación judicial, el tribunal que derivó; si no, el juzgado del lugar de firma del acuerdo (art. 545 LEC)"
+ },
+ {
+  "id": "a-m1-M1-3-03",
+  "apdo": "M1·3",
+  "stem": "Según la clasificación de Fisher (1978), ¿cuál de los siguientes es un acuerdo débil?",
+  "options": [
+   "Un acuerdo sustancial, con intercambios tangibles.",
+   "Un acuerdo global, que abarca todas las cuestiones.",
+   "Un acuerdo incondicional y obligatorio.",
+   "Un acuerdo parcial."
+  ],
+  "correct": 3,
+  "clave": "Para Fisher son sólidos los sustanciales, globales, permanentes, definitivos, incondicionales y obligatorios; débiles, los procesales, parciales, provisionales, de principio, contingentes y no obligatorios.",
+  "pagina": 19,
+  "cita": "débiles los procesales (solo el modo de decidir), parciales, provisionales, de principio"
+ },
+ {
+  "id": "a-m1-M1-3-04",
+  "apdo": "M1·3",
+  "stem": "En la fase de «arreglar», tras la lluvia de ideas, las partes ensamblan sus propuestas en un preacuerdo que les parece satisfactorio. ¿Qué se recomienda?",
+  "options": [
+   "Firmarlo en ese mismo momento, para que ninguna parte se eche atrás.",
+   "Remitirlo al juez para su homologación antes de firmarlo.",
+   "Que lo firme primero el mediador como garantía de su equilibrio.",
+   "No firmarlo en ese momento, para valorar su viabilidad y reflexionar."
+  ],
+  "correct": 3,
+  "clave": "En la fase de arreglar (Gizagune, siguiendo a Lederach) se ensambla un preacuerdo con propuestas viables que respondan a los intereses de ambos; se recomienda no firmar en ese momento para valorar su viabilidad y reflexionar. El acuerdo final se firma en la fase de acuerdo y cierre.",
+  "pagina": 19,
+  "cita": "Se recomienda no firmar en ese momento para valorar su viabilidad y reflexionar."
+ },
+ {
+  "id": "a-m1-M1-4-01",
+  "apdo": "M1·4",
+  "stem": "En una mediación mercantil entre dos sociedades, acuden en nombre de cada una sus representantes. Frente a lo que ocurre en la mediación familiar, ¿qué debe comprobarse sobre la legitimación?",
+  "options": [
+   "Que los poderes de los representantes bastan para decidir.",
+   "Que el vínculo entre las partes consta en el Registro Civil.",
+   "Que el Ministerio Fiscal ha dado su conformidad a la mediación.",
+   "Que ambas sociedades están inscritas en el registro de mediadores."
+  ],
+  "correct": 0,
+  "clave": "En familia la legitimación la acredita el vínculo matrimonial o paternofilial; en la mercantil hay que comprobar que los poderes de los representantes bastan para decidir. En la civil y mercantil no interviene el Ministerio Fiscal en protección de menores.",
+  "pagina": 20,
+  "cita": "en la mercantil hay que comprobar que los poderes de los representantes bastan para decidir"
+ },
+ {
+  "id": "a-m1-M1-4-02",
+  "apdo": "M1·4",
+  "stem": "El contrato de distribución entre Pedro y la sociedad de Laura contiene una cláusula de sumisión a mediación. Pedro demanda directamente ante el juzgado sin haber intentado mediar. ¿Qué puede hacer Laura?",
+  "options": [
+   "Plantear declinatoria.",
+   "Nada: la cláusula solo tiene efectos económicos sobre las costas.",
+   "Pedir al juez que imponga a Pedro una multa por mala fe procesal.",
+   "Solicitar que el juez nombre un árbitro que resuelva el asunto."
+  ],
+  "correct": 0,
+  "clave": "Las cláusulas de sumisión a mediación son determinantes por razones económicas (tasas y costas) y procesales, pues permiten plantear declinatoria si se acude al juzgado sin mediar (art. 39 LEC). No convierten la mediación en arbitraje.",
+  "pagina": 21,
+  "cita": "permiten plantear declinatoria si se acude al juzgado sin mediar. Son una puerta de entrada al Derecho colaborativo."
+ },
+ {
+  "id": "a-m1-M1-5-01",
+  "apdo": "M1·5",
+  "stem": "Según Gonzalo Quiroga, la mediación es la «bisagra» entre dos Objetivos de Desarrollo Sostenible que actúan combinados. ¿Cuáles?",
+  "options": [
+   "El ODS 5, Igualdad de género, y el ODS 16, Paz, Justicia e Instituciones sólidas.",
+   "El ODS 1, Fin de la pobreza, y el ODS 16, Paz, Justicia e Instituciones sólidas.",
+   "El ODS 4, Educación, y el ODS 16, Paz, Justicia e Instituciones sólidas.",
+   "El ODS 4, Educación, y el ODS 10, Reducción de las desigualdades."
+  ],
+  "correct": 2,
+  "clave": "La mediación es la «bisagra» entre el ODS 4 (Educación) y el ODS 16 (Paz, Justicia e Instituciones sólidas): por eso hay que educar en el conflicto. La igualdad de género es el ODS 5 y la pobreza el ODS 1.",
+  "pagina": 22,
+  "cita": "la mediación es la «bisagra» entre dos que actúan combinados: el ODS 4, Educación, y el ODS 16, Paz, Justicia e Instituciones sólidas"
+ },
+ {
+  "id": "a-m1-M1-5-02",
+  "apdo": "M1·5",
+  "stem": "¿Qué ley estatal regula el fomento de la educación y la cultura de la paz, con asignaturas de cultura de paz y formación especializada en mediación?",
+  "options": [
+   "La Ley 27/2025.",
+   "La Ley 27/2005, de 30 de noviembre.",
+   "La Ley 5/2012, de 6 de julio.",
+   "La LO 1/2025, de medidas de eficiencia del Servicio Público de Justicia."
+  ],
+  "correct": 1,
+  "clave": "Es la Ley 27/2005, de 30 de noviembre, de fomento de la educación y la cultura de la paz. Los apuntes del curso la citan por error como «Ley 27/2025» (OJO: error frecuente). La Ley 5/2012 regula la mediación civil y mercantil; la LO 1/2025, los MASC como requisito de procedibilidad.",
+  "pagina": 22,
+  "cita": "estatal, Ley 27/2005, de 30 de noviembre, de fomento de la educación y la cultura de la paz"
+ },
+ {
+  "id": "a-m1-M1-5-03",
+  "apdo": "M1·5",
+  "stem": "¿Qué instrumento constituye el marco jurídico universal del movimiento por la resolución de conflictos y fue el primero en el que se habló de mediación, en el contexto de la cultura de paz?",
+  "options": [
+   "La Convención de Singapur, de 20-12-2018.",
+   "La Ley Modelo de la CNUDMI sobre conciliación comercial internacional (2002).",
+   "La Agenda 2030 de Naciones Unidas.",
+   "La Resolución de la ONU A/52/13, de 15 de enero de 1998."
+  ],
+  "correct": 3,
+  "clave": "La Resolución de la ONU A/52/13, de 15 de enero de 1998, sobre la cultura de paz, es el marco jurídico universal: para cambiar la forma de relacionarse los Estados hay que cambiar la de sus ciudadanos; en ella se habló por primera vez de mediación. Después, la ONU proclamó el año 2000 «Año internacional de la Cultura de Paz».",
+  "pagina": 22,
+  "cita": "Marco jurídico universal: Resolución de la ONU A/52/13, de 15 de enero de 1998, sobre la cultura de paz"
+ },
+ {
+  "id": "a-m1-M1-6-01",
+  "apdo": "M1·6",
+  "stem": "Según Aznar Gómez, ¿qué característica del procurador le permite no verse afectado por las circunstancias económicas de los clientes, que llevan a algunos abogados a subjetivizar en exceso?",
+  "options": [
+   "La asertividad.",
+   "La paciencia.",
+   "La empatía.",
+   "La objetividad."
+  ],
+  "correct": 3,
+  "clave": "Es la objetividad, una de las cinco características actitudinales del procurador útiles en mediación (paciencia, empatía, asertividad, escucha activa y objetividad).",
+  "pagina": 24,
+  "cita": "Objetividad: no se ve afectado por las circunstancias económicas de los clientes, que llevan a algunos abogados a subjetivizar en exceso."
+ },
+ {
+  "id": "a-m1-M1-6-02",
+  "apdo": "M1·6",
+  "stem": "El procurador Joaquín, que quiere actuar como mediador, es tímido e inseguro y le cuesta mantener su opinión cuando otro se opone. Según Aznar Gómez, ¿qué aptitud le falta?",
+  "options": [
+   "La escucha activa.",
+   "La asertividad.",
+   "La objetividad.",
+   "La empatía."
+  ],
+  "correct": 1,
+  "clave": "La asertividad es mantener la propia opinión pese a la oposición del otro; el procurador tímido o inseguro tendrá dificultades. La empatía es ponerse en el lugar del otro; la escucha activa, atender al problema y a los implicados; la objetividad, no verse afectado por las circunstancias económicas de los clientes.",
+  "pagina": 24,
+  "cita": "Asertividad: mantener su opinión pese a la oposición del otro; el procurador tímido o inseguro tendrá dificultades."
+ },
+ {
+  "id": "a-m1-M1-6-03",
+  "apdo": "M1·6",
+  "stem": "Aznar Gómez critica el «boom» de la mediación y la formación mínima que fijaba el art. 5 del Proyecto de Real Decreto de desarrollo de la Ley 5/2012, que considera totalmente insuficiente. ¿Cuántas horas lectivas eran?",
+  "options": [
+   "50 horas.",
+   "100 horas.",
+   "20 horas.",
+   "150 horas."
+  ],
+  "correct": 0,
+  "clave": "El proyecto fijaba en su art. 5 una formación mínima de 50 horas lectivas, que el autor considera totalmente insuficientes («demasiada mediación mata a la mediación»). El RD 980/2013 fijó finalmente 100 horas; 20 horas es la formación continua cada 5 años.",
+  "pagina": 24,
+  "cita": "que fijaba en su art. 5 una formación mínima de 50 horas lectivas, que considera totalmente insuficientes"
+ },
+ {
+  "id": "a-m1-M1-6-04",
+  "apdo": "M1·6",
+  "stem": "Según Aznar Gómez, ¿por qué tiene ventaja el procurador para actuar en mediación?",
+  "options": [
+   "Porque la Ley 5/2012 le reserva la mediación intrajudicial.",
+   "Porque puede homologar los acuerdos que alcancen las partes.",
+   "Porque es eminentemente procesalista y un experto en intermediar con clientes, abogados y operadores jurídicos.",
+   "Porque está exento de la formación específica exigida a los demás mediadores."
+  ],
+  "correct": 2,
+  "clave": "La mediación está muy unida al Derecho procesal: el procurador tiene ventaja por ser eminentemente procesalista, dominar toda clase de procedimientos y ser un experto en intermediar que se comunica con clientes, abogados y todos los operadores jurídicos. No tiene reservas legales ni facultades de homologación, ni exenciones de formación.",
+  "pagina": 23,
+  "cita": "El procurador tiene ventaja por ser eminentemente procesalista y dominar toda clase de procedimientos, y por ser un experto en intermediar"
+ }
+]

@@ -1,0 +1,542 @@
+[
+ {
+  "id": "a-m2-2.1-01",
+  "apdo": "2.1",
+  "stem": "Andrés y Beatriz firman un convenio arbitral para resolver su disputa sobre un contrato de suministro, pero no indican cuántos árbitros intervendrán. Conforme a la Ley 60/2003, ¿cuántos árbitros conocerán del asunto?",
+  "options": [
+   "Un solo árbitro, al no haberse fijado otro número impar.",
+   "Tres árbitros, uno por cada parte y el presidente por ambos.",
+   "Dos árbitros, uno nombrado por cada una de las partes.",
+   "Los que fije el Juzgado de Primera Instancia del domicilio."
+  ],
+  "correct": 0,
+  "clave": "Las partes fijan libremente un número impar de árbitros; a falta de acuerdo, será uno (art. 12 LA). Nunca puede ser un número par, y el número no lo decide el juzgado (el tribunal solo interviene si no se ponen de acuerdo en el nombramiento).",
+  "pagina": 26,
+  "cita": "Árbitros: número impar libremente fijado; a falta de acuerdo, uno (art. 12)."
+ },
+ {
+  "id": "a-m2-2.1-02",
+  "apdo": "2.1",
+  "stem": "En el convenio arbitral firmado por Clara y Daniel nada se dice sobre si el árbitro debe resolver en Derecho o en equidad. Conforme a la Ley 60/2003, ¿cuándo puede el árbitro decidir en equidad?",
+  "options": [
+   "Siempre que lo considere más justo para las partes en conflicto.",
+   "Solo si las partes le han autorizado expresamente para ello.",
+   "Cuando el convenio arbitral no indique el criterio de decisión.",
+   "Solo si es un arbitraje institucional administrado por una corte."
+  ],
+  "correct": 1,
+  "clave": "Los árbitros solo deciden en equidad («leal saber y entender») si las partes les han autorizado expresamente (art. 34 LA). Si el convenio calla, el arbitraje es de Derecho; no depende del criterio del árbitro ni de que sea institucional.",
+  "pagina": 26,
+  "cita": "los árbitros solo deciden en equidad si las partes les han autorizado expresamente (art. 34)"
+ },
+ {
+  "id": "a-m2-2.1-03",
+  "apdo": "2.1",
+  "stem": "Inmobiliaria Sur, S.L., quiere impugnar el laudo dictado en Valencia que la condena al pago de una indemnización. ¿Qué cauce tiene a su disposición según la Ley 60/2003?",
+  "options": [
+   "Recurso de apelación ante la Audiencia Provincial, en el plazo de 20 días.",
+   "Acción de anulación ante el Juzgado de Primera Instancia, en el plazo de 2 meses.",
+   "Acción de anulación ante la Sala de lo Civil y Penal del TSJ, en el plazo de 2 meses.",
+   "Acción de anulación ante la Sala de lo Civil y Penal del TSJ, en el plazo de 1 año."
+  ],
+  "correct": 2,
+  "clave": "Contra el laudo solo cabe la acción de anulación (arts. 41-42 LA), en 2 meses, ante la Sala de lo Civil y Penal del TSJ del lugar donde se dictó, por motivos tasados y sin recurso contra la sentencia. No hay apelación; el JPI asiste en pruebas, cautelares y ejecución, no anula.",
+  "pagina": 26,
+  "cita": "contra él solo cabe la acción de anulación (arts. 41-42): plazo de 2 meses, ante la Sala de lo Civil y Penal del TSJ del lugar donde se dictó"
+ },
+ {
+  "id": "a-m2-2.1-04",
+  "apdo": "2.1",
+  "stem": "Lucía firmó un convenio arbitral con Reformas Norte, S.L., pero la demanda ante el Juzgado de Primera Instancia. Reformas Norte contesta a la demanda sobre el fondo sin plantear declinatoria. ¿Qué ocurre?",
+  "options": [
+   "El juez debe abstenerse de oficio, porque el convenio impide conocer a los tribunales.",
+   "El juez debe suspender el pleito y remitir a las partes al árbitro pactado.",
+   "El pleito sigue, pero el laudo que se dicte después prevalecerá sobre la sentencia.",
+   "Se entiende que la demandada renuncia al arbitraje y queda expedita la vía judicial."
+  ],
+  "correct": 3,
+  "clave": "El efecto negativo del convenio (art. 11 LA) solo opera si la parte lo invoca mediante declinatoria (arts. 39 y 63-65 LEC). Si el demandado actúa en el pleito sin plantearla, renuncia tácitamente al arbitraje; el juez no aprecia de oficio el convenio.",
+  "pagina": 26,
+  "cita": "Si el demandado actúa en el pleito sin plantearla, se entiende que renuncia al arbitraje y queda expedita la vía judicial."
+ },
+ {
+  "id": "a-m2-2.1-05",
+  "apdo": "2.1",
+  "stem": "Un Tribunal Superior de Justicia anula un laudo de equidad porque, al no ponderar toda la prueba practicada, lo considera insuficientemente motivado y contrario al orden público. Según la STC 17/2021 (caso Mazacruz):",
+  "options": [
+   "El TSJ vulneró la tutela judicial efectiva, pues el art. 37.4 LA solo exige que el laudo sea motivado.",
+   "El TSJ actuó correctamente, porque no analizar toda la prueba vulnera el orden público.",
+   "El TSJ actuó correctamente, porque la acción de anulación permite revisar la valoración de la prueba.",
+   "El TSJ vulneró la tutela judicial, porque los laudos de equidad no pueden ser objeto de anulación."
+  ],
+  "correct": 0,
+  "clave": "El TC otorga el amparo: el art. 37.4 LA exige solo que el laudo sea motivado, no que la motivación sea convincente ni analice todas las pruebas; la anulación no permite revisar el fondo ni la prueba, y es irrazonable extender el orden público más allá de los derechos fundamentales. Los laudos de equidad sí son anulables por los motivos tasados.",
+  "pagina": 27,
+  "cita": "el art. 37.4 LA solo exige que el laudo sea motivado, no que la motivación sea convincente ni que analice todas las pruebas"
+ },
+ {
+  "id": "a-m2-2.1-06",
+  "apdo": "2.1",
+  "stem": "Hortensia obtuvo un laudo firme que condena a Transportes Lema, S.A., a pagarle 80.000 €, pero la empresa no paga. Según el art. 8 de la Ley 60/2003, ¿ante qué órgano debe pedir la ejecución forzosa?",
+  "options": [
+   "La Sala de lo Civil y Penal del Tribunal Superior de Justicia.",
+   "El Juzgado de Primera Instancia correspondiente.",
+   "La propia institución arbitral que administró el procedimiento.",
+   "La Audiencia Provincial del lugar en que se dictó el laudo."
+  ],
+  "correct": 1,
+  "clave": "Art. 8 LA: la asistencia en pruebas, las medidas cautelares y la ejecución forzosa del laudo corresponden al Juzgado de Primera Instancia. La Sala de lo Civil y Penal del TSJ conoce del nombramiento y remoción de árbitros, de la anulación y del exequátur. La institución arbitral no ejecuta.",
+  "pagina": 26,
+  "cita": "asistencia en pruebas, medidas cautelares y ejecución forzosa del laudo: Juzgado de Primera Instancia"
+ },
+ {
+  "id": "a-m2-2.2-01",
+  "apdo": "2.2",
+  "stem": "La junta general de Talleres Rivas, S.L., quiere introducir en los estatutos una cláusula de sumisión a arbitraje. Según el art. 11 bis de la Ley de Arbitraje (Ley 11/2011), ¿qué mayoría se exige?",
+  "options": [
+   "La unanimidad de todos los socios, presentes y ausentes.",
+   "La mayoría simple de los votos válidamente emitidos.",
+   "Al menos dos tercios de los votos correspondientes al capital social.",
+   "La mayoría absoluta del capital presente o representado."
+  ],
+  "correct": 2,
+  "clave": "Art. 11 bis.2 LA: voto favorable de al menos dos tercios de los votos correspondientes a las acciones o participaciones en que se divide el capital. La unanimidad la exigía el Proyecto de 2010 y la mayoría simple era la opinión de Calaza (2003).",
+  "pagina": 29,
+  "cita": "requerirá el voto favorable de, al menos, dos tercios de los votos correspondientes a las acciones o a las participaciones en que se divida el capital social"
+ },
+ {
+  "id": "a-m2-2.2-02",
+  "apdo": "2.2",
+  "stem": "En la junta de Conservas Vidal, S.A., a la que asiste el 75 % del capital social, la introducción de una cláusula estatutaria de arbitraje recibe el voto favorable de socios que representan el 55 % del capital social total. ¿Queda aprobada?",
+  "options": [
+   "Sí, porque supera los dos tercios del capital presente o representado en la junta.",
+   "Sí, porque en la sociedad anónima basta la mayoría absoluta del capital social.",
+   "No, porque la ley exige la unanimidad de los socios para introducir la cláusula.",
+   "No, porque los dos tercios se computan sobre el capital existente, no sobre el presente."
+  ],
+  "correct": 3,
+  "clave": "La mayoría de dos tercios del art. 11 bis LA se computa sobre el capital existente, no sobre el presente o representado, tanto en la SA como en la SL; los estatutos pueden agravarla, no reducirla. El 55 % del capital no alcanza los dos tercios, aunque sí los supere respecto del capital asistente.",
+  "pagina": 29,
+  "cita": "La mayoría se computa sobre el capital existente, no sobre el presente o representado, en SA y en SL; puede agravarse, no reducirse."
+ },
+ {
+  "id": "a-m2-2.2-03",
+  "apdo": "2.2",
+  "stem": "Elena hereda las participaciones de su padre en Bodegas Elorza, S.L., cuyos estatutos inscritos contienen una cláusula de sumisión a arbitraje. Elena sostiene que no está obligada por ella porque nunca la firmó. ¿Tiene razón?",
+  "options": [
+   "No: la cláusula vincula también a quien adquiere la condición de socio mortis causa.",
+   "Sí: la cláusula solo obliga a los socios que votaron a favor de su introducción.",
+   "Sí, salvo que ratifique la cláusula de forma expresa y por escrito.",
+   "No, pero solo si la cláusula se introdujo por unanimidad de los socios."
+  ],
+  "correct": 0,
+  "clave": "La cláusula estatutaria inscrita obliga a los socios presentes y futuros, incluidos quienes adquieren la condición de socio derivadamente, inter vivos o mortis causa, u originariamente por ampliación de capital (RDGRN 29-10-2015): hay subrogación en la posición del anterior titular. No se exige ratificación ni unanimidad.",
+  "pagina": 28,
+  "cita": "Vincula también a quienes adquieren la condición de socio derivadamente (inter vivos o mortis causa) u originariamente (ampliación de capital)"
+ },
+ {
+  "id": "a-m2-2.2-04",
+  "apdo": "2.2",
+  "stem": "Un banco acreedor de Mármoles Quintana, S.A., interesado en la nulidad de un acuerdo social, lo impugna ante el juez. La sociedad opone la cláusula arbitral inscrita en sus estatutos. ¿Debe el banco acudir al arbitraje?",
+  "options": [
+   "Sí, porque la cláusula estatutaria inscrita es oponible a cualquiera.",
+   "No: como tercero no socio no queda obligado y no puede privársele de la tutela judicial.",
+   "Sí, siempre que la cláusula prevea un arbitraje institucional.",
+   "Sí, porque la impugnación de acuerdos sociales es materia disponible."
+  ],
+  "correct": 1,
+  "clave": "La cláusula estatutaria vincula a socios y administradores, presentes y futuros, pero los terceros no socios (acreedores, terceros interesados en la nulidad) no quedan obligados al arbitraje. Que la materia sea disponible o el arbitraje institucional no cambia el ámbito subjetivo.",
+  "pagina": 29,
+  "cita": "Los terceros no socios (acreedores, terceros interesados en la nulidad) no quedan obligados al arbitraje; no puede privárseles de la tutela judicial."
+ },
+ {
+  "id": "a-m2-2.2-05",
+  "apdo": "2.2",
+  "stem": "Según Olaizola, ¿cuál de las siguientes materias queda excluida del arbitraje societario?",
+  "options": [
+   "La acción social de responsabilidad contra los administradores.",
+   "La impugnación de los acuerdos de la junta general.",
+   "La declaración de concurso de la sociedad.",
+   "La disolución y liquidación de la sociedad."
+  ],
+  "correct": 2,
+  "clave": "Olaizola excluye la responsabilidad penal de los administradores, la declaración de concurso y las cuestiones de competencia exclusiva del juez del concurso, la sustitución de órganos y la modificación de estatutos por laudo. La impugnación de acuerdos, la acción social de responsabilidad y la disolución y liquidación son arbitrables (cláusula tipo del Club Español del Arbitraje).",
+  "pagina": 28,
+  "cita": "Materias excluidas (Olaizola): responsabilidad penal de administradores; declaración de concurso y cuestiones de competencia exclusiva del juez del concurso"
+ },
+ {
+  "id": "a-m2-2.2-06",
+  "apdo": "2.2",
+  "stem": "Los estatutos de Hermanos Pazos, S.L., someten a arbitraje la impugnación de los acuerdos sociales. Según Calaza, ¿cómo debe resolverse esa impugnación?",
+  "options": [
+   "En equidad, porque así se presume cuando los estatutos no dicen nada.",
+   "En equidad o en Derecho, según decida el árbitro designado por la institución.",
+   "En equidad, porque es lo propio del arbitraje entre socios de una sociedad cerrada.",
+   "En Derecho, porque las normas que tutelan a socios y terceros son imperativas."
+  ],
+  "correct": 3,
+  "clave": "Para Calaza la impugnación de acuerdos debe resolverse en Derecho: las normas que tutelan a socios y terceros son imperativas y un arbitraje de equidad vulneraría los principios configuradores de la sociedad. La equidad nunca se presume: exige autorización expresa (art. 34 LA).",
+  "pagina": 30,
+  "cita": "la impugnación de acuerdos debe resolverse en Derecho, porque las normas que tutelan a socios y terceros son imperativas"
+ },
+ {
+  "id": "a-m2-2.3-01",
+  "apdo": "2.3",
+  "stem": "Los miembros de la familia Arrieta firman un protocolo familiar que solo recoge declaraciones de principios y valores, sin establecer derechos, obligaciones ni sanciones. ¿Qué tipo de protocolo es y qué fuerza tiene?",
+  "options": [
+   "Un pacto entre caballeros, que obliga solo moralmente.",
+   "Un protocolo contractual, que obliga jurídicamente a los firmantes.",
+   "Un protocolo institucional, oponible a terceros una vez inscrito.",
+   "Un protocolo estatutario, que vincula a los socios presentes y futuros."
+  ],
+  "correct": 0,
+  "clave": "El pacto entre caballeros contiene declaraciones, principios y valores y obliga solo moralmente. El contractual es un negocio jurídico multilateral con derechos, obligaciones, garantías y sanciones; el institucional tiene fuerza obligatoria, es oponible a terceros y puede inscribirse.",
+  "pagina": 30,
+  "cita": "pacto entre caballeros (declaraciones, principios y valores; obligan solo moralmente)"
+ },
+ {
+  "id": "a-m2-2.3-02",
+  "apdo": "2.3",
+  "stem": "¿Qué tipo de protocolo familiar tiene fuerza obligatoria entre los firmantes, es oponible a terceros y puede inscribirse?",
+  "options": [
+   "El pacto entre caballeros.",
+   "El protocolo institucional.",
+   "El protocolo contractual.",
+   "El protocolo parasocial."
+  ],
+  "correct": 1,
+  "clave": "Hay tres tipos: pacto entre caballeros (solo obliga moralmente), protocolo contractual (obliga a los firmantes, en documento público o privado) y protocolo institucional (obliga a los firmantes, es oponible a terceros y puede inscribirse).",
+  "pagina": 30,
+  "cita": "protocolo institucional (fuerza obligatoria entre firmantes y oponible a terceros; puede inscribirse)"
+ },
+ {
+  "id": "a-m2-2.3-03",
+  "apdo": "2.3",
+  "stem": "En el protocolo familiar, ¿qué órgano está formado por personas ajenas a la empresa con funciones de mediación y arbitraje, y puede designar árbitros de Derecho o de equidad?",
+  "options": [
+   "El Consejo de Familia.",
+   "El consejo de administración.",
+   "El comité de arbitraje.",
+   "La junta general de socios."
+  ],
+  "correct": 2,
+  "clave": "El comité de arbitraje lo integran personas ajenas a la empresa con funciones de mediación y arbitraje; puede designar árbitros de Derecho o equidad y promover la cultura arbitral. El Consejo de Familia es el máximo órgano de gobierno de la empresa familiar y el nexo con el consejo de administración.",
+  "pagina": 30,
+  "cita": "el comité de arbitraje (personas ajenas a la empresa con funciones de mediación y arbitraje; puede designar árbitros de Derecho o equidad"
+ },
+ {
+  "id": "a-m2-2.3-04",
+  "apdo": "2.3",
+  "stem": "La familia Ortega incluyó en su protocolo familiar una cláusula de sumisión a arbitraje y quiere que vincule también a quienes entren en el futuro en la sociedad. ¿Qué le aconseja la letrada Marta?",
+  "options": [
+   "Nada más: la cláusula del protocolo ya vincula a los socios presentes y futuros.",
+   "Notificar el protocolo a cada nuevo socio, que quedará obligado por esa notificación.",
+   "Elevar el protocolo a escritura pública, con lo que será oponible a todos.",
+   "Incorporar la cláusula a los estatutos e inscribirla en el Registro Mercantil."
+  ],
+  "correct": 3,
+  "clave": "La cláusula del protocolo tiene eficacia meramente contractual, solo entre quienes lo suscribieron; la estatutaria alcanza a los socios presentes y futuros. Por la inoponibilidad a terceros de los pactos parasociales, conviene incorporar a los estatutos e inscribir lo que afecte a la sociedad. La escritura pública no cambia el carácter contractual del protocolo.",
+  "pagina": 31,
+  "cita": "Por la inoponibilidad a terceros de los pactos parasociales, conviene incorporar a los estatutos e inscribir lo que afecte a la sociedad."
+ },
+ {
+  "id": "a-m2-2.4-01",
+  "apdo": "2.4",
+  "stem": "La Ley 60/2003 permite a las partes de un arbitraje internacional elegir como aplicables normas incluso no estatales, como la lex mercatoria. ¿Cómo se denomina este fenómeno?",
+  "options": [
+   "Desnacionalización del arbitraje.",
+   "Institucionalización del arbitraje.",
+   "Judicialización del arbitraje.",
+   "Armonización del arbitraje."
+  ],
+  "correct": 0,
+  "clave": "Al permitir elegir normas no estatales (lex mercatoria), la Ley 60/2003 da lugar a la desnacionalización del arbitraje. La institucionalización alude al arbitraje administrado por una institución, y la «judicialización» es la crítica de que el arbitraje se parece a un proceso.",
+  "pagina": 31,
+  "cita": "La Ley 60/2003 permite elegir normas incluso no estatales (lex mercatoria): desnacionalización del arbitraje."
+ },
+ {
+  "id": "a-m2-2.4-02",
+  "apdo": "2.4",
+  "stem": "En un arbitraje de la Cámara de Comercio Internacional (CCI), una vez pagada la provisión para gastos, el tribunal arbitral elabora el «Acta de Misión». Señale la afirmación correcta:",
+  "options": [
+   "La redacta la Secretaría General y no requiere la firma de las partes.",
+   "La firman las partes y se remite a la Corte en dos meses, con calendario provisional.",
+   "La firman las partes y se remite a la Corte en seis meses, junto con el laudo.",
+   "La aprueba la Corte y sustituye a la demanda y a la contestación."
+  ],
+  "correct": 1,
+  "clave": "Pagada la provisión, el tribunal arbitral elabora el Acta de Misión, que firman las partes y se remite a la Corte en dos meses, con un calendario provisional. No la redacta la Secretaría ni sustituye a la demanda y la contestación, que son fases previas.",
+  "pagina": 31,
+  "cita": "el tribunal elabora el «Acta de Misión», firmada por las partes y remitida a la Corte en dos meses, con calendario provisional"
+ },
+ {
+  "id": "a-m2-2.4-03",
+  "apdo": "2.4",
+  "stem": "Grupo Ferrán, S.A., pierde un arbitraje de la CCI y no está conforme con el laudo, ya aprobado por la Corte. ¿Qué puede hacer dentro del propio arbitraje?",
+  "options": [
+   "Recurrirlo en apelación ante la propia Corte de la CCI.",
+   "Pedir que lo revise un segundo tribunal arbitral de la CCI.",
+   "Solo pedir su corrección o complemento, porque no admite recurso.",
+   "Recurrirlo ante la Secretaría General en el plazo de dos meses."
+  ],
+  "correct": 2,
+  "clave": "El laudo de la CCI, aprobado por la Corte, no admite recurso: no hay segunda instancia arbitral. Solo cabe pedir su corrección o complemento. Para hacerlo valer en otro Estado, el laudo extranjero se reconoce mediante exequátur.",
+  "pagina": 31,
+  "cita": "el laudo, aprobado por la Corte, no admite recurso (no hay segunda instancia arbitral), aunque cabe pedir su corrección o complemento"
+ },
+ {
+  "id": "a-m2-2.4-04",
+  "apdo": "2.4",
+  "stem": "En el arbitraje de la CCI, ¿qué órgano nombra al tribunal arbitral, supervisa el proceso y fija la provisión para gastos?",
+  "options": [
+   "La Secretaría General de la CCI.",
+   "El propio tribunal arbitral.",
+   "El juez del lugar de la sede del arbitraje.",
+   "La Corte de la CCI."
+  ],
+  "correct": 3,
+  "clave": "En el arbitraje de la CCI intervienen la Secretaría General, la Corte (nombra al tribunal, supervisa el proceso y fija la provisión para gastos) y el Tribunal arbitral, que es quien resuelve. El juez estatal no interviene en esas funciones.",
+  "pagina": 31,
+  "cita": "la Corte (nombra al tribunal, supervisa el proceso y fija la provisión para gastos) y el Tribunal arbitral (resuelve)"
+ },
+ {
+  "id": "a-m2-2.4-05",
+  "apdo": "2.4",
+  "stem": "Una empresa francesa obtiene en Ginebra un laudo contra Textiles Mora, S.L., con domicilio en Bilbao, y quiere hacerlo valer en España. ¿Ante quién debe pedir el reconocimiento (exequátur)?",
+  "options": [
+   "Ante la Sala de lo Civil y Penal del Tribunal Superior de Justicia.",
+   "Ante el Juzgado de Primera Instancia del domicilio de la deudora.",
+   "Ante la Corte de la Cámara de Comercio Internacional.",
+   "Ante la Audiencia Provincial del domicilio de la deudora."
+  ],
+  "correct": 0,
+  "clave": "El laudo extranjero se reconoce mediante exequátur, y según el art. 8 LA el reconocimiento de laudos extranjeros corresponde a la Sala de lo Civil y Penal del TSJ. El Juzgado de Primera Instancia se ocupa de la ejecución forzosa, no del reconocimiento.",
+  "pagina": 26,
+  "cita": "reconocimiento (exequátur) de laudos extranjeros: Sala de lo Civil y Penal del TSJ"
+ },
+ {
+  "id": "a-m2-2.5-01",
+  "apdo": "2.5",
+  "stem": "Según la Directiva 2014/60 (incorporada por la Ley 1/2017), ¿en qué plazo prescribe la acción de restitución desde que la autoridad central del Estado requirente conoce el lugar donde está el bien y la identidad del poseedor?",
+  "options": [
+   "1 año.",
+   "3 años.",
+   "5 años.",
+   "30 años."
+  ],
+  "correct": 1,
+  "clave": "La acción de restitución prescribe a los 3 años desde que la autoridad central del Estado requirente conoce el lugar y el poseedor; en todo caso, a los 30 años desde la salida ilegal (75 para bienes eclesiásticos). El plazo de 1 año era el de la Directiva 93/7.",
+  "pagina": 34,
+  "cita": "Prescripción: 3 años desde que la autoridad central del requirente conoce el lugar y el poseedor"
+ },
+ {
+  "id": "a-m2-2.5-02",
+  "apdo": "2.5",
+  "stem": "Un retablo que figuraba en el inventario de una institución eclesiástica salió ilegalmente de un Estado miembro. Conforme a la Directiva 2014/60, ¿cuál es el plazo máximo excepcional, contado desde la salida ilegal, para ejercitar la acción de restitución?",
+  "options": [
+   "30 años.",
+   "65 años.",
+   "75 años.",
+   "100 años."
+  ],
+  "correct": 2,
+  "clave": "La acción prescribe en todo caso a los 30 años desde la salida ilegal, pero excepcionalmente a los 75 para bienes de inventarios de instituciones eclesiásticas o religiosas. Los «65 años» de algunos apuntes son un error; 100 años es el criterio del patrimonio cultural subacuático.",
+  "pagina": 34,
+  "cita": "excepcionalmente 75 años para bienes de inventarios de instituciones eclesiásticas o religiosas"
+ },
+ {
+  "id": "a-m2-2.5-03",
+  "apdo": "2.5",
+  "stem": "Mateo, coleccionista, compró un cuadro tras consultar los registros de bienes robados y comprobar la autorización de salida, pero el Estado de origen ejercita con éxito la acción de restitución. Conforme a la Directiva 2014/60 y la Ley 1/2017:",
+  "options": [
+   "Mateo conserva el cuadro, porque su buena fe impide la restitución.",
+   "Mateo debe restituirlo sin compensación, porque la salida del bien fue ilegal.",
+   "Mateo debe restituirlo y la compensación la fija un árbitro de la UNESCO.",
+   "Mateo debe restituirlo, pero tiene derecho a una compensación equitativa."
+  ],
+  "correct": 3,
+  "clave": "El poseedor que pruebe haber actuado con la diligencia debida tiene derecho a una compensación equitativa (art. 10 Directiva; art. 11.2 Ley 1/2017), valorando la autorización de salida, el precio y la consulta de registros de bienes robados. La diligencia no impide la restitución, y la compensación no la fija la UNESCO.",
+  "pagina": 34,
+  "cita": "Compensación equitativa al poseedor que pruebe haber actuado con la diligencia debida (art. 10 Directiva; art. 11.2 Ley 1/2017)"
+ },
+ {
+  "id": "a-m2-2.5-04",
+  "apdo": "2.5",
+  "stem": "Respecto de la acción de restitución creada por la Directiva 2014/60, señale la afirmación correcta:",
+  "options": [
+   "La ejercita el Estado requirente contra el poseedor o tenedor ante los tribunales del Estado requerido.",
+   "La ejercita el Estado requerido contra el poseedor ante los tribunales del Estado requirente.",
+   "La ejercita el propietario desposeído ante el Comité de Bienes Culturales de la UE.",
+   "La ejercita el Estado requirente ante el Tribunal de Justicia de la Unión Europea."
+  ],
+  "correct": 0,
+  "clave": "La acción de restitución (art. 6), primera acción procesal estrictamente comunitaria, la ejercita el Estado requirente contra el poseedor o, en su defecto, el tenedor, ante los tribunales del Estado requerido (donde está el bien). El Comité de Bienes Culturales de la UE es solo consultivo.",
+  "pagina": 34,
+  "cita": "La ejercita el Estado requirente contra el poseedor o, en su defecto, el tenedor, ante los tribunales del Estado requerido"
+ },
+ {
+  "id": "a-m2-2.5-05",
+  "apdo": "2.5",
+  "stem": "Sobre el Comité Intergubernamental de la UNESCO para fomentar el retorno de los bienes culturales a sus países de origen o su restitución en caso de apropiación ilícita, señale la afirmación correcta:",
+  "options": [
+   "Se creó en 1970 y sus decisiones son vinculantes para los Estados.",
+   "Actúa como mediador entre Estados, sin facultades para decidir.",
+   "Es un órgano de 22 miembros que dicta laudos con efecto de cosa juzgada.",
+   "Solo actúa en los casos cubiertos por la Convención de París de 1970."
+  ],
+  "correct": 1,
+  "clave": "El Comité, creado en 1978 por la Conferencia General, es un órgano permanente de 22 miembros que actúa como mediador entre Estados en casos no cubiertos por la Convención de 1970, como asesor y foro de negociaciones bilaterales, sin facultades para decidir.",
+  "pagina": 32,
+  "cita": "Actúa como órgano mediador entre Estados en casos no cubiertos por la Convención de 1970, asesor y foro de negociaciones bilaterales, sin facultades para decidir"
+ },
+ {
+  "id": "a-m2-2.5-06",
+  "apdo": "2.5",
+  "stem": "¿Por qué, según el material, han sido poco eficaces los convenios internacionales sobre protección de los bienes culturales?",
+  "options": [
+   "Porque atribuyen la competencia exclusiva en la materia a la Unión Europea.",
+   "Porque imponen a los Estados el arbitraje obligatorio de sus controversias.",
+   "Porque usan el método enumerativo y no los han ratificado todos los Estados.",
+   "Porque emplean una categorización abierta, de contornos poco precisos."
+  ],
+  "correct": 2,
+  "clave": "Han sido poco eficaces porque usan el método enumerativo (listas cerradas, siempre incompletas) y no los han ratificado todos los Estados; además no prevén con carácter general mecanismos extrajudiciales. La categorización abierta es la técnica de la normativa reciente (Ley 1/2017, Reglamento 2019/880), y la competencia cultural es de los Estados.",
+  "pagina": 32,
+  "cita": "Han sido poco eficaces porque usan el método enumerativo (listas cerradas, siempre incompletas) y porque no los han ratificado todos los Estados."
+ },
+ {
+  "id": "a-m2-2.5-07",
+  "apdo": "2.5",
+  "stem": "¿Cuál de los siguientes instrumentos internacionales prevé un sistema escalonado de resolución extrajudicial: negociación; si no hay acuerdo, buenos oficios o mediación de un tercero; y, en su defecto, conciliación ante una Comisión de conciliación?",
+  "options": [
+   "La Convención de la UNESCO de París de 1970.",
+   "La Convención del Patrimonio Mundial de 1972.",
+   "El Convenio del Consejo de Europa de 2017 (Nicosia).",
+   "La Convención de la UNESCO de 2005 (expresiones culturales)."
+  ],
+  "correct": 3,
+  "clave": "La Convención UNESCO de 2005 sobre la diversidad de las expresiones culturales sí prevé ADR (art. 25 y Anexo). La Convención de París de 1970 no los consagra (solo su art. 5 podría admitirlos); la del Patrimonio Mundial (1972) y el Convenio del Consejo de Europa de 2017 no los prevén.",
+  "pagina": 33,
+  "cita": "Sí: negociación; si no hay acuerdo, buenos oficios o mediación de un tercero; en su defecto, conciliación ante una Comisión de conciliación"
+ },
+ {
+  "id": "a-m2-2.5-08",
+  "apdo": "2.5",
+  "stem": "Conforme al art. 5.6 de la Directiva 2014/60, el Estado requerido puede facilitar la solución del conflicto sobre un bien cultural mediante arbitraje. ¿Qué se requiere para ello?",
+  "options": [
+   "La conformidad formal del Estado requirente y del poseedor o tenedor.",
+   "Solo la solicitud del Estado requirente, sin necesidad de oír al poseedor.",
+   "La autorización previa de la Comisión Europea y del Comité de Bienes Culturales.",
+   "Que el poseedor acredite haber actuado con la diligencia debida."
+  ],
+  "correct": 0,
+  "clave": "El arbitraje del art. 5.6 se desarrolla conforme a la legislación del Estado requerido y con la conformidad formal del Estado requirente y del poseedor o tenedor. La diligencia debida es requisito de la compensación equitativa, no del arbitraje.",
+  "pagina": 34,
+  "cita": "el Estado requerido puede facilitar la solución del conflicto mediante arbitraje, conforme a su legislación y con la conformidad formal del Estado requirente y del poseedor o tenedor"
+ },
+ {
+  "id": "a-m2-2.5-09",
+  "apdo": "2.5",
+  "stem": "Un museo y la comunidad de origen de una pieza arqueológica pactan, para su conflicto sobre ella, intentar primero la mediación y, si fracasa, acudir al arbitraje. ¿Cómo se denomina este método híbrido?",
+  "options": [
+   "Arb-Med.",
+   "Med-Arb.",
+   "Conciliación arbitral.",
+   "Arbitraje de equidad."
+  ],
+  "correct": 1,
+  "clave": "Junto al arbitraje (el preferido por convenios y legisladores), la mediación y la transacción, caben métodos híbridos: Med-Arb, primero mediación y, si fracasa, arbitraje; y Arb-Med, el orden inverso.",
+  "pagina": 33,
+  "cita": "los métodos híbridos: Med-Arb (primero mediación y, si fracasa, arbitraje) y Arb-Med."
+ },
+ {
+  "id": "a-m2-2.6-01",
+  "apdo": "2.6",
+  "stem": "¿Cuál es el órgano de resolución de Autocontrol, acreditado como entidad de resolución alternativa de litigios de consumo?",
+  "options": [
+   "El Consejo de Consumidores y Usuarios.",
+   "La Junta Arbitral de Consumo.",
+   "El Jurado de la Publicidad.",
+   "La Comisión de Deontología Publicitaria."
+  ],
+  "correct": 2,
+  "clave": "Fuera del material del curso (Autocontrol, según los apuntes). Autocontrol (Asociación para la Autorregulación de la Comunicación Comercial) resuelve a través del Jurado de la Publicidad, órgano extrajudicial independiente acreditado como entidad de resolución alternativa de litigios de consumo (19-11-2018). Las juntas arbitrales de consumo son públicas y ajenas a Autocontrol.",
+  "pagina": 36,
+  "cita": "Su órgano de resolución es el Jurado de la Publicidad, órgano extrajudicial independiente acreditado como entidad de resolución alternativa de litigios de consumo"
+ },
+ {
+  "id": "a-m2-2.6-02",
+  "apdo": "2.6",
+  "stem": "Raquel, consumidora, reclama ante Autocontrol contra una empresa no adherida por un anuncio que considera engañoso. Si el Jurado de la Publicidad se pronuncia, ¿qué valor tiene la resolución para esa empresa?",
+  "options": [
+   "Es obligatoria para la empresa, como toda resolución de Autocontrol.",
+   "Carece de todo valor, porque la empresa no se adhirió al Código.",
+   "Es obligatoria si Raquel abona la tasa de reclamación correspondiente.",
+   "Tiene el valor de un pronunciamiento experto, sin obligar a la empresa."
+  ],
+  "correct": 3,
+  "clave": "Fuera del material del curso (Autocontrol, según los apuntes). Las resoluciones del Jurado son obligatorias para las empresas adheridas; para las no adheridas tienen el valor de un pronunciamiento experto (con ellas se intenta una mediación). Las reclamaciones de consumidores son gratuitas.",
+  "pagina": 36,
+  "cita": "las resoluciones son obligatorias para las empresas adheridas y, para las no adheridas, tienen el valor de un pronunciamiento experto"
+ },
+ {
+  "id": "a-m2-2.7-01",
+  "apdo": "2.7",
+  "stem": "Iñaki quiere cumplir el requisito de procedibilidad de la LO 1/2025 enviando a su vecino una oferta vinculante confidencial para reclamarle 6.000 €. ¿Necesita asistencia de abogado?",
+  "options": [
+   "Sí, porque en la oferta vinculante es preceptiva si la cuantía supera los 2.000 €.",
+   "No, porque la asistencia letrada es siempre potestativa en los MASC.",
+   "Sí, porque la asistencia letrada es preceptiva en todos los MASC.",
+   "No, porque solo es preceptiva cuando la cuantía supera los 6.000 €."
+  ],
+  "correct": 0,
+  "clave": "Art. 6 LO 1/2025: la asistencia letrada es potestativa en los MASC y solo preceptiva en la oferta vinculante confidencial, salvo cuantía no superior a 2.000 € o ley sectorial que no la exija. Con 6.000 € es preceptiva.",
+  "pagina": 37,
+  "cita": "Asistencia letrada (art. 6): potestativa; solo preceptiva en la oferta vinculante, salvo cuantía no superior a 2.000 € o ley sectorial que no la exija."
+ },
+ {
+  "id": "a-m2-2.7-02",
+  "apdo": "2.7",
+  "stem": "Paloma envió una solicitud de MASC a su deudor y la negociación terminó sin acuerdo. Según el art. 7.3 de la LO 1/2025, ¿en qué plazo debe presentar la demanda para que ese intento le sirva?",
+  "options": [
+   "En tres meses desde la terminación de la negociación sin acuerdo.",
+   "En un año desde la recepción de la solicitud o la terminación sin acuerdo.",
+   "En treinta días naturales desde la última reunión celebrada.",
+   "En cualquier momento, mientras no haya prescrito la acción."
+  ],
+  "correct": 1,
+  "clave": "La demanda ha de presentarse en el plazo de un año desde la recepción de la solicitud o desde la terminación sin acuerdo (art. 7.3); un auto de Santiago de 2025 inadmite una demanda presentada pasado ese año. Los 3 meses y los 30 días son plazos de terminación de la negociación sin acuerdo.",
+  "pagina": 37,
+  "cita": "La demanda ha de presentarse en el plazo de un año desde la recepción de la solicitud o desde la terminación sin acuerdo"
+ },
+ {
+  "id": "a-m2-2.7-03",
+  "apdo": "2.7",
+  "stem": "En la conciliación privada de la LO 1/2025 (arts. 15-16), ¿qué puede hacer el conciliador que no puede hacer el mediador?",
+  "options": [
+   "Presidir reuniones conjuntas o individuales con las partes.",
+   "Expedir un certificado del intento de negociación sin efecto.",
+   "Formular directamente posibles soluciones a las partes.",
+   "Dictar una decisión vinculante si las partes no se ponen de acuerdo."
+  ],
+  "correct": 2,
+  "clave": "Entre las funciones del conciliador privado está formular directamente posibles soluciones, lo que lo diferencia del mediador, que no puede. Presidir reuniones y certificar el intento sin efecto son funciones comunes; ninguno de los dos decide de forma vinculante (eso es propio del árbitro).",
+  "pagina": 38,
+  "cita": "formular directamente posibles soluciones (diferencia con el mediador, que no puede)"
+ },
+ {
+  "id": "a-m2-2.7-04",
+  "apdo": "2.7",
+  "stem": "La abogada de Sonia envía a Gabriel una oferta vinculante confidencial sin fijar plazo de aceptación, y Gabriel no contesta. Conforme al art. 17 de la LO 1/2025:",
+  "options": [
+   "La oferta sigue vigente hasta que Gabriel la rechace expresamente por escrito.",
+   "Pasado un mes, la oferta se entiende aceptada tácitamente por Gabriel.",
+   "Sonia no cumple el requisito de procedibilidad hasta que Gabriel responda.",
+   "Si no la acepta en un mes, la oferta decae y se tiene por cumplido el requisito."
+  ],
+  "correct": 3,
+  "clave": "La oferta obliga al oferente si la otra parte la acepta expresamente; si se rechaza o no se acepta en un mes (o el plazo mayor fijado), decae y se tiene por cumplido el requisito de procedibilidad. Basta acreditar el envío y la recepción, sin mencionar su contenido. El silencio no es aceptación.",
+  "pagina": 39,
+  "cita": "si se rechaza o no se acepta en un mes (o el plazo mayor fijado), decae y se tiene por cumplido el requisito"
+ }
+]

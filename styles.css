@@ -486,6 +486,12 @@ a.row, button.row { --lift: 1.012; }
   :root[data-subject="procesal"] { --sa: rgb(88 86 214 / 0.2); --sb: rgb(150 140 250 / 0.24); --sc: rgb(88 86 214 / 0.14); }
   :root[data-subject="pec"] { --sa: rgb(0 160 190 / 0.2); --sb: rgb(90 210 230 / 0.26); --sc: rgb(0 136 168 / 0.14); }
   :root[data-subject="mercantil"] { --sa: rgb(163 75 208 / 0.18); --sb: rgb(240 120 200 / 0.18); --sc: rgb(140 70 220 / 0.14); }
+  [data-subject="masc"] { --tint: #c93f7a; --tint-press: #a83265; --tint-text: #b2346b; --tint-soft: rgb(201 63 122 / 0.12); }
+  [data-subject="deon"] { --tint: #96703f; --tint-press: #7c5c33; --tint-text: #845f32; --tint-soft: rgb(150 112 63 / 0.13); }
+  [data-subject="hab"] { --tint: #4f6a88; --tint-press: #3f5670; --tint-text: #435c79; --tint-soft: rgb(79 106 136 / 0.13); }
+  :root[data-subject="masc"] { --sa: rgb(201 63 122 / 0.17); --sb: rgb(250 150 190 / 0.22); --sc: rgb(180 60 140 / 0.12); }
+  :root[data-subject="deon"] { --sa: rgb(170 125 70 / 0.2); --sb: rgb(230 200 150 / 0.3); --sc: rgb(140 100 60 / 0.14); }
+  :root[data-subject="hab"] { --sa: rgb(79 106 136 / 0.2); --sb: rgb(160 185 210 / 0.3); --sc: rgb(70 90 120 / 0.14); }
 }
 @media (prefers-color-scheme: dark) {
   [data-subject="procesal"] { --tint: #5e5ce6; --tint-press: #4b49c4; --tint-text: #9a98ff; --tint-soft: rgb(94 92 230 / 0.22); }
@@ -494,4 +500,10 @@ a.row, button.row { --lift: 1.012; }
   :root[data-subject="procesal"] { --sa: rgb(94 92 230 / 0.34); --sb: rgb(150 120 240 / 0.2); --sc: rgb(60 50 180 / 0.26); }
   :root[data-subject="pec"] { --sa: rgb(30 160 200 / 0.32); --sb: rgb(64 210 230 / 0.2); --sc: rgb(0 100 140 / 0.26); }
   :root[data-subject="mercantil"] { --sa: rgb(181 90 230 / 0.3); --sb: rgb(240 100 190 / 0.14); --sc: rgb(110 50 190 / 0.26); }
+  [data-subject="masc"] { --tint: #e0558f; --tint-press: #c44478; --tint-text: #ff8ab8; --tint-soft: rgb(224 85 143 / 0.22); }
+  [data-subject="deon"] { --tint: #b08850; --tint-press: #977242; --tint-text: #e0b878; --tint-soft: rgb(176 136 80 / 0.22); }
+  [data-subject="hab"] { --tint: #6a87a8; --tint-press: #57718f; --tint-text: #a8c4e4; --tint-soft: rgb(106 135 168 / 0.22); }
+  :root[data-subject="masc"] { --sa: rgb(224 85 143 / 0.28); --sb: rgb(250 120 170 / 0.14); --sc: rgb(150 40 100 / 0.26); }
+  :root[data-subject="deon"] { --sa: rgb(176 136 80 / 0.28); --sb: rgb(220 180 120 / 0.14); --sc: rgb(110 80 40 / 0.28); }
+  :root[data-subject="hab"] { --sa: rgb(106 135 168 / 0.3); --sb: rgb(150 180 215 / 0.14); --sc: rgb(50 70 100 / 0.28); }
 }

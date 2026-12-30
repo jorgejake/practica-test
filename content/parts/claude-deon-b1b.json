@@ -1,0 +1,482 @@
+[
+  {
+    "id": "d-b1b-4.1-01",
+    "apdo": "4.1",
+    "stem": "¿Cómo describe el tema 4 la evolución histórica de la deontología jurídica?",
+    "options": [
+      "De reducto de soberanía nacional ligado a cada sistema procesal a conjunto de estándares internacionales de carácter axiológico.",
+      "De conjunto de estándares internacionales a reducto de soberanía nacional, ligado a cada sistema procesal propio.",
+      "De simple moral individual de cada profesional a un único código europeo directamente aplicable en todos los Estados.",
+      "De normas corporativas sin sanción a tratados internacionales con régimen disciplinario común y coercitivo inmediato."
+    ],
+    "correct": 0,
+    "clave": "Históricamente la deontología jurídica era un «reducto de soberanía nacional», ligado a cada sistema procesal; en el siglo XXI se ha consolidado como un conjunto de estándares internacionales de carácter axiológico. La segunda invierte el sentido; las otras inventan un código único o tratados con disciplina común, cuando buena parte de esos instrumentos es soft law.",
+    "pagina": 28,
+    "cita": "En el siglo XXI se ha consolidado como un conjunto de estándares internacionales de carácter axiológico."
+  },
+  {
+    "id": "d-b1b-4.2-01",
+    "apdo": "4.2",
+    "stem": "¿Dónde y cuándo se aprobaron los Principios Básicos de Naciones Unidas sobre la Función de los Abogados?",
+    "options": [
+      "En el Séptimo Congreso de la ONU, celebrado en Milán, en 1985.",
+      "En el Octavo Congreso de la ONU, celebrado en La Habana, en 1990.",
+      "En la Comisión de Derechos Humanos, en Ginebra, en 2003.",
+      "En la Red Mundial de Integridad Judicial, en Viena, en 2018."
+    ],
+    "correct": 1,
+    "clave": "Los Principios Básicos sobre la Función de los Abogados se aprobaron el 7 de septiembre de 1990 en el Octavo Congreso de La Habana (el mismo que aprobó las Directrices sobre la Función de los Fiscales). Milán 1985 corresponde a los Principios sobre la Independencia de la Judicatura; 2003 a la aprobación de los Principios de Bangalore por la Comisión de Derechos Humanos; 2018 a la creación de la Red Mundial de Integridad Judicial.",
+    "pagina": 29,
+    "cita": "Aprobados el 7 de septiembre de 1990 en el mismo Octavo Congreso de La Habana."
+  },
+  {
+    "id": "d-b1b-4.3-01",
+    "apdo": "4.3",
+    "stem": "El TEDH aplica dos baremos para valorar la imparcialidad judicial. La imparcialidad objetiva se refiere a:",
+    "options": [
+      "La presunción de rectitud y ausencia de prejuicios del juez, que cede solo ante prueba en contrario.",
+      "La selección y promoción del juez por mérito, con inamovilidad y justa retribución.",
+      "Las garantías orgánicas y funcionales que excluyan cualquier duda legítima (doctrina de las apariencias).",
+      "La ausencia de conexiones del juez con el ejecutivo, valorada solo si hay denuncia de parte."
+    ],
+    "correct": 2,
+    "clave": "El TEDH distingue la imparcialidad subjetiva (presunción de rectitud y ausencia de prejuicios del juez, que cede ante prueba en contrario) y la objetiva (garantías orgánicas y funcionales que excluyan cualquier duda legítima: doctrina de las apariencias, «justice must not only be done, it must also be seen to be done»). La primera opción es la subjetiva; la segunda recoge precondiciones estatutarias de la Carta Europea de 1998.",
+    "pagina": 29,
+    "cita": "garantías orgánicas y funcionales que excluyan cualquier duda legítima: doctrina de las apariencias"
+  },
+  {
+    "id": "d-b1b-4.4-01",
+    "apdo": "4.4",
+    "stem": "La abogada francesa Claire se establece en Madrid al amparo de la Directiva 98/5/CE. ¿Qué normas deontológicas debe observar?",
+    "options": [
+      "Solo las de su colegio de origen, que la acompañan en todo el mercado único.",
+      "Solo las del Estado de acogida, que desplazan por completo a las de origen.",
+      "Solo el Código del CCBE, que sustituye a los códigos nacionales en la UE.",
+      "Las de su colegio de origen y las del Estado de acogida (doble deontología)."
+    ],
+    "correct": 3,
+    "clave": "En el mercado único (Directivas 77/249/CEE de libre prestación de servicios y 98/5/CE de establecimiento) rige el principio de doble deontología: normas del colegio de origen y del Estado de acogida. El Código del CCBE es un marco para la UE y el EEE, pero no sustituye a las normas nacionales.",
+    "pagina": 31,
+    "cita": "principio de doble deontología (normas del colegio de origen y del Estado de acogida)"
+  },
+  {
+    "id": "d-b1b-4.5-01",
+    "apdo": "4.5",
+    "stem": "¿Qué asociación internacional, creada en 1927, es la red de abogados más antigua y es autora de la Carta de Principios Esenciales de la Profesión de Abogado?",
+    "options": [
+      "La Unión Internacional de Abogados (UIA).",
+      "La International Bar Association (IBA).",
+      "La Unión Internacional de Magistrados (UIM).",
+      "El Consejo de la Abogacía Europea (CCBE)."
+    ],
+    "correct": 0,
+    "clave": "La UIA, creada en 1927, es la red de abogados más antigua (más de 2.200 profesionales) y elaboró la Carta de Principios Esenciales de la Profesión de Abogado. La IBA se fundó en 1947 (la más influyente; Principios de 2011); la UIM, en 1953, agrupa judicaturas; el CCBE es autor del Código de Deontología de los Abogados Europeos.",
+    "pagina": 31,
+    "cita": "Creada en 1927, la red de abogados más antigua (más de 2.200 profesionales)."
+  },
+  {
+    "id": "d-b1b-4.6-01",
+    "apdo": "4.6",
+    "stem": "Entre los valores cardinales de la ética judicial universal, la independencia judicial se concibe como:",
+    "options": [
+      "Un privilegio personal del juez que le protege frente a cualquier responsabilidad.",
+      "Un deber del juez, no un privilegio personal, y requisito previo de la legalidad.",
+      "Un derecho renunciable del juez cuando las partes consienten la influencia externa.",
+      "Una garantía que solo opera frente al poder ejecutivo, no frente al legislativo."
+    ],
+    "correct": 1,
+    "clave": "La independencia judicial es requisito previo de la legalidad y garantía del juicio justo; es un deber del juez, no un privilegio personal, y exige estar libre de influencias, de conexiones inapropiadas con el ejecutivo y el legislativo, de presiones o amenazas. Por eso fallan la idea de privilegio, de renuncia o de garantía limitada al ejecutivo.",
+    "pagina": 32,
+    "cita": "Independencia judicial: requisito previo de la legalidad y garantía del juicio justo; un deber del juez, no un privilegio personal"
+  },
+  {
+    "id": "d-b1b-4.7-01",
+    "apdo": "4.7",
+    "stem": "Muchos instrumentos éticos internacionales sobre jueces, fiscales y abogados carecen de fuerza vinculante inmediata. ¿Cómo han llegado, aun así, a tener eficacia?",
+    "options": [
+      "Por su ratificación obligatoria por todos los Estados miembros de Naciones Unidas.",
+      "Por su incorporación automática a los códigos de todos los colegios profesionales.",
+      "Por su autoridad hermenéutica y su uso por tribunales y legisladores: positivización indirecta.",
+      "Por la potestad sancionadora directa que el Consejo de Europa ejerce sobre los profesionales."
+    ],
+    "correct": 2,
+    "clave": "Aunque muchos instrumentos carecen de fuerza vinculante inmediata, su autoridad hermenéutica y su uso por tribunales y legisladores han producido una positivización indirecta (por ejemplo, el soft law de CCJE, CCPE y CEPEJ alimenta la ratio decidendi del TEDH). No hay ratificación obligatoria, incorporación automática ni potestad sancionadora directa del Consejo de Europa.",
+    "pagina": 33,
+    "cita": "su autoridad hermenéutica y su uso por tribunales y legisladores han producido una positivización indirecta"
+  },
+  {
+    "id": "d-b1b-5.1-01",
+    "apdo": "5.1",
+    "stem": "De las tres perspectivas desde las que puede comprenderse la deontología, ¿cuál se identifica con las normas prescriptivas elaboradas por los propios colectivos y materializadas en los códigos?",
+    "options": [
+      "La ética o ideal, rama de la ética normativa.",
+      "La jurídica o de exigibilidad, con sanciones.",
+      "La axiológica, centrada en los juicios de valor.",
+      "La sociológica o corporativa (moral positiva)."
+    ],
+    "correct": 3,
+    "clave": "Las tres perspectivas son: (1) ética o ideal (determina racionalmente lo debido); (2) sociológica o corporativa, moral positiva: normas prescriptivas elaboradas por los propios colectivos y materializadas en los códigos; (3) jurídica o de exigibilidad: normas con eficacia jurídica que pueden dar lugar a sanciones. La axiológica no es una de ellas.",
+    "pagina": 34,
+    "cita": "(2) sociológica o corporativa (moral positiva): normas prescriptivas elaboradas por los propios colectivos, materializadas en los códigos"
+  },
+  {
+    "id": "d-b1b-5.1-02",
+    "apdo": "5.1",
+    "stem": "¿Por qué se afirma que los códigos deontológicos cumplen una función esencial de autorregulación?",
+    "options": [
+      "Porque los elaboran los propios colectivos profesionales.",
+      "Porque cada profesional fija libremente sus propios deberes.",
+      "Porque los aprueba el Gobierno a propuesta de los colegios.",
+      "Porque carecen de cualquier eficacia jurídica o sancionadora."
+    ],
+    "correct": 0,
+    "clave": "Los códigos son el principal instrumento de positivación de los principios deontológicos y cumplen una función de autorregulación porque los elaboran los propios colectivos (no un tercero, que sería heterorregulación). No son deberes que cada uno fije a su arbitrio, no los elabora el Gobierno y sí pueden tener eficacia sancionadora.",
+    "pagina": 34,
+    "cita": "cumplen una función esencial de autorregulación, porque los elaboran los propios colectivos."
+  },
+  {
+    "id": "d-b1b-5.2-01",
+    "apdo": "5.2",
+    "stem": "El abogado Rubén ha sido sancionado por su colegio por infringir el código deontológico y quiere impugnar la resolución. ¿Qué vía tiene?",
+    "options": [
+      "La jurisdicción civil, porque la relación con el colegio es una relación asociativa privada.",
+      "La jurisdicción contencioso-administrativa, donde el código se aplica como norma jurídica vigente.",
+      "Solo el recurso ante el Consejo General, sin acceso posterior a los tribunales de justicia.",
+      "Ninguna judicial, porque el código es moral corporativa y no una norma jurídica."
+    ],
+    "correct": 1,
+    "clave": "Las resoluciones disciplinarias colegiales son recurribles ante la jurisdicción contencioso-administrativa, donde los jueces aplican el código como norma jurídica vigente (STS, Sala 3.ª, 19-9-2011). Los colegios son corporaciones de derecho público con potestades delegadas por el Estado (art. 1 Ley 2/1974), de ahí que no sea la vía civil ni quede excluido el control judicial.",
+    "pagina": 35,
+    "cita": "Las resoluciones disciplinarias son recurribles ante la jurisdicción contencioso-administrativa, donde los jueces aplican el código como norma jurídica vigente"
+  },
+  {
+    "id": "d-b1b-5.3-01",
+    "apdo": "5.3",
+    "stem": "Se dice que los colegios profesionales tienen una naturaleza mixta o «bifronte». ¿Por qué?",
+    "options": [
+      "Porque son a la vez órganos de la Administración del Estado y sindicatos de sus miembros.",
+      "Porque integran a la vez a profesionales ejercientes y no ejercientes con iguales derechos.",
+      "Porque tienen base asociativa, pero la ley les atribuye funciones públicas de ordenación y control.",
+      "Porque dependen a la vez del Ministerio de Justicia y de las comunidades autónomas."
+    ],
+    "correct": 2,
+    "clave": "Los colegios tienen naturaleza mixta o bifronte: base asociativa (agrupan a los profesionales), pero la ley les atribuye por delegación funciones públicas de ordenación y control. Por mandato del art. 36 CE su estructura y funcionamiento deben ser democráticos. No son órganos de la Administración ni sindicatos.",
+    "pagina": 35,
+    "cita": "Los colegios tienen una naturaleza mixta o bifronte: base asociativa (agrupan a los profesionales), pero la ley les atribuye por delegación funciones públicas de ordenación y control."
+  },
+  {
+    "id": "d-b1b-5.4-01",
+    "apdo": "5.4",
+    "stem": "Dentro del contenido de los códigos deontológicos, el secreto, la diligencia, la competencia y la lealtad al cliente se encuadran en la categoría de:",
+    "options": [
+      "Principios fundamentales de la profesión.",
+      "Normas sobre las relaciones profesionales.",
+      "Régimen disciplinario de la profesión.",
+      "Deberes profesionales que concretan los principios."
+    ],
+    "correct": 3,
+    "clave": "El contenido de los códigos tiene cuatro categorías: principios fundamentales (independencia, integridad, dignidad, imparcialidad, servicio al interés general); deberes profesionales que los concretan (secreto, diligencia, competencia, lealtad al cliente o a la función pública); normas sobre las relaciones profesionales; y régimen disciplinario.",
+    "pagina": 35,
+    "cita": "Deberes profesionales que los concretan: secreto, diligencia, competencia, lealtad al cliente o a la función pública."
+  },
+  {
+    "id": "d-b1b-5.4-02",
+    "apdo": "5.4",
+    "stem": "Según el manual de 2026, ¿cómo se denomina la función de los códigos deontológicos que consiste en generar confianza en la ciudadanía, como garantía de que el ejercicio profesional se ajusta a estándares éticos?",
+    "options": [
+      "Función social.",
+      "Función formativa.",
+      "Función normativa.",
+      "Función de autorregulación."
+    ],
+    "correct": 0,
+    "clave": "El manual de 2026 recoge cinco funciones: normativa (reglas y estándares comunes), de autorregulación (los elaboran los propios profesionales), disciplinaria (sanciones), formativa (interiorizar los valores) y social (genera confianza en la ciudadanía).",
+    "pagina": 36,
+    "cita": "Genera confianza en la ciudadanía: garantía de que el ejercicio se ajusta a estándares éticos."
+  },
+  {
+    "id": "d-b1b-5.5-01",
+    "apdo": "5.5",
+    "stem": "La jueza Elena se pregunta qué valor tienen los Principios de Ética Judicial aprobados por el CGPJ en diciembre de 2016. ¿Qué es correcto?",
+    "options": [
+      "Son un código deontológico con eficacia disciplinaria directa sobre los jueces.",
+      "Son principios de adhesión voluntaria, sin rango normativo; la disciplina está en la LOPJ.",
+      "Se incorporaron a la LOPJ y su infracción la sanciona la Comisión de Ética Judicial.",
+      "Obligan a los jueces, pero solo pueden sancionarse si así lo dictamina el CGPJ."
+    ],
+    "correct": 1,
+    "clave": "En España no hay un auténtico código deontológico judicial con eficacia disciplinaria: los Principios de Ética Judicial (CGPJ, 20-12-2016) son de adhesión voluntaria y sin rango normativo; la Comisión de Ética Judicial (2018) emite dictámenes meramente consultivos. La disciplina se rige por la LOPJ: dualidad entre ética voluntaria y disciplina coercitiva.",
+    "pagina": 37,
+    "cita": "En España no hay un auténtico código deontológico judicial con eficacia disciplinaria: son principios de adhesión voluntaria, sin rango normativo."
+  },
+  {
+    "id": "d-b1b-5.5-02",
+    "apdo": "5.5",
+    "stem": "¿Cuál de las siguientes profesiones jurídicas carece de un código deontológico autónomo, de modo que sus principios están integrados en la legislación hipotecaria, el Reglamento Hipotecario y sus Estatutos colegiales?",
+    "options": [
+      "Los notarios.",
+      "Los procuradores.",
+      "Los registradores.",
+      "Los fiscales."
+    ],
+    "correct": 2,
+    "clave": "Los registradores no tienen código autónomo: sus principios (objetividad, imparcialidad, independencia técnica, diligencia y seguridad jurídica preventiva) están en la legislación hipotecaria, el Reglamento Hipotecario y los Estatutos del Colegio de Registradores. Los notarios cuentan con el Código Europeo de Deontología Notarial; los procuradores, con el Código del CGPE (2010); los fiscales, con el Código Ético del Ministerio Fiscal (2020).",
+    "pagina": 37,
+    "cita": "No hay código autónomo: principios integrados en la legislación hipotecaria, el Reglamento Hipotecario y los Estatutos del Colegio de Registradores."
+  },
+  {
+    "id": "d-b1b-6.1-01",
+    "apdo": "6.1",
+    "stem": "Según el tema 6, la digitalización de la abogacía y la procura supone:",
+    "options": [
+      "Un cambio periférico de herramientas, que no altera la naturaleza de la profesión.",
+      "Una opción del profesional, para la que basta un uso básico del software.",
+      "Un accesorio útil cuyo empleo queda al margen de las normas deontológicas.",
+      "Una metamorfosis estructural: la tecnología es el hábitat de las relaciones jurídicas."
+    ],
+    "correct": 3,
+    "clave": "La abogacía y la procura son ya profesiones digitalizadas: no es un cambio periférico de herramientas, sino una metamorfosis estructural; la tecnología es el hábitat de las relaciones jurídicas. Exige una competencia digital que va más allá del uso básico del software y el uso de la tecnología no exime de la deontología (art. 21.1 CDAE).",
+    "pagina": 39,
+    "cita": "sino una metamorfosis estructural. La tecnología no es un accesorio, sino el hábitat de las relaciones jurídicas."
+  },
+  {
+    "id": "d-b1b-6.2-01",
+    "apdo": "6.2",
+    "stem": "¿Qué elemento de la definición de sistema de IA del art. 3.1 del Reglamento (UE) 2024/1689 se considera central y es lo que distingue la IA del software clásico?",
+    "options": [
+      "La inferencia: obtener salidas a partir de las entradas que recibe.",
+      "Estar basado en máquinas que funcionan en dispositivos digitales.",
+      "Perseguir objetivos explícitos definidos por los desarrolladores.",
+      "Actuar en entornos físicos o virtuales del mundo real o digital."
+    ],
+    "correct": 0,
+    "clave": "La inferencia (obtener outputs a partir de inputs, considerando 12 RIA) es el elemento central: distingue la IA del software clásico, que ejecuta instrucciones cerradas. Sus salidas son predicciones, contenidos, recomendaciones o decisiones. Los demás son elementos de la definición, pero no el que la diferencia del software tradicional.",
+    "pagina": 40,
+    "cita": "Es lo que distingue la IA del software clásico, que ejecuta instrucciones cerradas."
+  },
+  {
+    "id": "d-b1b-6.3-01",
+    "apdo": "6.3",
+    "stem": "Entre las transformaciones que la IA introduce en la profesión jurídica, el tema señala:",
+    "options": [
+      "La desaparición de los perfiles híbridos en favor de los puramente jurídicos.",
+      "La facturación por resultados, suscripciones o servicios, con menos peso de las horas.",
+      "El desplazamiento del jurista hacia tareas repetitivas y mecánicas.",
+      "La exclusión de las empresas tecnológicas como proveedores de servicios jurídicos."
+    ],
+    "correct": 1,
+    "clave": "La IA automatiza tareas repetitivas y desplaza al jurista hacia funciones estratégicas, interpretativas y de supervisión; surgen perfiles híbridos (LegalTech, auditoría algorítmica…), nuevos proveedores (empresas tecnológicas) y modelos de negocio, con facturación por resultados, suscripciones o servicios y menos peso de la facturación por horas.",
+    "pagina": 40,
+    "cita": "facturación por resultados, suscripciones o servicios, con menos peso de la facturación por horas"
+  },
+  {
+    "id": "d-b1b-6.4-01",
+    "apdo": "6.4",
+    "stem": "El abogado Hugo acepta la propuesta de estrategia que le da un sistema de IA aunque contradice su propio criterio y la jurisprudencia que conoce. ¿Qué sesgo ilustra su conducta?",
+    "options": [
+      "El sesgo histórico.",
+      "El sesgo de selección.",
+      "El sesgo de automatización.",
+      "El sesgo de confirmación."
+    ],
+    "correct": 2,
+    "clave": "El sesgo de automatización (sesgo cognitivo humano en la interacción usuario-sistema) consiste en confiar acríticamente en el sistema incluso contra evidencias o el propio criterio. El sesgo histórico y el de selección son sesgos algorítmicos (datos o diseño); el de confirmación es seleccionar la información que confirma creencias previas.",
+    "pagina": 41,
+    "cita": "Sesgo de automatización: confiar acríticamente en el sistema incluso contra evidencias o el propio criterio."
+  },
+  {
+    "id": "d-b1b-6.5-01",
+    "apdo": "6.5",
+    "stem": "La letrada Marta presenta una demanda redactada por una IA generativa sin revisarla; contiene sentencias inexistentes. En el expediente disciplinario alega que el error es del algoritmo. Según la Circular interpretativa 3/2026 del CGAE:",
+    "options": [
+      "Queda exonerada si acredita que la herramienta procedía de un proveedor reconocido.",
+      "Solo responde el proveedor del sistema, conforme al Reglamento de IA.",
+      "La conducta es, como máximo, una falta leve por tratarse de un error técnico.",
+      "No cabe invocar la «culpa del algoritmo»; la conducta puede ser infracción grave o muy grave."
+    ],
+    "correct": 3,
+    "clave": "Presentar en un proceso resultados de IA generativa sin supervisión crítica puede infringir los deberes con los tribunales (art. 10 CDAE) y de defensa diligente (art. 12.A.8 CDAE). La Circular 3/2026 (10-4-2026) señala que esas conductas pueden ser infracciones graves o muy graves y que no es admisible invocar la «culpa del algoritmo» como causa de exoneración.",
+    "pagina": 43,
+    "cita": "esas conductas pueden constituir infracciones graves o muy graves, y no es admisible invocar la «culpa del algoritmo» como causa de exoneración."
+  },
+  {
+    "id": "d-b1b-6.6-01",
+    "apdo": "6.6",
+    "stem": "En la «deontología del siglo XXI», ¿qué consideración merece la falta de conocimiento tecnológico del jurista?",
+    "options": [
+      "Se considerará cada vez más una forma de negligencia, dentro del deber de capacitación.",
+      "Es irrelevante deontológicamente mientras el profesional no utilice herramientas de IA.",
+      "Solo tiene consecuencias en la relación laboral del abogado con su despacho.",
+      "Solo se sanciona cuando el cliente acredita haber sufrido un daño económico."
+    ],
+    "correct": 0,
+    "clave": "Una de las cuatro nuevas proyecciones de los principios tradicionales es la competencia tecnológica dentro del deber de capacitación: la falta de conocimiento tecnológico se considerará cada vez más una forma de negligencia. Las demás son la transparencia sobre el uso de la IA, el secreto reforzado y la supervisión humana.",
+    "pagina": 43,
+    "cita": "Competencia tecnológica dentro del deber de capacitación: la falta de conocimiento tecnológico se considerará cada vez más una forma de negligencia."
+  },
+  {
+    "id": "d-b1b-I.1-01",
+    "apdo": "I.1",
+    "stem": "Tomás se salta un semáforo en rojo. Desde la distinción entre normas de conducta y leyes de la naturaleza, ¿qué significa esa infracción para la norma de tráfico?",
+    "options": [
+      "La norma queda refutada, porque no describía correctamente lo que acontece.",
+      "La norma sigue valiendo: que pueda incumplirse es precisamente lo que le da sentido.",
+      "La norma pierde su validez hasta que se aplique efectivamente la sanción.",
+      "Demuestra que la norma pertenece al mundo del «ser», como las leyes físicas."
+    ],
+    "correct": 1,
+    "clave": "Las normas se sitúan en el plano del «deber ser»: pueden incumplirse sin dejar de valer, y precisamente por eso tienen sentido. En cambio, un hecho contrario a una ley de la naturaleza no la «incumple», sino que la refuta (la ley era falsa). La primera opción aplica a la norma el régimen de las leyes naturales.",
+    "pagina": 45,
+    "cita": "La norma puede incumplirse sin dejar de valer; precisamente por eso tiene sentido"
+  },
+  {
+    "id": "d-b1b-I.1-02",
+    "apdo": "I.1",
+    "stem": "¿Qué fórmula expresa la estructura propia de una norma de conducta, frente a la de una ley de la naturaleza?",
+    "options": [
+      "«Si A, entonces es B».",
+      "«Si A, necesariamente se produce B».",
+      "«Si A, debe ser B».",
+      "«A es la causa inexorable de B»."
+    ],
+    "correct": 2,
+    "clave": "Las normas no expresan causalidad: a una conducta (X) debe seguirle una consecuencia (Y), que puede no producirse («si A, debe ser B»). Las leyes de la naturaleza expresan una relación causa-efecto inexorable en el orden natural («si A, entonces es B»), igual que las otras dos fórmulas.",
+    "pagina": 45,
+    "cita": "debe seguirle una consecuencia (Y), que puede no producirse («si A, debe ser B»)"
+  },
+  {
+    "id": "d-b1b-I.1-03",
+    "apdo": "I.1",
+    "stem": "¿Cuál es la función propia de las leyes de la naturaleza, a diferencia de la de las normas de conducta?",
+    "options": [
+      "Prescribir cómo debe comportarse el ser humano en sociedad.",
+      "Orientar la acción hacia la consecución de determinados valores.",
+      "Establecer una consecuencia que debe seguir a una conducta.",
+      "Explicar y predecir lo que acontece en el orden natural."
+    ],
+    "correct": 3,
+    "clave": "Las leyes de la naturaleza pertenecen al mundo del «ser»: describen lo que es y su función es explicar y predecir. Las normas de conducta (morales, jurídicas, de trato social) son pautas de conducta debidas para la consecución de valores: prescriben cómo debe comportarse el ser humano y vinculan una consecuencia a una conducta.",
+    "pagina": 45,
+    "cita": "Función Explicar y predecir Pauta de conducta debida para la consecución de valores"
+  },
+  {
+    "id": "d-b1b-I.2-01",
+    "apdo": "I.2",
+    "stem": "La afirmación de que todo valor tiene su contravalor (justo/injusto) alude al rasgo de los valores denominado:",
+    "options": [
+      "Polaridad.",
+      "Jerarquía.",
+      "Historicidad.",
+      "Objetividad."
+    ],
+    "correct": 0,
+    "clave": "Rasgos que suelen atribuirse a los valores: polaridad (todo valor tiene su contravalor: justo/injusto), jerarquía (unos valores se prefieren a otros) e historicidad o dimensión cultural de su percepción. La objetividad es una tesis sobre su fundamentación (objetivismo), no uno de esos rasgos.",
+    "pagina": 46,
+    "cita": "Rasgos que suelen atribuirse a los valores: polaridad (todo valor tiene su contravalor: justo/injusto), jerarquía (unos valores se prefieren a otros)"
+  },
+  {
+    "id": "d-b1b-I.2-02",
+    "apdo": "I.2",
+    "stem": "Para el objetivismo axiológico de autores como Scheler o Hartmann, los valores:",
+    "options": [
+      "Son propios de cada cultura, cada época y cada pueblo, sin valores universales.",
+      "Son esencias puras y objetivas, que se captan y no se crean.",
+      "Existen solo porque el ser humano los desea y se los atribuye a las cosas.",
+      "Surgen de la relación entre el sujeto que valora y las cualidades del objeto."
+    ],
+    "correct": 1,
+    "clave": "El objetivismo axiológico (Scheler, Hartmann) sostiene que los valores son esencias puras y objetivas, independientes de los sujetos que valoran y de las cosas en que se encuentran: se captan, no se crean. La primera opción es el relativismo; la tercera, el subjetivismo; la cuarta, las posiciones intermedias u objetivismo moderado.",
+    "pagina": 46,
+    "cita": "Objetivismo axiológico (p. ej., Scheler, Hartmann): los valores son esencias puras y objetivas,"
+  },
+  {
+    "id": "d-b1b-I.2-03",
+    "apdo": "I.2",
+    "stem": "¿Qué relación guardan los valores con las normas?",
+    "options": [
+      "Son lo mismo: ambos son pautas de conducta que orientan la acción humana.",
+      "Las normas son el fundamento de los valores, que derivan de ellas.",
+      "Los valores son el fundamento y la meta de las normas, y no deben confundirse con ellas.",
+      "Los valores son concreciones de las indicaciones genéricas que dan las normas."
+    ],
+    "correct": 2,
+    "clave": "Los valores (cualidades positivas, útiles, apreciables y deseables de personas, acciones y objetos) son el fundamento y la meta de las normas; las normas son las pautas de conducta que orientan la acción indicando qué conductas, por valiosas, deben realizarse. No hay que confundir unos y otras, ni invertir la relación.",
+    "pagina": 46,
+    "cita": "Son el fundamento y la meta de las normas: las normas son las pautas de conducta que orientan la acción"
+  },
+  {
+    "id": "d-b1b-I.3-01",
+    "apdo": "I.3",
+    "stem": "¿Qué dimensiones de la profesión destaca la definición de Max Weber?",
+    "options": [
+      "Vocación, altruismo y servicio al interés general.",
+      "Colegiación, código deontológico y control disciplinario.",
+      "Título académico, juramento público y monopolio de actuación.",
+      "Especialización, permanencia y medio de vida."
+    ],
+    "correct": 3,
+    "clave": "Weber definió la profesión como «la actividad especializada y permanente de un hombre que normalmente constituye para él una fuente de ingresos y, por tanto, un fundamento económico seguro de su existencia»: destaca la especialización, la permanencia y el medio de vida. Los demás rasgos no figuran en su definición.",
+    "pagina": 46,
+    "cita": "Destaca la dimensión de especialización, permanencia y medio de vida"
+  },
+  {
+    "id": "d-b1b-I.3-02",
+    "apdo": "I.3",
+    "stem": "En relación con las grandes profesiones de las sociedades premodernas, el término «profesar» significa:",
+    "options": [
+      "Hacer profesión pública de un compromiso.",
+      "Ejercer una actividad a cambio de un ingreso estable.",
+      "Enseñar una disciplina en una universidad.",
+      "Pertenecer a una corporación con potestad disciplinaria."
+    ],
+    "correct": 0,
+    "clave": "Los sacerdotes, los juristas y los médicos atendían a bienes esenciales (salvación, justicia y salud). De ahí el término «profesar»: hacer profesión pública de un compromiso, y el origen de las profesiones liberales clásicas. La segunda opción evoca la definición de Weber, no el sentido de «profesar».",
+    "pagina": 47,
+    "cita": "De ahí el término «profesar» (hacer profesión pública de un compromiso) y el origen de las profesiones liberales clásicas."
+  },
+  {
+    "id": "d-b1b-I.3-03",
+    "apdo": "I.3",
+    "stem": "Sobre el juramento hipocrático, atribuido a Hipócrates (Grecia, siglo V a. C.), es correcto afirmar que:",
+    "options": [
+      "Es el antecedente de la deontología de la abogacía, centrado en la libertad de defensa.",
+      "Suele considerarse el primer código deontológico profesional e incluye guardar secreto.",
+      "Es un código de heterorregulación impuesto a los médicos por la autoridad de la polis.",
+      "Se limita a exigir competencia técnica, sin referencia alguna al bien del enfermo."
+    ],
+    "correct": 1,
+    "clave": "El juramento hipocrático es el gran antecedente de la deontología médica y suele considerarse el primer código deontológico profesional: compromiso de actuar en beneficio del enfermo, no causarle daño y guardar secreto. No se refiere a la abogacía ni se limita a la competencia técnica.",
+    "pagina": 47,
+    "cita": "la deontología médica y suele considerarse el primer código deontológico profesional: compromiso de actuar en beneficio del enfermo, no causarle daño y guardar secreto."
+  },
+  {
+    "id": "d-b1b-I.4-01",
+    "apdo": "I.4",
+    "stem": "Un colegio profesional organiza un servicio para que todas las personas puedan acceder a la defensa con independencia de sus recursos. ¿Qué principio de la ética de las profesiones se proyecta en esa iniciativa?",
+    "options": [
+      "El principio de beneficencia.",
+      "El principio de autonomía.",
+      "El principio de justicia.",
+      "El principio de no maleficencia."
+    ],
+    "correct": 2,
+    "clave": "El principio de justicia expresa la dimensión social de la profesión: distribución racional y justa de los recursos escasos e igualdad de acceso a los servicios. La beneficencia es hacer bien la propia profesión buscando el bien del cliente (su reverso, la no maleficencia: no causar daño); la autonomía es respetar que los individuos decidan sobre lo que les afecta.",
+    "pagina": 47,
+    "cita": "Justicia: la dimensión social de la profesión, incluida la distribución racional y justa de los recursos escasos y la igualdad de acceso a los servicios."
+  },
+  {
+    "id": "d-b1b-I.4-02",
+    "apdo": "I.4",
+    "stem": "En la ética de las profesiones (A. Hortal), que adapta los principios de la bioética, el principio de beneficencia consiste en:",
+    "options": [
+      "Respetar que el cliente decida sobre las cuestiones que le afectan.",
+      "Distribuir de forma racional y justa los recursos escasos.",
+      "Prestar servicios gratuitos a quienes carecen de recursos.",
+      "Hacer bien la propia profesión, buscando el bien del cliente o usuario."
+    ],
+    "correct": 3,
+    "clave": "Beneficencia: hacer bien la propia profesión, buscando el bien del cliente o usuario (el bien interno de la profesión); su reverso es la no maleficencia. Respetar la decisión del cliente es la autonomía; distribuir recursos escasos, la justicia; la gratuidad no define la beneficencia.",
+    "pagina": 47,
+    "cita": "Beneficencia: hacer bien la propia profesión, buscando el bien del cliente o usuario (el bien interno de la profesión)."
+  }
+]

@@ -1,0 +1,572 @@
+[
+  {
+    "id": "a-m4-4.1-01",
+    "apdo": "4.1",
+    "stem": "¿A quién se considera padre de la justicia restaurativa, por ser el primero en hacer un compendio integral del modelo?",
+    "options": [
+      "A Nils Christie, autor de «Conflicts as property».",
+      "A Howard Zehr.",
+      "A Tony Marshall, autor de la definición más aceptada.",
+      "A John Braithwaite, autor de la teoría de la vergüenza reintegrativa."
+    ],
+    "correct": 1,
+    "clave": "Se considera padre de la JR a Howard Zehr, primero en hacer un compendio integral del modelo. Christie aporta el fundamento teórico (Conflicts as property), Marshall la definición más aceptada y Braithwaite la teoría de la vergüenza reintegrativa.",
+    "pagina": 50,
+    "cita": "se considera padre de la JR a Howard Zehr, primero en hacer un compendio integral del modelo."
+  },
+  {
+    "id": "a-m4-4.1-02",
+    "apdo": "4.1",
+    "stem": "¿Dónde y cuándo se sitúa el primer caso del modelo moderno de justicia restaurativa, en el que un tribunal ordenó una sentencia restaurativa para dos jóvenes autores de actos vandálicos?",
+    "options": [
+      "En Gran Bretaña, con el Victim Offender Reparation, en 1977.",
+      "En Wagga Wagga (Australia), con la conferencia policial, en 1991.",
+      "En Budapest, en el Congreso Internacional de Criminología, en 1993.",
+      "En Kitchener (Ontario, Canadá), en 1974."
+    ],
+    "correct": 3,
+    "clave": "El modelo moderno nace en Norteamérica en los setenta: primer caso en Kitchener (Ontario), 1974, del que surge el primer VORP. Gran Bretaña (1977) es el primer programa europeo; Wagga Wagga (1991) es la conferencia policial; en Budapest (1993) se acuña oficialmente el concepto.",
+    "pagina": 50,
+    "cita": "Primer caso: 1974, Kitchener (Ontario, Canadá): un tribunal ordenó una sentencia de JR para dos jóvenes autores de actos vandálicos"
+  },
+  {
+    "id": "a-m4-4.1-03",
+    "apdo": "4.1",
+    "stem": "¿Cómo concibe el delito la justicia restaurativa, frente a la justicia retributiva?",
+    "options": [
+      "Como una violación de personas y relaciones, reconociendo a la víctima y atendiendo sus necesidades.",
+      "Como un atentado contra valores abstractos en el que la víctima es casi solo fuente de prueba.",
+      "Como un asunto privado entre las partes, ajeno al control de la Administración de Justicia.",
+      "Como una ofensa al Estado, titular del ius puniendi y único protagonista de la respuesta."
+    ],
+    "correct": 0,
+    "clave": "La JR ve el delito como violación de personas y relaciones y reconoce a la víctima. La concepción del delito como atentado contra valores abstractos («neutralización de la víctima») y el protagonismo exclusivo del Estado son propios de la justicia retributiva; la JR tampoco privatiza el conflicto: la Administración de Justicia controla la legalidad.",
+    "pagina": 51,
+    "cita": "El delito como violación de personas y relaciones; reconoce a la víctima y atiende sus necesidades"
+  },
+  {
+    "id": "a-m4-4.2-01",
+    "apdo": "4.2",
+    "stem": "Lucía, víctima de un robo, firmó el consentimiento para participar en un proceso restaurativo, pero tras dos sesiones quiere dejarlo. ¿Puede hacerlo?",
+    "options": [
+      "No, una vez firmado el consentimiento debe continuar hasta que el mediador cierre el proceso.",
+      "Sí, pero solo con autorización del juez que derivó el asunto a mediación.",
+      "Sí, en cualquier momento, sin que abandonar el proceso tenga consecuencias jurídicas restrictivas.",
+      "Sí, pero el abandono se valorará como falta de colaboración a efectos de la responsabilidad civil."
+    ],
+    "correct": 2,
+    "clave": "La voluntariedad es imprescindible para víctima e infractor: nadie puede ser obligado a iniciar o mantenerse en el proceso, el consentimiento es revocable en cualquier momento (art. 15.3 EVD) y abandonar no puede tener consecuencias jurídicas restrictivas. No hace falta autorización judicial.",
+    "pagina": 51,
+    "cita": "Nadie puede ser obligado a iniciar, mantenerse o adoptar acuerdos perjudiciales; el consentimiento es revocable en cualquier momento"
+  },
+  {
+    "id": "a-m4-4.2-02",
+    "apdo": "4.2",
+    "stem": "¿Por qué se afirma que la justicia restaurativa es un medio complementario, y no alternativo, al sistema judicial?",
+    "options": [
+      "Porque solo puede utilizarse una vez dictada sentencia firme, en fase de ejecución.",
+      "Porque la Ley 5/2012 la configura como un trámite previo obligatorio al proceso penal.",
+      "Porque el mediador actúa por delegación del juez y su propuesta vincula al tribunal.",
+      "Para no vulnerar el principio de legalidad ni el monopolio estatal del ius puniendi."
+    ],
+    "correct": 3,
+    "clave": "La JR es complementaria para no vulnerar el principio de legalidad (art. 25 CE) ni el monopolio estatal del ius puniendi: los tribunales controlan, validan y dan o no eficacia a lo acordado. No se limita a la ejecución, la Ley 5/2012 excluye la mediación penal y el mediador no decide.",
+    "pagina": 52,
+    "cita": "la JR es un medio complementario al sistema judicial, no alternativo, para no vulnerar el principio de legalidad (art. 25 CE)"
+  },
+  {
+    "id": "a-m4-4.2-03",
+    "apdo": "4.2",
+    "stem": "Entre los rasgos de la justicia restaurativa que recoge Ayllón, ¿qué alcance tiene la reparación?",
+    "options": [
+      "Es exclusivamente económica, para no invadir el ámbito de la pena.",
+      "Es integral: no solo civil o económica, también psicológica y personal.",
+      "Se limita a la responsabilidad civil derivada del delito, fijada por el juez.",
+      "Es simbólica, porque la reparación material queda reservada al proceso civil."
+    ],
+    "correct": 1,
+    "clave": "Para Ayllón la reparación es integral, no solo civil o económica, sino también psicológica y personal. Las demás opciones la reducen a una sola dimensión.",
+    "pagina": 52,
+    "cita": "reparación integral, no solo civil o económica (también psicológica y personal)"
+  },
+  {
+    "id": "a-m4-4.3-01",
+    "apdo": "4.3",
+    "stem": "¿Por qué resultan imposibles en España los círculos de sentencia, en los que comunidad, víctimas, ofensores, juez, fiscal y policía consensúan un plan de sentencia que el juez se compromete a imponer?",
+    "options": [
+      "Por el principio de oportunidad.",
+      "Por el principio de igualdad entre las partes.",
+      "Por el principio de imparcialidad judicial.",
+      "Por el principio de confidencialidad."
+    ],
+    "correct": 2,
+    "clave": "Los círculos de sentencia son imposibles en España por el principio de imparcialidad judicial. Otras herramientas (VOM, VORP, mediación comunitaria, unidad de reunión familiar) plantean problemas en adultos por el principio de legalidad.",
+    "pagina": 53,
+    "cita": "Los círculos de sentencia son imposibles en España por el principio de imparcialidad judicial."
+  },
+  {
+    "id": "a-m4-4.3-02",
+    "apdo": "4.3",
+    "stem": "Ramón y Elena, vecinos de rellano, tienen un conflicto que ha dado lugar a un delito leve y van a seguir viéndose a diario. ¿Qué programa prioriza la reconciliación y resulta especialmente útil en estos casos?",
+    "options": [
+      "El círculo de sentencia, con juez, fiscal y comunidad.",
+      "La conferencia policial, dirigida por agentes de policía.",
+      "El programa VOM (Mediación Víctima-Ofensor).",
+      "El programa VORP (Reconciliación Víctima-Delincuente)."
+    ],
+    "correct": 3,
+    "clave": "El VORP prioriza la reconciliación y es útil si las partes deben seguir relacionándose (vecinos, parientes). El VOM se orienta al diálogo, la sanación de la víctima y la responsabilidad del infractor más que a la reconciliación.",
+    "pagina": 52,
+    "cita": "VORP: prioriza la reconciliación, útil si deben seguir relacionándose (vecinos, parientes)"
+  },
+  {
+    "id": "a-m4-4.4-01",
+    "apdo": "4.4",
+    "stem": "Dejando aparte la prohibición de la LO 1/2004, ¿qué norma contiene la primera referencia a la mediación penal de adultos en España?",
+    "options": [
+      "La LO 1/2015, de reforma del Código Penal.",
+      "La Ley 5/2012, de mediación en asuntos civiles y mercantiles.",
+      "La LO 5/2000, reguladora de la responsabilidad penal de los menores.",
+      "La Ley de Enjuiciamiento Criminal, tras su reforma de 2015."
+    ],
+    "correct": 0,
+    "clave": "La LO 1/2015 de reforma del CP es la primera referencia: el art. 84.1.1ª CP permite condicionar la suspensión al cumplimiento del acuerdo de mediación. La Ley 5/2012 excluye la mediación penal, la LORPM se refiere a menores y la LECrim no regula el procedimiento.",
+    "pagina": 53,
+    "cita": "LO 1/2015, de reforma del Código Penal: primera referencia a la mediación penal de adultos"
+  },
+  {
+    "id": "a-m4-4.4-02",
+    "apdo": "4.4",
+    "stem": "La letrada Marta quiere saber qué norma regula el procedimiento de mediación penal para adultos en España. ¿Qué debe concluir?",
+    "options": [
+      "Que lo regula la Ley 5/2012, aplicable también a la mediación penal en los delitos leves.",
+      "Que lo regula la LECrim desde la reforma de 2015, que fija sus fases y plazos.",
+      "Que no hay una ley de mediación penal y solo existen referencias escuetas y dispersas.",
+      "Que lo regula íntegramente el Estatuto de la Víctima, que fija sus fases y plazos."
+    ],
+    "correct": 2,
+    "clave": "En adultos no hay ley de mediación penal: reina un clima de «alegalidad» con referencias escuetas y dispersas, y su implantación ha dependido de proyectos piloto. La Ley 5/2012 la excluye y ni la LECrim ni otra ley regulan el procedimiento; el EVD solo reconoce el acceso a la JR y sus requisitos.",
+    "pagina": 53,
+    "cita": "Adultos: no hay una ley de mediación penal; reina un clima de «alegalidad» o «limbo legal», con referencias escuetas y dispersas"
+  },
+  {
+    "id": "a-m4-4.4-03",
+    "apdo": "4.4",
+    "stem": "Según la crítica de Navarrete, ¿qué principio omite el art. 15 del Estatuto de la Víctima, a diferencia del art. 7 de la Ley de mediación civil y mercantil?",
+    "options": [
+      "El principio de confidencialidad.",
+      "El principio de igualdad entre las partes.",
+      "El principio de voluntariedad.",
+      "La revocabilidad del consentimiento."
+    ],
+    "correct": 1,
+    "clave": "Navarrete critica que el art. 15 EVD omite la igualdad entre las partes, que sí garantiza el art. 7 LMACM. La confidencialidad (art. 15.2), el consentimiento de ambas partes (art. 15.1) y su revocabilidad (art. 15.3) sí están en el art. 15.",
+    "pagina": 54,
+    "cita": "Críticas (Navarrete): el art. 15 omite el principio de igualdad entre las partes (que sí garantiza el art. 7"
+  },
+  {
+    "id": "a-m4-4.5-01",
+    "apdo": "4.5",
+    "stem": "Según Barona, ¿cuál es la naturaleza de la mediación penal?",
+    "options": [
+      "Es un proceso heterocompositivo en el que el mediador actúa supra partes.",
+      "Es una alternativa al proceso que excluye la intervención de los tribunales.",
+      "Es un proceso jurisdiccional especial, al amparo del art. 117.3 CE.",
+      "Es un procedimiento, no un proceso, porque no hay función jurisdiccional."
+    ],
+    "correct": 3,
+    "clave": "Para Barona es una modalidad autocompositiva e intraprocesal: el mediador actúa intra partes y no decide; es un procedimiento, no un proceso, porque no hay función jurisdiccional (art. 117.3 CE). No es alternativa sino «perfecto complemento integrador» controlado por los tribunales.",
+    "pagina": 54,
+    "cita": "Es un procedimiento, no un proceso (no hay función jurisdiccional, art. 117.3 CE)."
+  },
+  {
+    "id": "a-m4-4.5-02",
+    "apdo": "4.5",
+    "stem": "Según Barona, ¿cómo termina la mediación penal?",
+    "options": [
+      "Con el acta firmada por las partes, que tiene por sí sola fuerza ejecutiva.",
+      "Con una decisión judicial: auto de sobreseimiento o sentencia de conformidad.",
+      "Con una propuesta vinculante del mediador que el juez debe ejecutar.",
+      "Con un decreto del Fiscal que pone fin al proceso sin intervención judicial."
+    ],
+    "correct": 1,
+    "clave": "La mediación termina con una decisión judicial: auto de sobreseimiento (oportunidad reglada) o sentencia de conformidad. Los tribunales controlan sus resultados y les dan o no eficacia; el mediador no decide.",
+    "pagina": 54,
+    "cita": "Termina con una decisión judicial: auto de sobreseimiento (oportunidad reglada) o sentencia de conformidad."
+  },
+  {
+    "id": "a-m4-4.5-03",
+    "apdo": "4.5",
+    "stem": "Andrés aceptó participar en una mediación penal que se cerró sin acuerdo. En el juicio oral, la acusación pide que se valore como prueba de cargo que aceptara mediar. ¿Es posible?",
+    "options": [
+      "No: ni la apertura ni el cierre de la mediación pueden valorarse como prueba.",
+      "Sí, como indicio de intervención en los hechos, junto con otras pruebas.",
+      "Sí, porque participar exige reconocer los hechos esenciales (art. 15.1.a EVD).",
+      "No, salvo que el acusado reconociera expresamente los hechos en las sesiones."
+    ],
+    "correct": 0,
+    "clave": "Para proteger la presunción de inocencia, ni la apertura ni el cierre de la mediación pueden valorarse como prueba y el juez no conoce su contenido (salvo los acuerdos) hasta el juicio oral; además rige la confidencialidad. Que participar implique un reconocimiento implícito es precisamente el riesgo que se quiere evitar.",
+    "pagina": 55,
+    "cita": "ni la apertura ni el cierre de la mediación pueden valorarse como prueba"
+  },
+  {
+    "id": "a-m4-4.6-01",
+    "apdo": "4.6",
+    "stem": "La víctima, Rosa, no quiere coincidir físicamente con el infractor, de modo que el mediador se reúne por separado con cada uno y transmite sus mensajes. ¿Qué clase de mediación es?",
+    "options": [
+      "Mediación preprocesal.",
+      "Mediación indirecta.",
+      "Mediación postsententiam.",
+      "Mediación directa, precedida de entrevistas individuales."
+    ],
+    "correct": 1,
+    "clave": "Por el tipo de negociación, la mediación indirecta es sucesiva, sin coincidencia física, y el mediador es el vehículo de transmisión de la información. La directa es face to face (aunque vaya precedida de entrevistas individuales); preprocesal y postsententiam son clases por el momento procesal.",
+    "pagina": 55,
+    "cita": "indirecta (sucesiva, sin coincidencia física; el mediador es el vehículo de transmisión de la información)"
+  },
+  {
+    "id": "a-m4-4.6-02",
+    "apdo": "4.6",
+    "stem": "¿En qué casos cabe la mediación penal preprocesal?",
+    "options": [
+      "En cualquier delito, siempre que la víctima lo pida antes de presentar la denuncia.",
+      "Solo en los delitos leves, por remisión expresa a la Ley 5/2012.",
+      "Excepcionalmente, donde rige el principio de disponibilidad (delitos privados).",
+      "En la mayoría de los casos: es la modalidad más común y la «vía complementaria perfecta»."
+    ],
+    "correct": 2,
+    "clave": "La mediación preprocesal es excepcional: solo donde rige el principio de disponibilidad, como en los delitos privados. La más común y «vía complementaria perfecta» es la intraprocesal. La Ley 5/2012 excluye la mediación penal.",
+    "pagina": 55,
+    "cita": "preprocesal (excepcional; solo donde rige el principio de disponibilidad, como los delitos privados)"
+  },
+  {
+    "id": "a-m4-4.6-03",
+    "apdo": "4.6",
+    "stem": "¿Quién puede derivar un asunto a mediación penal?",
+    "options": [
+      "Solo el juez, mediante auto, una vez incoado el procedimiento penal.",
+      "Solo el Ministerio Fiscal, en aplicación del principio de oportunidad reglada.",
+      "Solo la víctima, a través de la Oficina de Asistencia a las Víctimas del Delito.",
+      "Las partes o los operadores jurídicos, e incluso la policía."
+    ],
+    "correct": 3,
+    "clave": "La derivación puede hacerse por iniciativa de las partes o de los operadores jurídicos (juez, fiscal, LAJ), e incluso por las Fuerzas y Cuerpos de Seguridad. No está reservada a un solo sujeto.",
+    "pagina": 55,
+    "cita": "Derivación: por iniciativa de las partes o de los operadores jurídicos (juez, fiscal, LAJ), e incluso por las Fuerzas y Cuerpos de Seguridad"
+  },
+  {
+    "id": "a-m4-4.6-04",
+    "apdo": "4.6",
+    "stem": "En las fases del procedimiento de mediación penal que describe Barona, ¿en cuál se informa a las partes y se firma el documento de consentimiento?",
+    "options": [
+      "En la fase de aproximación o contacto.",
+      "En la fase de encuentro o acogida.",
+      "En la fase de acuerdo o negociación.",
+      "En la fase de ejecución."
+    ],
+    "correct": 0,
+    "clave": "En la fase 1 (aproximación o contacto) el equipo contacta con las partes, les informa y se firma el documento de consentimiento, con entrevistas individuales. En el encuentro o acogida hay entrevistas conjuntas o separadas; en el acuerdo se firma el documento con lo pactado; en la ejecución se cumple.",
+    "pagina": 55,
+    "cita": "El equipo contacta con las partes, les informa y se firma el documento de consentimiento (voluntariedad)."
+  },
+  {
+    "id": "a-m4-4.6-05",
+    "apdo": "4.6",
+    "stem": "La mediación dirigida por el mediador Héctor fracasa porque el infractor decide retirarse. ¿Qué debe remitir Héctor al juzgado?",
+    "options": [
+      "Un informe detallado con las causas del fracaso, para que el juez las valore.",
+      "Un informe breve, firmado solo por él, sin explicar por qué fracasó ni quién lo impidió.",
+      "El acta de las sesiones, firmada por ambas partes, con lo manifestado en ellas.",
+      "Nada: al no haber acuerdo, no comunica ninguna información al juzgado."
+    ],
+    "correct": 1,
+    "clave": "Si no hay acuerdo, el mediador informa al juez o fiscal respetando la confidencialidad: remite un informe breve, firmado solo por él, sin explicar por qué fracasó ni quién lo impidió. El acta firmada por las partes es la de reparación, cuando hay acuerdo.",
+    "pagina": 56,
+    "cita": "Si no hay acuerdo, el mediador remite un informe breve, firmado solo por él, sin explicar por qué fracasó ni quién lo impidió."
+  },
+  {
+    "id": "a-m4-4.6-06",
+    "apdo": "4.6",
+    "stem": "A Iván se le suspendió la ejecución de la pena de prisión condicionada al cumplimiento del acuerdo de mediación, pero deja de cumplirlo. ¿Qué consecuencia puede tener?",
+    "options": [
+      "Ninguna, porque el acuerdo de mediación carece de eficacia en el proceso penal.",
+      "La imposición de una nueva pena por desobediencia, en todo caso.",
+      "Que se pueda revocar la suspensión de la pena.",
+      "Que se anule la sentencia y se repita el juicio oral."
+    ],
+    "correct": 2,
+    "clave": "El incumplimiento del acuerdo tiene distinto efecto según el momento: en instrucción o enjuiciamiento no se aplica la atenuante; en ejecución se puede revocar la suspensión (arts. 80 y 84.1 CP).",
+    "pagina": 56,
+    "cita": "Incumplimiento: en instrucción o enjuiciamiento, no se aplica la atenuante; en ejecución, se puede revocar la suspensión."
+  },
+  {
+    "id": "a-m4-4.6-07",
+    "apdo": "4.6",
+    "stem": "En las experiencias de mediación penal del CGPJ, ¿qué formas de reparación fueron mayoritarias?",
+    "options": [
+      "Las simbólicas (cartas, disculpas, tratamientos, trabajos), en torno al 90 %.",
+      "Las materiales mediante indemnización, en torno al 90 %.",
+      "Las materiales de devolución de la cosa, en torno al 60 %.",
+      "Las mixtas, que combinan siempre indemnización y disculpa, en torno al 75 %."
+    ],
+    "correct": 0,
+    "clave": "La reparación simbólica (hacer o no hacer sin entregar dinero, art. 112 CP: carta, disculpas, desintoxicación, trabajos en beneficio de la comunidad) es mayoritaria: el 90 % en las experiencias del CGPJ. La forma la acuerdan libremente las partes.",
+    "pagina": 56,
+    "cita": "comunidad; son mayoritarias: el 90 % en las experiencias del CGPJ). La forma de reparación la acuerdan libremente las partes"
+  },
+  {
+    "id": "a-m4-4.6-08",
+    "apdo": "4.6",
+    "stem": "La defensa de Tomás propone como testigo a la mediadora que intervino en la mediación penal, para que declare sobre lo que dijo la víctima en las sesiones. ¿Qué debe resolverse?",
+    "options": [
+      "Que puede declarar, porque la confidencialidad solo vincula a las partes de la mediación.",
+      "Que puede declarar si ambas partes lo autorizan expresamente en el acto del juicio oral.",
+      "Que puede declarar sobre lo dicho, pero como perito y no como testigo.",
+      "Que solo cabe llamarla para aclarar si el acusado está dispuesto a compensar a la víctima."
+    ],
+    "correct": 3,
+    "clave": "Por la confidencialidad y el secreto profesional (art. 15.2 EVD), el mediador no puede ser propuesto como testigo; solo puede ser llamado para aclarar la disponibilidad del acusado a compensar a la víctima. La confidencialidad alcanza también a mediadores y profesionales.",
+    "pagina": 57,
+    "cita": "no puede ser propuesto como testigo; solo puede ser llamado para aclarar la disponibilidad del acusado a compensar a la víctima."
+  },
+  {
+    "id": "a-m4-4.6-09",
+    "apdo": "4.6",
+    "stem": "¿Cuál de los siguientes es un efecto que puede tener la mediación penal en fase de ejecución?",
+    "options": [
+      "El sobreseimiento por oportunidad reglada.",
+      "La anulación de la sentencia condenatoria firme.",
+      "Los informes favorables al indulto.",
+      "La sentencia de conformidad."
+    ],
+    "correct": 2,
+    "clave": "En ejecución, la mediación puede dar lugar a la suspensión de la pena condicionada al acuerdo (arts. 80 y 84.1 CP), a informes favorables al indulto (art. 4.4 CP), a la progresión de grado, la exclusión del periodo de seguridad o el adelanto de la libertad condicional. El sobreseimiento y la conformidad son efectos en instrucción y enjuiciamiento.",
+    "pagina": 56,
+    "cita": "Ejecución: suspensión de la pena condicionada al cumplimiento del acuerdo (arts. 80 y 84.1 CP); informes favorables al indulto (art. 4.4 CP)"
+  },
+  {
+    "id": "a-m4-4.7-01",
+    "apdo": "4.7",
+    "stem": "¿En qué precepto introdujo la LO 1/2004 la prohibición expresa de la mediación en violencia de género («en todos estos casos está vedada la mediación»)?",
+    "options": [
+      "En el art. 15.1.e) del Estatuto de la Víctima.",
+      "En el art. 87 ter.5 de la LOPJ.",
+      "En el art. 57.2 del Código Penal.",
+      "En el art. 84.1 del Código Penal."
+    ],
+    "correct": 1,
+    "clave": "El art. 44.5 LO 1/2004 introdujo el art. 87 ter.5 LOPJ, que veda la mediación. El art. 15.1.e) EVD solo la mantiene implícitamente (que la mediación no esté prohibida para el delito); el art. 57.2 CP regula la pena accesoria de prohibición de aproximación y el 84.1 CP la suspensión.",
+    "pagina": 58,
+    "cita": "su art. 44.5 introdujo el art. 87 ter.5 LOPJ: «en todos estos casos está vedada la mediación»"
+  },
+  {
+    "id": "a-m4-4.7-02",
+    "apdo": "4.7",
+    "stem": "¿Qué establece el Convenio de Estambul (Consejo de Europa, 2011, art. 48.1) en relación con la violencia contra la mujer?",
+    "options": [
+      "Recomienda prohibir la mediación en todos los casos de violencia contra la mujer.",
+      "Pide reforzar la «absoluta prohibición» de la mediación.",
+      "Obliga a prohibir los modos alternativos obligatorios de resolución.",
+      "Obliga a ofrecer la mediación a la víctima antes de la apertura del juicio."
+    ],
+    "correct": 2,
+    "clave": "El Convenio de Estambul (art. 48.1) obliga a prohibir los modos alternativos obligatorios de resolución. La recomendación de prohibir la mediación en todos los casos es del Manual de legislación de Naciones Unidas (2010); la «absoluta prohibición», del Pacto de Estado de 2017.",
+    "pagina": 58,
+    "cita": "el Convenio de Estambul (Consejo de Europa, 2011, art. 48.1) obliga a prohibir los modos alternativos obligatorios de resolución"
+  },
+  {
+    "id": "a-m4-4.7-03",
+    "apdo": "4.7",
+    "stem": "Según las críticas que recoge Álvarez Suárez, ¿alcanza la prohibición de mediar en violencia de género a la jurisdicción de menores?",
+    "options": [
+      "Sí, porque la prohibición es categórica y rige en todas las jurisdicciones penales.",
+      "Sí, salvo que la víctima de la violencia sea también menor de edad.",
+      "No, porque la LORPM excluye la violencia de género de su ámbito de aplicación.",
+      "No: la LORPM permite la conciliación en violencia de género cometida por un menor."
+    ],
+    "correct": 3,
+    "clave": "Entre las incoherencias de la prohibición está que no afecta a la jurisdicción de menores: la LORPM sí permite la conciliación en violencia de género cometida por un menor. La prohibición es categórica en su ámbito (competencias del Juzgado de Violencia sobre la Mujer), pero no se extiende a menores.",
+    "pagina": 58,
+    "cita": "no afecta a la jurisdicción de menores (la LORPM sí permite conciliación en violencia de género cometida por un menor)."
+  },
+  {
+    "id": "a-m4-4.7-04",
+    "apdo": "4.7",
+    "stem": "Sergio, reincidente en delitos de hurto, quiere acceder a un programa de mediación penal. Según Barona, ¿cuál es la situación de los reincidentes?",
+    "options": [
+      "Tienen el acceso restringido, no prohibido, para evitar que sea un mero medio de rebaja de pena.",
+      "Tienen la mediación prohibida por ley, igual que ocurre en los delitos de violencia de género.",
+      "Acceden en las mismas condiciones que cualquier otro infractor, sin restricción alguna.",
+      "Solo pueden acceder en fase de ejecución, nunca antes de la celebración del juicio oral."
+    ],
+    "correct": 0,
+    "clave": "Los reincidentes están entre los casos menos favorables: su acceso está restringido, no prohibido, para que la mediación no sea un mero instrumento de rebaja de pena. Solo la violencia de género está prohibida.",
+    "pagina": 58,
+    "cita": "reincidentes (acceso restringido, no prohibido, para que no sea un mero instrumento de rebaja de pena)"
+  },
+  {
+    "id": "a-m4-4.8-01",
+    "apdo": "4.8",
+    "stem": "Según Ríos Martín y Etxebarria, ¿de qué depende la viabilidad de los encuentros restaurativos en delitos de terrorismo?",
+    "options": [
+      "De la gravedad del delito: solo caben en delitos sin resultado de muerte.",
+      "De que el condenado haya cumplido una parte sustancial de la condena.",
+      "De la capacidad de las personas, no de la gravedad del delito.",
+      "De la concesión previa de beneficios penitenciarios al condenado."
+    ],
+    "correct": 2,
+    "clave": "La viabilidad de los encuentros no depende de la gravedad del delito sino de la capacidad de las personas. Exigen el cese definitivo e incondicional de la violencia y deben ser sinceros, individualizados y sin finalidades latentes (no se vinculan a beneficios penitenciarios).",
+    "pagina": 59,
+    "cita": "Su viabilidad no depende de la gravedad del delito sino de la capacidad de las personas."
+  },
+  {
+    "id": "a-m4-4.8-02",
+    "apdo": "4.8",
+    "stem": "En la preparación del victimario para los encuentros de la vía Nanclares, además del abandono emocional y formal del grupo criminal, ¿cuál es el otro hito obligado?",
+    "options": [
+      "Pedir perdón públicamente a la víctima en un acto institucional.",
+      "Indemnizar íntegramente a la víctima antes del primer encuentro.",
+      "Obtener el perdón de la víctima como condición del encuentro.",
+      "Devolver a la víctima la cualidad humana que le negó al «cosificarla»."
+    ],
+    "correct": 3,
+    "clave": "Los dos hitos obligados de la responsabilización del victimario son devolver a la víctima la cualidad humana que le negó al «cosificarla» y abandonar emocional y formalmente el grupo. El perdón no puede condicionarse ni buscarse como objetivo.",
+    "pagina": 59,
+    "cita": "devolver a la víctima la cualidad humana que le negó al «cosificarla» y el abandono emocional y formal del grupo criminal"
+  },
+  {
+    "id": "a-m4-4.8-03",
+    "apdo": "4.8",
+    "stem": "En la experiencia de encuentros restaurativos con condenados por terrorismo, ¿qué caracteriza a la reconciliación frente al perdón?",
+    "options": [
+      "Es el punto ideal de término, con una dimensión horizontal y dialógica.",
+      "Es un acto de pura gratuidad, vertical y asimétrico.",
+      "Equivale al olvido del daño sufrido por la víctima.",
+      "Es un objetivo obligatorio que el mediador debe verificar."
+    ],
+    "correct": 0,
+    "clave": "La reconciliación es el punto ideal de término: dimensión horizontal y dialógica, basada en la «reciprocidad democrática»; en terrorismo no basta el perdón. El perdón es el acto de pura gratuidad, vertical y asimétrico; no equivale al olvido ni puede condicionarse.",
+    "pagina": 60,
+    "cita": "es el punto ideal de término: dimensión horizontal y dialógica, basada en la «reciprocidad democrática»."
+  },
+  {
+    "id": "a-m4-4.9-01",
+    "apdo": "4.9",
+    "stem": "Álex, de 16 años, ha cometido un delito grave y se ha conciliado con la víctima. ¿Puede el Ministerio Fiscal desistir de la continuación del expediente conforme al art. 19 LORPM?",
+    "options": [
+      "Sí, porque la conciliación permite el desistimiento sea cual sea la gravedad del hecho.",
+      "No, porque el desistimiento solo cabe cuando el hecho sea delito menos grave o leve.",
+      "Sí, siempre que el Juez de Menores lo apruebe por tratarse de un delito grave.",
+      "No, porque en instrucción solo cabe la actividad educativa, no la conciliación."
+    ],
+    "correct": 1,
+    "clave": "El art. 19 LORPM permite al Fiscal desistir por conciliación, reparación o actividad educativa solo cuando el hecho sea delito menos grave o falta (delito leve), atendiendo en especial a la falta de violencia o intimidación graves. La aprobación del Juez se exige si la víctima es menor o incapaz, no para delitos graves.",
+    "pagina": 60,
+    "cita": "Solo cuando el hecho sea delito menos grave o falta (delito leve)."
+  },
+  {
+    "id": "a-m4-4.9-02",
+    "apdo": "4.9",
+    "stem": "Un menor infractor se ha conciliado con la víctima, que tiene 13 años, y el Fiscal se plantea desistir de la continuación del expediente. ¿Qué requisito adicional exige el art. 19.6 LORPM?",
+    "options": [
+      "El informe favorable de la entidad pública de protección de menores.",
+      "Ninguno, porque la conciliación con víctimas menores no está permitida.",
+      "La conformidad del Fiscal jefe de la sección de menores.",
+      "La aprobación del Juez de Menores."
+    ],
+    "correct": 3,
+    "clave": "Si la víctima es menor o incapaz, el desistimiento por conciliación requiere la aprobación del Juez de Menores (art. 19.6 LORPM). La conciliación no está excluida por ser menor la víctima.",
+    "pagina": 60,
+    "cita": "si la víctima es menor o incapaz, se requiere la aprobación del Juez de Menores (art. 19.6)."
+  },
+  {
+    "id": "a-m4-4.9-03",
+    "apdo": "4.9",
+    "stem": "Conforme al art. 51.2 LORPM, ¿qué efecto puede tener la conciliación del menor con la víctima en fase de ejecución?",
+    "options": [
+      "El archivo del expediente.",
+      "Dejar sin efecto la medida impuesta.",
+      "La reducción de la medida a la mitad de su duración.",
+      "Ninguno, porque la conciliación solo cabe en instrucción."
+    ],
+    "correct": 1,
+    "clave": "En ejecución, la conciliación del menor con la víctima podrá dejar sin efecto la medida impuesta (art. 51.2 LORPM). El archivo del expediente es el efecto en instrucción (art. 19).",
+    "pagina": 60,
+    "cita": "Art. 51.2 (fase de ejecución): la conciliación del menor con la víctima podrá dejar sin efecto la medida impuesta."
+  },
+  {
+    "id": "a-m4-4.9-04",
+    "apdo": "4.9",
+    "stem": "Pablo, de 15 años, reconoce ante la víctima el daño causado y se disculpa, y ella acepta las disculpas, sin que se pacte ninguna otra acción. ¿Qué nivel de composición de la LORPM se ha producido?",
+    "options": [
+      "La reparación.",
+      "La actividad educativa.",
+      "La conciliación.",
+      "La mediación comunitaria."
+    ],
+    "correct": 2,
+    "clave": "Hay conciliación cuando el menor reconoce el daño y se disculpa, y la víctima acepta. La reparación exige acciones en beneficio de la víctima o la comunidad efectivamente realizadas; la actividad educativa es el tercer nivel.",
+    "pagina": 60,
+    "cita": "conciliación (el menor reconoce el daño y se disculpa, y la víctima acepta)"
+  },
+  {
+    "id": "a-m4-4.9-05",
+    "apdo": "4.9",
+    "stem": "¿Cómo se organiza la mediación penal con menores en Andalucía?",
+    "options": [
+      "Con un modelo mixto: Equipos Externos contratados junto a los Equipos Técnicos de las Fiscalías.",
+      "La desarrolla en exclusiva el Equipo Técnico, con acento en el aprendizaje y la responsabilización del infractor.",
+      "Con Equipos Técnicos divididos, con el acento puesto en la atención y reparación a la víctima.",
+      "La desarrollan directamente los Fiscales de Menores de cada provincia, sin equipos de apoyo."
+    ],
+    "correct": 0,
+    "clave": "Andalucía sigue un modelo «mixto»: Equipos Externos contratados (entidades privadas sin ánimo de lucro) junto a los Equipos Técnicos de las Fiscalías. El Equipo Técnico centrado en el aprendizaje es el modelo vasco; los Equipos Técnicos divididos, el catalán.",
+    "pagina": 60,
+    "cita": "en Andalucía, Equipos Externos contratados (entidades privadas sin ánimo de lucro) junto a los Equipos Técnicos de las Fiscalías: modelo «mixto»"
+  },
+  {
+    "id": "a-m4-4.10-01",
+    "apdo": "4.10",
+    "stem": "¿Qué resultados se recogen de la experiencia de mediación en el centro penitenciario Madrid III desde 2005?",
+    "options": [
+      "100 mediaciones, 60 de ellas con resultado positivo y sin nuevas infracciones.",
+      "45 mediaciones, todas ellas con resultado positivo.",
+      "60 mediaciones, 30 de ellas con resultado positivo y sin nuevas infracciones.",
+      "60 mediaciones, 45 de ellas con resultado positivo y sin nuevas infracciones."
+    ],
+    "correct": 3,
+    "clave": "En Madrid III, desde 2005, hubo 60 mediaciones, 45 con resultado positivo y sin nuevas infracciones de los participantes.",
+    "pagina": 61,
+    "cita": "Experiencia en el centro penitenciario Madrid III desde 2005: 60 mediaciones, 45 con resultado positivo y sin nuevas infracciones de los participantes."
+  },
+  {
+    "id": "a-m4-4.10-02",
+    "apdo": "4.10",
+    "stem": "En el modelo de mediación penitenciaria de Ríos Martín, ¿cómo se desarrollan las sesiones de la fase de encuentro dialogado o negociación?",
+    "options": [
+      "En sesiones individuales semanales, sin que los internos lleguen a encontrarse.",
+      "En sesiones conjuntas espaciadas al menos tres días; no siempre se cierra con acuerdo.",
+      "En una única sesión conjunta, que debe terminar necesariamente con un acuerdo firmado.",
+      "En sesiones conjuntas diarias, presididas por el subdirector de régimen del centro."
+    ],
+    "correct": 1,
+    "clave": "La tercera fase (encuentro dialogado o negociación) consiste en sesiones conjuntas espaciadas al menos tres días, y no toda mediación tiene que cerrarse con acuerdo. El subdirector de régimen puede derivar el caso en la fase de acogida, pero no preside las sesiones.",
+    "pagina": 62,
+    "cita": "sesiones conjuntas espaciadas al menos tres días; no toda mediación tiene que cerrarse con acuerdo"
+  },
+  {
+    "id": "a-m4-4.10-03",
+    "apdo": "4.10",
+    "stem": "Raúl, interno en un centro penitenciario, participa con éxito en una mediación con la víctima de su delito. ¿Qué relevancia puede tener para su libertad condicional?",
+    "options": [
+      "Le da derecho a la libertad condicional de forma automática, sin necesidad de más requisitos.",
+      "Ninguna, porque la mediación penitenciaria solo tiene efectos en el régimen disciplinario.",
+      "Se valora positivamente como participación en programas de reparación a las víctimas.",
+      "Reduce a la mitad el tiempo de condena que se exige para poder acceder a ella."
+    ],
+    "correct": 2,
+    "clave": "Entre los beneficios para los internos está la valoración positiva para la libertad condicional por la «participación efectiva y favorable en programas de reparación a las víctimas» (art. 91.2 CP). No es automática ni reduce por sí misma el tiempo exigido.",
+    "pagina": 61,
+    "cita": "valoración positiva para la libertad condicional («participación efectiva y favorable en programas de reparación a las víctimas», art. 91.2 CP)"
+  }
+]

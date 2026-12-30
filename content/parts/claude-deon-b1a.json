@@ -1,0 +1,467 @@
+[
+  {
+    "id": "d-b1a-1.1-01",
+    "apdo": "1.1",
+    "stem": "Según Adela Cortina, ¿en qué radica la diferencia entre un auténtico profesional del Derecho y un simple técnico?",
+    "options": [
+      "En el dominio exhaustivo del ordenamiento y de los métodos de interpretación.",
+      "En la colegiación y el sometimiento al régimen disciplinario de su colegio.",
+      "En hacerse las preguntas sobre lo justo, lo prudente, el bien y el mal.",
+      "En la experiencia acumulada en la resolución de casos de especial dificultad."
+    ],
+    "correct": 2,
+    "clave": "Para Cortina no bastan los conocimientos técnicos: en el ejercicio surgen preguntas que ni el ordenamiento ni los métodos de interpretación resuelven y que exigen un esfuerzo teórico y práctico sobre lo justo, lo prudente, el bien y el mal. Hacerse esas preguntas es lo que distingue al profesional del técnico; los distractores apuntan a la técnica, a lo corporativo o a la experiencia.",
+    "pagina": 8,
+    "cita": "En hacerse esas preguntas radica la diferencia entre un auténtico profesional y un simple técnico (Cortina)."
+  },
+  {
+    "id": "d-b1a-1.2-01",
+    "apdo": "1.2",
+    "stem": "¿Qué autor vertió el término griego prósopon al latín persona y lo extendió a todo hombre, dando un gran salto hacia la universalidad del concepto?",
+    "options": [
+      "Tertuliano.",
+      "Boecio.",
+      "Kant.",
+      "Zubiri."
+    ],
+    "correct": 0,
+    "clave": "Fue Tertuliano, en la Patrística: desde entonces no cabe admitir seres humanos con dignidad frente a otros sin ella. Boecio definió la persona como «la sustancia individual de naturaleza racional» (enfoque sustancialista); Kant la concibió como sujeto autónomo y fin en sí mismo; Zubiri, como ser relacional (enfoque dialógico).",
+    "pagina": 9,
+    "cita": "Tertuliano vertió el griego prósopon al latín persona y lo extendió a todo hombre: gran salto a la universalidad."
+  },
+  {
+    "id": "d-b1a-1.3-01",
+    "apdo": "1.3",
+    "stem": "Según José Luis López Aranguren, el ser humano:",
+    "options": [
+      "Es moral solo cuando realiza ocasionalmente actos morales.",
+      "Puede ser amoral si no ha recibido ninguna formación ética.",
+      "Es moral en la medida en que se le imponen normas externas.",
+      "Puede ser moral o inmoral, pero nunca amoral, por su estructura."
+    ],
+    "correct": 3,
+    "clave": "Para Aranguren la persona es constitutivamente moral (moral como estructura): no es moral por realizar ocasionalmente actos morales, sino porque en su ser está inscrita la pregunta por el bien y el mal. Su ser moral deriva de sus estructuras psicobiológicas, no de la formación recibida ni de normas externas.",
+    "pagina": 10,
+    "cita": "El ser humano puede ser moral o inmoral, pero no amoral: su ser moral es una necesidad derivada de sus estructuras psicobiológicas."
+  },
+  {
+    "id": "d-b1a-1.4-01",
+    "apdo": "1.4",
+    "stem": "Según Aristóteles (Política, I), quien no puede vivir en sociedad:",
+    "options": [
+      "Es un ciudadano imperfecto, privado de sus derechos políticos.",
+      "No es miembro de la sociedad, sino una bestia o un dios.",
+      "Es una persona plena, aunque carente de dimensión moral.",
+      "Es un ser libre que ha decidido no someterse a la polis."
+    ],
+    "correct": 1,
+    "clave": "Para Aristóteles el ser humano es social por naturaleza y la sociedad es por naturaleza anterior al individuo: quien no puede vivir en ella no es miembro de la sociedad, «sino una bestia o un dios». La IDEA CLAVE del tema lo resume como «animal social» («bestia o dios»).",
+    "pagina": 11,
+    "cita": "el que no puede vivir en sociedad […] no es miembro de la sociedad, sino una bestia o un dios"
+  },
+  {
+    "id": "d-b1a-2.1-01",
+    "apdo": "2.1",
+    "stem": "El GRECO, cuyo IV Informe de evaluación sobre España (diciembre de 2013) recomendó adoptar códigos de conducta para parlamentarios, jueces y fiscales, es:",
+    "options": [
+      "El Grupo de Estados contra la Corrupción del Consejo de Europa, creado en 1999.",
+      "Un comité de la Unión Europea creado en 2013 para evaluar a sus Estados miembros.",
+      "El Grupo de Estados contra la Corrupción de Naciones Unidas, creado en 1985.",
+      "Un órgano del Consejo de Europa creado en 2013 para supervisar la ética judicial."
+    ],
+    "correct": 0,
+    "clave": "El GRECO es el Grupo de Estados contra la Corrupción del Consejo de Europa, creado en 1999 para supervisar el cumplimiento de sus normas anticorrupción. 2013 es la fecha del IV Informe sobre España, no de su creación; no es un órgano de la UE ni de la ONU.",
+    "pagina": 13,
+    "cita": "GRECO (Grupo de Estados contra la Corrupción del Consejo de Europa), creado en 1999 para supervisar el cumplimiento de las normas anticorrupción del Consejo de Europa."
+  },
+  {
+    "id": "d-b1a-2.2-01",
+    "apdo": "2.2",
+    "stem": "Desde el punto de vista etimológico, señale la respuesta correcta:",
+    "options": [
+      "Ética procede del latín mos (costumbre) y moral del griego ethos (carácter).",
+      "Ética procede del griego ethos, que significa solo «deber», y moral del latín mos.",
+      "Ética procede del griego ethos (carácter y hábito) y moral del latín mos (costumbre).",
+      "Ética y moral proceden del griego deon, por lo que son términos estrictamente sinónimos."
+    ],
+    "correct": 2,
+    "clave": "Ethos (griego) tiene dos significados, carácter y hábito, en cuya raíz está la costumbre; mos (latín) significa literalmente costumbre. Por eso en el lenguaje ordinario se usan como sinónimos, aunque su significado es diferente. Deon («deber») es la raíz de deontología, no de ética ni de moral.",
+    "pagina": 14,
+    "cita": "Ética Del griego ethos, con dos significados: carácter (modo de ser y actuar) y hábito"
+  },
+  {
+    "id": "d-b1a-2.2-02",
+    "apdo": "2.2",
+    "stem": "Para Aranguren, la relación entre ética y moral se expresa así:",
+    "options": [
+      "La moral es una reflexión filosófica sobre la ética vivida.",
+      "La ética es una reflexión sobre la moral vivida.",
+      "La ética y la moral son el mismo saber con distinto origen.",
+      "La ética es la moral que impone el grupo social al individuo."
+    ],
+    "correct": 1,
+    "clave": "La moral es la «moral vivida» (costumbres) y la ética está en un segundo nivel reflexivo, la «moral pensada»: para Aranguren, «la ética es una reflexión sobre la moral vivida». La primera opción invierte los términos; aunque se usen como sinónimos, no son el mismo saber, y la ética no es una moral impuesta.",
+    "pagina": 15,
+    "cita": "Aranguren: «la ética es una reflexión sobre la moral vivida»."
+  },
+  {
+    "id": "d-b1a-2.2-03",
+    "apdo": "2.2",
+    "stem": "El estudiante Andrés sostiene que la ética, como reflexión filosófica, es un saber puramente especulativo que ofrece un catálogo de soluciones para cada caso. ¿Es correcta su afirmación?",
+    "options": [
+      "Sí, porque la ética es una reflexión teórica separada de la conducta.",
+      "Sí, aunque solo en el ámbito de la ética profesional y sus códigos.",
+      "No, porque es un saber práctico, aunque sí ofrece un catálogo de soluciones.",
+      "No: es un saber práctico y un conjunto de principios orientadores."
+    ],
+    "correct": 3,
+    "clave": "La ética no es un saber meramente teórico o especulativo, sino práctico: analiza actos que pueden ser de otra manera. Tampoco es un catálogo de soluciones, sino un conjunto de principios orientadores que, mediante la razón práctica, ayudan a descubrir el bien de cada conducta. La tercera opción acierta solo a medias.",
+    "pagina": 15,
+    "cita": "No es un catálogo de soluciones, sino un conjunto de principios orientadores"
+  },
+  {
+    "id": "d-b1a-2.2-04",
+    "apdo": "2.2",
+    "stem": "La ética aristotélica, que sitúa el fin de la vida moral en la felicidad alcanzada mediante las virtudes, se clasifica como:",
+    "options": [
+      "Material y teleológica.",
+      "Formal y deontológica.",
+      "Formal y teleológica.",
+      "Material y deontológica."
+    ],
+    "correct": 0,
+    "clave": "Las éticas materiales señalan los bienes o fines que deben orientar la conducta (Aristóteles: la felicidad mediante las virtudes) y las teleológicas valoran las acciones por sus fines o resultados (Aristóteles; el utilitarismo). Formal y deontológica es la ética de Kant.",
+    "pagina": 16,
+    "cita": "Aristóteles: el fin de la vida moral es la felicidad mediante las virtudes"
+  },
+  {
+    "id": "d-b1a-2.2-05",
+    "apdo": "2.2",
+    "stem": "¿Qué rasgo caracteriza a las éticas formales, como la de Kant?",
+    "options": [
+      "Señalan los bienes o fines que deben orientar la conducta.",
+      "Valoran las acciones por los resultados que producen.",
+      "No dicen qué acción realizar, sino el criterio para actuar bien.",
+      "Identifican la acción correcta con la que da más felicidad."
+    ],
+    "correct": 2,
+    "clave": "Las éticas formales no indican la acción concreta, sino el criterio para actuar correctamente (imperativo categórico kantiano: actuar de modo que la regla de la conducta pueda ser norma válida para todos). Señalar bienes o fines es propio de las éticas materiales; valorar por resultados, de las teleológicas; medir por la felicidad, del utilitarismo.",
+    "pagina": 15,
+    "cita": "No dicen qué acción concreta realizar, sino el criterio para actuar correctamente."
+  },
+  {
+    "id": "d-b1a-2.3-01",
+    "apdo": "2.3",
+    "stem": "Según Peces-Barba, la finalidad de la ética pública es:",
+    "options": [
+      "Dirigir la conducta de los ciudadanos hacia la virtud y la felicidad.",
+      "Que todos puedan desarrollar su dignidad y escoger su moralidad privada.",
+      "Imponer a los cargos públicos la moral privada mayoritaria en la sociedad.",
+      "Sustituir a la ética privada en las decisiones que afectan a la sociedad."
+    ],
+    "correct": 1,
+    "clave": "La ética pública busca que todos los ciudadanos puedan desarrollar su dignidad y, muy especialmente, escoger libremente su moralidad privada. No exige conductas dirigidas a la virtud o a la felicidad (eso es la ética privada): favorece nuestra condición de seres autónomos y libres para hacer posible la ética privada, no sustituirla.",
+    "pagina": 16,
+    "cita": "escoger libremente su moralidad privada. No exige conductas dirigidas a la virtud o a la felicidad"
+  },
+  {
+    "id": "d-b1a-2.3-02",
+    "apdo": "2.3",
+    "stem": "¿Cuál de los siguientes NO figura entre los siete valores, principios y criterios del informe Nolan (Reino Unido, 1994)?",
+    "options": [
+      "La integridad.",
+      "La transparencia.",
+      "El liderazgo.",
+      "La independencia."
+    ],
+    "correct": 3,
+    "clave": "Los siete principios Nolan son altruismo (capacidad de asumir el interés público), integridad, objetividad, responsabilidad, transparencia, honestidad y liderazgo (capacidad de decisión). La independencia no está en la lista (es uno de los principios transversales del tema 3).",
+    "pagina": 17,
+    "cita": "altruismo (o capacidad de asumir el interés público), integridad, objetividad, responsabilidad, transparencia, honestidad y liderazgo (o capacidad de decisión)"
+  },
+  {
+    "id": "d-b1a-2.4-01",
+    "apdo": "2.4",
+    "stem": "Por su estructura lógica, las normas jurídicas son:",
+    "options": [
+      "Objetivas y bilaterales: a todo deber corresponde un derecho correlativo de otro.",
+      "Subjetivas y unilaterales: nadie está legitimado para exigir su cumplimiento.",
+      "Objetivas pero unilaterales: imponen deberes sin atribuir la facultad de exigirlos.",
+      "Subjetivas y bilaterales: atienden a la intención y generan derechos de otros."
+    ],
+    "correct": 0,
+    "clave": "Las normas jurídicas son objetivas (regulan la conducta en relación con otro) y bilaterales (correlación derecho-deber): el Derecho es relacional, lo constituye la alteridad. Subjetivas y unilaterales son las normas morales; objetivas pero unilaterales, los usos sociales.",
+    "pagina": 17,
+    "cita": "Objetivas (regulan la conducta en relación con otro) y bilaterales (a todo deber corresponde un derecho correlativo de otro)."
+  },
+  {
+    "id": "d-b1a-2.4-02",
+    "apdo": "2.4",
+    "stem": "Rosa ha dejado de saludar a su vecino Ernesto, que, molesto, pretende exigirle que lo haga. Atendiendo a la estructura lógica de los usos sociales:",
+    "options": [
+      "Ernesto puede exigir el saludo, porque los usos sociales son bilaterales.",
+      "Ernesto puede exigirlo, pues el saludo es un deber moral autónomo de Rosa.",
+      "Ernesto no puede exigirlo: los usos son objetivos pero unilaterales.",
+      "Ernesto no puede exigirlo, porque los usos sociales son subjetivos y autónomos."
+    ],
+    "correct": 2,
+    "clave": "Los usos sociales son objetivos pero unilaterales: imponen deberes sin atribuir a nadie la facultad de exigirlos (el ejemplo de los apuntes es justamente que un vecino no puede exigir que otro le salude). No son bilaterales (eso es el Derecho) ni subjetivos y autónomos (eso es la moral): son heterónomos.",
+    "pagina": 18,
+    "cita": "Objetivos pero unilaterales: imponen deberes sin atribuir a nadie la facultad de exigirlos"
+  },
+  {
+    "id": "d-b1a-2.4-03",
+    "apdo": "2.4",
+    "stem": "Según Legaz Lacambra, la función social de las normas jurídicas es:",
+    "options": [
+      "La perfección o plenitud vital del individuo y la paz con su conciencia.",
+      "Lograr la adhesión íntima de cada destinatario a los valores del grupo.",
+      "Imponer todas las virtudes y prohibir todos los vicios de los ciudadanos.",
+      "La convivencia pacífica y la defensa de los bienes básicos: el bien común."
+    ],
+    "correct": 3,
+    "clave": "Las normas jurídicas persiguen la convivencia pacífica y la defensa de los bienes básicos, un fin temporal: el bien común. La plenitud vital del individuo y estar en paz con su conciencia es la función de las normas morales, que también requieren la adhesión íntima; el Derecho no debe imponer todas las virtudes ni prohibir todos los vicios.",
+    "pagina": 18,
+    "cita": "La convivencia pacífica y la defensa de los bienes básicos; un fin temporal, el bien común (Legaz Lacambra)."
+  },
+  {
+    "id": "d-b1a-2.4-04",
+    "apdo": "2.4",
+    "stem": "En un pleito, el juez debe valorar si el poseedor actuó de buena fe (art. 451 CC). ¿Cómo encaja esa valoración de la intención con el carácter externo de las normas jurídicas?",
+    "options": [
+      "No encaja: es una excepción en la que el Derecho regula la conciencia del sujeto.",
+      "El Derecho atiende a la intención solo si se manifiesta fuera y puede comprobarse.",
+      "El Derecho regula la intención igual que la moral, desde la interioridad del sujeto.",
+      "La buena fe es un uso social que el Código Civil recoge sin valor jurídico."
+    ],
+    "correct": 1,
+    "clave": "Las normas jurídicas regulan conductas externas y solo atienden a la intención cuando se manifiesta exteriormente y puede comprobarse (art. 5 CP, dolo o imprudencia; art. 451 CC, poseedor de buena fe; art. 1281 CC, intención de los contratantes). Regular desde la interioridad es propio de las normas morales.",
+    "pagina": 17,
+    "cita": "Solo atienden a la intención cuando se manifiesta exteriormente y puede comprobarse"
+  },
+  {
+    "id": "d-b1a-2.4-05",
+    "apdo": "2.4",
+    "stem": "Para muchos autores, lo esencial de las normas jurídicas en su relación con la coacción es:",
+    "options": [
+      "La coercibilidad, es decir, la posibilidad de usar la fuerza.",
+      "La coacción efectiva, aplicada en cada caso de incumplimiento.",
+      "La sanción interna de remordimiento o culpa del infractor.",
+      "La presión social difusa que ejerce el grupo sobre el sujeto."
+    ],
+    "correct": 0,
+    "clave": "Las normas jurídicas llevan en sí la exigencia de cumplimiento forzoso (sin medidas coactivas el ordenamiento sería un «código de buenas costumbres»), pero lo esencial es la coercibilidad, la posibilidad de usar la fuerza, no la coacción efectiva. Las sanciones internas son de la moral; la presión social difusa, de los usos sociales.",
+    "pagina": 17,
+    "cita": "Para muchos, lo esencial es la coercibilidad (posibilidad de usar la fuerza), no la coacción efectiva."
+  },
+  {
+    "id": "d-b1a-2.4-06",
+    "apdo": "2.4",
+    "stem": "La letrada Marta incumple un deber del Código Deontológico de la Abogacía y su colegio le abre un expediente disciplinario. ¿Qué naturaleza tienen las normas deontológicas de abogados y procuradores?",
+    "options": [
+      "Son normas morales puras: su única sanción es el reproche de la conciencia.",
+      "Son usos sociales del foro: su sanción es el rechazo difuso de los colegas.",
+      "Son principios orientadores de excelencia, como ocurre con jueces y fiscales.",
+      "Son un tertium genus: normas de carácter ético con sanciones externas."
+    ],
+    "correct": 3,
+    "clave": "Las normas deontológicas de abogados y procuradores son obligatorias y su incumplimiento puede dar lugar a responsabilidad disciplinaria colegial: son un tertium genus, normas éticas con sanciones externas. No ocurre así con jueces y fiscales, cuyos deberes están sobre todo en normas legales y cuyos principios éticos cumplen una función orientadora y de excelencia.",
+    "pagina": 20,
+    "cita": "son un tertium genus, normas de carácter ético que presentan sanciones externas"
+  },
+  {
+    "id": "d-b1a-2.4-07",
+    "apdo": "2.4",
+    "stem": "Julián acude en chándal a la boda de un amigo y varios invitados le reprochan su falta de decoro. ¿Qué rasgo tiene la sanción propia de los usos sociales?",
+    "options": [
+      "Es objetiva, está tasada y explicitada en la norma, igual para todos.",
+      "Es interna: depende solo de la voluntad y la conciencia del propio sujeto.",
+      "Es el rechazo o presión social, desorganizada, difusa y poco objetiva.",
+      "La impone un aparato coactivo, aunque con menor intensidad que el Derecho."
+    ],
+    "correct": 2,
+    "clave": "Los usos sociales no se imponen por la fuerza: su sanción es el rechazo o la presión social, desorganizada, difusa y poco objetiva, según la persona y las circunstancias. Las sanciones objetivas, tasadas y aplicadas por un aparato coactivo son las jurídicas; las que dependen de la voluntad del sujeto, las morales.",
+    "pagina": 19,
+    "cita": "Sanción: rechazo o presión social, desorganizada, difusa y poco objetiva, según la persona y las circunstancias."
+  },
+  {
+    "id": "d-b1a-2.4-08",
+    "apdo": "2.4",
+    "stem": "Sobre la relación entre Moral y Derecho, ¿qué afirmación de Aristóteles sigue en vigor según los apuntes?",
+    "options": [
+      "El Derecho debe imponer todas las virtudes y prohibir todos los vicios.",
+      "La Moral hace un buen hombre y el Derecho un buen ciudadano.",
+      "La Moral hace un buen ciudadano y el Derecho un buen hombre.",
+      "Moral y Derecho coinciden, pues ambos persiguen la felicidad individual."
+    ],
+    "correct": 1,
+    "clave": "Sigue en vigor la fórmula aristotélica: la Moral hace un buen hombre y el Derecho un buen ciudadano. El Derecho no debe imponer todas las virtudes ni prohibir todos los vicios, sino solo los que afecten al bien de otro o a la paz (san Agustín) o al bien común (santo Tomás). La tercera opción invierte la fórmula.",
+    "pagina": 18,
+    "cita": "Sigue en vigor Aristóteles: la Moral hace un buen hombre y el Derecho un buen ciudadano."
+  },
+  {
+    "id": "d-b1a-3.1-01",
+    "apdo": "3.1",
+    "stem": "¿Qué autor concibe la ética profesional como una metarreflexión normativa del «deber ser» de la profesión?",
+    "options": [
+      "Junquera de Estéfani.",
+      "Martínez Morán.",
+      "Jeremy Bentham.",
+      "Pérez Fernández."
+    ],
+    "correct": 3,
+    "clave": "Para Pérez Fernández la ética profesional es una metarreflexión normativa del «deber ser» de la profesión. Para Junquera de Estéfani su meta es un ideal de excelencia que trasciende los deberes mínimos; Martínez Morán se asocia a la deontología como moral corporativa; Bentham acuñó el término deontología.",
+    "pagina": 21,
+    "cita": "Para Pérez Fernández, es una metarreflexión normativa del «deber ser» de la profesión."
+  },
+  {
+    "id": "d-b1a-3.2-01",
+    "apdo": "3.2",
+    "stem": "¿Cómo define el Diccionario panhispánico del español jurídico (RAE, 2025) la «ética profesional»?",
+    "options": [
+      "Como equivalente de «deontología»: reglas y principios a que debe ajustarse la conducta profesional.",
+      "Como la parte de la filosofía que trata del bien y del fundamento de sus valores.",
+      "Como el conjunto de normas jurídicas que regulan el acceso a cada profesión.",
+      "Como una disciplina distinta de la deontología, sin contenido normativo alguno."
+    ],
+    "correct": 0,
+    "clave": "El Diccionario panhispánico del español jurídico define «ética profesional» como equivalente de «deontología»: «conjunto de reglas y principios a que debe ajustarse la conducta de una persona en el ejercicio de su profesión». «Parte de la filosofía que trata del bien y del fundamento de sus valores» es una acepción de «ética» en el diccionario de la RAE.",
+    "pagina": 22,
+    "cita": "El Diccionario panhispánico del español jurídico (RAE, 2025) define «ética profesional» como equivalente de «deontología»"
+  },
+  {
+    "id": "d-b1a-3.2-02",
+    "apdo": "3.2",
+    "stem": "El abogado Luis sostiene que su colegio puede sancionarle directamente por vulnerar la ética profesional, aunque su conducta no infrinja ninguna regla deontológica concreta. Señale la respuesta correcta:",
+    "options": [
+      "Tiene razón: la ética profesional es jurídicamente exigible por sí misma.",
+      "Tiene razón, siempre que su conducta afecte a la confianza del cliente.",
+      "No: la ética profesional no es exigible per se, aunque inspira reglas que sí lo son.",
+      "No: la ética profesional no guarda relación alguna con las normas deontológicas."
+    ],
+    "correct": 2,
+    "clave": "La ética profesional no es jurídicamente exigible per se, pero inspira reglas deontológicas concretas que acaban siendo vinculantes: lo sancionable es la infracción de esas reglas. La última opción yerra porque la ética profesional sí dirige e inspira los códigos deontológicos.",
+    "pagina": 22,
+    "cita": "No es jurídicamente exigible per se, pero inspira reglas deontológicas concretas que acaban siendo vinculantes."
+  },
+  {
+    "id": "d-b1a-3.2-03",
+    "apdo": "3.2",
+    "stem": "¿Qué máximas resumen, respectivamente, la ética profesional y la deontología profesional?",
+    "options": [
+      "Ética profesional: «lo que hay que hacer»; deontología: «hacer el bien».",
+      "Ética profesional: «hacer el bien»; deontología: «lo que hay que hacer».",
+      "Ética profesional: «saber del bien»; deontología: «obrar el bien».",
+      "Ética profesional: «el deber por el deber»; deontología: «el mayor bien posible»."
+    ],
+    "correct": 1,
+    "clave": "La ética profesional ofrece el marco valorativo bajo la máxima «hacer el bien»; la deontología aplica esos valores como deberes mínimos: «lo que hay que hacer». La primera opción los invierte; «saber del bien para obrar el bien» es la definición socrática de la ética en general.",
+    "pagina": 22,
+    "cita": "bajo la máxima «hacer el bien»; la deontología aplica esos valores como deberes mínimos: «lo que hay que hacer»."
+  },
+  {
+    "id": "d-b1a-3.3-01",
+    "apdo": "3.3",
+    "stem": "Jeremy Bentham, que acuñó el término «deontología» en su obra póstuma Deontology or the Science of Morality (1834), concebía la moralidad como:",
+    "options": [
+      "Una reflexión filosófica sobre la moral vivida de cada colectivo profesional.",
+      "Una ley moral universal e incondicional, ajena a las consecuencias.",
+      "El conjunto de reglas aprobadas por los colegios con carácter sancionador.",
+      "Una ciencia práctica utilitarista, donde el deber coincide con el interés propio."
+    ],
+    "correct": 3,
+    "clave": "Bentham concibió la moralidad como ciencia práctica basada en el utilitarismo, en la que el deber coincide con el interés propio: una «aritmética del placer y el dolor». La ley moral universal e incondicional es la base de Kant (según Massini Correas); la reflexión sobre la moral vivida es la ética según Aranguren.",
+    "pagina": 22,
+    "cita": "La moralidad como ciencia práctica basada en el utilitarismo, donde el deber coincide con el interés propio"
+  },
+  {
+    "id": "d-b1a-3.4-01",
+    "apdo": "3.4",
+    "stem": "En la relación entre ética profesional y deontología profesional, señale la respuesta correcta:",
+    "options": [
+      "La ética profesional es el objeto estudiado y su contenido son los deberes.",
+      "El objeto de estudio de la ética profesional es la deontología profesional.",
+      "La deontología profesional estudia y analiza los contenidos de la ética profesional.",
+      "Ambas tienen el mismo objeto: el estudio del bien y lo bueno en abstracto."
+    ],
+    "correct": 1,
+    "clave": "La ética profesional tiene por objeto de estudio la deontología profesional; la deontología es el objeto estudiado y su contenido es el deber o los deberes. La primera y la tercera opción invierten los papeles; la deontología no estudia, sino que es el conjunto de normas resultante.",
+    "pagina": 23,
+    "cita": "Su objeto de estudio es la deontología profesional. Es el objeto estudiado; su contenido es el deber o los deberes."
+  },
+  {
+    "id": "d-b1a-3.4-02",
+    "apdo": "3.4",
+    "stem": "La letrada Marta, colegiada en Sevilla, se desplaza a Bilbao para intervenir en un juicio. ¿Qué normas deontológicas debe respetar en esa actuación?",
+    "options": [
+      "Las de la profesión (EGAE, CDAE, CCBE…) y, además, las vigentes en el lugar de actuación.",
+      "Solo las de su colegio de origen, que la acompañan allí donde ejerza.",
+      "Solo las vigentes en el lugar de actuación, que desplazan a las de su colegio.",
+      "Solo el CDAE, por ser el único código aplicable en todo el territorio nacional."
+    ],
+    "correct": 0,
+    "clave": "Art. 61 EGAE: el abogado debe respetar las normas deontológicas del EGAE, el CDAE, el Código del CCBE y cualesquiera otros aplicables (61.1) y, cuando actúe fuera del ámbito territorial de su colegio, además las vigentes en el lugar de actuación, conforme al art. 3.3 de la Ley 2/1974 de Colegios Profesionales (61.2). Unas no desplazan a las otras: se suman.",
+    "pagina": 24,
+    "cita": "deberá respetar además las normas deontológicas vigentes en el lugar en que desarrolle su actuación profesional"
+  },
+  {
+    "id": "d-b1a-3.4-03",
+    "apdo": "3.4",
+    "stem": "Según los apuntes, ¿en qué puede convertirse, respectivamente, la ética sin deontología y la deontología sin ética?",
+    "options": [
+      "En un formalismo vacío y en un subjetivismo inaplicable.",
+      "En un relativismo cultural y en un corporativismo excesivo.",
+      "En un subjetivismo inaplicable y en un formalismo vacío.",
+      "En un dogmatismo moral y en un positivismo sin valores."
+    ],
+    "correct": 2,
+    "clave": "«La ética sin deontología puede convertirse en un subjetivismo inaplicable; la deontología sin ética, en un formalismo vacío». La primera opción invierte el orden. La deontología no elimina los dilemas éticos, pero establece el marco obligatorio de respuesta.",
+    "pagina": 24,
+    "cita": "La ética sin deontología puede convertirse en un subjetivismo inaplicable; la deontología sin ética, en un formalismo vacío"
+  },
+  {
+    "id": "d-b1a-3.4-04",
+    "apdo": "3.4",
+    "stem": "En un expediente disciplinario, el procurador Joaquín alega que desconocía la norma deontológica que se le imputa haber infringido. Según el Código Deontológico de los Procuradores:",
+    "options": [
+      "La ignorancia le exime si es su primera infracción deontológica.",
+      "La ignorancia rebaja la infracción a leve, por falta de dolo.",
+      "La ignorancia le excusa si la norma no figura en su Estatuto General.",
+      "La ignorancia no le excusa: está obligado a conocer exactamente esas normas."
+    ],
+    "correct": 3,
+    "clave": "El art. 3 del Código Deontológico de los Procuradores impone la obligación de conocer exactamente las normas deontológicas, cuya ignorancia no excusa. El art. 2 añade el deber de estricto cumplimiento de las normas de la profesión, tanto del ordenamiento general como del específico de la organización colegial. Ni exime, ni atenúa, ni depende de dónde esté recogida la norma.",
+    "pagina": 24,
+    "cita": "obligación de conocer exactamente las normas deontológicas, cuya ignorancia no excusa (art. 3)."
+  },
+  {
+    "id": "d-b1a-3.4-05",
+    "apdo": "3.4",
+    "stem": "El Código Deontológico de la Abogacía Española vigente:",
+    "options": [
+      "Fue aprobado por el Pleno del CGAE el 6 de marzo de 2019 y tiene 22 artículos.",
+      "Fue aprobado por el Real Decreto 135/2021 y tiene 22 artículos.",
+      "Fue aprobado por el Pleno del CGAE el 6 de marzo de 2019 y tiene 61 artículos.",
+      "Fue aprobado por el Consejo de la Abogacía Europea en 2019 y tiene 22 artículos."
+    ],
+    "correct": 0,
+    "clave": "El CDAE vigente lo aprobó el Pleno del CGAE el 6 de marzo de 2019 y tiene 22 artículos. El RD 135/2021 es el que aprueba el EGAE (cuyo art. 61 abre el título VII, «Deontología profesional»); el CCBE tiene su propio Código Deontológico, distinto del CDAE.",
+    "pagina": 24,
+    "cita": "El CDAE vigente fue aprobado por el Pleno del CGAE el 6 de marzo de 2019 y tiene 22 artículos."
+  },
+  {
+    "id": "d-b1a-3.5-01",
+    "apdo": "3.5",
+    "stem": "El procurador Joaquín recibe de su cliente instrucciones contrarias al cumplimiento de sus obligaciones profesionales, acompañadas de presiones para que las siga. Según el art. 7 del Código Deontológico de los Procuradores, debe:",
+    "options": [
+      "Seguirlas, porque como representante queda vinculado por el mandato del cliente.",
+      "Seguirlas bajo protesta, dejando constancia escrita de su desacuerdo.",
+      "Rechazarlas, salvaguardando su independencia, y puede recabar el amparo del Colegio.",
+      "Rechazarlas y renunciar de inmediato a la representación, sin acudir al Colegio."
+    ],
+    "correct": 2,
+    "clave": "El art. 7 del Código Deontológico de los Procuradores (2018) impone mantener y salvaguardar siempre la independencia de criterio, rechazando injerencias, presiones e instrucciones contrarias al cumplimiento de sus obligaciones profesionales, y le permite recabar a tal efecto el amparo del Colegio. No debe seguirlas, ni siquiera bajo protesta, y el precepto no le impone renunciar.",
+    "pagina": 25,
+    "cita": "las instrucciones contrarias al cumplimiento de sus obligaciones profesionales, pudiendo recabar a tal efecto el amparo del Colegio"
+  }
+]

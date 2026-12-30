@@ -1,0 +1,482 @@
+[
+  {
+    "id": "a-m3-3.1-01",
+    "apdo": "3.1",
+    "stem": "Según el art. 1809 del Código Civil, la transacción es un contrato por el cual las partes:",
+    "options": [
+      "Someten a la decisión de un tercero la controversia que las enfrenta, obligándose a cumplir lo que este resuelva.",
+      "Dando, prometiendo o reteniendo cada una alguna cosa, evitan la provocación de un pleito o ponen término al que había comenzado.",
+      "Fijan de forma convencional el sentido de una relación jurídica dudosa, sin necesidad de concesiones mutuas.",
+      "Renunciando una de ellas a sus pretensiones en favor de la otra, ponen fin al pleito que había comenzado."
+    ],
+    "correct": 1,
+    "clave": "Art. 1809 CC: las partes, dando, prometiendo o reteniendo cada una alguna cosa, evitan la provocación de un pleito o ponen término al que había comenzado. Someter la decisión a un tercero es arbitraje; fijar el sentido de lo dudoso sin concesiones es el negocio de fijación; la renuncia de una sola parte no es transacción (exige concesiones de «cada una»).",
+    "pagina": 41,
+    "cita": "La transacción es un contrato por el cual las partes, dando, prometiendo o reteniendo cada una alguna cosa, evitan la provocación de un pleito"
+  },
+  {
+    "id": "a-m3-3.1-02",
+    "apdo": "3.1",
+    "stem": "En la caracterización de la transacción que ofrece Albaladejo (presupuesto, fin y medio), las recíprocas concesiones de las partes constituyen:",
+    "options": [
+      "El presupuesto de la transacción.",
+      "El fin de la transacción.",
+      "El objeto de la transacción.",
+      "El medio de la transacción."
+    ],
+    "correct": 3,
+    "clave": "Según Albaladejo, el presupuesto es la relación jurídica controvertida; el fin, eliminar la disputa fijando una situación segura; y el medio, las recíprocas concesiones. Por eso no son ni el presupuesto ni el fin, y tampoco el objeto (la relación transigida).",
+    "pagina": 41,
+    "cita": "Presupuesto: la relación jurídica controvertida; fin: eliminar la disputa fijando una situación segura; medio: las recíprocas concesiones."
+  },
+  {
+    "id": "a-m3-3.1-03",
+    "apdo": "3.1",
+    "stem": "Andrés y Beatriz, socios que se llevan bien y no discuten nada, firman un pacto que regula cómo resolverán los desacuerdos que pudieran surgir en el futuro sobre el uso de un local común. ¿Cómo debe calificarse ese pacto?",
+    "options": [
+      "Como una transacción preventiva, pues el art. 1809 admite evitar la provocación de un pleito.",
+      "Como una transacción impropia, porque las partes anticipan la intervención de un tercero.",
+      "No es una transacción: sin conflicto previo, pertenece a los negocios preventivos o de garantía.",
+      "Como una transacción mixta, al incluir elementos ajenos a una situación controvertida."
+    ],
+    "correct": 2,
+    "clave": "Sin conflicto no hay transacción: «no se puede prevenir lo que no cabe suceder» (SSTS 24-7-1996 y 3-2-1998). Evitar un pleito exige una controversia ya presente; las meras previsiones de conflictos futuros pertenecen a los negocios preventivos o de garantía. La impropia y la mixta presuponen igualmente una controversia previa.",
+    "pagina": 41,
+    "cita": "Las meras previsiones de conflictos futuros pertenecen a los negocios preventivos o de garantía."
+  },
+  {
+    "id": "a-m3-3.1-04",
+    "apdo": "3.1",
+    "stem": "El «pleito» al que se refiere el art. 1809 CC como presupuesto de la transacción equivale a:",
+    "options": [
+      "Un conflicto jurídico material ya presente, que puede llevar a un juicio inminente o ya en curso sin sentencia firme.",
+      "Un proceso judicial ya iniciado mediante la presentación de la demanda, aunque no se haya dictado sentencia.",
+      "Cualquier previsión razonable de un desacuerdo futuro entre las partes, aunque todavía no exista choque de pretensiones.",
+      "Un proceso judicial ya resuelto por sentencia firme cuya ejecución las partes quieren evitar."
+    ],
+    "correct": 0,
+    "clave": "El «pleito» del art. 1809 equivale a controversia, conflicto o res litigiosa: un conflicto jurídico material ya presente que puede llevar a un juicio inminente o ya en curso (sin sentencia firme). No hace falta demanda presentada (la transacción puede evitar el pleito), no bastan previsiones futuras, y transigir sobre lo ya decidido por sentencia firme ignorándolo da lugar a rescisión (art. 1819).",
+    "pagina": 41,
+    "cita": "un conflicto jurídico material ya presente que puede llevar a un juicio inminente o ya en curso (sin sentencia firme)"
+  },
+  {
+    "id": "a-m3-3.1-05",
+    "apdo": "3.1",
+    "stem": "Sobre la relación entre res litigiosa y res dubia en el presupuesto de la transacción, según el material de la asignatura:",
+    "options": [
+      "Es la res dubia, entendida como incertidumbre objetiva, la que funda el presupuesto de toda transacción.",
+      "Es la res litigiosa, y no la incertidumbre, la que funda el presupuesto de toda transacción.",
+      "Ambas son exigidas expresamente por el art. 1809 CC como requisitos autónomos.",
+      "La incertidumbre debe ser objetiva y apreciable por un tercero imparcial para que haya transacción."
+    ],
+    "correct": 1,
+    "clave": "El art. 1809 no menciona la duda: es la res litigiosa la que funda el presupuesto. La incertidumbre es subjetiva (basta que las partes la perciban así, Gullón) y suele surgir de la propia controversia: «la controversia es la que hace generar siempre la duda».",
+    "pagina": 42,
+    "cita": "Pero el art. 1809 no menciona la duda: es la res litigiosa, y no la incertidumbre, la que funda el presupuesto de toda transacción."
+  },
+  {
+    "id": "a-m3-3.1-06",
+    "apdo": "3.1",
+    "stem": "Carla y Diego discuten la titularidad de una servidumbre de paso. Acuerdan que cada uno se queda en la posición que venía manteniendo y renuncia a debatirla judicialmente. ¿Qué modalidad de contraprestación del art. 1809 CC emplean?",
+    "options": [
+      "Dar, porque cada uno traspasa al otro facultades sobre la finca.",
+      "Prometer, porque ambos se comprometen a no litigar en el futuro.",
+      "Ninguna: al no dar ni prometer nada, no hay transacción sino mera renuncia recíproca.",
+      "Retener, porque cada parte se aquieta en sus posiciones previas discutidas."
+    ],
+    "correct": 3,
+    "clave": "Retener: cada parte se aquieta en sus posiciones previas discutidas y renuncia a debatirlas judicialmente. Dar es traspasar cosas o facultades; prometer, asumir un compromiso cuya ejecución forma parte del cumplimiento. Retener es una contraprestación válida del art. 1809, que además admite combinaciones.",
+    "pagina": 42,
+    "cita": "Retener: cada parte se aquieta en sus posiciones previas discutidas y renuncia a debatirlas judicialmente."
+  },
+  {
+    "id": "a-m3-3.1-07",
+    "apdo": "3.1",
+    "stem": "Demandado por Fabiola, Ernesto se aviene incondicionalmente a la pretensión total de la demandante, sin recibir nada a cambio. ¿Hay transacción?",
+    "options": [
+      "No: es un allanamiento, porque transigir exige intercambio recíproco de concesiones.",
+      "Sí: es una transacción judicial, porque pone fin a un pleito ya comenzado.",
+      "Sí: es una transacción simple, porque la concesión afecta solo a la relación controvertida.",
+      "No: es una donación encubierta, sujeta a los requisitos de forma de las donaciones."
+    ],
+    "correct": 0,
+    "clave": "La transacción no es renuncia abdicativa ni allanamiento (avenencia incondicional de una parte a la pretensión total de la otra): exige un acuerdo con intercambio recíproco de concesiones de «cada una» de las partes (art. 1809). Tampoco es donación ni condonación.",
+    "pagina": 42,
+    "cita": "tampoco es donación, condonación ni allanamiento (avenencia incondicional de una parte a la pretensión total de la otra)"
+  },
+  {
+    "id": "a-m3-3.2-01",
+    "apdo": "3.2",
+    "stem": "Gonzalo y Helena transigen una reclamación: Gonzalo cede mucho más, en valor económico, de lo que recibe de Helena. ¿Qué efecto tiene esa desproporción sobre la calificación del contrato?",
+    "options": [
+      "Lo convierte en una donación parcial, al faltar la equivalencia de prestaciones.",
+      "Lo hace nulo por falta de causa, pues la transacción es un contrato sinalagmático.",
+      "Ninguno: la falta de equivalencia discute el sinalagma, pero no la reciprocidad.",
+      "Permite a Gonzalo rescindirlo por lesión en más de la cuarta parte."
+    ],
+    "correct": 2,
+    "clave": "La transacción es bilateral y recíproca (concesiones mutuas), pero no necesariamente sinalagmática: no exige equivalencia de prestaciones, y las concesiones pueden ser incluso morales. La falta de equivalencia discute el sinalagma, no la reciprocidad; no hay donación, nulidad ni rescisión por ese motivo.",
+    "pagina": 42,
+    "cita": "La falta de equivalencia discute el sinalagma, no la reciprocidad."
+  },
+  {
+    "id": "a-m3-3.2-02",
+    "apdo": "3.2",
+    "stem": "Para los autores del manual (Durán Rivacoba y Menéndez Mato) y para la jurisprudencia, la transacción tiene naturaleza:",
+    "options": [
+      "Declarativa en todo caso, pues solo elimina dudas y fija la relación sin añadir nada nuevo.",
+      "Declarativa cuando es pura y constitutiva cuando es mixta.",
+      "Traslativa, porque transmite derechos entre los transigentes.",
+      "Siempre constitutiva y dispositiva, pues borra el pasado y crea una nueva relación."
+    ],
+    "correct": 3,
+    "clave": "Los autores del libro y la jurisprudencia sostienen que la transacción es siempre constitutiva y dispositiva: «borra el pasado y es fuente de una nueva relación jurídica». La tesis declarativa es de Carresi; la distinción pura (declarativa) / mixta (constitutiva) es de Gullón Ballesteros, que descarta la traslativa.",
+    "pagina": 43,
+    "cita": "la transacción es siempre constitutiva y dispositiva; «borra el pasado y es fuente de una nueva relación jurídica»"
+  },
+  {
+    "id": "a-m3-3.2-03",
+    "apdo": "3.2",
+    "stem": "¿Cuál de los siguientes rasgos corresponde al negocio de fijación jurídica y no a la transacción?",
+    "options": [
+      "Su presupuesto es la res litigiosa, que pretende superar.",
+      "Es atípico en España e Italia, aunque típico en Alemania.",
+      "Requiere recíprocas concesiones inexcusables entre las partes.",
+      "Puede tener efecto novativo y pasar a ser el contrato principal."
+    ],
+    "correct": 1,
+    "clave": "El negocio de fijación es atípico en España e Italia (típico en Alemania), mientras que la transacción es típica. Los demás rasgos son de la transacción: presupuesto de res litigiosa (la fijación solo exige res dubia), concesiones recíprocas inexcusables (la fijación puede ser unilateral) y efecto auxiliar o principal-novativo (la fijación es siempre auxiliar).",
+    "pagina": 43,
+    "cita": "Tipicidad Típico Atípico en España e Italia (típico en Alemania)"
+  },
+  {
+    "id": "a-m3-3.2-04",
+    "apdo": "3.2",
+    "stem": "Lorena y Manuel discuten por dónde pasa el linde de sus fincas. Lo resuelven fijando el linde y, además, Manuel entrega a Lorena una plaza de garaje que nada tenía que ver con la disputa. Atendiendo al contenido de las concesiones, la transacción es:",
+    "options": [
+      "Simple o pura.",
+      "Propia.",
+      "Mixta o compleja.",
+      "Implícita."
+    ],
+    "correct": 2,
+    "clave": "Según el contenido de las concesiones, es simple o pura si solo afectan a la relación originaria controvertida, y mixta o compleja si se incluye alguna cosa o derecho ajeno a la situación originaria. Propia/impropia atiende a la intervención de terceros, y expresa/implícita a la forma de manifestarse.",
+    "pagina": 43,
+    "cita": "compleja: se incluye alguna cosa o derecho ajeno a la situación originaria para sanarla."
+  },
+  {
+    "id": "a-m3-3.2-05",
+    "apdo": "3.2",
+    "stem": "Nuria y Óscar, enfrentados por el importe de unas obras, encargan a un aparejador que aclare el presupuesto del conflicto, sin cumplir los requisitos del arbitraje, y con base en su informe alcanzan un acuerdo con concesiones mutuas. ¿Qué figura es?",
+    "options": [
+      "Una transacción impropia; el tercero se asemeja a un arbitrador.",
+      "Un arbitraje, porque un tercero interviene en la solución del conflicto.",
+      "Una transacción nula, por dejar su validez al arbitrio de un tercero.",
+      "Un negocio de fijación, porque el tercero solo despeja la duda."
+    ],
+    "correct": 0,
+    "clave": "Si las partes encargan a un tercero aclarar el presupuesto del conflicto sin cumplir los requisitos del arbitraje, hay transacción impropia (SSTS 10-6-1968 y 20-10-1962): el tercero es un arbitrador, que auxilia pero no decide de forma vinculante salvo pacto; su intervención no afecta a la esencia de la transacción. El art. 1257 impide dejar la validez al arbitrio de uno de los contratantes, no a un tercero. Hay concesiones mutuas, luego no es mera fijación.",
+    "pagina": 45,
+    "cita": "Si las partes encargan a un tercero aclarar el presupuesto del conflicto sin cumplir los requisitos del arbitraje, estamos ante una transacción impropia"
+  },
+  {
+    "id": "a-m3-3.2-06",
+    "apdo": "3.2",
+    "stem": "Pendiente un recurso de apelación, las partes firman en el despacho de sus abogados un acuerdo con concesiones recíprocas que no presentan al tribunal. ¿Qué clase de transacción han celebrado?",
+    "options": [
+      "Judicial, porque se alcanza con el pleito ya comenzado.",
+      "Ninguna: una vez iniciado el proceso solo cabe la transacción judicial.",
+      "Judicial, si las partes se limitan a comunicarla después al letrado de la Administración de Justicia.",
+      "Extrajudicial, porque no ha intervenido el juez."
+    ],
+    "correct": 3,
+    "clave": "La diferencia no depende del estado procesal sino de la intervención del juez. La extrajudicial es la que alcanzan las partes antes o después de iniciado el juicio sin intervención del juez, y cabe también en el curso del proceso, en apelación o en casación (STS 29-7-1998). La judicial exige presentación, ratificación y homologación por auto del juez.",
+    "pagina": 44,
+    "cita": "sin intervención del juez; cabe también en el curso del proceso, en apelación o en casación (STS 29-7-1998)"
+  },
+  {
+    "id": "a-m3-3.2-07",
+    "apdo": "3.2",
+    "stem": "Para que exista transacción judicial, el acuerdo de las partes debe cumplir los requisitos de:",
+    "options": [
+      "Elevación a escritura pública e inscripción en el registro correspondiente.",
+      "Presentación, ratificación y homologación por resolución judicial.",
+      "Propuesta del juez, aceptación de las partes y sentencia con efecto de cosa juzgada.",
+      "Presentación ante el letrado de la Administración de Justicia y aprobación por decreto."
+    ],
+    "correct": 1,
+    "clave": "La transacción judicial exige que el acuerdo se incorpore a los autos y sea aprobado por resolución judicial: presentación, ratificación y homologación (STS 14-7-2010: sin ellas, el acuerdo pensado como judicial carece de eficacia). La homologación es por auto del juez, no por sentencia ni por decreto del LAJ, y no requiere escritura.",
+    "pagina": 44,
+    "cita": "exige que el acuerdo se incorpore a los autos y sea aprobado por resolución judicial: requisitos de presentación, ratificación y homologación"
+  },
+  {
+    "id": "a-m3-3.2-08",
+    "apdo": "3.2",
+    "stem": "Según la DGRN (Res. 2-10-2015), al dictar el auto que homologa una transacción judicial el juez:",
+    "options": [
+      "Valora las pruebas aportadas y se pronuncia sobre el fondo, por lo que el auto equivale a una sentencia.",
+      "Comprueba la equivalencia de las concesiones y puede rechazar el acuerdo si es desequilibrado.",
+      "Solo comprueba la capacidad de los otorgantes y la ausencia de prohibiciones legales.",
+      "Convierte el acuerdo en documento público directamente inscribible en el Registro de la Propiedad."
+    ],
+    "correct": 2,
+    "clave": "Para la DGRN el auto de homologación no es una sentencia: el juez solo comprueba la capacidad de los otorgantes y la ausencia de prohibiciones legales, sin valorar pruebas ni pronunciarse sobre el fondo; por eso no altera el carácter privado del documento ni lo hace directamente inscribible. La transacción no exige equivalencia de concesiones.",
+    "pagina": 44,
+    "cita": "el juez solo comprueba la capacidad de los otorgantes y la ausencia de prohibiciones legales, sin valorar pruebas ni pronunciarse sobre el fondo"
+  },
+  {
+    "id": "a-m3-3.2-09",
+    "apdo": "3.2",
+    "stem": "Pablo firmó una transacción judicial que el juez homologó por auto. Meses después descubre que consintió engañado por la otra parte. ¿Puede impugnarla?",
+    "options": [
+      "No, porque el auto de homologación la convierte en inimpugnable.",
+      "No, porque tiene la misma eficacia que una sentencia firme y solo cabe la revisión.",
+      "Solo si la transacción no ha sido todavía ejecutada por la vía de apremio.",
+      "Sí, porque la homologación no cambia su naturaleza consensual y sigue siendo impugnable por vicios del consentimiento."
+    ],
+    "correct": 3,
+    "clave": "La judicial tiene naturaleza dual: conserva su carácter contractual y la aprobación judicial le añade un carácter procesal. La homologación no cambia su naturaleza consensual: sigue siendo impugnable por vicios del consentimiento (art. 1817), entre ellos el dolo. El auto no la hace inimpugnable ni equivale a una sentencia.",
+    "pagina": 44,
+    "cita": "La homologación no cambia la naturaleza consensual: la transacción judicial sigue siendo impugnable por vicios del consentimiento"
+  },
+  {
+    "id": "a-m3-3.2-10",
+    "apdo": "3.2",
+    "stem": "La transacción implícita o tácita, deducida del contenido del pacto:",
+    "options": [
+      "Solo cabe en la transacción extrajudicial.",
+      "Cabe tanto en la transacción judicial como en la extrajudicial.",
+      "Solo cabe en la judicial, si el juez la deduce del acuerdo presentado.",
+      "No cabe, porque el art. 1809 exige que las partes la denominen transacción."
+    ],
+    "correct": 0,
+    "clave": "La transacción implícita solo cabe en la extrajudicial (la judicial es siempre expresa) y gana terreno en la práctica. No hace falta llamarla transacción: «los contratos son lo que son y no lo que las partes digan»; el contenido determina la calificación.",
+    "pagina": 44,
+    "cita": "La transacción implícita, deducida del contenido del pacto, solo cabe en la extrajudicial y gana terreno en la práctica"
+  },
+  {
+    "id": "a-m3-3.2-11",
+    "apdo": "3.2",
+    "stem": "La letrada Marta recibe de su cliente un poder para transigir el conflicto que este mantiene con su inquilino por las rentas atrasadas del local de la calle Mayor. El poder no fija cantidades ni límites para negociar. Según la jurisprudencia sobre el art. 1713 CC:",
+    "options": [
+      "El poder es insuficiente: el mandato para transigir debe fijar los términos y límites de la negociación.",
+      "El poder es suficiente, pero el acuerdo que alcance Marta necesitará la ratificación del cliente.",
+      "El poder es suficiente: basta con designar concretamente el conflicto y los aspectos sobre los que se autoriza a transigir.",
+      "Basta un mandato general de administración, sin necesidad de mencionar el conflicto."
+    ],
+    "correct": 2,
+    "clave": "El representante voluntario necesita mandato expreso para transigir (art. 1713), entendido como mandato especial (STS 26-11-2010): debe designar concretamente el conflicto (objetiva y subjetivamente) y los aspectos sobre los que se autoriza a transigir, pero no los términos ni límites de la negociación; con ese poder no hace falta ratificación.",
+    "pagina": 45,
+    "cita": "debe designar concretamente el conflicto (en términos objetivos y subjetivos) y los aspectos sobre los que se autoriza a transigir, pero no los términos ni límites de la negociación"
+  },
+  {
+    "id": "a-m3-3.2-12",
+    "apdo": "3.2",
+    "stem": "El procurador Joaquín tiene un mandato expreso de su cliente para transigir una disputa sobre lindes. Ante el bloqueo de las conversaciones, decide someter la cuestión a un árbitro. Según el art. 1713 CC:",
+    "options": [
+      "Puede hacerlo, porque quien puede lo más (transigir) puede lo menos (comprometer).",
+      "No puede: la facultad de transigir no autoriza para comprometer en árbitros, salvo que el mandato incluya ambas cosas.",
+      "Puede hacerlo siempre que el árbitro sea un amigable componedor y no un árbitro de Derecho.",
+      "No puede en ningún caso, porque el mandato nunca puede incluir la facultad de comprometer."
+    ],
+    "correct": 1,
+    "clave": "Art. 1713 CC: «La facultad de transigir no autoriza para comprometer en árbitros o amigables componedores», aunque el mandato puede incluir ambas cosas. Por eso falla el argumento de lo más y lo menos, no vale la vía del amigable componedor y sí cabe un mandato que comprenda las dos facultades.",
+    "pagina": 45,
+    "cita": "«La facultad de transigir no autoriza para comprometer en árbitros o amigables componedores» (art. 1713), aunque el mandato puede incluir ambas cosas."
+  },
+  {
+    "id": "a-m3-3.2-13",
+    "apdo": "3.2",
+    "stem": "Tras un pequeño accidente de tráfico, Ramón y Silvia acuerdan de palabra que Ramón pagará la mitad de los daños y ambos renuncian a reclamarse nada más; Silvia solo firma un recibo al cobrar. Respecto de la forma, esa transacción extrajudicial:",
+    "options": [
+      "Es nula, porque la transacción exige constancia escrita para su existencia.",
+      "Es válida solo si después se eleva a documento público.",
+      "Es válida solo si el recibo menciona expresamente la palabra «transacción».",
+      "Es válida: rige la libertad de forma y el recibo sirve para probar la voluntad de transigir."
+    ],
+    "correct": 3,
+    "clave": "Rige la libertad de forma: la transacción extrajudicial puede celebrarse en cualquier forma, incluso oral, y el documento puede ser un mero recibo que prueba la voluntad de transigir. Solo si recae sobre derechos de un contrato formal ad substantiam requiere esa misma forma (no es el caso). El nombre que le den las partes es irrelevante.",
+    "pagina": 45,
+    "cita": "Rige la libertad de forma: la transacción extrajudicial «no es formal y puede celebrarse en cualquier forma», incluso oral"
+  },
+  {
+    "id": "a-m3-3.3-01",
+    "apdo": "3.3",
+    "stem": "En vida de su padre, Raúl acuerda con él que, a cambio de recibir ahora un piso, renuncia a cualquier reclamación sobre su legítima futura. ¿Qué validez tiene el pacto?",
+    "options": [
+      "Es válido como transacción, porque hay concesiones recíprocas.",
+      "Es anulable en el plazo de cuatro años desde la muerte del padre.",
+      "Es nulo: toda renuncia o transacción sobre la legítima futura es nula (art. 816 CC).",
+      "Es válido si consta en escritura pública, por tratarse de un acto de disposición."
+    ],
+    "correct": 2,
+    "clave": "Art. 816 CC: «toda renuncia o transacción sobre la legítima futura entre el que la debe y sus herederos forzosos es nula»; el heredero podrá reclamarla a la muerte del causante, trayendo a colación lo recibido. Es un veto de orden público (también art. 1271): nulidad absoluta, no anulabilidad, y la forma no la sana.",
+    "pagina": 46,
+    "cita": "«toda renuncia o transacción sobre la legítima futura entre el que la debe y sus herederos forzosos es nula»"
+  },
+  {
+    "id": "a-m3-3.3-02",
+    "apdo": "3.3",
+    "stem": "Tomás, que causó lesiones a Úrsula, transige con ella el pago de una indemnización a cambio de que no reclame la responsabilidad civil. ¿Qué efecto tiene esa transacción?",
+    "options": [
+      "Es válida en cuanto a la acción civil, pero no extingue la acción pública para la imposición de la pena.",
+      "Es nula, porque no se puede transigir sobre ninguna consecuencia de un delito.",
+      "Es válida y extingue tanto la acción civil como la acción penal.",
+      "Es válida solo si la aprueba el Ministerio Fiscal, que puede entonces archivar la causa."
+    ],
+    "correct": 0,
+    "clave": "Art. 1813 CC: «se puede transigir sobre la acción civil proveniente de un delito; pero no por eso se extinguirá la acción pública para la imposición de la pena legal». La acción penal no es transigible; la civil, sí, sin necesidad de aprobación del Fiscal.",
+    "pagina": 46,
+    "cita": "«se puede transigir sobre la acción civil proveniente de un delito; pero no por eso se extinguirá la acción pública para la imposición de la pena legal»"
+  },
+  {
+    "id": "a-m3-3.3-03",
+    "apdo": "3.3",
+    "stem": "¿Sobre cuál de las siguientes materias pueden transigir válidamente unos cónyuges?",
+    "options": [
+      "La existencia o validez del vínculo matrimonial.",
+      "La liquidación de su régimen económico matrimonial.",
+      "Los alimentos futuros que uno de ellos deba al otro.",
+      "La declaración de su separación o divorcio."
+    ],
+    "correct": 1,
+    "clave": "El art. 1814 veda transigir sobre el estado civil, las cuestiones matrimoniales y los alimentos futuros, pero las cuestiones matrimoniales vedadas son solo las de alcance sustantivo (existencia del vínculo, efectos personales, separación, nulidad y divorcio). Las consecuencias patrimoniales y el régimen económico matrimonial (su liquidación) sí son transigibles.",
+    "pagina": 46,
+    "cita": "Sus consecuencias patrimoniales y el régimen económico matrimonial (su liquidación) sí pueden transigirse, sin reserva legal"
+  },
+  {
+    "id": "a-m3-3.3-04",
+    "apdo": "3.3",
+    "stem": "Valentín y Ximena discuten si un contrato anterior entre ellos es nulo de pleno derecho; la nulidad es dudosa y la resuelven mediante una transacción. Años después, Valentín pretende anular la transacción alegando que aquel contrato era nulo. Según el TS (STS 14-5-1982):",
+    "options": [
+      "La transacción es nula, porque no se puede transigir sobre acciones de nulidad absoluta.",
+      "La transacción es anulable, porque Valentín pudo incurrir en error sobre la nulidad.",
+      "Valentín puede rescatar la nulidad en cualquier momento, porque la nulidad absoluta es imprescriptible.",
+      "Es admisible transigir sobre la posible invalidez precisamente porque es dudosa, y no cabe rescatarla después para destruir la transacción."
+    ],
+    "correct": 3,
+    "clave": "Es admisible transigir sobre la posible invalidez de un acto precisamente porque es dudosa; mientras no haya prueba irrefutable de la nulidad, no cabe inferirla ni rescatarla después para destruir la transacción (STS 14-5-1982). El error de derecho, además, queda excluido como causa de invalidez.",
+    "pagina": 46,
+    "cita": "es admisible transigir sobre la posible invalidez de un acto precisamente porque es dudosa"
+  },
+  {
+    "id": "a-m3-3.4-01",
+    "apdo": "3.4",
+    "stem": "¿Qué autor define la causa de la transacción como «dirimir controversias, autocomponiéndolas los propios interesados», considerando irrelevantes los motivos?",
+    "options": [
+      "Gullón Ballesteros.",
+      "Franzoni.",
+      "Díez-Picazo.",
+      "Albaladejo."
+    ],
+    "correct": 0,
+    "clave": "Es Gullón Ballesteros: la causa es «dirimir controversias, autocomponiéndolas los propios interesados»; los motivos son irrelevantes. Díez-Picazo habla de la finalidad de evitar o terminar el pleito como causa que da unidad a la figura; Franzoni, de la composición del litigio mediante recíprocas concesiones (causa compleja).",
+    "pagina": 47,
+    "cita": "Gullón Ballesteros: la causa es «dirimir controversias, autocomponiéndolas los propios interesados»; los motivos son irrelevantes."
+  },
+  {
+    "id": "a-m3-3.4-02",
+    "apdo": "3.4",
+    "stem": "Un antiguo distribuidor demanda a una empresa familiar. Antes del juicio, la empresa le abona íntegramente lo reclamado y el distribuidor, a cambio, desiste del pleito y se compromete a no dar publicidad al asunto, preservando la imagen de la empresa. ¿Puede haber transacción?",
+    "options": [
+      "No, porque las concesiones deben tener siempre contenido económico.",
+      "Sí: no se exige equivalencia ni que las concesiones sean económicas; pueden ser exclusivamente morales.",
+      "No, porque la falta de equivalencia entre las concesiones convierte el pacto en un allanamiento.",
+      "Sí, pero solo si se trata de una transacción judicial homologada por auto."
+    ],
+    "correct": 1,
+    "clave": "No se exige equivalencia ni igualdad entre las concesiones, ni que sean de orden económico: pueden ser exclusivamente morales, como ahorrarse la publicidad de un pleito (STS 8-7-1999) o preservar la imagen de una empresa familiar. Lo que sí debe existir siempre son concesiones mutuas; si una parte no da, promete ni cede nada, hay una mera renuncia de la otra.",
+    "pagina": 47,
+    "cita": "no se exige equivalencia ni igualdad entre las concesiones, ni que sean de orden económico: pueden ser exclusivamente morales"
+  },
+  {
+    "id": "a-m3-3.5-01",
+    "apdo": "3.5",
+    "stem": "Yago y Zoe transigen una disputa sobre las rentas de un arrendamiento e incluyen una cláusula en la que «renuncian a cualquier otro derecho que pudiera corresponderles». Después Zoe reclama a Yago la devolución de un préstamo sin relación con el arrendamiento. Según el art. 1815 CC:",
+    "options": [
+      "La renuncia general solo comprende los derechos relacionados con la disputa transigida, de modo que Zoe puede reclamar el préstamo.",
+      "La renuncia general comprende todos los derechos entre las partes, por la preferencia del sentido literal.",
+      "Zoe solo puede reclamar el préstamo si antes obtiene la resolución de la transacción.",
+      "La cláusula de renuncia general es nula y arrastra la nulidad de toda la transacción."
+    ],
+    "correct": 0,
+    "clave": "Art. 1815 CC: la transacción no comprende sino los objetos expresados determinadamente en ella o que por inducción necesaria deban reputarse comprendidos, y «la renuncia general de derechos se entiende sólo de los que tienen relación con la disputa sobre que ha recaído la transacción». Interpretación estricta del objeto; la cláusula no es nula, solo de alcance limitado.",
+    "pagina": 47,
+    "cita": "La renuncia general de derechos se entiende sólo de los que tienen relación con la disputa sobre que ha recaído la transacción"
+  },
+  {
+    "id": "a-m3-3.5-02",
+    "apdo": "3.5",
+    "stem": "Según el art. 1816 CC, la transacción:",
+    "options": [
+      "Tiene autoridad de cosa juzgada solo cuando es judicial y ha sido homologada por auto.",
+      "Permite acudir a la vía de apremio tanto si es judicial como extrajudicial, siempre que conste por escrito.",
+      "Tiene para las partes autoridad de cosa juzgada, pero la vía de apremio solo procede en la transacción judicial.",
+      "Tiene autoridad de cosa juzgada frente a todos, también frente a terceros ajenos al acuerdo."
+    ],
+    "correct": 2,
+    "clave": "Art. 1816 CC: «La transacción tiene para las partes la autoridad de la cosa juzgada; pero no procederá la vía de apremio sino tratándose del cumplimiento de la transacción judicial». La cosa juzgada se atribuye a toda transacción (judicial o extrajudicial), pero solo entre las partes y sus herederos; la ejecución directa es propia de la judicial.",
+    "pagina": 48,
+    "cita": "«La transacción tiene para las partes la autoridad de la cosa juzgada; pero no procederá la vía de apremio sino tratándose del cumplimiento de la transacción judicial»"
+  },
+  {
+    "id": "a-m3-3.6-01",
+    "apdo": "3.6",
+    "stem": "¿De qué plazo dispone quien pretende anular una transacción por haber consentido con dolo, violencia o error?",
+    "options": [
+      "Cuatro años (art. 1301 CC).",
+      "Quince años, por remisión al plazo general de las acciones personales.",
+      "Un año desde la celebración de la transacción.",
+      "Ninguno: la acción es imprescriptible."
+    ],
+    "correct": 0,
+    "clave": "La transacción con error, dolo, violencia o falsedad de documentos es anulable (art. 1817, que remite al art. 1265), y la acción tiene un plazo de 4 años (art. 1301). La imprescriptibilidad es propia de la nulidad absoluta. Además, los vicios no se presumen: hay que probarlos cumplidamente.",
+    "pagina": 49,
+    "cita": "Plazo de la acción: 4 años (art. 1301). Los vicios no se presumen: hay que probarlos cumplidamente"
+  },
+  {
+    "id": "a-m3-3.6-02",
+    "apdo": "3.6",
+    "stem": "Amparo transigió con Bruno sobre la interpretación de una norma que ambos discutían. Después pretende anular la transacción alegando que se equivocó sobre el sentido de esa norma. ¿Prospera su pretensión?",
+    "options": [
+      "Sí, si el error es esencial, aunque sea inexcusable.",
+      "Sí, si el error es excusable, aunque no sea esencial.",
+      "Sí, porque cualquier error vicia el consentimiento conforme al art. 1265 CC.",
+      "No, porque en la transacción se excluye el error de derecho."
+    ],
+    "correct": 3,
+    "clave": "Se excluye el error de derecho (SSTS 12-2-1898 y 20-3-1951): la discrepancia sobre el derecho es precisamente lo que da lugar a transigir. Solo cabe el error de hecho sobre el elemento objetivo de la relación, y además ha de ser esencial y excusable.",
+    "pagina": 49,
+    "cita": "Se excluye el error de derecho (STS 12-2-1898 y 20-3-1951): precisamente la discrepancia sobre el derecho es lo que da lugar a transigir"
+  },
+  {
+    "id": "a-m3-3.6-03",
+    "apdo": "3.6",
+    "stem": "Clara transigió con Damián sobre un pleito ignorando que ya había recaído en él sentencia firme favorable a ella. ¿Qué puede hacer Clara?",
+    "options": [
+      "Pedir la resolución de la transacción por incumplimiento (art. 1124 CC).",
+      "Pedir la rescisión de la transacción (art. 1819 CC).",
+      "Nada, porque la transacción tiene autoridad de cosa juzgada.",
+      "Instar la nulidad absoluta por falta de objeto."
+    ],
+    "correct": 1,
+    "clave": "Art. 1819 CC (al que remite el art. 1291.5º): si estando decidido un pleito por sentencia firme se transige por ignorar su existencia alguna de las partes, esta puede pedir que se rescinda la transacción. Si la sentencia fuera revocable no cabría. La resolución procede ante el incumplimiento, y la nulidad absoluta ante objeto prohibido o causa ilícita.",
+    "pagina": 49,
+    "cita": "se celebrase transacción sobre él por ignorar la existencia de la sentencia firme alguna de las partes interesadas, podrá ésta pedir que se rescinda la transacción"
+  },
+  {
+    "id": "a-m3-3.6-04",
+    "apdo": "3.6",
+    "stem": "Tras transigir con Elena sobre la propiedad de un cuadro, Fermín encuentra unos documentos que refuerzan su postura y que nadie conocía; Elena actuó de buena fe. ¿Puede Fermín atacar la transacción?",
+    "options": [
+      "Sí, puede pedir su rescisión por la aparición de documentos nuevos.",
+      "Sí, puede anularla por error esencial sobre el objeto de la transacción.",
+      "No: el descubrimiento de nuevos documentos no es causa de anulación ni de rescisión si no ha habido mala fe.",
+      "No, salvo que interponga la acción en el plazo de un año desde el hallazgo."
+    ],
+    "correct": 2,
+    "clave": "Art. 1818 CC: el descubrimiento de nuevos documentos no es causa de anulación o rescisión de la transacción si no ha habido mala fe; si la hubiera, habría dolo. Al haber actuado Elena de buena fe, Fermín no puede atacarla por esa vía.",
+    "pagina": 49,
+    "cita": "el descubrimiento de nuevos documentos no es causa de anulación o rescisión de la transacción si no ha habido mala fe"
+  }
+]

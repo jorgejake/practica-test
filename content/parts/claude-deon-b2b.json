@@ -1,0 +1,632 @@
+[
+  {
+    "id": "d-b2b-9.1-01",
+    "apdo": "9.1",
+    "stem": "La abogada Inés recibe a un posible cliente que le propone una reclamación de cantidad perfectamente viable. Inés no quiere asumir el asunto y tampoco desea explicarle por qué. ¿Puede rechazarlo?",
+    "options": [
+      "Sí: puede rechazar cualquier asunto sin necesidad de justificarlo.",
+      "Sí, pero debe comunicar por escrito al cliente los motivos concretos del rechazo.",
+      "No, salvo que concurra un conflicto de intereses o un riesgo para su independencia.",
+      "No: si el asunto es viable, solo puede rechazarlo alegando una causa justificada."
+    ],
+    "correct": 0,
+    "clave": "Principio general: libertad para aceptar o rechazar cualquier asunto, o apartarse de él, sin necesidad de justificarlo (art. 50.1 EGAE; arts. 2.4 y 12.A.4 CDAE). El conflicto de intereses o la falta de independencia son límites que obligan a rechazar, no requisitos para poder hacerlo; no hay que motivar el rechazo.",
+    "pagina": 60,
+    "cita": "libertad para aceptar o rechazar cualquier asunto, o apartarse de él, sin necesidad de justificarlo"
+  },
+  {
+    "id": "d-b2b-9.1-02",
+    "apdo": "9.1",
+    "stem": "Antes de que hubiera pleito, el letrado Tomás atendió una consulta de Elena sobre una deuda, en la que ella le dio información detallada del asunto. Semanas después, el acreedor de Elena le pide que la demande por esa misma deuda. ¿Qué debe hacer Tomás?",
+    "options": [
+      "Aceptarlo, porque Elena no llegó a contratarle y nunca existió entre ellos una relación de clientela.",
+      "Aceptarlo, siempre que informe previamente a su nuevo cliente de la consulta que le hizo Elena.",
+      "No aceptarlo: la consulta de Elena le dio información que puede poner en peligro su independencia.",
+      "Aceptarlo, salvo que Elena se oponga por escrito ante el Colegio en cuanto conozca el encargo."
+    ],
+    "correct": 2,
+    "clave": "Art. 12.C.7 CDAE, como manifestación de la obligación de independencia (art. 47.1 EGAE): no aceptar un asunto si la parte contraria o un colega le hizo una consulta sobre él por la que obtuvo información que pueda poner en peligro su independencia. Que no llegara a ser cliente es irrelevante, e informar al nuevo cliente no subsana el problema.",
+    "pagina": 60,
+    "cita": "asunto si la parte contraria o un colega le hizo una consulta sobre él por la que obtuvo información"
+  },
+  {
+    "id": "d-b2b-9.1-03",
+    "apdo": "9.1",
+    "stem": "Los hermanos Raúl y Sonia, codemandados en un pleito de reclamación de cantidad, quieren que les defienda la misma letrada, Pilar. Entre ellos existe un riesgo significativo de conflicto, pero ambos, previa y debidamente informados, firman su autorización expresa. ¿Puede Pilar defender a los dos?",
+    "options": [
+      "Sí, porque la autorización expresa y por escrito de ambos, debidamente informados, levanta la prohibición.",
+      "No, porque esa autorización solo permite intervenir para varios clientes si el asunto no es litigioso.",
+      "Sí, siempre que además obtenga la autorización expresa de la Junta de Gobierno de su Colegio.",
+      "No, salvo que el juez del procedimiento lo autorice expresamente tras oír a los dos codemandados."
+    ],
+    "correct": 1,
+    "clave": "Varios clientes en un mismo asunto: no podrá intervenir si existe conflicto o riesgo significativo de conflicto entre ellos, salvo autorización expresa y por escrito de todos, previa y debidamente informados, y siempre que el asunto no sea litigioso (art. 51 EGAE). Aquí es un pleito, así que la autorización no basta; tampoco existe autorización de la Junta ni del juez.",
+    "pagina": 61,
+    "cita": "salvo autorización expresa y por escrito de todos, previa y debidamente informados, y siempre que el asunto no sea litigioso"
+  },
+  {
+    "id": "d-b2b-9.1-04",
+    "apdo": "9.1",
+    "stem": "El letrado Andrés asesora a dos socios, Begoña y Ciro, en su negocio común. Surge un conflicto entre ellos y Begoña le pide que siga defendiéndola frente a Ciro, que no lo consiente. ¿Qué debe hacer Andrés?",
+    "options": [
+      "Seguir defendiendo a Begoña, por ser ella quien le encargó primero el asesoramiento del negocio.",
+      "Elegir libremente a cuál de los dos socios sigue defendiendo, informando al otro por escrito.",
+      "Seguir asesorando a ambos mientras el conflicto no llegue a un procedimiento judicial.",
+      "Dejar de actuar para los dos, salvo que ambos autoricen por escrito que defienda a uno."
+    ],
+    "correct": 3,
+    "clave": "Si surge un conflicto entre dos clientes, deberá dejar de actuar para ambos, salvo autorización expresa por escrito de los dos para defender a uno de ellos (art. 51.3 EGAE; art. 12.C.2 CDAE). Ciro no lo consiente, luego debe cesar con los dos; no hay preferencia por antigüedad ni libre elección.",
+    "pagina": 61,
+    "cita": "Si surge un conflicto entre dos clientes, deberá dejar de actuar para ambos, salvo autorización expresa por escrito de los dos"
+  },
+  {
+    "id": "d-b2b-9.1-05",
+    "apdo": "9.1",
+    "stem": "Hace seis años, el letrado Hugo defendió a la sociedad Alfa en un pleito. Ahora la parte contraria de aquel pleito le pide que promueva contra Alfa un nuevo procedimiento que trae causa directa del anterior. Hugo alega que ha pasado mucho tiempo. ¿Puede aceptar?",
+    "options": [
+      "Sí, porque el tiempo transcurrido hace desaparecer el riesgo de vulnerar el secreto profesional.",
+      "Sí, si Alfa, previa y debidamente informada, le autoriza expresamente y por escrito a hacerlo.",
+      "No: le está vedado actuar contra Alfa en lo que traiga causa de aquel procedimiento.",
+      "Sí, siempre que no utilice ninguna información obtenida de Alfa durante aquel pleito."
+    ],
+    "correct": 2,
+    "clave": "Respecto del antiguo cliente, en ningún caso podrá asumir un encargo contra él en el procedimiento en que le defendió, ni en los incidentes, recursos, ejecuciones o nuevos procedimientos que de él traigan causa (art. 51 EGAE). El tipo de asunto y el tiempo transcurrido solo se ponderan en los demás casos; aquí la prohibición es absoluta.",
+    "pagina": 61,
+    "cita": "encargo contra un anterior cliente en el procedimiento en que le defendió, ni en los incidentes, recursos, ejecuciones o nuevos procedimientos que de él traigan causa"
+  },
+  {
+    "id": "d-b2b-9.1-06",
+    "apdo": "9.1",
+    "stem": "La letrada Clara, especialista en Derecho de familia, recibe un complejo asunto de patentes para el que no se considera apta. Según el art. 12.B.4 CDAE, ¿puede aceptarlo?",
+    "options": [
+      "Sí, colaborando con quien sea apto e informando antes al cliente de quién es.",
+      "No: nunca puede aceptar un asunto para el que no se considere apta, ni siquiera con ayuda.",
+      "Sí, si colabora con un especialista e informa al cliente cuando el asunto haya terminado.",
+      "Sí, pero solo con autorización previa de la Junta de Gobierno de su Colegio."
+    ],
+    "correct": 0,
+    "clave": "Art. 12.B.4 CDAE: no aceptar ningún asunto para el que no se considere apto, salvo que colabore con quien lo sea, informando al cliente con carácter previo de la identidad del colaborador. La información ha de ser previa, no posterior, y no interviene el Colegio.",
+    "pagina": 62,
+    "cita": "con quien lo sea, informando al cliente con carácter previo de la identidad del colaborador"
+  },
+  {
+    "id": "d-b2b-9.1-07",
+    "apdo": "9.1",
+    "stem": "El letrado Germán, designado por el turno de oficio para defender a Lucía en un desahucio, preferiría apartarse del asunto y, en todo caso, cree más útil ejercitar una acción distinta de la encomendada. Señale la respuesta correcta:",
+    "options": [
+      "Puede apartarse libremente, como en cualquier encargo, con el único límite de no causar indefensión.",
+      "Puede ejercitar la acción que estime mejor, porque la línea de defensa es un ámbito inviolable.",
+      "Puede renunciar comunicándolo a Lucía por escrito, aunque no ejercitar una acción distinta.",
+      "No puede apartarse, salvo las excepciones de la LAJG, ni ejercitar una acción distinta."
+    ],
+    "correct": 3,
+    "clave": "En el turno de oficio no rigen la libre aceptación ni el cese: el mandato nace por imperativo legal y el abogado queda sujeto a la designación, sin poder rechazarla ni apartarse (salvo las excepciones de la LAJG) ni ejercitar una acción distinta de la encomendada. Las reglas de libre renuncia del encargo particular no se aplican.",
+    "pagina": 62,
+    "cita": "el abogado queda sujeto a la designación, sin poder rechazarla ni apartarse"
+  },
+  {
+    "id": "d-b2b-9.2-01",
+    "apdo": "9.2",
+    "stem": "El letrado Rubén acepta de palabra el encargo de su clienta Teresa, sin firmar hoja de encargo. ¿Es correcta su actuación?",
+    "options": [
+      "No: desde el CDAE de 2019 la hoja de encargo es obligatoria en todo encargo profesional.",
+      "Sí: la hoja de encargo no es preceptiva, aunque siempre es recomendable.",
+      "No: la hoja de encargo es obligatoria siempre que el asunto vaya a ser judicial.",
+      "Sí, pero solo porque su Colegio no ha aprobado un modelo oficial de hoja de encargo."
+    ],
+    "correct": 1,
+    "clave": "Como la relación se funda en la confianza, la hoja de encargo no es preceptiva, pero siempre es recomendable. El CDAE de 2019 solo regula su contenido mínimo (art. 15), y el art. 15 LODD permite al cliente solicitarla, sin imponerla con carácter general. Los modelos colegiales son posibles, no un requisito.",
+    "pagina": 62,
+    "cita": "no es preceptiva, pero siempre es recomendable. Novedad del CDAE 2019: el art. 15 regula su contenido mínimo"
+  },
+  {
+    "id": "d-b2b-9.3-01",
+    "apdo": "9.3",
+    "stem": "Bruno pierde su pleito y presenta una queja contra su abogada, Elisa, por falta de diligencia, basada solo en su descontento con el resultado. Elisa siguió la línea de defensa que consideró adecuada y respetó la lex artis. ¿Procede sancionarla?",
+    "options": [
+      "Sí: el abogado se obliga a procurar un resultado favorable y responde si no lo obtiene.",
+      "Sí, salvo que Elisa acredite que fue el propio cliente quien eligió la línea de defensa.",
+      "No: su obligación es de medios, no de resultados, y respetó la lex artis.",
+      "No, porque la diligencia del abogado nunca puede revisarse en sede disciplinaria."
+    ],
+    "correct": 2,
+    "clave": "La línea de defensa es un ámbito inviolable y el mero descontento del cliente con el resultado no implica falta de diligencia si se respetó la lex artis: obligación de medios, no de resultados. Pero no es cierto que nunca sea revisable: la independencia no ampara el abandono, la preclusión de trámites, el error técnico o la impericia (art. 47.4 EGAE).",
+    "pagina": 63,
+    "cita": "descontento del cliente con el resultado no implica falta de diligencia si se respetó la lex artis: es una obligación de medios, no de resultados"
+  },
+  {
+    "id": "d-b2b-9.3-02",
+    "apdo": "9.3",
+    "stem": "Marcos dirige por correo electrónico a su abogado, el letrado Ignacio, una reclamación por el servicio recibido. Según el art. 52 EGAE, ¿en qué plazo debe responderla Ignacio?",
+    "options": [
+      "Lo antes posible y, en todo caso, antes de un mes desde su recepción.",
+      "En el plazo de diez días hábiles desde el día en que la recibe.",
+      "En el plazo de tres meses, previo traslado de la queja al Colegio.",
+      "No debe responderla él: su tramitación corresponde siempre al Colegio."
+    ],
+    "correct": 0,
+    "clave": "Art. 52 EGAE: hay que poner a disposición de los clientes un teléfono, fax, correo electrónico o dirección postal para reclamaciones, y responderlas lo antes posible y, en todo caso, antes de un mes desde su recepción. La respuesta corresponde al propio abogado.",
+    "pagina": 64,
+    "cita": "responderlas lo antes posible y, en todo caso, antes de un mes desde su recepción"
+  },
+  {
+    "id": "d-b2b-9.3-03",
+    "apdo": "9.3",
+    "stem": "La letrada Nuria considera inviable recurrir la sentencia que ha puesto fin al proceso de su cliente Óscar, sujeta a un plazo preclusivo. ¿Cómo debe actuar?",
+    "options": [
+      "Dejar pasar el plazo sin más, pues la decisión de no recurrir es técnica y solo a ella le corresponde.",
+      "Interponer en todo caso el recurso, para no incurrir en responsabilidad por falta de diligencia.",
+      "Informarle una vez firme la sentencia, para no condicionar su decisión durante el plazo.",
+      "Advertirle de la inviabilidad a tiempo para que pueda pedir otra opinión o encargarlo a otro."
+    ],
+    "correct": 3,
+    "clave": "Entre la información debida durante el encargo (art. 48.5 EGAE; art. 12.B.2 CDAE) está la inviabilidad de recursos contra resoluciones que pongan fin al proceso con plazo preclusivo, con tiempo suficiente para que el cliente pueda pedir otra opinión o encargarlo a otro. Callar o recurrir sin consultar vulneran el deber de información.",
+    "pagina": 64,
+    "cita": "con tiempo suficiente para que el cliente pueda pedir otra opinión o encargarlo a otro"
+  },
+  {
+    "id": "d-b2b-9.3-04",
+    "apdo": "9.3",
+    "stem": "Un cliente de la sociedad profesional de abogados Martín y Asociados, S.L.P. pregunta si tienen asegurada su responsabilidad civil. Señale la respuesta correcta:",
+    "options": [
+      "No tienen que informarle: el seguro es una cuestión interna de la organización del despacho.",
+      "Deben informarle, porque lo pide, y para la sociedad profesional el seguro es obligatorio.",
+      "Deben informarle, aunque el seguro es voluntario también para las sociedades profesionales.",
+      "Solo deben informarle si el cliente ha presentado antes una reclamación por negligencia."
+    ],
+    "correct": 1,
+    "clave": "Hay que informar del seguro de responsabilidad civil si el cliente lo pide. Art. 20 CDAE: deber de tener cubierta la responsabilidad en cuantía adecuada; obligatorio para las sociedades profesionales (también art. 11.3 LSP). No se exige reclamación previa.",
+    "pagina": 64,
+    "cita": "Seguro de responsabilidad civil, si el cliente lo pide. Art. 20 CDAE: deber de tener cubierta la responsabilidad en cuantía adecuada; obligatorio para las sociedades profesionales"
+  },
+  {
+    "id": "d-b2b-9.3-05",
+    "apdo": "9.3",
+    "stem": "El cliente de la letrada Sara alega que ella nunca le informó de una oferta de transacción de la parte contraria. Sara asegura que se lo dijo por teléfono, pero no lo dejó documentado. ¿A quién corresponde probar que hubo información?",
+    "options": [
+      "A Sara: la carga de la prueba de haber informado corresponde al abogado.",
+      "Al cliente, por ser quien alega el incumplimiento del deber de información.",
+      "Al cliente, salvo que hubiera pedido por escrito ser informado de toda oferta.",
+      "Al Colegio, que debe averiguar de oficio el contenido de la conversación."
+    ],
+    "correct": 0,
+    "clave": "Las posibilidades de transacción forman parte de la información debida durante el encargo. Toda la información se dará por escrito si el cliente lo pide, y la carga de la prueba de haber informado corresponde al abogado: conviene documentarlo.",
+    "pagina": 64,
+    "cita": "La carga de la prueba de haber informado corresponde al abogado: conviene documentarlo"
+  },
+  {
+    "id": "d-b2b-9.4-01",
+    "apdo": "9.4",
+    "stem": "En pleno proceso, el letrado Felipe descubre que la sociedad demandada por su cliente pertenece en parte a él mismo, lo que comporta objetivamente un conflicto de intereses. ¿Qué debe hacer?",
+    "options": [
+      "Continuar, porque la renuncia es siempre una facultad libre y voluntaria del abogado.",
+      "Cesar de inmediato, sin más trámites, porque en la renuncia obligada no rige la prohibición de indefensión.",
+      "Continuar hasta la sentencia y renunciar después, para no perjudicar al cliente.",
+      "Renunciar, pues la renuncia es obligada, pero evitando la indefensión como en la voluntaria."
+    ],
+    "correct": 3,
+    "clave": "Renuncia obligada (art. 50.2 EGAE; art. 12.A.5 CDAE): cuando concurran circunstancias que afecten a la libertad e independencia, al secreto profesional o comporten objetivamente un conflicto de intereses. Son causas sobrevenidas y se procede igual que en la renuncia voluntaria: comunicación fehaciente y actos necesarios para evitar la indefensión.",
+    "pagina": 65,
+    "cita": "cuando concurran circunstancias que afecten a la libertad e independencia, al secreto profesional o comporten objetivamente un conflicto de intereses"
+  },
+  {
+    "id": "d-b2b-9.4-02",
+    "apdo": "9.4",
+    "stem": "Diego revoca el encargo a su abogada, Lidia, y designa a otro letrado. ¿Qué debe hacer Lidia?",
+    "options": [
+      "Conservar el expediente hasta que Diego le abone los honorarios devengados y pendientes.",
+      "Informar del estado del asunto y facilitar al sustituto los datos necesarios.",
+      "Exigir a Diego que justifique por escrito los motivos de la revocación del encargo.",
+      "Seguir actuando hasta que el nuevo abogado le pida la venia y ella la conceda por escrito."
+    ],
+    "correct": 1,
+    "clave": "La revocación por el cliente deriva de su libre designación de defensa: el abogado debe informar del estado del asunto, facilitar datos al sustituto y conviene comunicar el cese al órgano. No cabe exigir justificación, ni retener la documentación por honorarios (art. 48.7 EGAE), ni condicionar el cese a conceder la venia, que no puede denegarse.",
+    "pagina": 65,
+    "cita": "Revocación por el cliente (libre designación de su defensa): informar del estado del asunto, facilitar datos al sustituto y conviene comunicar el cese al órgano"
+  },
+  {
+    "id": "d-b2b-9.4-03",
+    "apdo": "9.4",
+    "stem": "Diez años después de terminar un asunto, un periodista pregunta al letrado Julián por las confidencias que le hizo entonces su antiguo cliente. Julián entiende que, finalizado el encargo hace tanto tiempo, el secreto ya ha decaído. ¿Tiene razón?",
+    "options": [
+      "Sí: el secreto decae a los cinco años de finalizado el encargo.",
+      "Sí: el secreto solo dura mientras se mantiene la relación con el cliente.",
+      "No: el secreto profesional permanece sin límite temporal.",
+      "No, aunque solo porque fue un asunto judicial; en los demás decae al terminar."
+    ],
+    "correct": 2,
+    "clave": "Entre las obligaciones al finalizar el encargo: el secreto permanece sin límite temporal (art. 22.5 EGAE; arts. 5.8 y 8.3 CDAE). No hay plazo de caducidad ni distinción entre asuntos judiciales y extrajudiciales.",
+    "pagina": 66,
+    "cita": "Secreto: permanece sin límite temporal (art. 22.5 EGAE; arts. 5.8 y 8.3 CDAE)"
+  },
+  {
+    "id": "d-b2b-9.4-04",
+    "apdo": "9.4",
+    "stem": "Al terminar el asunto, la letrada Rocío devuelve a su cliente toda su documentación y, para que tenga el expediente completo, le entrega también copia de las cartas cruzadas con el abogado de la parte contraria. ¿Es correcto?",
+    "options": [
+      "No: nunca debe entregarle copia de comunicaciones entre abogados.",
+      "Sí: el cliente tiene derecho a todo el expediente, incluidas esas cartas.",
+      "Sí, siempre que el cliente las haya pedido por escrito y a su costa.",
+      "Sí, porque una vez terminado el asunto ya no rige la confidencialidad."
+    ],
+    "correct": 0,
+    "clave": "Al finalizar, el abogado no puede retener documentación del cliente (art. 48.7 EGAE), pero nunca entregará al cliente copia de las comunicaciones entre abogados (art. 5.6 CDAE), que son materia reservada. Ni la petición del cliente ni el fin del asunto cambian esa regla.",
+    "pagina": 66,
+    "cita": "Nunca entregará al cliente copia de las comunicaciones entre abogados (art. 5.6 CDAE)"
+  },
+  {
+    "id": "d-b2b-9.5-01",
+    "apdo": "9.5",
+    "stem": "Pedro se separa del despacho colectivo en el que ejercía con Lucía, que continúa con los asuntos que él dirigía. Lucía acuerda entregarle una parte de los honorarios que se cobren por ellos como compensación. ¿Es admisible?",
+    "options": [
+      "No: los honorarios los percibe solo quien lleva la dirección del asunto, sin excepción.",
+      "Sí: es una de las excepciones a la prohibición de partir honorarios.",
+      "Solo si el cliente lo autoriza expresamente y por escrito en la hoja de encargo.",
+      "Solo si Pedro se separa del despacho por haberse jubilado."
+    ],
+    "correct": 1,
+    "clave": "Art. 14.2 CDAE: los honorarios los percibe quien lleve la dirección del asunto y la partición es contraria a la dignidad, salvo (1) colaboración jurídica efectiva; (2) ejercicio colectivo; (3) compensación al compañero que se separa del despacho colectivo; (4) cantidades a un compañero jubilado o a los herederos de un fallecido. La separación es por sí misma una excepción.",
+    "pagina": 66,
+    "cita": "compensación al compañero que se separa del despacho colectivo"
+  },
+  {
+    "id": "d-b2b-9.5-02",
+    "apdo": "9.5",
+    "stem": "El letrado Iván pacta con un gestor administrativo, que no es abogado, repartirse los honorarios de los asuntos que este le envíe, sin informar a los clientes y sin convenio de colaboración alguno. ¿Es correcto?",
+    "options": [
+      "Sí: rige la libertad de pacto y el reparto es un asunto interno entre ambos.",
+      "No: compartirlos con ajenos a la profesión está prohibido aunque se informe al cliente.",
+      "Sí, siempre que el gestor emita su propia factura por la parte que percibe.",
+      "No: solo cabe con convenio de colaboración conforme al EGAE o informando al cliente."
+    ],
+    "correct": 3,
+    "clave": "Art. 14.3 CDAE: prohibido compartir honorarios con personas ajenas a la profesión, salvo convenios de colaboración conforme al EGAE o si se informa al cliente. Aquí no concurre ninguna de las dos salvedades; con información al cliente sí sería posible, por eso la prohibición no es absoluta.",
+    "pagina": 66,
+    "cita": "prohibido compartir honorarios con personas ajenas a la profesión, salvo convenios de colaboración conforme al EGAE o si se informa al cliente"
+  },
+  {
+    "id": "d-b2b-9.5-03",
+    "apdo": "9.5",
+    "stem": "Antes de interponer una demanda, ¿sobre qué debe informar el letrado Raúl a su cliente en el plano económico, según los arts. 27.1 y 48.4 EGAE?",
+    "options": [
+      "Sobre honorarios y costes, y sobre las consecuencias y cuantía aproximada de unas costas.",
+      "Solo sobre sus honorarios, porque las costas dependen de lo que decida el juez y no son previsibles.",
+      "Sobre sus honorarios, pero solo si el cliente acepta firmar una hoja de encargo.",
+      "Sobre sus honorarios y el baremo obligatorio que fija su Colegio para el asunto."
+    ],
+    "correct": 0,
+    "clave": "Arts. 27.1 y 48.4 EGAE (art. 12.B.2.b CDAE): información previa sobre honorarios o sus bases y costes, preferiblemente con hoja de encargo, y sobre las consecuencias y cuantía aproximada de una condena en costas. La hoja de encargo no es requisito y no existen baremos obligatorios.",
+    "pagina": 66,
+    "cita": "y sobre las consecuencias y cuantía aproximada de una condena en costas"
+  },
+  {
+    "id": "d-b2b-9.5-04",
+    "apdo": "9.5",
+    "stem": "Concluido el asunto, al letrado Esteban le sobran 400 € de la provisión que su cliente le entregó para suplidos (perito y tasas). Sin consultarle, los compensa con honorarios que el cliente le adeuda. ¿Es correcto?",
+    "options": [
+      "Sí, porque la deuda de honorarios es líquida y vencida y puede compensarse.",
+      "Sí, siempre que lo refleje después con claridad en la factura final.",
+      "No: requiere autorización expresa y escrita del cliente.",
+      "No: solo podría hacerlo si un juez aprobara antes la minuta de honorarios."
+    ],
+    "correct": 2,
+    "clave": "Art. 19.6 CDAE: los fondos para suplidos o su saldo se devolverán o acreditarán a quien los proveyó, con justificantes a nombre del cliente. Está prohibida la detracción, compensación o autoliquidación de estos fondos con los honorarios, salvo autorización expresa y escrita del cliente; no basta reflejarlo en la factura ni se necesita intervención judicial.",
+    "pagina": 67,
+    "cita": "Está prohibida la detracción, compensación o autoliquidación de estos fondos con los honorarios, salvo autorización expresa y escrita del cliente"
+  },
+  {
+    "id": "d-b2b-9.5-05",
+    "apdo": "9.5",
+    "stem": "La letrada Mónica recibe del FOGASA una cantidad destinada a su cliente y, hasta que se la transfiere, la usa para pagar gastos corrientes de su despacho. ¿Qué establece el art. 19 CDAE sobre los fondos ajenos?",
+    "options": [
+      "Permite usarlos temporalmente si se reintegran antes de rendir cuentas al cliente.",
+      "Permite usarlos si proceden de un organismo público y no de la parte contraria.",
+      "Solo exige identificarlos y contabilizarlos, sin limitar su uso transitorio.",
+      "Prohíbe pagar con cargo a ellos, incluso los propios honorarios del abogado."
+    ],
+    "correct": 3,
+    "clave": "Art. 19 CDAE (siete apartados): identificar a quien entrega los fondos, individualizarlos y depositarlos, contabilizarlos y registrarlos, prohibición de pagos con cargo a ellos, incluida la detracción de los propios honorarios, y rendición de cuentas. Las cantidades del FOGASA son fondos ajenos como las consignadas por la contraria.",
+    "pagina": 67,
+    "cita": "individualizarlos y depositarlos, contabilizarlos y registrarlos, prohibición de pagos con cargo a ellos, incluida la detracción de los propios honorarios"
+  },
+  {
+    "id": "d-b2b-9.5-06",
+    "apdo": "9.5",
+    "stem": "La letrada Noemí paga una comisión a una inmobiliaria por cada cliente que le remite, y se lo comunica a esos clientes. ¿Es admisible según el CDAE vigente?",
+    "options": [
+      "No: los pagos por captación de clientela están prohibidos en todo caso.",
+      "Sí: los pagos por captación se permiten si se informa al cliente.",
+      "Solo si la Junta de Gobierno del Colegio autoriza previamente el acuerdo.",
+      "Solo si la comisión no supera la décima parte de los honorarios."
+    ],
+    "correct": 1,
+    "clave": "Art. 18 CDAE: novedad del código vigente, los pagos por captación se permiten si se informa al cliente, frente a la norma anterior, que los prohibía absolutamente. No se exige autorización colegial ni hay un límite porcentual.",
+    "pagina": 67,
+    "cita": "Pagos por captación (art. 18 CDAE): novedad: se permiten si se informa al cliente, frente a la norma anterior, que los prohibía absolutamente"
+  },
+  {
+    "id": "d-b2b-9.5-07",
+    "apdo": "9.5",
+    "stem": "La letrada Silvia redacta la hoja de encargo de un asunto cuyos honorarios no puede calcular con exactitud de antemano. ¿Cómo debe reflejar el precio, según el art. 15.c CDAE?",
+    "options": [
+      "Puede omitirlo en la hoja y fijarlo al final del asunto según el trabajo realizado.",
+      "Debe fijar en todo caso una cantidad cerrada, aunque luego pueda revisarla al alza.",
+      "De forma clara y destacada, indicando sus bases si no puede fijarlo con exactitud.",
+      "Debe remitirse a los baremos de honorarios aprobados por su Colegio."
+    ],
+    "correct": 2,
+    "clave": "Art. 15.c CDAE: en la hoja de encargo, el precio en forma clara y destacada; si no puede determinarse con exactitud, sus bases. No cabe omitirlo, no se exige una cifra cerrada y la normativa no fija cuantías ni baremos: solo impone transparencia.",
+    "pagina": 66,
+    "cita": "Art. 15.c CDAE: en la hoja de encargo, el precio en forma clara y destacada; si no puede determinarse con exactitud, sus bases"
+  },
+  {
+    "id": "d-b2b-10.1-01",
+    "apdo": "10.1",
+    "stem": "La letrada Marina quiere interponer, en nombre de su cliente, una demanda de responsabilidad civil contra el abogado que llevó antes el asunto, por su actuación profesional. ¿Qué le exigen el art. 59.2.a EGAE y el art. 11.2 CDAE?",
+    "options": [
+      "Comunicar al Colegio su intención de interponer la acción.",
+      "Obtener la autorización previa del Colegio para poder demandar.",
+      "Avisar al abogado demandado con un mes de antelación.",
+      "Abstenerse: no cabe demandar a un compañero por su ejercicio."
+    ],
+    "correct": 0,
+    "clave": "Art. 59.2.a EGAE y art. 11.2 CDAE: comunicar al Colegio la intención de interponer, en nombre propio o del cliente, una acción de responsabilidad civil o penal contra otro abogado derivada del ejercicio profesional. Es una comunicación que refuerza la lealtad sin limitar el ejercicio de las acciones: no es una autorización.",
+    "pagina": 69,
+    "cita": "Comunicar al Colegio la intención de interponer, en nombre propio o del cliente, una acción"
+  },
+  {
+    "id": "d-b2b-10.1-02",
+    "apdo": "10.1",
+    "stem": "En un pleito sobre un contrato, el letrado Álvaro quiere proponer como testigo al abogado de la parte contraria, que participó en la negociación del contrato. ¿Es correcto?",
+    "options": [
+      "Sí, si el testimonio es pertinente y útil para la defensa de su cliente.",
+      "Sí, siempre que el juez admita la prueba en la audiencia previa.",
+      "No: debe abstenerse de pedir la testifical del abogado contrario.",
+      "Sí, si el abogado contrario no se opone a declarar como testigo."
+    ],
+    "correct": 2,
+    "clave": "Art. 59.2.e EGAE y art. 11.12 CDAE: abstenerse de pedir la declaración testifical del abogado de la parte contraria o de otros abogados que hubieran tenido implicación profesional en el asunto. Refuerza el secreto profesional; ni la utilidad de la prueba ni su admisión judicial lo excusan.",
+    "pagina": 69,
+    "cita": "Abstenerse de pedir la declaración testifical del abogado de la parte contraria o de otros abogados que hubieran tenido implicación profesional en el asunto"
+  },
+  {
+    "id": "d-b2b-10.1-03",
+    "apdo": "10.1",
+    "stem": "El letrado Joaquín llega al despacho de la letrada Victoria para tratar un asunto profesional mientras ella atiende a un cliente y otro cliente aguarda en la sala de espera. ¿Cómo debe proceder Victoria?",
+    "options": [
+      "Atender antes a todos sus clientes, que siempre tienen preferencia sobre cualquier compañero que la visite.",
+      "Recibirle antes que al cliente en espera o, si no puede ya, salir a saludarle y justificar la demora.",
+      "Atenderle por riguroso orden de llegada, es decir, después del cliente que ya estaba esperando.",
+      "Pedir que le den cita para otro día, pues no había concertado la visita."
+    ],
+    "correct": 1,
+    "clave": "Deber del CDAE: recibir siempre y con la máxima urgencia al compañero que le visite por asuntos profesionales, con preferencia a cualquier otra persona en espera, sea o no cliente; si no puede atenderle de inmediato, dejará momentáneamente sus ocupaciones para saludarle y justificar la demora.",
+    "pagina": 70,
+    "cita": "a cualquier otra persona en espera, sea o no cliente; si no puede atenderle de inmediato, dejará momentáneamente sus ocupaciones para saludarle y justificar la demora"
+  },
+  {
+    "id": "d-b2b-10.1-04",
+    "apdo": "10.1",
+    "stem": "El letrado Sergio quiere aportar al juicio una carta que le envió el abogado contrario reconociendo parte de la deuda. El remitente no ha autorizado su uso ni hizo constar que no estuviera sujeta a secreto. ¿Puede aportarla?",
+    "options": [
+      "Sí, porque la carta se dirigió a él y puede usarla en interés de su cliente.",
+      "Sí, si el juez considera que su contenido es relevante para resolver el pleito.",
+      "Sí, porque la confidencialidad entre abogados solo protege las comunicaciones verbales.",
+      "No, salvo que lo autoricen remitente y destinatario o conste que no es confidencial."
+    ],
+    "correct": 3,
+    "clave": "Art. 11.11 CDAE: las comunicaciones entre abogados son materia reservada, con prohibición de revelarlas, aportarlas a los tribunales o darles cualquier uso, salvo autorización expresa del remitente y del destinatario o constancia expresa del remitente de que no están sujetas a secreto. Ser el destinatario o la relevancia procesal no bastan.",
+    "pagina": 70,
+    "cita": "de revelarlas, aportarlas a los tribunales o darles cualquier uso, salvo autorización expresa del remitente y del destinatario"
+  },
+  {
+    "id": "d-b2b-10.1-05",
+    "apdo": "10.1",
+    "stem": "El letrado Damián impugna de forma reiterada e injustificada las minutas de honorarios de otros abogados. ¿Cómo califica el EGAE esta conducta?",
+    "options": [
+      "Como infracción leve.",
+      "Como infracción grave.",
+      "Como infracción muy grave.",
+      "No es infracción: forma parte de su libertad de defensa."
+    ],
+    "correct": 0,
+    "clave": "El CDAE (art. 11.6) pide procurar la solución extrajudicial de las reclamaciones de honorarios, propias o de compañeros. Es reprobable la reiterada e injustificada impugnación de minutas de otros abogados: infracción leve del art. 126.c EGAE (art. 17 CDAE).",
+    "pagina": 70,
+    "cita": "la reiterada e injustificada impugnación de minutas de otros abogados (art. 126.c EGAE —infracción leve—; art. 17 CDAE)"
+  },
+  {
+    "id": "d-b2b-10.2-01",
+    "apdo": "10.2",
+    "stem": "El letrado Ernesto recibe la comunicación de que la letrada Marta asume, por decisión del cliente, la dirección de un asunto que él llevaba en esa misma instancia. Molesto, responde que «no concede la venia». ¿Qué efecto tiene su negativa?",
+    "options": [
+      "Impide a Marta actuar hasta que el Colegio resuelva la discrepancia.",
+      "Impide a Marta actuar hasta que el cliente pague los honorarios de Ernesto.",
+      "Obliga a Marta a pedir al juzgado autorización para sustituirle.",
+      "Ninguno: no puede denegarla y basta la mera comunicación."
+    ],
+    "correct": 3,
+    "clave": "Art. 60 EGAE y art. 8 CDAE: el sustituido debe acusar recibo, poner a disposición la documentación y proporcionar los datos necesarios. No puede denegar la venia: su concesión expresa no es trascendente; con la mera comunicación queda habilitado el nuevo abogado. Los honorarios pendientes no condicionan la sustitución.",
+    "pagina": 71,
+    "cita": "No puede denegar la venia: su concesión expresa no es trascendente; con la mera comunicación queda habilitado el nuevo abogado"
+  },
+  {
+    "id": "d-b2b-10.2-02",
+    "apdo": "10.2",
+    "stem": "La letrada Irene asume, por voluntad del cliente, un asunto en la misma instancia, pero le resulta imposible comunicar la sustitución al anterior abogado, que está ilocalizable. ¿Qué debe hacer?",
+    "options": [
+      "Esperar a localizarle, sin realizar mientras tanto ninguna actuación en el asunto.",
+      "Comunicarla al Decano u órgano colegial; con su acuse de recibo queda completada.",
+      "Comunicarla solo al juzgado, porque ante él se acredita la sustitución.",
+      "Actuar sin comunicación alguna, porque la imposibilidad la exime del deber."
+    ],
+    "correct": 1,
+    "clave": "Art. 8.9 CDAE: si es imposible comunicar la sustitución o acreditar su recepción, se hará al Decano u órgano colegial, que acusará recibo, y la sustitución se entiende completada. La imposibilidad no exime del deber ni paraliza la defensa.",
+    "pagina": 71,
+    "cita": "Si es imposible comunicarla o acreditar su recepción, se hará al Decano u órgano colegial, que acusará recibo, y la sustitución se entiende completada"
+  },
+  {
+    "id": "d-b2b-10.3-01",
+    "apdo": "10.3",
+    "stem": "El letrado Pablo sigue un proceso judicial contra Rosa en nombre de su cliente. Nadie le ha dicho expresamente que Rosa tenga abogado, y decide enviarle directamente una propuesta detallada de acuerdo. ¿Es correcto?",
+    "options": [
+      "Sí: mientras no le conste expresamente que tiene abogado, puede contactarla con libertad.",
+      "Sí, siempre que la propuesta no le cause a Rosa ninguna lesión injusta.",
+      "No: basta con que sea deducible que tiene abogado, y aquí hay un proceso.",
+      "No, salvo que su propio cliente le autorice por escrito a contactarla."
+    ],
+    "correct": 2,
+    "clave": "Art. 53.1 EGAE y art. 13.1 CDAE: si le consta que la parte contraria tiene asistencia letrada, solo se relacionará a través de su abogado, salvo autorización expresa de este. La constancia no tiene que ser expresa: basta con que sea deducible (p. ej., existencia de un proceso judicial). Como mucho se admite una primera toma de contacto para preguntar si tiene abogado. La autorización del propio cliente no sirve.",
+    "pagina": 71,
+    "cita": "La constancia no tiene que ser expresa: basta con que sea deducible (p. ej., existencia de un proceso judicial)"
+  },
+  {
+    "id": "d-b2b-10.3-02",
+    "apdo": "10.3",
+    "stem": "La letrada Carmen, sabiendo que el demandado Luis tiene abogado, le llama directamente sin autorización de este y le propone con toda corrección un acuerdo que no le perjudica. Ante la queja, alega que no causó lesión injusta alguna. ¿Es válido su argumento?",
+    "options": [
+      "No: el contacto directo es infracción aunque no haya lesión injusta.",
+      "Sí: si no hay lesión injusta, el contacto directo no es reprochable.",
+      "Sí, porque la propuesta de acuerdo era objetivamente favorable a Luis.",
+      "No, pero solo porque el contacto telefónico exige autorización judicial."
+    ],
+    "correct": 0,
+    "clave": "Son infracciones independientes: el contacto directo se comete aunque no haya lesión injusta. Protegen bienes distintos: la dignidad de la profesión (contacto) y la evitación de un daño injusto a un tercero (lesión). Para contactar solo vale la autorización expresa del abogado contrario.",
+    "pagina": 72,
+    "cita": "Son infracciones independientes: el contacto directo se comete aunque no haya lesión injusta"
+  },
+  {
+    "id": "d-b2b-10.3-03",
+    "apdo": "10.3",
+    "stem": "En el concepto doctrinal de «lesión injusta» que el abogado debe evitar frente a la parte contraria, ¿cómo se aprecia el elemento de la objetividad?",
+    "options": [
+      "Por la percepción subjetiva del ofendido sobre el daño sufrido.",
+      "Por la intención del abogado de causar deliberadamente el perjuicio.",
+      "Por la cuantía económica del perjuicio material causado.",
+      "Por la naturaleza del perjuicio, no por lo que sienta el ofendido."
+    ],
+    "correct": 3,
+    "clave": "Lesión injusta: perjuicio, material o moral, innecesario o con causa ilícita. Elementos: falta de justificación, objetividad (por su naturaleza, no por lo que sienta el ofendido), carácter alevoso (genera indefensión) y apreciación palmaria. Puede ser moral, así que no depende de una cuantía.",
+    "pagina": 72,
+    "cita": "objetividad (por su naturaleza, no por lo que sienta el ofendido)"
+  },
+  {
+    "id": "d-b2b-10.4-01",
+    "apdo": "10.4",
+    "stem": "La letrada Beatriz lleva mucho tiempo esperando a que empiece una vista, sin que el juzgado dé explicación alguna del retraso. Según el art. 57 EGAE, ¿qué puede hacer?",
+    "options": [
+      "Marcharse tras media hora de espera, entendiéndose suspendida la vista de forma automática.",
+      "Tras esperar un tiempo prudencial, quejarse ante el órgano y denunciarlo ante la Junta.",
+      "Denunciarlo directamente ante el CGPJ, sin pasar por el propio órgano ni por el Colegio.",
+      "Formular queja únicamente ante el Ministerio de Justicia, del que depende el juzgado."
+    ],
+    "correct": 1,
+    "clave": "Retraso del órgano judicial (art. 57 EGAE): esperar un tiempo prudencial; transcurrido sin causa justificada, formular queja ante el mismo órgano y denunciarlo ante la Junta de Gobierno del Colegio. Son los Colegios los que, ante retrasos reiterados, establecen protocolos para denunciar ante el CGPJ.",
+    "pagina": 73,
+    "cita": "formular queja ante el mismo órgano y denunciarlo ante la Junta de Gobierno del Colegio"
+  },
+  {
+    "id": "d-b2b-10.4-02",
+    "apdo": "10.4",
+    "stem": "El letrado Ramón no puede asistir a una declaración y acude en su lugar su compañera Celia, sin escrito alguno de sustitución. ¿Qué basta para la sustitución según el art. 56 EGAE?",
+    "options": [
+      "Un escrito de Ramón presentado con antelación al juzgado.",
+      "Un poder notarial otorgado por el cliente a su favor.",
+      "La declaración de la sustituta bajo su responsabilidad.",
+      "La autorización previa del juez del procedimiento."
+    ],
+    "correct": 2,
+    "clave": "Art. 56 EGAE: el abogado puede ser auxiliado o sustituido en cualquier diligencia por uno o varios compañeros, y para la sustitución basta la declaración del sustituto bajo su responsabilidad. No hacen falta escrito previo, poder ni autorización judicial.",
+    "pagina": 72,
+    "cita": "Para la sustitución basta la declaración del sustituto bajo su responsabilidad"
+  },
+  {
+    "id": "d-b2b-10.4-03",
+    "apdo": "10.4",
+    "stem": "El abogado Enrique, investigado en un procedimiento penal, se defiende a sí mismo en la vista. ¿Dónde se sitúa y cómo viste?",
+    "options": [
+      "Usa toga y ocupa el sitio de los abogados.",
+      "Se sienta sin toga en el lugar de los investigados.",
+      "Usa toga, pero se sienta junto a los investigados.",
+      "Ocupa el sitio de los abogados, pero sin toga."
+    ],
+    "correct": 0,
+    "clave": "Autodefensa: el abogado procesado o investigado que se defiende a sí mismo o colabora con su defensor usa toga y ocupa el sitio de los abogados (art. 56 EGAE; art. 10.2 CDAE).",
+    "pagina": 73,
+    "cita": "el abogado procesado o investigado que se defiende a sí mismo o colabora con su defensor usa toga y ocupa el sitio de los abogados"
+  },
+  {
+    "id": "d-b2b-10.4-04",
+    "apdo": "10.4",
+    "stem": "Durante un juicio, el magistrado interrumpe una y otra vez a la letrada Olga con comentarios despectivos sobre su función. ¿Qué cauce le ofrece el art. 58 EGAE?",
+    "options": [
+      "Abandonar la sala en señal de protesta hasta que cesen los comentarios despectivos.",
+      "Acudir directamente al CGPJ, que es el único órgano competente para ampararla.",
+      "Responder en el mismo tono, amparada en su libertad de expresión y defensa.",
+      "Hacerlo constar ante el órgano y dar cuenta a la Junta de Gobierno para su amparo."
+    ],
+    "correct": 3,
+    "clave": "Art. 58 EGAE: si el abogado considera que la autoridad, juez o tribunal coarta su independencia o no guarda la consideración debida a su función, podrá hacerlo constar ante el propio órgano y dar cuenta a la Junta de Gobierno, que, si estima fundada la queja, adoptará medidas para ampararle. Es el Colegio quien, cuando procede, denuncia ante el CGPJ.",
+    "pagina": 73,
+    "cita": "podrá hacerlo constar ante el propio órgano y dar cuenta a la Junta de Gobierno, que, si estima fundada la queja, adoptará medidas para ampararle"
+  },
+  {
+    "id": "d-b2b-10.4-05",
+    "apdo": "10.4",
+    "stem": "Durante una comparecencia, el cliente de la letrada Paula se dirige de forma insultante a la funcionaria del juzgado, y Paula no le dice nada. ¿Qué exige la norma deontológica?",
+    "options": [
+      "Nada: Paula no responde de la conducta de su cliente ante el juzgado.",
+      "Exhortarle a una conducta respetuosa, so pena de infracción grave.",
+      "Exhortarle a una conducta respetuosa; su incumplimiento es infracción leve.",
+      "Intervenir solo si el juez le requiere expresamente que modere a su cliente."
+    ],
+    "correct": 1,
+    "clave": "El abogado debe guardar respeto a todos los que intervienen en la Administración de Justicia, exigiendo reciprocidad, y exhortar a sus clientes a una conducta respetuosa; su incumplimiento es infracción grave (art. 125.e EGAE), no leve.",
+    "pagina": 73,
+    "cita": "exhortar a sus clientes a una conducta respetuosa (su incumplimiento es infracción grave, art. 125.e EGAE)"
+  },
+  {
+    "id": "d-b2b-10.5-01",
+    "apdo": "10.5",
+    "stem": "La letrada Lorena firma sus escritos solo con su nombre, sin indicar su Colegio ni su número de colegiada. ¿Qué establece el art. 9 CDAE?",
+    "options": [
+      "Que basta con el nombre cuando el escrito lo firma también un procurador.",
+      "Que solo debe consignarlos en el primer escrito de cada procedimiento.",
+      "Que debe indicar su nombre, Colegio y número en todos sus escritos.",
+      "Que solo debe consignarlos cuando actúe fuera del ámbito de su Colegio."
+    ],
+    "correct": 2,
+    "clave": "Entre los deberes con el Colegio del art. 9 CDAE (fuera del material del manual, pero preguntado en examen): consignar nombre, Colegio y número de colegiado en todos los escritos. La norma no admite excepciones por la intervención de procurador ni por el lugar de actuación.",
+    "pagina": 74,
+    "cita": "consignar nombre, Colegio y número de colegiado en todos los escritos"
+  },
+  {
+    "id": "d-b2b-10.5-02",
+    "apdo": "10.5",
+    "stem": "El letrado Mateo acude a menudo a la secretaría del Colegio y encarga al personal que le haga recados y le recoja documentos de sus asuntos particulares. ¿Es correcto?",
+    "options": [
+      "No: no puede dar órdenes personales al personal del Colegio.",
+      "Sí: como colegiado, el personal del Colegio está a su servicio.",
+      "Sí, siempre que abone el coste de esos servicios al Colegio.",
+      "Solo si el Decano lo ha autorizado de forma expresa."
+    ],
+    "correct": 0,
+    "clave": "Art. 9 CDAE, deberes con el Colegio (fuera del material del manual): tratar con corrección al personal del Colegio sin darle órdenes personales. Ni el pago ni la autorización del Decano cambian este deber.",
+    "pagina": 74,
+    "cita": "tratar con corrección al personal del Colegio sin darle órdenes personales"
+  },
+  {
+    "id": "d-b2b-10.5-03",
+    "apdo": "10.5",
+    "stem": "El letrado Ismael sabe que un gestor no colegiado redacta demandas y asesora a terceros como si fuera abogado, aunque no interviene en ningún asunto de Ismael. ¿Qué debe hacer?",
+    "options": [
+      "Nada, porque el gestor no interviene en ningún asunto suyo.",
+      "Denunciarlo solo si algún cliente suyo resulta perjudicado.",
+      "Advertir personalmente al gestor, sin informar al Colegio.",
+      "Denunciarlo al Colegio aunque no le afecte."
+    ],
+    "correct": 3,
+    "clave": "Art. 9.4 CDAE (fuera del material del manual): denunciar al Colegio el intrusismo, el ejercicio ilegal (incluido el de quienes no estén colegiados o estén suspendidos o inhabilitados) y las infracciones deontológicas, aunque no le afecten. No depende de que perjudique a sus asuntos o clientes.",
+    "pagina": 74,
+    "cita": "denunciar al Colegio el intrusismo, el ejercicio ilegal (incluido el de quienes no estén colegiados o estén suspendidos o inhabilitados) y las infracciones deontológicas, aunque no le afecten"
+  }
+]

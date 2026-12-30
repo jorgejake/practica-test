@@ -1,0 +1,377 @@
+[
+  {
+    "id": "d-b3b-16.1-01",
+    "apdo": "16.1",
+    "stem": "El plazo para presentar un escrito vencía el lunes. El procurador Andrés lo presenta telemáticamente el martes y el resguardo de LexNET marca las 15:00:45. ¿Está presentado en plazo?",
+    "options": [
+      "No: el día de gracia termina exactamente a las 15:00:00 del día siguiente al vencimiento.",
+      "No: en el día de gracia solo valen los escritos presentados antes de las 15:00.",
+      "Sí: vale el resguardo con hora anterior a las 15:01:00, incluidos los segundos de las 15:00.",
+      "Sí: en el día de gracia el escrito puede presentarse hasta las 24:00 horas."
+    ],
+    "correct": 2,
+    "clave": "Art. 135 LEC: el escrito sujeto a plazo puede presentarse hasta las 15 horas del día siguiente al vencimiento. Según el ATS (Sala de lo Social) de 21 de junio de 2022, vale el resguardo con hora anterior a las 15:01:00, es decir, también los segundos 0 a 59 de las 15:00; desde las 15:01 está fuera de plazo. El día de gracia no llega a las 24:00.",
+    "pagina": 102,
+    "cita": "Vale el resguardo con hora anterior a las 15:01:00 (incluidos los segundos 0 a 59 de las 15:00"
+  },
+  {
+    "id": "d-b3b-16.1-02",
+    "apdo": "16.1",
+    "stem": "Tras la entrada en vigor de la LO 1/2025, la procuradora Celia presenta una demanda civil sin acreditar que se acudió previamente a un medio adecuado de solución de controversias (MASC). Según la AAP Alicante 48/2025 que recogen los apuntes, ¿qué procede?",
+    "options": [
+      "Dar trámite de subsanación, por el principio pro actione.",
+      "Inadmitir la demanda de plano, sin posibilidad de subsanar.",
+      "Admitirla, porque el MASC previo no es requisito de procedibilidad.",
+      "Archivar el procedimiento y dar traslado al Colegio de Procuradores."
+    ],
+    "correct": 0,
+    "clave": "Tras la LO 1/2025, acreditar el MASC previo es requisito de procedibilidad y figura entre los requerimientos de subsanación habituales; la AAP Alicante 48/2025 exige dar trámite de subsanación por el principio pro actione. No cabe inadmitir de plano, tampoco es cierto que el MASC no sea requisito, y el defecto no se resuelve con un traslado al Colegio.",
+    "pagina": 102,
+    "cita": "como requisito de procedibilidad (la AAP Alicante 48/2025 exige dar trámite de subsanación por el principio pro actione)"
+  },
+  {
+    "id": "d-b3b-16.2-01",
+    "apdo": "16.2",
+    "stem": "El procurador Joaquín representó a ambos cónyuges en un divorcio de mutuo acuerdo. Meses después, la exesposa le pide que la represente para ejecutar el convenio contra su exmarido. ¿Qué debe hacer Joaquín?",
+    "options": [
+      "Aceptar el encargo, porque el procurador representa pero no defiende a la parte.",
+      "Aceptarlo si el exmarido no se opone por escrito a que lo haga.",
+      "Aceptarlo comunicándolo previamente a la Junta de Gobierno del Colegio.",
+      "Renunciar al encargo, por encontrarse en situación de conflicto de intereses."
+    ],
+    "correct": 3,
+    "clave": "Art. 17 CDP: está prohibido aceptar encargos en condiciones de conflicto de intereses. Caso típico que recogen los apuntes: la ejecución de procesos de familia consensuados en los que representó a ambos cónyuges; debe renunciar. Ni la conformidad de la otra parte ni la comunicación al Colegio lo salvan, y el conflicto afecta también al procurador aunque no defienda.",
+    "pagina": 103,
+    "cita": "Casos típicos: ejecuciones de procesos de familia consensuados en los que representó a ambos (debe renunciar)"
+  },
+  {
+    "id": "d-b3b-16.2-02",
+    "apdo": "16.2",
+    "stem": "La procuradora Elena remite la sentencia al letrado por correo electrónico, que es el medio que ambos usan habitualmente, y puede acreditar el envío, aunque no pidió acuse de recibo. El cliente le reprocha negligencia. Según la jurisprudencia de los apuntes:",
+    "options": [
+      "Hay negligencia, porque la remisión exige acuse de recibo o plataforma certificada.",
+      "No hay negligencia: basta acreditar la remisión por el medio habitual.",
+      "Hay negligencia, porque debía enviar la sentencia directamente al cliente.",
+      "No hay negligencia, porque el procurador no tiene deber de información."
+    ],
+    "correct": 1,
+    "clave": "SAP Madrid (Secc. 12.ª) 43/2020: no hay negligencia si, siendo el correo electrónico el medio habitual, se acredita la remisión; no se exige acuse de recibo ni plataforma certificada. La obligación de enviar la sentencia es con el abogado (SAP Segovia 71/2021). Pero el procurador sí tiene deber de información (art. 26.2.3.º LEC). Pedir acuse de recibo es solo una recomendación.",
+    "pagina": 103,
+    "cita": "no hay negligencia si, siendo el correo electrónico el medio habitual, se acredita la remisión"
+  },
+  {
+    "id": "d-b3b-16.3-01",
+    "apdo": "16.3",
+    "stem": "El procurador Tomás notificó en tiempo al letrado la resolución que abría el plazo para pedir la prórroga de un embargo, pero el abogado dejó vencer el plazo. El cliente reprocha a Tomás no haber avisado del vencimiento. Según la STS 336/2017:",
+    "options": [
+      "Al procurador no le corresponde velar porque el abogado respete ese plazo.",
+      "El procurador responde solidariamente con el abogado por no recordar el vencimiento.",
+      "El procurador debe vigilar los plazos perentorios y adoptar las decisiones técnicas.",
+      "El procurador responde si no comunicó también el vencimiento por escrito al cliente."
+    ],
+    "correct": 0,
+    "clave": "STS (Sala 1.ª) 336/2017: al procurador le corresponde conocer la existencia del plazo y su inicio según la notificación, pero no un deber legal de velar porque el abogado lo respete. La obligación de informar y trasladar documentación no incluye avisar del vencimiento; conocer los plazos perentorios y adoptar las decisiones técnicas corresponde al abogado.",
+    "pagina": 104,
+    "cita": "corresponde un deber legal de velar porque ese plazo sea respetado adecuadamente por el abogado"
+  },
+  {
+    "id": "d-b3b-16.3-02",
+    "apdo": "16.3",
+    "stem": "El cliente de la procuradora Sonia le ordena que retrase la presentación de un escrito para alargar el procedimiento, instrucción contraria a sus obligaciones profesionales. ¿Cómo debe actuar Sonia?",
+    "options": [
+      "Cumplirla, porque el procurador está vinculado por las instrucciones del poderdante.",
+      "Cumplirla, pero dejando constancia escrita de que la ha recibido del cliente.",
+      "Rechazarla, pudiendo recabar el amparo del Colegio para salvaguardar su independencia.",
+      "Consultar al juez del asunto antes de decidir si la cumple o no."
+    ],
+    "correct": 2,
+    "clave": "Art. 1 EGP y art. 7 CDP: el procurador debe mantener siempre su independencia de criterio, rechazando injerencias, presiones e instrucciones contrarias al cumplimiento de sus obligaciones profesionales, y puede recabar el amparo del Colegio. No debe cumplirla, ni siquiera dejando constancia, y el juez no es quien la ampara.",
+    "pagina": 104,
+    "cita": "rechazando las injerencias o presiones que pudiera recibir, así como las instrucciones contrarias al cumplimiento de sus obligaciones profesionales, pudiendo recabar a tal efecto el amparo del Colegio"
+  },
+  {
+    "id": "d-b3b-16.4-01",
+    "apdo": "16.4",
+    "stem": "El procurador Rafael tiene su único despacho abierto en Madrid y actúa con frecuencia en juzgados de otra demarcación, donde no tiene despacho. Un compañero le dice que incumple el art. 39 EGP. ¿Tiene razón?",
+    "options": [
+      "Sí: debe tener despacho abierto en cada demarcación en la que actúe.",
+      "Sí, salvo que haya obtenido habilitación del Colegio de esa demarcación.",
+      "No, siempre que el despacho esté en la misma comunidad autónoma.",
+      "No: ya basta con tener un despacho abierto en el territorio nacional."
+    ],
+    "correct": 3,
+    "clave": "Art. 39 EGP: ya no rige la obligación de tener despacho en la demarcación; basta un despacho abierto en el territorio nacional. No se exige habilitación ni que el despacho esté en la misma comunidad autónoma. Sí debe comunicar al Colegio los cambios de domicilio y datos.",
+    "pagina": 105,
+    "cita": "Ya no rige la obligación de tener despacho en la demarcación: basta un despacho abierto en el territorio nacional."
+  },
+  {
+    "id": "d-b3b-17.1-01",
+    "apdo": "17.1",
+    "stem": "La procuradora Inés no se personó en apelación y el recurso quedó desierto. El cliente le reclama una indemnización por la pérdida de oportunidad. Según la STS 1681/2025, ¿qué debe acreditar el cliente?",
+    "options": [
+      "Nada más que el error, porque todo error procesal genera responsabilidad automática.",
+      "La relación de causalidad y una razonable certeza sobre el posible éxito del recurso.",
+      "Solo la negligencia de la procuradora, porque el daño se presume en estos casos.",
+      "Una sanción disciplinaria previa del Colegio por esos mismos hechos."
+    ],
+    "correct": 1,
+    "clave": "Un error procesal no genera automáticamente responsabilidad: hay que acreditar negligencia, daño y nexo causal. La STS 1681/2025 exige probar la relación de causalidad «como la negligencia misma» y una razonable certeza sobre la posibilidad de éxito de la acción frustrada. La sanción disciplinaria no es presupuesto: el Colegio solo valora la conducta deontológica.",
+    "pagina": 106,
+    "cita": "que probar la relación de causalidad «como la negligencia misma» y una razonable certeza sobre la posibilidad de éxito de la acción frustrada"
+  },
+  {
+    "id": "d-b3b-17.1-02",
+    "apdo": "17.1",
+    "stem": "Según los apuntes, ¿es obligatorio con carácter general que el procurador tenga suscrito un seguro de responsabilidad civil?",
+    "options": [
+      "Sí, porque así lo impone el art. 57.2 EGP a todos los procuradores ejercientes.",
+      "Sí, porque lo impone la Ley 50/1980, de Contrato de Seguro, para toda profesión.",
+      "No: el art. 57.2 EGP está tácitamente derogado, porque imponerlo exige norma con rango de ley.",
+      "No, y los Colegios tienen prohibido exigirlo en sus estatutos."
+    ],
+    "correct": 2,
+    "clave": "La previsión del art. 57.2 EGP sobre aseguramiento obligatorio está tácitamente derogada por el art. 21 de la Ley 17/2009 (ley «paraguas»), que exige norma con rango de ley para imponer el seguro. Con carácter general no es exigible salvo previsión legal (excepción: Cataluña). Es muy recomendable y muchos Colegios lo exigen en sus estatutos. La Ley 50/1980 regula el contrato, no lo impone.",
+    "pagina": 106,
+    "cita": "La previsión estatutaria del art. 57.2 EGP sobre aseguramiento obligatorio está tácitamente derogada por el art. 21 de la Ley 17/2009"
+  },
+  {
+    "id": "d-b3b-17.1-03",
+    "apdo": "17.1",
+    "stem": "El Colegio impone al procurador Héctor una multa disciplinaria por su negligencia en un asunto. Héctor pide a su aseguradora de responsabilidad civil que la pague. ¿Debe hacerlo?",
+    "options": [
+      "No: las multas y sanciones disciplinarias están excluidas de la cobertura.",
+      "Sí, porque la sanción deriva de una negligencia profesional cubierta.",
+      "Sí, hasta el importe máximo asegurado anual de la póliza.",
+      "Sí, pero solo cuando una sentencia firme confirme la sanción."
+    ],
+    "correct": 0,
+    "clave": "Entre las exclusiones de la póliza están las multas y sanciones disciplinarias; si hay dolo, la aseguradora puede pagar al tercero y repetir contra el procurador. El límite anual y la exigencia de sentencia firme o acuerdo homologado se refieren a las indemnizaciones a terceros, no a las sanciones.",
+    "pagina": 107,
+    "cita": "Exclusiones: las multas y sanciones disciplinarias; si hay dolo, la aseguradora puede pagar al tercero y repetir contra el procurador."
+  },
+  {
+    "id": "d-b3b-17.2-01",
+    "apdo": "17.2",
+    "stem": "La procuradora Marta cobra un mandamiento de devolución a favor de su cliente y retiene el importe para cobrarse sus derechos pendientes, sin autorización del cliente. ¿Es correcta su conducta?",
+    "options": [
+      "Sí, porque el procurador está legitimado para recibir las cantidades del proceso.",
+      "Sí, siempre que lo retenido no supere los derechos que le corresponden por arancel.",
+      "Sí, si informa al cliente de la retención en la siguiente rendición de cuentas.",
+      "No: las cantidades son del cliente y solo puede aplicarlas con su autorización expresa."
+    ],
+    "correct": 3,
+    "clave": "La apropiación de cantidades de mandamientos de devolución es el supuesto penal más frecuente. Las cantidades del proceso son del cliente: no puede cobrarlas a cuenta de honorarios sin autorización expresa. Estar legitimado para recibirlas (ATS de 10 de julio de 2025) no permite quedárselas. Herramientas lícitas: jura de cuentas, monitorio, verbal u ordinario, habilitación de fondos.",
+    "pagina": 108,
+    "cita": "Las cantidades del proceso son del cliente: no puede cobrarlas a cuenta de honorarios sin autorización expresa."
+  },
+  {
+    "id": "d-b3b-17.2-02",
+    "apdo": "17.2",
+    "stem": "Desde el punto de vista de la responsabilidad del procurador, la revelación de un secreto profesional (art. 10 CDP) se configura según los apuntes como:",
+    "options": [
+      "Una infracción administrativa sancionada con multa, como la protección de datos.",
+      "Un delito (arts. 199.2 y 466 CP), de carácter especial impropio.",
+      "Una infracción exclusivamente disciplinaria, sin relevancia penal.",
+      "Un delito de obstrucción a la justicia del art. 463 CP."
+    ],
+    "correct": 1,
+    "clave": "Secreto profesional (art. 10 CDP): arts. 199.2 y 466 CP, delito especial impropio. Lo que es infracción administrativa (multas) es la vulneración de la protección de datos (art. 5 RGPD). El art. 463 CP se refiere a la incomparecencia que suspende un juicio penal con preso.",
+    "pagina": 108,
+    "cita": "Secreto profesional (art. 10 CDP): arts. 199.2 y 466 CP, delito especial impropio."
+  },
+  {
+    "id": "d-b3b-17.3-01",
+    "apdo": "17.3",
+    "stem": "El procurador Sergio ha sido condenado por sentencia penal firme por unos hechos. Después, el Colegio pretende sancionarle disciplinariamente por los mismos hechos, con idéntico fundamento. ¿Puede hacerlo?",
+    "options": [
+      "No, porque hay identidad de sujeto, hecho y fundamento.",
+      "Sí, porque la responsabilidad disciplinaria es siempre independiente de la penal.",
+      "Sí, pero solo con la sanción de apercibimiento por escrito.",
+      "Sí, siempre que lo acuerde la Junta de Gobierno por unanimidad."
+    ],
+    "correct": 0,
+    "clave": "La potestad disciplinaria la ejercen los Colegios sin perjuicio de las sanciones penales, pero no se puede sancionar disciplinariamente lo ya sancionado penalmente si hay identidad de sujeto, hecho y fundamento. Ni la unanimidad ni rebajar la sanción lo salvan.",
+    "pagina": 108,
+    "cita": "no se puede sancionar disciplinariamente lo ya sancionado penalmente si hay identidad de sujeto, hecho y fundamento"
+  },
+  {
+    "id": "d-b3b-17.3-02",
+    "apdo": "17.3",
+    "stem": "Durante la tramitación de un expediente disciplinario contra la procuradora Rosa, el instructor aprecia indicios de delito en los hechos. ¿Qué debe hacer?",
+    "options": [
+      "Remitir directamente las actuaciones al juzgado de guardia y archivar el expediente.",
+      "Proponer la expulsión inmediata por la gravedad de los hechos.",
+      "Comunicarlo al órgano que ordenó la incoación, que decidirá si lo traslada al Fiscal y si suspende.",
+      "Continuar el expediente y dejar la valoración penal para un momento posterior."
+    ],
+    "correct": 2,
+    "clave": "Si el instructor aprecia indicios de delito, lo comunica al órgano que ordenó la incoación para que decida si lo traslada al Ministerio Fiscal y si suspende el expediente hasta la resolución judicial firme. No lo remite él directamente al juzgado ni puede proponer sanciones sin seguir el procedimiento.",
+    "pagina": 108,
+    "cita": "Si el instructor aprecia indicios de delito, lo comunica al órgano que ordenó la incoación para que decida si lo traslada al Ministerio Fiscal"
+  },
+  {
+    "id": "d-b3b-17.3-03",
+    "apdo": "17.3",
+    "stem": "Un particular presenta una queja ante el Colegio contra la procuradora Lorena. Requerido para ratificarla, deja pasar el plazo sin hacerlo. ¿Qué procede?",
+    "options": [
+      "Seguir la tramitación de oficio, porque la queja ya ha sido registrada.",
+      "Abrir expediente disciplinario, nombrando instructor y secretario.",
+      "Darle un nuevo plazo de un mes para ratificar antes de resolver.",
+      "El archivo motivado, porque la queja debía ratificarse en 10 días."
+    ],
+    "correct": 3,
+    "clave": "Trámite de la queja: ratificación en 10 días (pudiendo ampliar datos o documentos); si no se ratifica, archivo motivado. La excepción son las quejas u oficios remitidos por los tribunales, que no necesitan ratificación; aquí la presenta un particular.",
+    "pagina": 109,
+    "cita": "Ratificación de la queja en 10 días (pudiendo ampliar datos o documentos); si no se ratifica, archivo motivado."
+  },
+  {
+    "id": "d-b3b-17.3-04",
+    "apdo": "17.3",
+    "stem": "Abierto expediente disciplinario contra la procuradora Lucía, se le notifica el pliego de cargos. ¿De qué plazo dispone para presentar el pliego de descargos?",
+    "options": [
+      "Un mes.",
+      "Diez días.",
+      "Cinco días.",
+      "Quince días."
+    ],
+    "correct": 1,
+    "clave": "Expediente disciplinario: acuerdo de inicio → pliego de cargos (máximo un mes) → pliego de descargos (10 días) → acuerdo sobre la prueba (un mes) → propuesta de resolución (10 días) → resolución de la Junta de Gobierno. El mes corresponde al pliego de cargos y a la prueba.",
+    "pagina": 109,
+    "cita": "pliego de cargos (máximo un mes: hechos, infracción y posibles sanciones) → pliego de descargos (10 días)"
+  },
+  {
+    "id": "d-b3b-17.3-05",
+    "apdo": "17.3",
+    "stem": "Tras el oportuno expediente, la Junta de Gobierno impone al procurador Daniel la sanción de baja en el ejercicio durante nueve meses. ¿Se ajusta la sanción al EGP según los apuntes?",
+    "options": [
+      "Sí, porque la baja puede imponerse hasta un máximo de un año.",
+      "Sí, siempre que la infracción se haya calificado como muy grave.",
+      "No, porque la baja en el ejercicio tiene un máximo de 6 meses.",
+      "No, porque el EGP solo prevé apercibimientos, multa y expulsión."
+    ],
+    "correct": 2,
+    "clave": "Sanciones del EGP: apercibimiento oral; apercibimiento por escrito; multa de hasta 1.500 € (que se ingresa en la cuenta del Colegio) o baja en el ejercicio por un máximo de 6 meses; expulsión. Nueve meses excede ese máximo, sea cual sea la calificación; el año es el máximo de otros regímenes.",
+    "pagina": 109,
+    "cita": "multa de hasta 1.500 €, que se ingresa en la cuenta del Colegio (nunca al perjudicado o denunciante), o baja en el ejercicio por un máximo de 6 meses"
+  },
+  {
+    "id": "d-b3b-17.3-06",
+    "apdo": "17.3",
+    "stem": "La Junta de Gobierno del Colegio impone a la procuradora Amparo una sanción disciplinaria. ¿Qué recurso tiene la procuradora contra esa resolución?",
+    "options": [
+      "Recurso de alzada en el plazo de un mes.",
+      "Recurso de alzada ante la Sala de Gobierno en cinco días.",
+      "Recurso de audiencia en justicia en cinco días.",
+      "Recurso de reposición ante la propia Junta en diez días."
+    ],
+    "correct": 0,
+    "clave": "Contra la resolución sancionadora del Colegio cabe recurso de alzada del procurador en un mes. La audiencia en justicia y la alzada en cinco días ante la Sala de Gobierno son los recursos contra las correcciones impuestas por el órgano judicial (LOPJ), no contra las sanciones colegiales.",
+    "pagina": 109,
+    "cita": "Recurso de alzada del procurador contra la resolución sancionadora en un mes."
+  },
+  {
+    "id": "d-b3b-17.3-07",
+    "apdo": "17.3",
+    "stem": "Al procurador Víctor se le impuso una multa disciplinaria de 1.200 €. Si no incurre en nueva responsabilidad, ¿cuándo se cancelará la anotación de la sanción?",
+    "options": [
+      "Al transcurrir un año.",
+      "Al transcurrir tres años.",
+      "Nunca, salvo que lo autorice la Junta a petición del interesado.",
+      "Al transcurrir seis meses."
+    ],
+    "correct": 3,
+    "clave": "Cancelación de la anotación (sin nueva responsabilidad): 6 meses para amonestación verbal, apercibimiento escrito o multa; 1 año para suspensión no superior a 6 meses; 3 años para suspensión superior a 6 meses; 5 años para expulsión. No requiere autorización ni solicitud.",
+    "pagina": 109,
+    "cita": "Cancelación de la anotación (sin nueva responsabilidad): 6 meses (amonestación verbal, apercibimiento escrito o multa)"
+  },
+  {
+    "id": "d-b3b-17.4-01",
+    "apdo": "17.4",
+    "stem": "El procurador Gonzalo, designado de oficio, cobra a su representado, beneficiario de la justicia gratuita, unos derechos por su actuación en el proceso. ¿Cómo califica la LAJG esa conducta?",
+    "options": [
+      "Como falta leve, sancionable con apercibimiento por escrito.",
+      "Como falta muy grave, con posible exclusión del servicio.",
+      "Como falta grave, que solo admite multa.",
+      "No es infracción si el beneficiario pagó voluntariamente."
+    ],
+    "correct": 1,
+    "clave": "Art. 42 LAJG: la indebida percepción de honorarios, derechos o beneficios es falta muy grave, con posible exclusión del servicio. Además de las sanciones del EGP, el art. 43 LAJG permite la separación cautelar. El pago voluntario no la excusa.",
+    "pagina": 110,
+    "cita": "la indebida percepción de honorarios, derechos o beneficios es falta muy grave, con posible exclusión del servicio"
+  },
+  {
+    "id": "d-b3b-17.4-02",
+    "apdo": "17.4",
+    "stem": "Ante una queja muy grave, el Colegio acuerda, sin oír al procurador Íñigo, separarle cautelarmente del turno de oficio durante un año mientras se resuelve el expediente. ¿Es correcta la medida?",
+    "options": [
+      "Sí, porque al ser cautelar y no sanción no exige audiencia ni tiene límite temporal.",
+      "Sí, siempre que la gravedad de los hechos denunciados lo aconseje.",
+      "No: la separación cautelar tiene un máximo de seis meses y exige audiencia previa.",
+      "No, porque la separación cautelar solo puede acordarla la Comisión de Asistencia Jurídica Gratuita."
+    ],
+    "correct": 2,
+    "clave": "Art. 43 LAJG: cuando la gravedad de los hechos lo aconseje puede acordarse la separación cautelar del servicio por un período máximo de seis meses hasta que se resuelva el expediente, previa audiencia. La gravedad no basta si se excede el plazo y se omite la audiencia. La acuerda el Colegio, comunicándolo a las Comisiones.",
+    "pagina": 110,
+    "cita": "por un período máximo de seis meses hasta tanto se resuelva el expediente disciplinario incoado al efecto», previa audiencia"
+  },
+  {
+    "id": "d-b3b-17.4-03",
+    "apdo": "17.4",
+    "stem": "El procurador Germán, designado de oficio, quiere renunciar a la representación porque el asunto le resulta poco rentable. ¿Puede hacerlo?",
+    "options": [
+      "No: solo puede renunciar por incompatibilidad originaria o sobrevenida o por denegación del derecho.",
+      "Sí, comunicándolo de forma fehaciente al beneficiario conforme al art. 30 LEC.",
+      "Sí, porque el art. 6 EGP le permite renunciar en cualquier fase del proceso.",
+      "Sí, siempre que el Colegio designe antes a otro procurador del turno."
+    ],
+    "correct": 0,
+    "clave": "El procurador de oficio tiene las mismas obligaciones (art. 33.1 Reglamento LAJG) y no puede renunciar libremente, salvo incompatibilidad originaria o sobrevenida o denegación del derecho. La libertad de renuncia del art. 6 EGP y el art. 30 LEC rigen para la representación libremente aceptada.",
+    "pagina": 111,
+    "cita": "no puede renunciar libremente, salvo incompatibilidad originaria o sobrevenida o denegación del derecho."
+  },
+  {
+    "id": "d-b3b-17.4-04",
+    "apdo": "17.4",
+    "stem": "Dieciocho meses después de la sentencia firme, el beneficiario de justicia gratuita al que representó de oficio la procuradora Noelia insta su ejecución. ¿Sigue obligada a representarle?",
+    "options": [
+      "No: la designación de oficio termina con la sentencia firme en la instancia.",
+      "No: la ejecución exige siempre una nueva designación de oficio.",
+      "Sí, pero solo si el Colegio le confirma expresamente la designación.",
+      "Sí: la designación alcanza la ejecución instada en los dos años siguientes."
+    ],
+    "correct": 3,
+    "clave": "Art. 33.1 Reglamento LAJG: el procurador de oficio tiene las mismas obligaciones hasta el final de la instancia y la ejecución en los dos años siguientes. Dieciocho meses están dentro de ese plazo; no hace falta nueva designación ni confirmación del Colegio.",
+    "pagina": 111,
+    "cita": "art. 33.1 Reglamento LAJG: hasta el final de la instancia y la ejecución en los dos años siguientes"
+  },
+  {
+    "id": "d-b3b-17.4-05",
+    "apdo": "17.4",
+    "stem": "Al representado del procurador Felipe se le deniega definitivamente el derecho a la asistencia jurídica gratuita, después de que Felipe actuara como designado provisional. ¿Quién debe pagar a Felipe por lo actuado?",
+    "options": [
+      "El Colegio de Procuradores, con cargo a los fondos públicos del turno.",
+      "El peticionario al que se ha denegado el derecho.",
+      "La Comisión de Asistencia Jurídica Gratuita que denegó el derecho.",
+      "Nadie, porque la designación queda sin efecto y lo actuado es gratuito."
+    ],
+    "correct": 1,
+    "clave": "Art. 18 LAJG: denegado definitivamente el derecho, las designaciones quedan sin efecto, sin necesidad de la renuncia del art. 30 LEC, y el peticionario deberá pagar a los profesionales designados provisionalmente. Que la designación quede sin efecto no convierte en gratuito lo ya actuado.",
+    "pagina": 111,
+    "cita": "y el peticionario deberá pagar a los profesionales designados provisionalmente"
+  },
+  {
+    "id": "d-b3b-17.5-01",
+    "apdo": "17.5",
+    "stem": "El procurador Óscar renuncia sin causa justificada a la representación cinco días antes de la vista. ¿Qué consecuencia puede tener ante el órgano judicial?",
+    "options": [
+      "Ninguna, porque la renuncia es libre en cualquier fase del proceso.",
+      "Solo una sanción del Colegio, único competente para corregirle.",
+      "Corrección por el tribunal del asunto (apercibimiento o multa), previa audiencia.",
+      "Una multa impuesta por el LAJ mediante decreto, sin audiencia."
+    ],
+    "correct": 2,
+    "clave": "Art. 553 LOPJ: es infracción renunciar injustificadamente dentro de los siete días anteriores al juicio o vista. Las sanciones (apercibimiento y multa) las impone la autoridad ante la que se siguen las actuaciones (art. 165 LOPJ), siempre con audiencia del interesado; el LAJ solo hace constar el hecho, las alegaciones y el acuerdo.",
+    "pagina": 111,
+    "cita": "renunciar injustificadamente dentro de los siete días anteriores al juicio o vista"
+  }
+]

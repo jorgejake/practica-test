@@ -1,0 +1,2207 @@
+[
+ {
+  "id": "a-m1-1.1-01",
+  "apdo": "1.1",
+  "stem": "Según la definición del art. 3 de la Directiva 2008/52/CE, el procedimiento de mediación puede iniciarse:",
+  "options": [
+   "Únicamente por las partes, ya que la mediación es siempre voluntaria.",
+   "Por las partes o sugerido por un órgano jurisdiccional, pero nunca ordenado por este.",
+   "Por las partes, sugerido u ordenado por un órgano jurisdiccional o prescrito por el Derecho de un Estado miembro.",
+   "Por las partes o a propuesta del propio mediador, cuando aprecie que el conflicto es mediable."
+  ],
+  "correct": 2,
+  "clave": "El art. 3 de la Directiva 2008/52/CE dice que el procedimiento «puede ser iniciado por las partes, sugerido u ordenado por un órgano jurisdiccional o prescrito por el Derecho de un Estado miembro». La voluntariedad se refiere a intentar el acuerdo, no impide que un juez o la ley lo ordenen; el mediador no lo inicia por su cuenta.",
+  "pagina": 5,
+  "cita": "Este procedimiento puede ser iniciado por las partes, sugerido u ordenado por un órgano jurisdiccional o prescrito por el Derecho de un Estado miembro"
+ },
+ {
+  "id": "a-m1-1.1-02",
+  "apdo": "1.1",
+  "stem": "Lauroba señala que la Ley 5/2012 recoge las coordenadas básicas de la Directiva 2008/52, pero que en su redacción original omitió un calificativo. ¿Cuál?",
+  "options": [
+   "«Procedimiento estructurado».",
+   "«Voluntariamente».",
+   "«Por sí mismas».",
+   "«Con la intervención de un mediador»."
+  ],
+  "correct": 0,
+  "clave": "La LMACM omitió en su redacción original el calificativo «procedimiento estructurado», con el que la Directiva quería decir que la mediación no es la intervención de cualquier tercero, sino una intervención con estructura, principios y metodología. La LO 1/2025 lo añade («a través de un procedimiento estructurado»). Las demás expresiones sí figuran en el art. 1 de la Ley 5/2012.",
+  "pagina": 5,
+  "cita": "La LMACM recoge las coordenadas básicas de la Directiva pero, en su redacción original, omitió el calificativo «procedimiento estructurado»"
+ },
+ {
+  "id": "a-m1-1.1-03",
+  "apdo": "1.1",
+  "stem": "¿Qué norma contiene la definición «de máximos» de la mediación como «el procedimiento no jurisdiccional de carácter voluntario y confidencial que se dirige a facilitar la comunicación entre las personas»?",
+  "options": [
+   "La Ley 5/2012, de mediación en asuntos civiles y mercantiles, art. 1.",
+   "La Ley catalana 15/2009, de mediación en el ámbito del derecho privado, art. 1.",
+   "La Directiva 2008/52/CE, art. 3.",
+   "El Código de conducta europeo para mediadores de 2004."
+  ],
+  "correct": 1,
+  "clave": "La definición «de máximos» es la del art. 1 de la Ley catalana 15/2009 (LMADP), que añade la asistencia de una persona mediadora imparcial y neutral y pone el acento en «gestionar». La Ley 5/2012 habla de «medio de solución de controversias»; la Directiva, de «procedimiento estructurado»; el Código de conducta, de un conflicto de intereses resuelto con la asistencia de un tercero.",
+  "pagina": 5,
+  "cita": "Definición «de máximos»: «el procedimiento no jurisdiccional de carácter voluntario y confidencial que se dirige a facilitar la comunicación entre las personas"
+ },
+ {
+  "id": "a-m1-1.1-04",
+  "apdo": "1.1",
+  "stem": "¿Qué autor sostiene que, frente al juicio, el arbitraje o la negociación, que son situaciones duales, la mediación es una situación «triangular», y que «la mediación es un no poder»?",
+  "options": [
+   "Grover, Grosch y Olczak (1996).",
+   "Folger y Taylor (1992).",
+   "Reina, Valero y Altaba (2001).",
+   "Six (1997)."
+  ],
+  "correct": 3,
+  "clave": "Es Six (1997): la mediación implica necesariamente un tercero estrictamente independiente y «es un no poder». Grover, Grosch y Olczak la definen como intervención de una tercera parte neutral que capacita a los contendientes; Folger y Taylor, como alternativa a la violencia, la autoayuda o el litigio; Reina, Valero y Altaba son la fuente del resumen de Gizagune.",
+  "pagina": 6,
+  "cita": "la mediación es una situación «triangular»: implica necesariamente un tercero estrictamente independiente. «La mediación es un no poder»"
+ },
+ {
+  "id": "a-m1-1.1-05",
+  "apdo": "1.1",
+  "stem": "Dos socios, Andrés y Beatriz, discuten qué vía usar para resolver su conflicto. ¿Cuál de las siguientes es un medio heterocompositivo?",
+  "options": [
+   "La conciliación, porque el conciliador puede proponer soluciones.",
+   "La transacción.",
+   "La mediación con intervención de un mediador profesional.",
+   "El arbitraje, que termina con un laudo obligatorio."
+  ],
+  "correct": 3,
+  "clave": "En los heterocompositivos un tercero imparcial impone la solución: arbitraje (laudo obligatorio) y proceso judicial. La conciliación sigue siendo autocompositiva aunque el conciliador pueda proponer, porque las partes aceptan o no; la mediación y la transacción también son autocompositivas.",
+  "pagina": 6,
+  "cita": "Heterocompositivos: un tercero imparcial impone la solución: arbitraje (laudo obligatorio) y proceso judicial."
+ },
+ {
+  "id": "a-m1-1.2-01",
+  "apdo": "1.2",
+  "stem": "¿Cuál de las siguientes mediaciones entra en el ámbito de aplicación de la Ley 5/2012 (art. 2)?",
+  "options": [
+   "La mediación entre un trabajador y su empresa por un despido.",
+   "La mediación entre dos sociedades de distintos Estados de la UE sobre derechos disponibles.",
+   "La mediación entre un consumidor y una compañía telefónica por una factura.",
+   "La mediación entre un particular y un ayuntamiento por una licencia."
+  ],
+  "correct": 1,
+  "clave": "El art. 2 de la Ley 5/2012 la aplica a asuntos civiles o mercantiles, incluidos los transfronterizos, sobre derechos disponibles. Excluye expresamente la mediación penal, la mediación con las Administraciones públicas, la laboral y la de consumo.",
+  "pagina": 9,
+  "cita": "Excluye la mediación penal, la mediación con las Administraciones públicas, la mediación laboral y la mediación en materia de consumo."
+ },
+ {
+  "id": "a-m1-1.2-02",
+  "apdo": "1.2",
+  "stem": "El RD 980/2013, que desarrolla la Ley 5/2012, fija la formación específica del mediador en:",
+  "options": [
+   "40 horas.",
+   "50 horas.",
+   "100 horas.",
+   "20 horas."
+  ],
+  "correct": 2,
+  "clave": "El texto vigente del RD 980/2013 fija 100 horas; un borrador había barajado 40. Las 20 horas son la formación continua cada 5 años, y las 50 horas eran las del proyecto de RD que criticó Aznar Gómez.",
+  "pagina": 9,
+  "cita": "formación del mediador (se debatió entre 40 horas en un borrador y las 100 horas del texto vigente)"
+ },
+ {
+  "id": "a-m1-1.2-03",
+  "apdo": "1.2",
+  "stem": "¿Cuál fue la primera ley autonómica de mediación familiar en España?",
+  "options": [
+   "La Ley gallega 4/2001.",
+   "La ley valenciana de 2001, que incluyó los conflictos de la empresa familiar.",
+   "La Ley catalana 1/2001, de 15 de marzo, de mediación familiar.",
+   "La Ley cántabra 1/2011."
+  ],
+  "correct": 2,
+  "clave": "La primera fue la de Cataluña, Ley 1/2001, de 15 de marzo, aprobada por unanimidad y limitada a conflictos de pareja y de potestad sobre hijos comunes. Las siguientes (valenciana, canaria, asturiana) ampliaron supuestos; la cántabra de 2011 pretende un ámbito integral.",
+  "pagina": 9,
+  "cita": "La primera fue la de Cataluña, Ley 1/2001, de 15 de marzo, de mediación familiar"
+ },
+ {
+  "id": "a-m1-1.2-04",
+  "apdo": "1.2",
+  "stem": "Según Gonzalo Quiroga, ¿qué norma fue la primera en introducir en España la mediación obligatoria?",
+  "options": [
+   "La Ley catalana 9/2020, de 31 de julio.",
+   "La Ley cántabra 1/2011.",
+   "La Ley catalana 15/2009, de mediación en el ámbito del derecho privado.",
+   "La Ley 5/2012, de mediación en asuntos civiles y mercantiles."
+  ],
+  "correct": 0,
+  "clave": "La Ley catalana 9/2020, que modifica el libro segundo del Código civil catalán y la Ley 15/2009, fue la primera en introducir la mediación obligatoria. La cántabra de 2011 destaca por su ámbito integral; la 15/2009, por salir de lo familiar.",
+  "pagina": 10,
+  "cita": "Cataluña, Ley 9/2020, de 31 de julio (modifica el libro segundo del Código civil catalán y la Ley 15/2009): la primera en introducir en España la mediación obligatoria"
+ },
+ {
+  "id": "a-m1-1.2-05",
+  "apdo": "1.2",
+  "stem": "¿Qué Recomendación del Consejo de Europa se dedicó a la mediación familiar y distinguió entre un mediador imparcial con las partes y neutral respecto del resultado?",
+  "options": [
+   "La Recomendación R (98) 1, de 21-1-1998.",
+   "La Recomendación 12/1986.",
+   "La Recomendación (99) 19.",
+   "La Recomendación 10/2002."
+  ],
+  "correct": 0,
+  "clave": "La R (98) 1 trata la mediación familiar, impulsó numerosas iniciativas estatales y autonómicas y distingue imparcialidad (con las partes) y neutralidad (con el resultado). La 12/1986 buscaba reducir la sobrecarga de los tribunales; la (99) 19 es penal; la 10/2002, civil y la de «mayor calado».",
+  "pagina": 7,
+  "cita": "Recomendación R (98) 1, de 21-1-1998 Mediación familiar. Impulso inmediato de numerosas iniciativas estatales"
+ },
+ {
+  "id": "a-m1-1.2-06",
+  "apdo": "1.2",
+  "stem": "El estudio «Rebooting the Mediation Directive» (2014) denuncia la «paradoja de la mediación en la UE». ¿En qué consiste?",
+  "options": [
+   "En que se usa mucho, pero casi nunca termina en acuerdo.",
+   "En que los Estados la regulan con detalle, pero los jueces no derivan asuntos.",
+   "En que funciona en asuntos nacionales, pero no en los transfronterizos.",
+   "En que, pese a sus ventajas probadas, se usa en menos del 1 % de los casos civiles y mercantiles."
+  ],
+  "correct": 3,
+  "clave": "El estudio (De Palo) denuncia que, pese a sus ventajas probadas, la mediación se usa en menos del 1 % de los casos civiles y mercantiles, y propone una mediación obligatoria «mitigada». El informe de la Comisión de 2016 lo atribuye a la falta de cultura de mediación.",
+  "pagina": 8,
+  "cita": "pese a sus ventajas probadas, se usa en menos del 1 % de los casos civiles y mercantiles, y propone una mediación obligatoria «mitigada»"
+ },
+ {
+  "id": "a-m1-1.3-01",
+  "apdo": "1.3",
+  "stem": "¿Cuál de los siguientes NO figura entre los principios que recoge la Ley 5/2012 en sus arts. 6 a 10?",
+  "options": [
+   "Voluntariedad y libre disposición.",
+   "Igualdad de las partes e imparcialidad de los mediadores.",
+   "Lealtad, buena fe y respeto mutuo de las partes.",
+   "Debate contradictorio e inmediatez."
+  ],
+  "correct": 3,
+  "clave": "Los arts. 6 a 10 de la Ley 5/2012 recogen: voluntariedad y libre disposición; igualdad de las partes e imparcialidad de los mediadores; neutralidad; confidencialidad; y lealtad, buena fe y respeto mutuo. El debate contradictorio y la inmediatez figuran en el art. 10 de la ley vasca de mediación familiar.",
+  "pagina": 10,
+  "cita": "La Ley 5/2012 (arts. 6 a 10) recoge: voluntariedad y libre disposición; igualdad de las partes e imparcialidad de los mediadores; neutralidad; confidencialidad"
+ },
+ {
+  "id": "a-m1-1.3-02",
+  "apdo": "1.3",
+  "stem": "Una ley obliga a las partes a asistir a una sesión informativa de mediación antes de demandar. ¿Contradice eso el principio de voluntariedad?",
+  "options": [
+   "Sí, porque la voluntariedad impide cualquier obligación de acudir a la mediación.",
+   "No, porque modula la libertad de acogerse al procedimiento; la libertad de desistir no admite modulaciones.",
+   "No, porque modula la libertad de desistir, que es la única vertiente que admite excepciones.",
+   "Sí, salvo que las partes hubieran pactado antes una cláusula de sumisión a mediación."
+  ],
+  "correct": 1,
+  "clave": "La voluntariedad tiene doble vertiente: libertad para acogerse al procedimiento y libertad para desistir en cualquier momento. Solo la primera admite modulaciones que no contradicen el principio (obligación de acudir en algunos casos o de asistir a una sesión informativa; cláusulas de sumisión). La de desistir, nunca.",
+  "pagina": 10,
+  "cita": "Solo la primera vertiente (nunca la segunda) admite modulaciones que no contradicen el principio"
+ },
+ {
+  "id": "a-m1-1.3-03",
+  "apdo": "1.3",
+  "stem": "Rosa no acude a la sesión informativa de mediación a la que fue citada y después es demandada. En el proceso, ¿puede saberse que fue ella la que no asistió?",
+  "options": [
+   "Sí: qué parte no asistió a la sesión informativa no es información confidencial y el juez podrá valorar la actitud de cada parte.",
+   "No: la confidencialidad cubre todo lo relativo a la mediación desde la solicitud de inicio.",
+   "Solo si Rosa lo dispensa expresamente y por escrito.",
+   "Solo si lo solicita un juez del orden penal por resolución motivada."
+  ],
+  "correct": 0,
+  "clave": "Art. 17 LMACM: no es confidencial la información de qué parte no asistió a la sesión informativa, porque esta no forma parte propiamente del procedimiento; el juez podrá valorar la actitud de cada parte. La dispensa escrita y la petición del juez penal son las excepciones a la confidencialidad de lo tratado en la mediación.",
+  "pagina": 11,
+  "cita": "No es confidencial la información de qué parte no asistió a la sesión informativa (art. 17 LMACM)"
+ },
+ {
+  "id": "a-m1-1.3-04",
+  "apdo": "1.3",
+  "stem": "¿Qué ley faculta expresamente al mediador para proponer soluciones, que las partes aceptan o no libremente, como excepción a la neutralidad?",
+  "options": [
+   "La Ley catalana 15/2009 (art. 6.2).",
+   "La Ley 5/2012 (art. 13).",
+   "La Ley gallega 4/2001 (art. 7.2).",
+   "La ley vasca de mediación familiar (art. 10)."
+  ],
+  "correct": 2,
+  "clave": "La excepción legal es la Ley gallega 4/2001, art. 7.2. La Ley catalana (art. 6.2) solo dice que el mediador «no puede imponer» ninguna solución, lo que deja abierto que pueda sugerirlas, pero no lo faculta expresamente. El art. 10 de la ley vasca enumera principios.",
+  "pagina": 11,
+  "cita": "Excepción legal: la Ley gallega 4/2001 (art. 7.2) faculta al mediador para proponer soluciones, que las partes aceptan o no libremente."
+ },
+ {
+  "id": "a-m1-1.3-05",
+  "apdo": "1.3",
+  "stem": "La Ley catalana de mediación en el ámbito del derecho privado agrupa los cuatro principios nucleares en dos pares. ¿Cuáles considera propios de la tarea del mediador?",
+  "options": [
+   "La voluntariedad y la confidencialidad.",
+   "La confidencialidad y la imparcialidad.",
+   "La imparcialidad y la neutralidad.",
+   "La neutralidad y la buena fe."
+  ],
+  "correct": 2,
+  "clave": "La LMADP agrupa los cuatro principios nucleares así: voluntariedad y confidencialidad, identificadores del proceso; imparcialidad y neutralidad, propios de la tarea del mediador. La buena fe no es uno de los cuatro nucleares.",
+  "pagina": 10,
+  "cita": "La LMADP los agrupa en dos: voluntariedad y confidencialidad, identificadores del proceso; imparcialidad y neutralidad, propios de la tarea del mediador."
+ },
+ {
+  "id": "a-m1-1.4-01",
+  "apdo": "1.4",
+  "stem": "Tomás, mediador inscrito en el registro del Ministerio de Justicia, quiere mantener su condición. Además de su formación inicial de 100 horas, ¿qué formación continua debe acreditar?",
+  "options": [
+   "100 horas cada 5 años.",
+   "20 horas cada 5 años.",
+   "20 horas cada año.",
+   "50 horas cada 3 años."
+  ],
+  "correct": 1,
+  "clave": "Según los apuntes (art. 11 Ley 5/2012 y RD 980/2013), la formación específica es de 100 horas y la formación continua de 20 horas cada 5 años. Además se exige título universitario oficial o de FP superior, seguro de responsabilidad civil e inscripción en el registro.",
+  "pagina": 12,
+  "cita": "(100 horas según el RD 980/2013; formación continua de 20 horas cada 5 años)"
+ },
+ {
+  "id": "a-m1-1.4-02",
+  "apdo": "1.4",
+  "stem": "Durante una mediación, la mediadora Elena empieza a sospechar que una de las partes es incapaz de decidir por sí misma. ¿Qué debe hacer?",
+  "options": [
+   "Continuar y equilibrar la desigualdad, como haría ante una coacción entre las partes.",
+   "Proponer ella la solución más equilibrada para proteger a esa parte.",
+   "Derivarla y suspender o terminar el proceso.",
+   "Pedir al abogado de esa parte que decida en su nombre."
+  ],
+  "correct": 2,
+  "clave": "Entre los dilemas éticos (Alés): si el mediador sospecha que una parte es incapaz de decidir, debe derivarla y suspender o terminar el proceso. Equilibrar la desigualdad es la respuesta ante coacción entre partes; proponer la solución contradice la neutralidad, y el acuerdo debe salir de las partes.",
+  "pagina": 12,
+  "cita": "si sospecha que una parte es incapaz de decidir, debe derivarla y suspender o terminar el proceso"
+ },
+ {
+  "id": "a-m1-M1-2.1-01",
+  "apdo": "M1·2.1",
+  "stem": "En una mediación entre dos hermanos, el mediador Iñaki pregunta a uno de ellos: «¿Cómo crees que esta situación está afectando a tu hermana pequeña?». ¿Qué tipo de pregunta utiliza?",
+  "options": [
+   "Una pregunta cerrada, para confirmar una hipótesis previa.",
+   "Una pregunta circular descriptiva, que explora comportamientos.",
+   "Una pregunta de clarificación propia de la escucha activa.",
+   "Una pregunta circular reflexiva, con efecto generativo."
+  ],
+  "correct": 3,
+  "clave": "Las preguntas circulares son de tres tipos: descriptivas (exploran comportamientos: «¿qué hace Ana mientras…?»), reflexivas (interacción facilitadora, efecto generativo: «¿cómo crees que esta situación está afectando a…?») y las que abren nuevas vías. La cerrada limita a sí o no.",
+  "pagina": 13,
+  "cita": "reflexivas (interacción facilitadora, efecto generativo: «¿cómo crees que esta situación está afectando a Aitor?»)"
+ },
+ {
+  "id": "a-m1-M1-2.1-02",
+  "apdo": "M1·2.1",
+  "stem": "En la teoría de la comunicación que se aplica a la técnica de legitimar, la respuesta que transmite al otro «tú para mí no existes», considerada la peor, se denomina:",
+  "options": [
+   "Desconfirmación.",
+   "Rechazo.",
+   "Invalidación.",
+   "Confirmación negativa."
+  ],
+  "correct": 0,
+  "clave": "Hay confirmación (se acepta al interlocutor y su contenido), desconfirmación («tú para mí no existes», la peor) y rechazo (se acepta al interlocutor pero no el contenido). La invalidación es lo contrario de la empatía («no deberías estar triste»).",
+  "pagina": 13,
+  "cita": "desconfirmación («tú para mí no existes», la peor) y rechazo (se acepta al interlocutor pero no el contenido)"
+ },
+ {
+  "id": "a-m1-M1-2.2-01",
+  "apdo": "M1·2.2",
+  "stem": "Carmen sostiene que el conflicto con su socio empezó cuando él dejó de contestar sus correos; él afirma que empezó cuando ella cambió las cuentas sin consultarle. ¿Qué concepto de la teoría de la comunicación humana (Watzlawick) describe esta situación?",
+  "options": [
+   "La metacomunicación.",
+   "La puntuación de la secuencia de los hechos.",
+   "El paralenguaje.",
+   "La connotación positiva."
+  ],
+  "correct": 1,
+  "clave": "La puntuación de la secuencia de los hechos consiste en que cada parte sitúa el comienzo del conflicto en un punto distinto; está ligada a la circularidad. La metacomunicación es la comunicación sobre la comunicación; el paralenguaje es ritmo, entonación y cadencia; la connotación positiva es una técnica del mediador.",
+  "pagina": 14,
+  "cita": "la puntuación de la secuencia de los hechos (cada parte sitúa el comienzo del conflicto en un punto distinto; ligado a la circularidad)"
+ },
+ {
+  "id": "a-m1-M1-2.2-02",
+  "apdo": "M1·2.2",
+  "stem": "Según Lederach, ¿cómo evoluciona el lenguaje de las partes a lo largo del proceso de mediación?",
+  "options": [
+   "Pasa del «nosotros» al «yo/tú», porque cada parte aprende a defender sus intereses.",
+   "Pasa del lenguaje de los intereses al de las posiciones jurídicas.",
+   "Pasa del «yo/tú» al «nosotros».",
+   "Pasa del lenguaje emocional al lenguaje técnico-jurídico."
+  ],
+  "correct": 2,
+  "clave": "En el proceso (Lederach), el lenguaje pasa del «yo/tú» al «nosotros». El mediador ayuda a pasar de las posiciones a los intereses, necesidades y valores (no al revés) y de la comunicación adversarial a un diálogo constructivo.",
+  "pagina": 14,
+  "cita": "En el proceso (Lederach), el lenguaje pasa del «yo/tú» al «nosotros»."
+ },
+ {
+  "id": "a-m1-M1-2.3-01",
+  "apdo": "M1·2.3",
+  "stem": "¿Qué enfoque sobre la mediación advierte que, sin reglas ni garantías procesales, la mediación puede agravar los desequilibrios de poder y privatizar problemas de interés público?",
+  "options": [
+   "La corriente crítica o «historia de la opresión» (Fiss, Nader).",
+   "La teoría de la satisfacción (Roger Fisher).",
+   "La teoría de la justicia social (Wahrhafting, Carl Moore).",
+   "La teoría de la transformación (Bush y Folger)."
+  ],
+  "correct": 0,
+  "clave": "La corriente crítica («historia de la opresión»), de Fiss y Nader, sostiene que sin garantías procesales la parte más débil pierde y los poderosos pueden «dividir y conquistar». La satisfacción destaca los resultados gana-gana; la justicia social, la cohesión comunitaria; la transformación, el cambio de los individuos.",
+  "pagina": 15,
+  "cita": "Sin reglas ni garantías procesales, la mediación puede agravar los desequilibrios de poder; la parte más débil pierde"
+ },
+ {
+  "id": "a-m1-M1-2.3-02",
+  "apdo": "M1·2.3",
+  "stem": "En el modelo Harvard, el MAAN, punto de apoyo para desatascar la negociación, es:",
+  "options": [
+   "El Mínimo Aceptable en un Acuerdo Negociado.",
+   "La Mejor Alternativa a un Acuerdo Negociado.",
+   "El Método de Acuerdo Asistido y Neutral.",
+   "La Mediación Asistida por Abogados Negociadores."
+  ],
+  "correct": 1,
+  "clave": "MAAN es la Mejor Alternativa a un Acuerdo Negociado, uno de los siete elementos de Fisher y Ertel (intereses, opciones, alternativas, legitimidad, comunicación, relación y compromiso).",
+  "pagina": 15,
+  "cita": "alternativas (el MAAN: Mejor Alternativa a un Acuerdo Negociado, punto de apoyo para desatascar)"
+ },
+ {
+  "id": "a-m1-M1-2.3-03",
+  "apdo": "M1·2.3",
+  "stem": "Un centro de mediación trabaja con el modelo circular-narrativo. ¿Cómo se realiza la pre-reunión?",
+  "options": [
+   "La hace el propio mediador con ambas partes juntas, para fijar las reglas.",
+   "La hace el propio mediador con cada parte por separado, para conocer su historia.",
+   "La hace una persona distinta del mediador, con las partes por separado.",
+   "La hacen los abogados de las partes, que trasladan después la información al mediador."
+  ],
+  "correct": 2,
+  "clave": "En el modelo circular-narrativo (Sara Cobb, Suares) la pre-reunión la hace una persona distinta del mediador, con las partes por separado, para evitar prejuicios y la «colonización de las narrativas»; explica el proceso, la confidencialidad, los honorarios y los tiempos.",
+  "pagina": 15,
+  "cita": "pre-reunión (la hace una persona distinta del mediador, con las partes por separado, para evitar prejuicios y la «colonización de las narrativas»"
+ },
+ {
+  "id": "a-m1-M1-2.3-04",
+  "apdo": "M1·2.3",
+  "stem": "Sobre el mito de que en el enfoque transformativo «el mediador está inactivo», Folger y Fariña (2021) responden que:",
+  "options": [
+   "Es cierto: el mediador solo observa y deja que las partes decidan todo.",
+   "Es cierto en las sesiones conjuntas, pero no en las individuales.",
+   "Es falso, porque el mediador dirige a las partes y propone arreglos cuando se bloquean.",
+   "Es falso: el mediador «sigue proactivamente», refleja, resume y pregunta; estar inactivo sería una infracción grave."
+  ],
+  "correct": 3,
+  "clave": "El mediador transformativo «sigue proactivamente» a las partes, sin dirigirlas: refleja, resume, pregunta; estar inactivo sería una infracción grave. Tampoco dirige ni propone arreglos (dirigir es, además, lo que alarga el proceso).",
+  "pagina": 16,
+  "cita": "«Sigue proactivamente»: refleja, resume, pregunta; estar inactivo sería una infracción grave."
+ },
+ {
+  "id": "a-m1-M1-2.3-05",
+  "apdo": "M1·2.3",
+  "stem": "Según Folger y Fariña, ¿qué papel tiene el acuerdo en el enfoque transformativo?",
+  "options": [
+   "Ninguno: el modelo renuncia a los acuerdos y apenas los alcanza.",
+   "Será importante si las partes así lo consideran; no es el objetivo del mediador, y se alcanzan acuerdos en torno al 70 % de los casos.",
+   "Es el objetivo principal del mediador, como en el modelo Harvard.",
+   "Es importante solo en los casos de familia; en los demás se alcanza en torno al 30 %."
+  ],
+  "correct": 1,
+  "clave": "El mito «el acuerdo no es importante» es falso: será importante si las partes así lo consideran; no es el objetivo del mediador, pero no lo desconoce, y se alcanzan acuerdos en torno al 70 % de los casos. El enfoque no es solo para familia.",
+  "pagina": 16,
+  "cita": "Será importante si las partes así lo consideran; no es el objetivo del mediador, pero no lo desconoce. Se alcanzan acuerdos en torno al 70 % de los casos."
+ },
+ {
+  "id": "a-m1-M1-2.3-06",
+  "apdo": "M1·2.3",
+  "stem": "¿Qué modelo de mediación concibe el conflicto como un obstáculo a la satisfacción de intereses, con una comunicación lineal, y recibe la crítica de la centralidad del acuerdo?",
+  "options": [
+   "El modelo transformativo.",
+   "El modelo circular-narrativo.",
+   "El modelo Harvard.",
+   "La teoría de la justicia social."
+  ],
+  "correct": 2,
+  "clave": "El modelo Harvard (tradicional lineal) es una negociación por intereses asistida por un tercero: el conflicto es algo negativo a resolver, la comunicación es lineal y se le critica la centralidad del acuerdo. El transformativo ve el conflicto como oportunidad; el circular-narrativo busca acuerdo y modificar relaciones.",
+  "pagina": 15,
+  "cita": "Concibe el conflicto como un obstáculo a la satisfacción de intereses, algo negativo a resolver."
+ },
+ {
+  "id": "a-m1-M1-3-01",
+  "apdo": "M1·3",
+  "stem": "La institución de mediación recibe la solicitud de inicio de Lucía, pero no intenta comunicarse con la otra parte. ¿Qué ocurre con el plazo de prescripción, según el art. 4 LMACM?",
+  "options": [
+   "Queda interrumpido en todo caso hasta la firma del acta final.",
+   "Se reanuda si en 15 días naturales no se intenta la comunicación con la otra parte.",
+   "Se reanuda si en 30 días hábiles no se celebra la sesión informativa.",
+   "No llegó a interrumpirse, porque solo la primera reunión produce ese efecto."
+  ],
+  "correct": 1,
+  "clave": "La solicitud interrumpe la prescripción o suspende la caducidad desde que consta su recepción por el mediador o la institución; los plazos se reanudan si en 15 días naturales no se intenta la comunicación con la otra parte (o si en 15 días desde la recepción de la propuesta no hay primera reunión ni respuesta escrita).",
+  "pagina": 18,
+  "cita": "los plazos se reanudan si en 15 días naturales no se intenta la comunicación con la otra parte"
+ },
+ {
+  "id": "a-m1-M1-3-02",
+  "apdo": "M1·3",
+  "stem": "Ricardo y Sonia alcanzaron un acuerdo en una mediación extrajudicial, sin derivación judicial alguna, y lo elevaron a escritura pública. ¿Qué juzgado es competente para ejecutarlo (art. 26 Ley 5/2012)?",
+  "options": [
+   "El juzgado del lugar de firma del acuerdo.",
+   "El juzgado del domicilio del mediador.",
+   "El juzgado del domicilio del ejecutante.",
+   "El tribunal que habría conocido del pleito de no haberse mediado."
+  ],
+  "correct": 0,
+  "clave": "Art. 26: si hubo derivación judicial, es competente el tribunal que derivó; si no, el juzgado del lugar de firma del acuerdo (art. 545 LEC). La escritura pública lo convierte en título ejecutivo (art. 517.2 LEC).",
+  "pagina": 20,
+  "cita": "si hubo derivación judicial, el tribunal que derivó; si no, el juzgado del lugar de firma del acuerdo (art. 545 LEC)"
+ },
+ {
+  "id": "a-m1-M1-3-03",
+  "apdo": "M1·3",
+  "stem": "Según la clasificación de Fisher (1978), ¿cuál de los siguientes es un acuerdo débil?",
+  "options": [
+   "Un acuerdo sustancial, con intercambios tangibles.",
+   "Un acuerdo global, que abarca todas las cuestiones.",
+   "Un acuerdo incondicional y obligatorio.",
+   "Un acuerdo parcial."
+  ],
+  "correct": 3,
+  "clave": "Para Fisher son sólidos los sustanciales, globales, permanentes, definitivos, incondicionales y obligatorios; débiles, los procesales, parciales, provisionales, de principio, contingentes y no obligatorios.",
+  "pagina": 19,
+  "cita": "débiles los procesales (solo el modo de decidir), parciales, provisionales, de principio"
+ },
+ {
+  "id": "a-m1-M1-3-04",
+  "apdo": "M1·3",
+  "stem": "En la fase de «arreglar», tras la lluvia de ideas, las partes ensamblan sus propuestas en un preacuerdo que les parece satisfactorio. ¿Qué se recomienda?",
+  "options": [
+   "Firmarlo en ese mismo momento, para que ninguna parte se eche atrás.",
+   "Remitirlo al juez para su homologación antes de firmarlo.",
+   "Que lo firme primero el mediador como garantía de su equilibrio.",
+   "No firmarlo en ese momento, para valorar su viabilidad y reflexionar."
+  ],
+  "correct": 3,
+  "clave": "En la fase de arreglar (Gizagune, siguiendo a Lederach) se ensambla un preacuerdo con propuestas viables que respondan a los intereses de ambos; se recomienda no firmar en ese momento para valorar su viabilidad y reflexionar. El acuerdo final se firma en la fase de acuerdo y cierre.",
+  "pagina": 19,
+  "cita": "Se recomienda no firmar en ese momento para valorar su viabilidad y reflexionar."
+ },
+ {
+  "id": "a-m1-M1-4-01",
+  "apdo": "M1·4",
+  "stem": "En una mediación mercantil entre dos sociedades, acuden en nombre de cada una sus representantes. Frente a lo que ocurre en la mediación familiar, ¿qué debe comprobarse sobre la legitimación?",
+  "options": [
+   "Que los poderes de los representantes bastan para decidir.",
+   "Que el vínculo entre las partes consta en el Registro Civil.",
+   "Que el Ministerio Fiscal ha dado su conformidad a la mediación.",
+   "Que ambas sociedades están inscritas en el registro de mediadores."
+  ],
+  "correct": 0,
+  "clave": "En familia la legitimación la acredita el vínculo matrimonial o paternofilial; en la mercantil hay que comprobar que los poderes de los representantes bastan para decidir. En la civil y mercantil no interviene el Ministerio Fiscal en protección de menores.",
+  "pagina": 20,
+  "cita": "en la mercantil hay que comprobar que los poderes de los representantes bastan para decidir"
+ },
+ {
+  "id": "a-m1-M1-4-02",
+  "apdo": "M1·4",
+  "stem": "El contrato de distribución entre Pedro y la sociedad de Laura contiene una cláusula de sumisión a mediación. Pedro demanda directamente ante el juzgado sin haber intentado mediar. ¿Qué puede hacer Laura?",
+  "options": [
+   "Plantear declinatoria.",
+   "Nada: la cláusula solo tiene efectos económicos sobre las costas.",
+   "Pedir al juez que imponga a Pedro una multa por mala fe procesal.",
+   "Solicitar que el juez nombre un árbitro que resuelva el asunto."
+  ],
+  "correct": 0,
+  "clave": "Las cláusulas de sumisión a mediación son determinantes por razones económicas (tasas y costas) y procesales, pues permiten plantear declinatoria si se acude al juzgado sin mediar (art. 39 LEC). No convierten la mediación en arbitraje.",
+  "pagina": 21,
+  "cita": "permiten plantear declinatoria si se acude al juzgado sin mediar. Son una puerta de entrada al Derecho colaborativo."
+ },
+ {
+  "id": "a-m1-M1-5-01",
+  "apdo": "M1·5",
+  "stem": "Según Gonzalo Quiroga, la mediación es la «bisagra» entre dos Objetivos de Desarrollo Sostenible que actúan combinados. ¿Cuáles?",
+  "options": [
+   "El ODS 5, Igualdad de género, y el ODS 16, Paz, Justicia e Instituciones sólidas.",
+   "El ODS 1, Fin de la pobreza, y el ODS 16, Paz, Justicia e Instituciones sólidas.",
+   "El ODS 4, Educación, y el ODS 16, Paz, Justicia e Instituciones sólidas.",
+   "El ODS 4, Educación, y el ODS 10, Reducción de las desigualdades."
+  ],
+  "correct": 2,
+  "clave": "La mediación es la «bisagra» entre el ODS 4 (Educación) y el ODS 16 (Paz, Justicia e Instituciones sólidas): por eso hay que educar en el conflicto. La igualdad de género es el ODS 5 y la pobreza el ODS 1.",
+  "pagina": 22,
+  "cita": "la mediación es la «bisagra» entre dos que actúan combinados: el ODS 4, Educación, y el ODS 16, Paz, Justicia e Instituciones sólidas"
+ },
+ {
+  "id": "a-m1-M1-5-02",
+  "apdo": "M1·5",
+  "stem": "¿Qué ley estatal regula el fomento de la educación y la cultura de la paz, con asignaturas de cultura de paz y formación especializada en mediación?",
+  "options": [
+   "La Ley 27/2025.",
+   "La Ley 27/2005, de 30 de noviembre.",
+   "La Ley 5/2012, de 6 de julio.",
+   "La LO 1/2025, de medidas de eficiencia del Servicio Público de Justicia."
+  ],
+  "correct": 1,
+  "clave": "Es la Ley 27/2005, de 30 de noviembre, de fomento de la educación y la cultura de la paz. Los apuntes del curso la citan por error como «Ley 27/2025» (OJO: error frecuente). La Ley 5/2012 regula la mediación civil y mercantil; la LO 1/2025, los MASC como requisito de procedibilidad.",
+  "pagina": 22,
+  "cita": "estatal, Ley 27/2005, de 30 de noviembre, de fomento de la educación y la cultura de la paz"
+ },
+ {
+  "id": "a-m1-M1-5-03",
+  "apdo": "M1·5",
+  "stem": "¿Qué instrumento constituye el marco jurídico universal del movimiento por la resolución de conflictos y fue el primero en el que se habló de mediación, en el contexto de la cultura de paz?",
+  "options": [
+   "La Convención de Singapur, de 20-12-2018.",
+   "La Ley Modelo de la CNUDMI sobre conciliación comercial internacional (2002).",
+   "La Agenda 2030 de Naciones Unidas.",
+   "La Resolución de la ONU A/52/13, de 15 de enero de 1998."
+  ],
+  "correct": 3,
+  "clave": "La Resolución de la ONU A/52/13, de 15 de enero de 1998, sobre la cultura de paz, es el marco jurídico universal: para cambiar la forma de relacionarse los Estados hay que cambiar la de sus ciudadanos; en ella se habló por primera vez de mediación. Después, la ONU proclamó el año 2000 «Año internacional de la Cultura de Paz».",
+  "pagina": 22,
+  "cita": "Marco jurídico universal: Resolución de la ONU A/52/13, de 15 de enero de 1998, sobre la cultura de paz"
+ },
+ {
+  "id": "a-m1-M1-6-01",
+  "apdo": "M1·6",
+  "stem": "Según Aznar Gómez, ¿qué característica del procurador le permite no verse afectado por las circunstancias económicas de los clientes, que llevan a algunos abogados a subjetivizar en exceso?",
+  "options": [
+   "La asertividad.",
+   "La paciencia.",
+   "La empatía.",
+   "La objetividad."
+  ],
+  "correct": 3,
+  "clave": "Es la objetividad, una de las cinco características actitudinales del procurador útiles en mediación (paciencia, empatía, asertividad, escucha activa y objetividad).",
+  "pagina": 24,
+  "cita": "Objetividad: no se ve afectado por las circunstancias económicas de los clientes, que llevan a algunos abogados a subjetivizar en exceso."
+ },
+ {
+  "id": "a-m1-M1-6-02",
+  "apdo": "M1·6",
+  "stem": "El procurador Joaquín, que quiere actuar como mediador, es tímido e inseguro y le cuesta mantener su opinión cuando otro se opone. Según Aznar Gómez, ¿qué aptitud le falta?",
+  "options": [
+   "La escucha activa.",
+   "La asertividad.",
+   "La objetividad.",
+   "La empatía."
+  ],
+  "correct": 1,
+  "clave": "La asertividad es mantener la propia opinión pese a la oposición del otro; el procurador tímido o inseguro tendrá dificultades. La empatía es ponerse en el lugar del otro; la escucha activa, atender al problema y a los implicados; la objetividad, no verse afectado por las circunstancias económicas de los clientes.",
+  "pagina": 24,
+  "cita": "Asertividad: mantener su opinión pese a la oposición del otro; el procurador tímido o inseguro tendrá dificultades."
+ },
+ {
+  "id": "a-m1-M1-6-03",
+  "apdo": "M1·6",
+  "stem": "Aznar Gómez critica el «boom» de la mediación y la formación mínima que fijaba el art. 5 del Proyecto de Real Decreto de desarrollo de la Ley 5/2012, que considera totalmente insuficiente. ¿Cuántas horas lectivas eran?",
+  "options": [
+   "50 horas.",
+   "100 horas.",
+   "20 horas.",
+   "150 horas."
+  ],
+  "correct": 0,
+  "clave": "El proyecto fijaba en su art. 5 una formación mínima de 50 horas lectivas, que el autor considera totalmente insuficientes («demasiada mediación mata a la mediación»). El RD 980/2013 fijó finalmente 100 horas; 20 horas es la formación continua cada 5 años.",
+  "pagina": 24,
+  "cita": "que fijaba en su art. 5 una formación mínima de 50 horas lectivas, que considera totalmente insuficientes"
+ },
+ {
+  "id": "a-m1-M1-6-04",
+  "apdo": "M1·6",
+  "stem": "Según Aznar Gómez, ¿por qué tiene ventaja el procurador para actuar en mediación?",
+  "options": [
+   "Porque la Ley 5/2012 le reserva la mediación intrajudicial.",
+   "Porque puede homologar los acuerdos que alcancen las partes.",
+   "Porque es eminentemente procesalista y un experto en intermediar con clientes, abogados y operadores jurídicos.",
+   "Porque está exento de la formación específica exigida a los demás mediadores."
+  ],
+  "correct": 2,
+  "clave": "La mediación está muy unida al Derecho procesal: el procurador tiene ventaja por ser eminentemente procesalista, dominar toda clase de procedimientos y ser un experto en intermediar que se comunica con clientes, abogados y todos los operadores jurídicos. No tiene reservas legales ni facultades de homologación, ni exenciones de formación.",
+  "pagina": 23,
+  "cita": "El procurador tiene ventaja por ser eminentemente procesalista y dominar toda clase de procedimientos, y por ser un experto en intermediar"
+ },
+ {
+  "id": "a-m2-2.1-01",
+  "apdo": "2.1",
+  "stem": "Andrés y Beatriz firman un convenio arbitral para resolver su disputa sobre un contrato de suministro, pero no indican cuántos árbitros intervendrán. Conforme a la Ley 60/2003, ¿cuántos árbitros conocerán del asunto?",
+  "options": [
+   "Un solo árbitro, al no haberse fijado otro número impar.",
+   "Tres árbitros, uno por cada parte y el presidente por ambos.",
+   "Dos árbitros, uno nombrado por cada una de las partes.",
+   "Los que fije el Juzgado de Primera Instancia del domicilio."
+  ],
+  "correct": 0,
+  "clave": "Las partes fijan libremente un número impar de árbitros; a falta de acuerdo, será uno (art. 12 LA). Nunca puede ser un número par, y el número no lo decide el juzgado (el tribunal solo interviene si no se ponen de acuerdo en el nombramiento).",
+  "pagina": 26,
+  "cita": "Árbitros: número impar libremente fijado; a falta de acuerdo, uno (art. 12)."
+ },
+ {
+  "id": "a-m2-2.1-02",
+  "apdo": "2.1",
+  "stem": "En el convenio arbitral firmado por Clara y Daniel nada se dice sobre si el árbitro debe resolver en Derecho o en equidad. Conforme a la Ley 60/2003, ¿cuándo puede el árbitro decidir en equidad?",
+  "options": [
+   "Siempre que lo considere más justo para las partes en conflicto.",
+   "Solo si las partes le han autorizado expresamente para ello.",
+   "Cuando el convenio arbitral no indique el criterio de decisión.",
+   "Solo si es un arbitraje institucional administrado por una corte."
+  ],
+  "correct": 1,
+  "clave": "Los árbitros solo deciden en equidad («leal saber y entender») si las partes les han autorizado expresamente (art. 34 LA). Si el convenio calla, el arbitraje es de Derecho; no depende del criterio del árbitro ni de que sea institucional.",
+  "pagina": 26,
+  "cita": "los árbitros solo deciden en equidad si las partes les han autorizado expresamente (art. 34)"
+ },
+ {
+  "id": "a-m2-2.1-03",
+  "apdo": "2.1",
+  "stem": "Inmobiliaria Sur, S.L., quiere impugnar el laudo dictado en Valencia que la condena al pago de una indemnización. ¿Qué cauce tiene a su disposición según la Ley 60/2003?",
+  "options": [
+   "Recurso de apelación ante la Audiencia Provincial, en el plazo de 20 días.",
+   "Acción de anulación ante el Juzgado de Primera Instancia, en el plazo de 2 meses.",
+   "Acción de anulación ante la Sala de lo Civil y Penal del TSJ, en el plazo de 2 meses.",
+   "Acción de anulación ante la Sala de lo Civil y Penal del TSJ, en el plazo de 1 año."
+  ],
+  "correct": 2,
+  "clave": "Contra el laudo solo cabe la acción de anulación (arts. 41-42 LA), en 2 meses, ante la Sala de lo Civil y Penal del TSJ del lugar donde se dictó, por motivos tasados y sin recurso contra la sentencia. No hay apelación; el JPI asiste en pruebas, cautelares y ejecución, no anula.",
+  "pagina": 26,
+  "cita": "contra él solo cabe la acción de anulación (arts. 41-42): plazo de 2 meses, ante la Sala de lo Civil y Penal del TSJ del lugar donde se dictó"
+ },
+ {
+  "id": "a-m2-2.1-04",
+  "apdo": "2.1",
+  "stem": "Lucía firmó un convenio arbitral con Reformas Norte, S.L., pero la demanda ante el Juzgado de Primera Instancia. Reformas Norte contesta a la demanda sobre el fondo sin plantear declinatoria. ¿Qué ocurre?",
+  "options": [
+   "El juez debe abstenerse de oficio, porque el convenio impide conocer a los tribunales.",
+   "El juez debe suspender el pleito y remitir a las partes al árbitro pactado.",
+   "El pleito sigue, pero el laudo que se dicte después prevalecerá sobre la sentencia.",
+   "Se entiende que la demandada renuncia al arbitraje y queda expedita la vía judicial."
+  ],
+  "correct": 3,
+  "clave": "El efecto negativo del convenio (art. 11 LA) solo opera si la parte lo invoca mediante declinatoria (arts. 39 y 63-65 LEC). Si el demandado actúa en el pleito sin plantearla, renuncia tácitamente al arbitraje; el juez no aprecia de oficio el convenio.",
+  "pagina": 26,
+  "cita": "Si el demandado actúa en el pleito sin plantearla, se entiende que renuncia al arbitraje y queda expedita la vía judicial."
+ },
+ {
+  "id": "a-m2-2.1-05",
+  "apdo": "2.1",
+  "stem": "Un Tribunal Superior de Justicia anula un laudo de equidad porque, al no ponderar toda la prueba practicada, lo considera insuficientemente motivado y contrario al orden público. Según la STC 17/2021 (caso Mazacruz):",
+  "options": [
+   "El TSJ vulneró la tutela judicial efectiva, pues el art. 37.4 LA solo exige que el laudo sea motivado.",
+   "El TSJ actuó correctamente, porque no analizar toda la prueba vulnera el orden público.",
+   "El TSJ actuó correctamente, porque la acción de anulación permite revisar la valoración de la prueba.",
+   "El TSJ vulneró la tutela judicial, porque los laudos de equidad no pueden ser objeto de anulación."
+  ],
+  "correct": 0,
+  "clave": "El TC otorga el amparo: el art. 37.4 LA exige solo que el laudo sea motivado, no que la motivación sea convincente ni analice todas las pruebas; la anulación no permite revisar el fondo ni la prueba, y es irrazonable extender el orden público más allá de los derechos fundamentales. Los laudos de equidad sí son anulables por los motivos tasados.",
+  "pagina": 27,
+  "cita": "el art. 37.4 LA solo exige que el laudo sea motivado, no que la motivación sea convincente ni que analice todas las pruebas"
+ },
+ {
+  "id": "a-m2-2.1-06",
+  "apdo": "2.1",
+  "stem": "Hortensia obtuvo un laudo firme que condena a Transportes Lema, S.A., a pagarle 80.000 €, pero la empresa no paga. Según el art. 8 de la Ley 60/2003, ¿ante qué órgano debe pedir la ejecución forzosa?",
+  "options": [
+   "La Sala de lo Civil y Penal del Tribunal Superior de Justicia.",
+   "El Juzgado de Primera Instancia correspondiente.",
+   "La propia institución arbitral que administró el procedimiento.",
+   "La Audiencia Provincial del lugar en que se dictó el laudo."
+  ],
+  "correct": 1,
+  "clave": "Art. 8 LA: la asistencia en pruebas, las medidas cautelares y la ejecución forzosa del laudo corresponden al Juzgado de Primera Instancia. La Sala de lo Civil y Penal del TSJ conoce del nombramiento y remoción de árbitros, de la anulación y del exequátur. La institución arbitral no ejecuta.",
+  "pagina": 26,
+  "cita": "asistencia en pruebas, medidas cautelares y ejecución forzosa del laudo: Juzgado de Primera Instancia"
+ },
+ {
+  "id": "a-m2-2.2-01",
+  "apdo": "2.2",
+  "stem": "La junta general de Talleres Rivas, S.L., quiere introducir en los estatutos una cláusula de sumisión a arbitraje. Según el art. 11 bis de la Ley de Arbitraje (Ley 11/2011), ¿qué mayoría se exige?",
+  "options": [
+   "La unanimidad de todos los socios, presentes y ausentes.",
+   "La mayoría simple de los votos válidamente emitidos.",
+   "Al menos dos tercios de los votos correspondientes al capital social.",
+   "La mayoría absoluta del capital presente o representado."
+  ],
+  "correct": 2,
+  "clave": "Art. 11 bis.2 LA: voto favorable de al menos dos tercios de los votos correspondientes a las acciones o participaciones en que se divide el capital. La unanimidad la exigía el Proyecto de 2010 y la mayoría simple era la opinión de Calaza (2003).",
+  "pagina": 29,
+  "cita": "requerirá el voto favorable de, al menos, dos tercios de los votos correspondientes a las acciones o a las participaciones en que se divida el capital social"
+ },
+ {
+  "id": "a-m2-2.2-02",
+  "apdo": "2.2",
+  "stem": "En la junta de Conservas Vidal, S.A., a la que asiste el 75 % del capital social, la introducción de una cláusula estatutaria de arbitraje recibe el voto favorable de socios que representan el 55 % del capital social total. ¿Queda aprobada?",
+  "options": [
+   "Sí, porque supera los dos tercios del capital presente o representado en la junta.",
+   "Sí, porque en la sociedad anónima basta la mayoría absoluta del capital social.",
+   "No, porque la ley exige la unanimidad de los socios para introducir la cláusula.",
+   "No, porque los dos tercios se computan sobre el capital existente, no sobre el presente."
+  ],
+  "correct": 3,
+  "clave": "La mayoría de dos tercios del art. 11 bis LA se computa sobre el capital existente, no sobre el presente o representado, tanto en la SA como en la SL; los estatutos pueden agravarla, no reducirla. El 55 % del capital no alcanza los dos tercios, aunque sí los supere respecto del capital asistente.",
+  "pagina": 29,
+  "cita": "La mayoría se computa sobre el capital existente, no sobre el presente o representado, en SA y en SL; puede agravarse, no reducirse."
+ },
+ {
+  "id": "a-m2-2.2-03",
+  "apdo": "2.2",
+  "stem": "Elena hereda las participaciones de su padre en Bodegas Elorza, S.L., cuyos estatutos inscritos contienen una cláusula de sumisión a arbitraje. Elena sostiene que no está obligada por ella porque nunca la firmó. ¿Tiene razón?",
+  "options": [
+   "No: la cláusula vincula también a quien adquiere la condición de socio mortis causa.",
+   "Sí: la cláusula solo obliga a los socios que votaron a favor de su introducción.",
+   "Sí, salvo que ratifique la cláusula de forma expresa y por escrito.",
+   "No, pero solo si la cláusula se introdujo por unanimidad de los socios."
+  ],
+  "correct": 0,
+  "clave": "La cláusula estatutaria inscrita obliga a los socios presentes y futuros, incluidos quienes adquieren la condición de socio derivadamente, inter vivos o mortis causa, u originariamente por ampliación de capital (RDGRN 29-10-2015): hay subrogación en la posición del anterior titular. No se exige ratificación ni unanimidad.",
+  "pagina": 28,
+  "cita": "Vincula también a quienes adquieren la condición de socio derivadamente (inter vivos o mortis causa) u originariamente (ampliación de capital)"
+ },
+ {
+  "id": "a-m2-2.2-04",
+  "apdo": "2.2",
+  "stem": "Un banco acreedor de Mármoles Quintana, S.A., interesado en la nulidad de un acuerdo social, lo impugna ante el juez. La sociedad opone la cláusula arbitral inscrita en sus estatutos. ¿Debe el banco acudir al arbitraje?",
+  "options": [
+   "Sí, porque la cláusula estatutaria inscrita es oponible a cualquiera.",
+   "No: como tercero no socio no queda obligado y no puede privársele de la tutela judicial.",
+   "Sí, siempre que la cláusula prevea un arbitraje institucional.",
+   "Sí, porque la impugnación de acuerdos sociales es materia disponible."
+  ],
+  "correct": 1,
+  "clave": "La cláusula estatutaria vincula a socios y administradores, presentes y futuros, pero los terceros no socios (acreedores, terceros interesados en la nulidad) no quedan obligados al arbitraje. Que la materia sea disponible o el arbitraje institucional no cambia el ámbito subjetivo.",
+  "pagina": 29,
+  "cita": "Los terceros no socios (acreedores, terceros interesados en la nulidad) no quedan obligados al arbitraje; no puede privárseles de la tutela judicial."
+ },
+ {
+  "id": "a-m2-2.2-05",
+  "apdo": "2.2",
+  "stem": "Según Olaizola, ¿cuál de las siguientes materias queda excluida del arbitraje societario?",
+  "options": [
+   "La acción social de responsabilidad contra los administradores.",
+   "La impugnación de los acuerdos de la junta general.",
+   "La declaración de concurso de la sociedad.",
+   "La disolución y liquidación de la sociedad."
+  ],
+  "correct": 2,
+  "clave": "Olaizola excluye la responsabilidad penal de los administradores, la declaración de concurso y las cuestiones de competencia exclusiva del juez del concurso, la sustitución de órganos y la modificación de estatutos por laudo. La impugnación de acuerdos, la acción social de responsabilidad y la disolución y liquidación son arbitrables (cláusula tipo del Club Español del Arbitraje).",
+  "pagina": 28,
+  "cita": "Materias excluidas (Olaizola): responsabilidad penal de administradores; declaración de concurso y cuestiones de competencia exclusiva del juez del concurso"
+ },
+ {
+  "id": "a-m2-2.2-06",
+  "apdo": "2.2",
+  "stem": "Los estatutos de Hermanos Pazos, S.L., someten a arbitraje la impugnación de los acuerdos sociales. Según Calaza, ¿cómo debe resolverse esa impugnación?",
+  "options": [
+   "En equidad, porque así se presume cuando los estatutos no dicen nada.",
+   "En equidad o en Derecho, según decida el árbitro designado por la institución.",
+   "En equidad, porque es lo propio del arbitraje entre socios de una sociedad cerrada.",
+   "En Derecho, porque las normas que tutelan a socios y terceros son imperativas."
+  ],
+  "correct": 3,
+  "clave": "Para Calaza la impugnación de acuerdos debe resolverse en Derecho: las normas que tutelan a socios y terceros son imperativas y un arbitraje de equidad vulneraría los principios configuradores de la sociedad. La equidad nunca se presume: exige autorización expresa (art. 34 LA).",
+  "pagina": 30,
+  "cita": "la impugnación de acuerdos debe resolverse en Derecho, porque las normas que tutelan a socios y terceros son imperativas"
+ },
+ {
+  "id": "a-m2-2.3-01",
+  "apdo": "2.3",
+  "stem": "Los miembros de la familia Arrieta firman un protocolo familiar que solo recoge declaraciones de principios y valores, sin establecer derechos, obligaciones ni sanciones. ¿Qué tipo de protocolo es y qué fuerza tiene?",
+  "options": [
+   "Un pacto entre caballeros, que obliga solo moralmente.",
+   "Un protocolo contractual, que obliga jurídicamente a los firmantes.",
+   "Un protocolo institucional, oponible a terceros una vez inscrito.",
+   "Un protocolo estatutario, que vincula a los socios presentes y futuros."
+  ],
+  "correct": 0,
+  "clave": "El pacto entre caballeros contiene declaraciones, principios y valores y obliga solo moralmente. El contractual es un negocio jurídico multilateral con derechos, obligaciones, garantías y sanciones; el institucional tiene fuerza obligatoria, es oponible a terceros y puede inscribirse.",
+  "pagina": 30,
+  "cita": "pacto entre caballeros (declaraciones, principios y valores; obligan solo moralmente)"
+ },
+ {
+  "id": "a-m2-2.3-02",
+  "apdo": "2.3",
+  "stem": "¿Qué tipo de protocolo familiar tiene fuerza obligatoria entre los firmantes, es oponible a terceros y puede inscribirse?",
+  "options": [
+   "El pacto entre caballeros.",
+   "El protocolo institucional.",
+   "El protocolo contractual.",
+   "El protocolo parasocial."
+  ],
+  "correct": 1,
+  "clave": "Hay tres tipos: pacto entre caballeros (solo obliga moralmente), protocolo contractual (obliga a los firmantes, en documento público o privado) y protocolo institucional (obliga a los firmantes, es oponible a terceros y puede inscribirse).",
+  "pagina": 30,
+  "cita": "protocolo institucional (fuerza obligatoria entre firmantes y oponible a terceros; puede inscribirse)"
+ },
+ {
+  "id": "a-m2-2.3-03",
+  "apdo": "2.3",
+  "stem": "En el protocolo familiar, ¿qué órgano está formado por personas ajenas a la empresa con funciones de mediación y arbitraje, y puede designar árbitros de Derecho o de equidad?",
+  "options": [
+   "El Consejo de Familia.",
+   "El consejo de administración.",
+   "El comité de arbitraje.",
+   "La junta general de socios."
+  ],
+  "correct": 2,
+  "clave": "El comité de arbitraje lo integran personas ajenas a la empresa con funciones de mediación y arbitraje; puede designar árbitros de Derecho o equidad y promover la cultura arbitral. El Consejo de Familia es el máximo órgano de gobierno de la empresa familiar y el nexo con el consejo de administración.",
+  "pagina": 30,
+  "cita": "el comité de arbitraje (personas ajenas a la empresa con funciones de mediación y arbitraje; puede designar árbitros de Derecho o equidad"
+ },
+ {
+  "id": "a-m2-2.3-04",
+  "apdo": "2.3",
+  "stem": "La familia Ortega incluyó en su protocolo familiar una cláusula de sumisión a arbitraje y quiere que vincule también a quienes entren en el futuro en la sociedad. ¿Qué le aconseja la letrada Marta?",
+  "options": [
+   "Nada más: la cláusula del protocolo ya vincula a los socios presentes y futuros.",
+   "Notificar el protocolo a cada nuevo socio, que quedará obligado por esa notificación.",
+   "Elevar el protocolo a escritura pública, con lo que será oponible a todos.",
+   "Incorporar la cláusula a los estatutos e inscribirla en el Registro Mercantil."
+  ],
+  "correct": 3,
+  "clave": "La cláusula del protocolo tiene eficacia meramente contractual, solo entre quienes lo suscribieron; la estatutaria alcanza a los socios presentes y futuros. Por la inoponibilidad a terceros de los pactos parasociales, conviene incorporar a los estatutos e inscribir lo que afecte a la sociedad. La escritura pública no cambia el carácter contractual del protocolo.",
+  "pagina": 31,
+  "cita": "Por la inoponibilidad a terceros de los pactos parasociales, conviene incorporar a los estatutos e inscribir lo que afecte a la sociedad."
+ },
+ {
+  "id": "a-m2-2.4-01",
+  "apdo": "2.4",
+  "stem": "La Ley 60/2003 permite a las partes de un arbitraje internacional elegir como aplicables normas incluso no estatales, como la lex mercatoria. ¿Cómo se denomina este fenómeno?",
+  "options": [
+   "Desnacionalización del arbitraje.",
+   "Institucionalización del arbitraje.",
+   "Judicialización del arbitraje.",
+   "Armonización del arbitraje."
+  ],
+  "correct": 0,
+  "clave": "Al permitir elegir normas no estatales (lex mercatoria), la Ley 60/2003 da lugar a la desnacionalización del arbitraje. La institucionalización alude al arbitraje administrado por una institución, y la «judicialización» es la crítica de que el arbitraje se parece a un proceso.",
+  "pagina": 31,
+  "cita": "La Ley 60/2003 permite elegir normas incluso no estatales (lex mercatoria): desnacionalización del arbitraje."
+ },
+ {
+  "id": "a-m2-2.4-02",
+  "apdo": "2.4",
+  "stem": "En un arbitraje de la Cámara de Comercio Internacional (CCI), una vez pagada la provisión para gastos, el tribunal arbitral elabora el «Acta de Misión». Señale la afirmación correcta:",
+  "options": [
+   "La redacta la Secretaría General y no requiere la firma de las partes.",
+   "La firman las partes y se remite a la Corte en dos meses, con calendario provisional.",
+   "La firman las partes y se remite a la Corte en seis meses, junto con el laudo.",
+   "La aprueba la Corte y sustituye a la demanda y a la contestación."
+  ],
+  "correct": 1,
+  "clave": "Pagada la provisión, el tribunal arbitral elabora el Acta de Misión, que firman las partes y se remite a la Corte en dos meses, con un calendario provisional. No la redacta la Secretaría ni sustituye a la demanda y la contestación, que son fases previas.",
+  "pagina": 31,
+  "cita": "el tribunal elabora el «Acta de Misión», firmada por las partes y remitida a la Corte en dos meses, con calendario provisional"
+ },
+ {
+  "id": "a-m2-2.4-03",
+  "apdo": "2.4",
+  "stem": "Grupo Ferrán, S.A., pierde un arbitraje de la CCI y no está conforme con el laudo, ya aprobado por la Corte. ¿Qué puede hacer dentro del propio arbitraje?",
+  "options": [
+   "Recurrirlo en apelación ante la propia Corte de la CCI.",
+   "Pedir que lo revise un segundo tribunal arbitral de la CCI.",
+   "Solo pedir su corrección o complemento, porque no admite recurso.",
+   "Recurrirlo ante la Secretaría General en el plazo de dos meses."
+  ],
+  "correct": 2,
+  "clave": "El laudo de la CCI, aprobado por la Corte, no admite recurso: no hay segunda instancia arbitral. Solo cabe pedir su corrección o complemento. Para hacerlo valer en otro Estado, el laudo extranjero se reconoce mediante exequátur.",
+  "pagina": 31,
+  "cita": "el laudo, aprobado por la Corte, no admite recurso (no hay segunda instancia arbitral), aunque cabe pedir su corrección o complemento"
+ },
+ {
+  "id": "a-m2-2.4-04",
+  "apdo": "2.4",
+  "stem": "En el arbitraje de la CCI, ¿qué órgano nombra al tribunal arbitral, supervisa el proceso y fija la provisión para gastos?",
+  "options": [
+   "La Secretaría General de la CCI.",
+   "El propio tribunal arbitral.",
+   "El juez del lugar de la sede del arbitraje.",
+   "La Corte de la CCI."
+  ],
+  "correct": 3,
+  "clave": "En el arbitraje de la CCI intervienen la Secretaría General, la Corte (nombra al tribunal, supervisa el proceso y fija la provisión para gastos) y el Tribunal arbitral, que es quien resuelve. El juez estatal no interviene en esas funciones.",
+  "pagina": 31,
+  "cita": "la Corte (nombra al tribunal, supervisa el proceso y fija la provisión para gastos) y el Tribunal arbitral (resuelve)"
+ },
+ {
+  "id": "a-m2-2.4-05",
+  "apdo": "2.4",
+  "stem": "Una empresa francesa obtiene en Ginebra un laudo contra Textiles Mora, S.L., con domicilio en Bilbao, y quiere hacerlo valer en España. ¿Ante quién debe pedir el reconocimiento (exequátur)?",
+  "options": [
+   "Ante la Sala de lo Civil y Penal del Tribunal Superior de Justicia.",
+   "Ante el Juzgado de Primera Instancia del domicilio de la deudora.",
+   "Ante la Corte de la Cámara de Comercio Internacional.",
+   "Ante la Audiencia Provincial del domicilio de la deudora."
+  ],
+  "correct": 0,
+  "clave": "El laudo extranjero se reconoce mediante exequátur, y según el art. 8 LA el reconocimiento de laudos extranjeros corresponde a la Sala de lo Civil y Penal del TSJ. El Juzgado de Primera Instancia se ocupa de la ejecución forzosa, no del reconocimiento.",
+  "pagina": 26,
+  "cita": "reconocimiento (exequátur) de laudos extranjeros: Sala de lo Civil y Penal del TSJ"
+ },
+ {
+  "id": "a-m2-2.5-01",
+  "apdo": "2.5",
+  "stem": "Según la Directiva 2014/60 (incorporada por la Ley 1/2017), ¿en qué plazo prescribe la acción de restitución desde que la autoridad central del Estado requirente conoce el lugar donde está el bien y la identidad del poseedor?",
+  "options": [
+   "1 año.",
+   "3 años.",
+   "5 años.",
+   "30 años."
+  ],
+  "correct": 1,
+  "clave": "La acción de restitución prescribe a los 3 años desde que la autoridad central del Estado requirente conoce el lugar y el poseedor; en todo caso, a los 30 años desde la salida ilegal (75 para bienes eclesiásticos). El plazo de 1 año era el de la Directiva 93/7.",
+  "pagina": 34,
+  "cita": "Prescripción: 3 años desde que la autoridad central del requirente conoce el lugar y el poseedor"
+ },
+ {
+  "id": "a-m2-2.5-02",
+  "apdo": "2.5",
+  "stem": "Un retablo que figuraba en el inventario de una institución eclesiástica salió ilegalmente de un Estado miembro. Conforme a la Directiva 2014/60, ¿cuál es el plazo máximo excepcional, contado desde la salida ilegal, para ejercitar la acción de restitución?",
+  "options": [
+   "30 años.",
+   "65 años.",
+   "75 años.",
+   "100 años."
+  ],
+  "correct": 2,
+  "clave": "La acción prescribe en todo caso a los 30 años desde la salida ilegal, pero excepcionalmente a los 75 para bienes de inventarios de instituciones eclesiásticas o religiosas. Los «65 años» de algunos apuntes son un error; 100 años es el criterio del patrimonio cultural subacuático.",
+  "pagina": 34,
+  "cita": "excepcionalmente 75 años para bienes de inventarios de instituciones eclesiásticas o religiosas"
+ },
+ {
+  "id": "a-m2-2.5-03",
+  "apdo": "2.5",
+  "stem": "Mateo, coleccionista, compró un cuadro tras consultar los registros de bienes robados y comprobar la autorización de salida, pero el Estado de origen ejercita con éxito la acción de restitución. Conforme a la Directiva 2014/60 y la Ley 1/2017:",
+  "options": [
+   "Mateo conserva el cuadro, porque su buena fe impide la restitución.",
+   "Mateo debe restituirlo sin compensación, porque la salida del bien fue ilegal.",
+   "Mateo debe restituirlo y la compensación la fija un árbitro de la UNESCO.",
+   "Mateo debe restituirlo, pero tiene derecho a una compensación equitativa."
+  ],
+  "correct": 3,
+  "clave": "El poseedor que pruebe haber actuado con la diligencia debida tiene derecho a una compensación equitativa (art. 10 Directiva; art. 11.2 Ley 1/2017), valorando la autorización de salida, el precio y la consulta de registros de bienes robados. La diligencia no impide la restitución, y la compensación no la fija la UNESCO.",
+  "pagina": 34,
+  "cita": "Compensación equitativa al poseedor que pruebe haber actuado con la diligencia debida (art. 10 Directiva; art. 11.2 Ley 1/2017)"
+ },
+ {
+  "id": "a-m2-2.5-04",
+  "apdo": "2.5",
+  "stem": "Respecto de la acción de restitución creada por la Directiva 2014/60, señale la afirmación correcta:",
+  "options": [
+   "La ejercita el Estado requirente contra el poseedor o tenedor ante los tribunales del Estado requerido.",
+   "La ejercita el Estado requerido contra el poseedor ante los tribunales del Estado requirente.",
+   "La ejercita el propietario desposeído ante el Comité de Bienes Culturales de la UE.",
+   "La ejercita el Estado requirente ante el Tribunal de Justicia de la Unión Europea."
+  ],
+  "correct": 0,
+  "clave": "La acción de restitución (art. 6), primera acción procesal estrictamente comunitaria, la ejercita el Estado requirente contra el poseedor o, en su defecto, el tenedor, ante los tribunales del Estado requerido (donde está el bien). El Comité de Bienes Culturales de la UE es solo consultivo.",
+  "pagina": 34,
+  "cita": "La ejercita el Estado requirente contra el poseedor o, en su defecto, el tenedor, ante los tribunales del Estado requerido"
+ },
+ {
+  "id": "a-m2-2.5-05",
+  "apdo": "2.5",
+  "stem": "Sobre el Comité Intergubernamental de la UNESCO para fomentar el retorno de los bienes culturales a sus países de origen o su restitución en caso de apropiación ilícita, señale la afirmación correcta:",
+  "options": [
+   "Se creó en 1970 y sus decisiones son vinculantes para los Estados.",
+   "Actúa como mediador entre Estados, sin facultades para decidir.",
+   "Es un órgano de 22 miembros que dicta laudos con efecto de cosa juzgada.",
+   "Solo actúa en los casos cubiertos por la Convención de París de 1970."
+  ],
+  "correct": 1,
+  "clave": "El Comité, creado en 1978 por la Conferencia General, es un órgano permanente de 22 miembros que actúa como mediador entre Estados en casos no cubiertos por la Convención de 1970, como asesor y foro de negociaciones bilaterales, sin facultades para decidir.",
+  "pagina": 32,
+  "cita": "Actúa como órgano mediador entre Estados en casos no cubiertos por la Convención de 1970, asesor y foro de negociaciones bilaterales, sin facultades para decidir"
+ },
+ {
+  "id": "a-m2-2.5-06",
+  "apdo": "2.5",
+  "stem": "¿Por qué, según el material, han sido poco eficaces los convenios internacionales sobre protección de los bienes culturales?",
+  "options": [
+   "Porque atribuyen la competencia exclusiva en la materia a la Unión Europea.",
+   "Porque imponen a los Estados el arbitraje obligatorio de sus controversias.",
+   "Porque usan el método enumerativo y no los han ratificado todos los Estados.",
+   "Porque emplean una categorización abierta, de contornos poco precisos."
+  ],
+  "correct": 2,
+  "clave": "Han sido poco eficaces porque usan el método enumerativo (listas cerradas, siempre incompletas) y no los han ratificado todos los Estados; además no prevén con carácter general mecanismos extrajudiciales. La categorización abierta es la técnica de la normativa reciente (Ley 1/2017, Reglamento 2019/880), y la competencia cultural es de los Estados.",
+  "pagina": 32,
+  "cita": "Han sido poco eficaces porque usan el método enumerativo (listas cerradas, siempre incompletas) y porque no los han ratificado todos los Estados."
+ },
+ {
+  "id": "a-m2-2.5-07",
+  "apdo": "2.5",
+  "stem": "¿Cuál de los siguientes instrumentos internacionales prevé un sistema escalonado de resolución extrajudicial: negociación; si no hay acuerdo, buenos oficios o mediación de un tercero; y, en su defecto, conciliación ante una Comisión de conciliación?",
+  "options": [
+   "La Convención de la UNESCO de París de 1970.",
+   "La Convención del Patrimonio Mundial de 1972.",
+   "El Convenio del Consejo de Europa de 2017 (Nicosia).",
+   "La Convención de la UNESCO de 2005 (expresiones culturales)."
+  ],
+  "correct": 3,
+  "clave": "La Convención UNESCO de 2005 sobre la diversidad de las expresiones culturales sí prevé ADR (art. 25 y Anexo). La Convención de París de 1970 no los consagra (solo su art. 5 podría admitirlos); la del Patrimonio Mundial (1972) y el Convenio del Consejo de Europa de 2017 no los prevén.",
+  "pagina": 33,
+  "cita": "Sí: negociación; si no hay acuerdo, buenos oficios o mediación de un tercero; en su defecto, conciliación ante una Comisión de conciliación"
+ },
+ {
+  "id": "a-m2-2.5-08",
+  "apdo": "2.5",
+  "stem": "Conforme al art. 5.6 de la Directiva 2014/60, el Estado requerido puede facilitar la solución del conflicto sobre un bien cultural mediante arbitraje. ¿Qué se requiere para ello?",
+  "options": [
+   "La conformidad formal del Estado requirente y del poseedor o tenedor.",
+   "Solo la solicitud del Estado requirente, sin necesidad de oír al poseedor.",
+   "La autorización previa de la Comisión Europea y del Comité de Bienes Culturales.",
+   "Que el poseedor acredite haber actuado con la diligencia debida."
+  ],
+  "correct": 0,
+  "clave": "El arbitraje del art. 5.6 se desarrolla conforme a la legislación del Estado requerido y con la conformidad formal del Estado requirente y del poseedor o tenedor. La diligencia debida es requisito de la compensación equitativa, no del arbitraje.",
+  "pagina": 34,
+  "cita": "el Estado requerido puede facilitar la solución del conflicto mediante arbitraje, conforme a su legislación y con la conformidad formal del Estado requirente y del poseedor o tenedor"
+ },
+ {
+  "id": "a-m2-2.5-09",
+  "apdo": "2.5",
+  "stem": "Un museo y la comunidad de origen de una pieza arqueológica pactan, para su conflicto sobre ella, intentar primero la mediación y, si fracasa, acudir al arbitraje. ¿Cómo se denomina este método híbrido?",
+  "options": [
+   "Arb-Med.",
+   "Med-Arb.",
+   "Conciliación arbitral.",
+   "Arbitraje de equidad."
+  ],
+  "correct": 1,
+  "clave": "Junto al arbitraje (el preferido por convenios y legisladores), la mediación y la transacción, caben métodos híbridos: Med-Arb, primero mediación y, si fracasa, arbitraje; y Arb-Med, el orden inverso.",
+  "pagina": 33,
+  "cita": "los métodos híbridos: Med-Arb (primero mediación y, si fracasa, arbitraje) y Arb-Med."
+ },
+ {
+  "id": "a-m2-2.6-01",
+  "apdo": "2.6",
+  "stem": "¿Cuál es el órgano de resolución de Autocontrol, acreditado como entidad de resolución alternativa de litigios de consumo?",
+  "options": [
+   "El Consejo de Consumidores y Usuarios.",
+   "La Junta Arbitral de Consumo.",
+   "El Jurado de la Publicidad.",
+   "La Comisión de Deontología Publicitaria."
+  ],
+  "correct": 2,
+  "clave": "Fuera del material del curso (Autocontrol, según los apuntes). Autocontrol (Asociación para la Autorregulación de la Comunicación Comercial) resuelve a través del Jurado de la Publicidad, órgano extrajudicial independiente acreditado como entidad de resolución alternativa de litigios de consumo (19-11-2018). Las juntas arbitrales de consumo son públicas y ajenas a Autocontrol.",
+  "pagina": 36,
+  "cita": "Su órgano de resolución es el Jurado de la Publicidad, órgano extrajudicial independiente acreditado como entidad de resolución alternativa de litigios de consumo"
+ },
+ {
+  "id": "a-m2-2.6-02",
+  "apdo": "2.6",
+  "stem": "Raquel, consumidora, reclama ante Autocontrol contra una empresa no adherida por un anuncio que considera engañoso. Si el Jurado de la Publicidad se pronuncia, ¿qué valor tiene la resolución para esa empresa?",
+  "options": [
+   "Es obligatoria para la empresa, como toda resolución de Autocontrol.",
+   "Carece de todo valor, porque la empresa no se adhirió al Código.",
+   "Es obligatoria si Raquel abona la tasa de reclamación correspondiente.",
+   "Tiene el valor de un pronunciamiento experto, sin obligar a la empresa."
+  ],
+  "correct": 3,
+  "clave": "Fuera del material del curso (Autocontrol, según los apuntes). Las resoluciones del Jurado son obligatorias para las empresas adheridas; para las no adheridas tienen el valor de un pronunciamiento experto (con ellas se intenta una mediación). Las reclamaciones de consumidores son gratuitas.",
+  "pagina": 36,
+  "cita": "las resoluciones son obligatorias para las empresas adheridas y, para las no adheridas, tienen el valor de un pronunciamiento experto"
+ },
+ {
+  "id": "a-m2-2.7-01",
+  "apdo": "2.7",
+  "stem": "Iñaki quiere cumplir el requisito de procedibilidad de la LO 1/2025 enviando a su vecino una oferta vinculante confidencial para reclamarle 6.000 €. ¿Necesita asistencia de abogado?",
+  "options": [
+   "Sí, porque en la oferta vinculante es preceptiva si la cuantía supera los 2.000 €.",
+   "No, porque la asistencia letrada es siempre potestativa en los MASC.",
+   "Sí, porque la asistencia letrada es preceptiva en todos los MASC.",
+   "No, porque solo es preceptiva cuando la cuantía supera los 6.000 €."
+  ],
+  "correct": 0,
+  "clave": "Art. 6 LO 1/2025: la asistencia letrada es potestativa en los MASC y solo preceptiva en la oferta vinculante confidencial, salvo cuantía no superior a 2.000 € o ley sectorial que no la exija. Con 6.000 € es preceptiva.",
+  "pagina": 37,
+  "cita": "Asistencia letrada (art. 6): potestativa; solo preceptiva en la oferta vinculante, salvo cuantía no superior a 2.000 € o ley sectorial que no la exija."
+ },
+ {
+  "id": "a-m2-2.7-02",
+  "apdo": "2.7",
+  "stem": "Paloma envió una solicitud de MASC a su deudor y la negociación terminó sin acuerdo. Según el art. 7.3 de la LO 1/2025, ¿en qué plazo debe presentar la demanda para que ese intento le sirva?",
+  "options": [
+   "En tres meses desde la terminación de la negociación sin acuerdo.",
+   "En un año desde la recepción de la solicitud o la terminación sin acuerdo.",
+   "En treinta días naturales desde la última reunión celebrada.",
+   "En cualquier momento, mientras no haya prescrito la acción."
+  ],
+  "correct": 1,
+  "clave": "La demanda ha de presentarse en el plazo de un año desde la recepción de la solicitud o desde la terminación sin acuerdo (art. 7.3); un auto de Santiago de 2025 inadmite una demanda presentada pasado ese año. Los 3 meses y los 30 días son plazos de terminación de la negociación sin acuerdo.",
+  "pagina": 37,
+  "cita": "La demanda ha de presentarse en el plazo de un año desde la recepción de la solicitud o desde la terminación sin acuerdo"
+ },
+ {
+  "id": "a-m2-2.7-03",
+  "apdo": "2.7",
+  "stem": "En la conciliación privada de la LO 1/2025 (arts. 15-16), ¿qué puede hacer el conciliador que no puede hacer el mediador?",
+  "options": [
+   "Presidir reuniones conjuntas o individuales con las partes.",
+   "Expedir un certificado del intento de negociación sin efecto.",
+   "Formular directamente posibles soluciones a las partes.",
+   "Dictar una decisión vinculante si las partes no se ponen de acuerdo."
+  ],
+  "correct": 2,
+  "clave": "Entre las funciones del conciliador privado está formular directamente posibles soluciones, lo que lo diferencia del mediador, que no puede. Presidir reuniones y certificar el intento sin efecto son funciones comunes; ninguno de los dos decide de forma vinculante (eso es propio del árbitro).",
+  "pagina": 38,
+  "cita": "formular directamente posibles soluciones (diferencia con el mediador, que no puede)"
+ },
+ {
+  "id": "a-m2-2.7-04",
+  "apdo": "2.7",
+  "stem": "La abogada de Sonia envía a Gabriel una oferta vinculante confidencial sin fijar plazo de aceptación, y Gabriel no contesta. Conforme al art. 17 de la LO 1/2025:",
+  "options": [
+   "La oferta sigue vigente hasta que Gabriel la rechace expresamente por escrito.",
+   "Pasado un mes, la oferta se entiende aceptada tácitamente por Gabriel.",
+   "Sonia no cumple el requisito de procedibilidad hasta que Gabriel responda.",
+   "Si no la acepta en un mes, la oferta decae y se tiene por cumplido el requisito."
+  ],
+  "correct": 3,
+  "clave": "La oferta obliga al oferente si la otra parte la acepta expresamente; si se rechaza o no se acepta en un mes (o el plazo mayor fijado), decae y se tiene por cumplido el requisito de procedibilidad. Basta acreditar el envío y la recepción, sin mencionar su contenido. El silencio no es aceptación.",
+  "pagina": 39,
+  "cita": "si se rechaza o no se acepta en un mes (o el plazo mayor fijado), decae y se tiene por cumplido el requisito"
+ },
+ {
+  "id": "a-m3-3.1-01",
+  "apdo": "3.1",
+  "stem": "Según el art. 1809 del Código Civil, la transacción es un contrato por el cual las partes:",
+  "options": [
+   "Someten a la decisión de un tercero la controversia que las enfrenta, obligándose a cumplir lo que este resuelva.",
+   "Dando, prometiendo o reteniendo cada una alguna cosa, evitan la provocación de un pleito o ponen término al que había comenzado.",
+   "Fijan de forma convencional el sentido de una relación jurídica dudosa, sin necesidad de concesiones mutuas.",
+   "Renunciando una de ellas a sus pretensiones en favor de la otra, ponen fin al pleito que había comenzado."
+  ],
+  "correct": 1,
+  "clave": "Art. 1809 CC: las partes, dando, prometiendo o reteniendo cada una alguna cosa, evitan la provocación de un pleito o ponen término al que había comenzado. Someter la decisión a un tercero es arbitraje; fijar el sentido de lo dudoso sin concesiones es el negocio de fijación; la renuncia de una sola parte no es transacción (exige concesiones de «cada una»).",
+  "pagina": 41,
+  "cita": "La transacción es un contrato por el cual las partes, dando, prometiendo o reteniendo cada una alguna cosa, evitan la provocación de un pleito"
+ },
+ {
+  "id": "a-m3-3.1-02",
+  "apdo": "3.1",
+  "stem": "En la caracterización de la transacción que ofrece Albaladejo (presupuesto, fin y medio), las recíprocas concesiones de las partes constituyen:",
+  "options": [
+   "El presupuesto de la transacción.",
+   "El fin de la transacción.",
+   "El objeto de la transacción.",
+   "El medio de la transacción."
+  ],
+  "correct": 3,
+  "clave": "Según Albaladejo, el presupuesto es la relación jurídica controvertida; el fin, eliminar la disputa fijando una situación segura; y el medio, las recíprocas concesiones. Por eso no son ni el presupuesto ni el fin, y tampoco el objeto (la relación transigida).",
+  "pagina": 41,
+  "cita": "Presupuesto: la relación jurídica controvertida; fin: eliminar la disputa fijando una situación segura; medio: las recíprocas concesiones."
+ },
+ {
+  "id": "a-m3-3.1-03",
+  "apdo": "3.1",
+  "stem": "Andrés y Beatriz, socios que se llevan bien y no discuten nada, firman un pacto que regula cómo resolverán los desacuerdos que pudieran surgir en el futuro sobre el uso de un local común. ¿Cómo debe calificarse ese pacto?",
+  "options": [
+   "Como una transacción preventiva, pues el art. 1809 admite evitar la provocación de un pleito.",
+   "Como una transacción impropia, porque las partes anticipan la intervención de un tercero.",
+   "No es una transacción: sin conflicto previo, pertenece a los negocios preventivos o de garantía.",
+   "Como una transacción mixta, al incluir elementos ajenos a una situación controvertida."
+  ],
+  "correct": 2,
+  "clave": "Sin conflicto no hay transacción: «no se puede prevenir lo que no cabe suceder» (SSTS 24-7-1996 y 3-2-1998). Evitar un pleito exige una controversia ya presente; las meras previsiones de conflictos futuros pertenecen a los negocios preventivos o de garantía. La impropia y la mixta presuponen igualmente una controversia previa.",
+  "pagina": 41,
+  "cita": "Las meras previsiones de conflictos futuros pertenecen a los negocios preventivos o de garantía."
+ },
+ {
+  "id": "a-m3-3.1-04",
+  "apdo": "3.1",
+  "stem": "El «pleito» al que se refiere el art. 1809 CC como presupuesto de la transacción equivale a:",
+  "options": [
+   "Un conflicto jurídico material ya presente, que puede llevar a un juicio inminente o ya en curso sin sentencia firme.",
+   "Un proceso judicial ya iniciado mediante la presentación de la demanda, aunque no se haya dictado sentencia.",
+   "Cualquier previsión razonable de un desacuerdo futuro entre las partes, aunque todavía no exista choque de pretensiones.",
+   "Un proceso judicial ya resuelto por sentencia firme cuya ejecución las partes quieren evitar."
+  ],
+  "correct": 0,
+  "clave": "El «pleito» del art. 1809 equivale a controversia, conflicto o res litigiosa: un conflicto jurídico material ya presente que puede llevar a un juicio inminente o ya en curso (sin sentencia firme). No hace falta demanda presentada (la transacción puede evitar el pleito), no bastan previsiones futuras, y transigir sobre lo ya decidido por sentencia firme ignorándolo da lugar a rescisión (art. 1819).",
+  "pagina": 41,
+  "cita": "un conflicto jurídico material ya presente que puede llevar a un juicio inminente o ya en curso (sin sentencia firme)"
+ },
+ {
+  "id": "a-m3-3.1-05",
+  "apdo": "3.1",
+  "stem": "Sobre la relación entre res litigiosa y res dubia en el presupuesto de la transacción, según el material de la asignatura:",
+  "options": [
+   "Es la res dubia, entendida como incertidumbre objetiva, la que funda el presupuesto de toda transacción.",
+   "Es la res litigiosa, y no la incertidumbre, la que funda el presupuesto de toda transacción.",
+   "Ambas son exigidas expresamente por el art. 1809 CC como requisitos autónomos.",
+   "La incertidumbre debe ser objetiva y apreciable por un tercero imparcial para que haya transacción."
+  ],
+  "correct": 1,
+  "clave": "El art. 1809 no menciona la duda: es la res litigiosa la que funda el presupuesto. La incertidumbre es subjetiva (basta que las partes la perciban así, Gullón) y suele surgir de la propia controversia: «la controversia es la que hace generar siempre la duda».",
+  "pagina": 42,
+  "cita": "Pero el art. 1809 no menciona la duda: es la res litigiosa, y no la incertidumbre, la que funda el presupuesto de toda transacción."
+ },
+ {
+  "id": "a-m3-3.1-06",
+  "apdo": "3.1",
+  "stem": "Carla y Diego discuten la titularidad de una servidumbre de paso. Acuerdan que cada uno se queda en la posición que venía manteniendo y renuncia a debatirla judicialmente. ¿Qué modalidad de contraprestación del art. 1809 CC emplean?",
+  "options": [
+   "Dar, porque cada uno traspasa al otro facultades sobre la finca.",
+   "Prometer, porque ambos se comprometen a no litigar en el futuro.",
+   "Ninguna: al no dar ni prometer nada, no hay transacción sino mera renuncia recíproca.",
+   "Retener, porque cada parte se aquieta en sus posiciones previas discutidas."
+  ],
+  "correct": 3,
+  "clave": "Retener: cada parte se aquieta en sus posiciones previas discutidas y renuncia a debatirlas judicialmente. Dar es traspasar cosas o facultades; prometer, asumir un compromiso cuya ejecución forma parte del cumplimiento. Retener es una contraprestación válida del art. 1809, que además admite combinaciones.",
+  "pagina": 42,
+  "cita": "Retener: cada parte se aquieta en sus posiciones previas discutidas y renuncia a debatirlas judicialmente."
+ },
+ {
+  "id": "a-m3-3.1-07",
+  "apdo": "3.1",
+  "stem": "Demandado por Fabiola, Ernesto se aviene incondicionalmente a la pretensión total de la demandante, sin recibir nada a cambio. ¿Hay transacción?",
+  "options": [
+   "No: es un allanamiento, porque transigir exige intercambio recíproco de concesiones.",
+   "Sí: es una transacción judicial, porque pone fin a un pleito ya comenzado.",
+   "Sí: es una transacción simple, porque la concesión afecta solo a la relación controvertida.",
+   "No: es una donación encubierta, sujeta a los requisitos de forma de las donaciones."
+  ],
+  "correct": 0,
+  "clave": "La transacción no es renuncia abdicativa ni allanamiento (avenencia incondicional de una parte a la pretensión total de la otra): exige un acuerdo con intercambio recíproco de concesiones de «cada una» de las partes (art. 1809). Tampoco es donación ni condonación.",
+  "pagina": 42,
+  "cita": "tampoco es donación, condonación ni allanamiento (avenencia incondicional de una parte a la pretensión total de la otra)"
+ },
+ {
+  "id": "a-m3-3.2-01",
+  "apdo": "3.2",
+  "stem": "Gonzalo y Helena transigen una reclamación: Gonzalo cede mucho más, en valor económico, de lo que recibe de Helena. ¿Qué efecto tiene esa desproporción sobre la calificación del contrato?",
+  "options": [
+   "Lo convierte en una donación parcial, al faltar la equivalencia de prestaciones.",
+   "Lo hace nulo por falta de causa, pues la transacción es un contrato sinalagmático.",
+   "Ninguno: la falta de equivalencia discute el sinalagma, pero no la reciprocidad.",
+   "Permite a Gonzalo rescindirlo por lesión en más de la cuarta parte."
+  ],
+  "correct": 2,
+  "clave": "La transacción es bilateral y recíproca (concesiones mutuas), pero no necesariamente sinalagmática: no exige equivalencia de prestaciones, y las concesiones pueden ser incluso morales. La falta de equivalencia discute el sinalagma, no la reciprocidad; no hay donación, nulidad ni rescisión por ese motivo.",
+  "pagina": 42,
+  "cita": "La falta de equivalencia discute el sinalagma, no la reciprocidad."
+ },
+ {
+  "id": "a-m3-3.2-02",
+  "apdo": "3.2",
+  "stem": "Para los autores del manual (Durán Rivacoba y Menéndez Mato) y para la jurisprudencia, la transacción tiene naturaleza:",
+  "options": [
+   "Declarativa en todo caso, pues solo elimina dudas y fija la relación sin añadir nada nuevo.",
+   "Declarativa cuando es pura y constitutiva cuando es mixta.",
+   "Traslativa, porque transmite derechos entre los transigentes.",
+   "Siempre constitutiva y dispositiva, pues borra el pasado y crea una nueva relación."
+  ],
+  "correct": 3,
+  "clave": "Los autores del libro y la jurisprudencia sostienen que la transacción es siempre constitutiva y dispositiva: «borra el pasado y es fuente de una nueva relación jurídica». La tesis declarativa es de Carresi; la distinción pura (declarativa) / mixta (constitutiva) es de Gullón Ballesteros, que descarta la traslativa.",
+  "pagina": 43,
+  "cita": "la transacción es siempre constitutiva y dispositiva; «borra el pasado y es fuente de una nueva relación jurídica»"
+ },
+ {
+  "id": "a-m3-3.2-03",
+  "apdo": "3.2",
+  "stem": "¿Cuál de los siguientes rasgos corresponde al negocio de fijación jurídica y no a la transacción?",
+  "options": [
+   "Su presupuesto es la res litigiosa, que pretende superar.",
+   "Es atípico en España e Italia, aunque típico en Alemania.",
+   "Requiere recíprocas concesiones inexcusables entre las partes.",
+   "Puede tener efecto novativo y pasar a ser el contrato principal."
+  ],
+  "correct": 1,
+  "clave": "El negocio de fijación es atípico en España e Italia (típico en Alemania), mientras que la transacción es típica. Los demás rasgos son de la transacción: presupuesto de res litigiosa (la fijación solo exige res dubia), concesiones recíprocas inexcusables (la fijación puede ser unilateral) y efecto auxiliar o principal-novativo (la fijación es siempre auxiliar).",
+  "pagina": 43,
+  "cita": "Tipicidad Típico Atípico en España e Italia (típico en Alemania)"
+ },
+ {
+  "id": "a-m3-3.2-04",
+  "apdo": "3.2",
+  "stem": "Lorena y Manuel discuten por dónde pasa el linde de sus fincas. Lo resuelven fijando el linde y, además, Manuel entrega a Lorena una plaza de garaje que nada tenía que ver con la disputa. Atendiendo al contenido de las concesiones, la transacción es:",
+  "options": [
+   "Simple o pura.",
+   "Propia.",
+   "Mixta o compleja.",
+   "Implícita."
+  ],
+  "correct": 2,
+  "clave": "Según el contenido de las concesiones, es simple o pura si solo afectan a la relación originaria controvertida, y mixta o compleja si se incluye alguna cosa o derecho ajeno a la situación originaria. Propia/impropia atiende a la intervención de terceros, y expresa/implícita a la forma de manifestarse.",
+  "pagina": 43,
+  "cita": "compleja: se incluye alguna cosa o derecho ajeno a la situación originaria para sanarla."
+ },
+ {
+  "id": "a-m3-3.2-05",
+  "apdo": "3.2",
+  "stem": "Nuria y Óscar, enfrentados por el importe de unas obras, encargan a un aparejador que aclare el presupuesto del conflicto, sin cumplir los requisitos del arbitraje, y con base en su informe alcanzan un acuerdo con concesiones mutuas. ¿Qué figura es?",
+  "options": [
+   "Una transacción impropia; el tercero se asemeja a un arbitrador.",
+   "Un arbitraje, porque un tercero interviene en la solución del conflicto.",
+   "Una transacción nula, por dejar su validez al arbitrio de un tercero.",
+   "Un negocio de fijación, porque el tercero solo despeja la duda."
+  ],
+  "correct": 0,
+  "clave": "Si las partes encargan a un tercero aclarar el presupuesto del conflicto sin cumplir los requisitos del arbitraje, hay transacción impropia (SSTS 10-6-1968 y 20-10-1962): el tercero es un arbitrador, que auxilia pero no decide de forma vinculante salvo pacto; su intervención no afecta a la esencia de la transacción. El art. 1257 impide dejar la validez al arbitrio de uno de los contratantes, no a un tercero. Hay concesiones mutuas, luego no es mera fijación.",
+  "pagina": 45,
+  "cita": "Si las partes encargan a un tercero aclarar el presupuesto del conflicto sin cumplir los requisitos del arbitraje, estamos ante una transacción impropia"
+ },
+ {
+  "id": "a-m3-3.2-06",
+  "apdo": "3.2",
+  "stem": "Pendiente un recurso de apelación, las partes firman en el despacho de sus abogados un acuerdo con concesiones recíprocas que no presentan al tribunal. ¿Qué clase de transacción han celebrado?",
+  "options": [
+   "Judicial, porque se alcanza con el pleito ya comenzado.",
+   "Ninguna: una vez iniciado el proceso solo cabe la transacción judicial.",
+   "Judicial, si las partes se limitan a comunicarla después al letrado de la Administración de Justicia.",
+   "Extrajudicial, porque no ha intervenido el juez."
+  ],
+  "correct": 3,
+  "clave": "La diferencia no depende del estado procesal sino de la intervención del juez. La extrajudicial es la que alcanzan las partes antes o después de iniciado el juicio sin intervención del juez, y cabe también en el curso del proceso, en apelación o en casación (STS 29-7-1998). La judicial exige presentación, ratificación y homologación por auto del juez.",
+  "pagina": 44,
+  "cita": "sin intervención del juez; cabe también en el curso del proceso, en apelación o en casación (STS 29-7-1998)"
+ },
+ {
+  "id": "a-m3-3.2-07",
+  "apdo": "3.2",
+  "stem": "Para que exista transacción judicial, el acuerdo de las partes debe cumplir los requisitos de:",
+  "options": [
+   "Elevación a escritura pública e inscripción en el registro correspondiente.",
+   "Presentación, ratificación y homologación por resolución judicial.",
+   "Propuesta del juez, aceptación de las partes y sentencia con efecto de cosa juzgada.",
+   "Presentación ante el letrado de la Administración de Justicia y aprobación por decreto."
+  ],
+  "correct": 1,
+  "clave": "La transacción judicial exige que el acuerdo se incorpore a los autos y sea aprobado por resolución judicial: presentación, ratificación y homologación (STS 14-7-2010: sin ellas, el acuerdo pensado como judicial carece de eficacia). La homologación es por auto del juez, no por sentencia ni por decreto del LAJ, y no requiere escritura.",
+  "pagina": 44,
+  "cita": "exige que el acuerdo se incorpore a los autos y sea aprobado por resolución judicial: requisitos de presentación, ratificación y homologación"
+ },
+ {
+  "id": "a-m3-3.2-08",
+  "apdo": "3.2",
+  "stem": "Según la DGRN (Res. 2-10-2015), al dictar el auto que homologa una transacción judicial el juez:",
+  "options": [
+   "Valora las pruebas aportadas y se pronuncia sobre el fondo, por lo que el auto equivale a una sentencia.",
+   "Comprueba la equivalencia de las concesiones y puede rechazar el acuerdo si es desequilibrado.",
+   "Solo comprueba la capacidad de los otorgantes y la ausencia de prohibiciones legales.",
+   "Convierte el acuerdo en documento público directamente inscribible en el Registro de la Propiedad."
+  ],
+  "correct": 2,
+  "clave": "Para la DGRN el auto de homologación no es una sentencia: el juez solo comprueba la capacidad de los otorgantes y la ausencia de prohibiciones legales, sin valorar pruebas ni pronunciarse sobre el fondo; por eso no altera el carácter privado del documento ni lo hace directamente inscribible. La transacción no exige equivalencia de concesiones.",
+  "pagina": 44,
+  "cita": "el juez solo comprueba la capacidad de los otorgantes y la ausencia de prohibiciones legales, sin valorar pruebas ni pronunciarse sobre el fondo"
+ },
+ {
+  "id": "a-m3-3.2-09",
+  "apdo": "3.2",
+  "stem": "Pablo firmó una transacción judicial que el juez homologó por auto. Meses después descubre que consintió engañado por la otra parte. ¿Puede impugnarla?",
+  "options": [
+   "No, porque el auto de homologación la convierte en inimpugnable.",
+   "No, porque tiene la misma eficacia que una sentencia firme y solo cabe la revisión.",
+   "Solo si la transacción no ha sido todavía ejecutada por la vía de apremio.",
+   "Sí, porque la homologación no cambia su naturaleza consensual y sigue siendo impugnable por vicios del consentimiento."
+  ],
+  "correct": 3,
+  "clave": "La judicial tiene naturaleza dual: conserva su carácter contractual y la aprobación judicial le añade un carácter procesal. La homologación no cambia su naturaleza consensual: sigue siendo impugnable por vicios del consentimiento (art. 1817), entre ellos el dolo. El auto no la hace inimpugnable ni equivale a una sentencia.",
+  "pagina": 44,
+  "cita": "La homologación no cambia la naturaleza consensual: la transacción judicial sigue siendo impugnable por vicios del consentimiento"
+ },
+ {
+  "id": "a-m3-3.2-10",
+  "apdo": "3.2",
+  "stem": "La transacción implícita o tácita, deducida del contenido del pacto:",
+  "options": [
+   "Solo cabe en la transacción extrajudicial.",
+   "Cabe tanto en la transacción judicial como en la extrajudicial.",
+   "Solo cabe en la judicial, si el juez la deduce del acuerdo presentado.",
+   "No cabe, porque el art. 1809 exige que las partes la denominen transacción."
+  ],
+  "correct": 0,
+  "clave": "La transacción implícita solo cabe en la extrajudicial (la judicial es siempre expresa) y gana terreno en la práctica. No hace falta llamarla transacción: «los contratos son lo que son y no lo que las partes digan»; el contenido determina la calificación.",
+  "pagina": 44,
+  "cita": "La transacción implícita, deducida del contenido del pacto, solo cabe en la extrajudicial y gana terreno en la práctica"
+ },
+ {
+  "id": "a-m3-3.2-11",
+  "apdo": "3.2",
+  "stem": "La letrada Marta recibe de su cliente un poder para transigir el conflicto que este mantiene con su inquilino por las rentas atrasadas del local de la calle Mayor. El poder no fija cantidades ni límites para negociar. Según la jurisprudencia sobre el art. 1713 CC:",
+  "options": [
+   "El poder es insuficiente: el mandato para transigir debe fijar los términos y límites de la negociación.",
+   "El poder es suficiente, pero el acuerdo que alcance Marta necesitará la ratificación del cliente.",
+   "El poder es suficiente: basta con designar concretamente el conflicto y los aspectos sobre los que se autoriza a transigir.",
+   "Basta un mandato general de administración, sin necesidad de mencionar el conflicto."
+  ],
+  "correct": 2,
+  "clave": "El representante voluntario necesita mandato expreso para transigir (art. 1713), entendido como mandato especial (STS 26-11-2010): debe designar concretamente el conflicto (objetiva y subjetivamente) y los aspectos sobre los que se autoriza a transigir, pero no los términos ni límites de la negociación; con ese poder no hace falta ratificación.",
+  "pagina": 45,
+  "cita": "debe designar concretamente el conflicto (en términos objetivos y subjetivos) y los aspectos sobre los que se autoriza a transigir, pero no los términos ni límites de la negociación"
+ },
+ {
+  "id": "a-m3-3.2-12",
+  "apdo": "3.2",
+  "stem": "El procurador Joaquín tiene un mandato expreso de su cliente para transigir una disputa sobre lindes. Ante el bloqueo de las conversaciones, decide someter la cuestión a un árbitro. Según el art. 1713 CC:",
+  "options": [
+   "Puede hacerlo, porque quien puede lo más (transigir) puede lo menos (comprometer).",
+   "No puede: la facultad de transigir no autoriza para comprometer en árbitros, salvo que el mandato incluya ambas cosas.",
+   "Puede hacerlo siempre que el árbitro sea un amigable componedor y no un árbitro de Derecho.",
+   "No puede en ningún caso, porque el mandato nunca puede incluir la facultad de comprometer."
+  ],
+  "correct": 1,
+  "clave": "Art. 1713 CC: «La facultad de transigir no autoriza para comprometer en árbitros o amigables componedores», aunque el mandato puede incluir ambas cosas. Por eso falla el argumento de lo más y lo menos, no vale la vía del amigable componedor y sí cabe un mandato que comprenda las dos facultades.",
+  "pagina": 45,
+  "cita": "«La facultad de transigir no autoriza para comprometer en árbitros o amigables componedores» (art. 1713), aunque el mandato puede incluir ambas cosas."
+ },
+ {
+  "id": "a-m3-3.2-13",
+  "apdo": "3.2",
+  "stem": "Tras un pequeño accidente de tráfico, Ramón y Silvia acuerdan de palabra que Ramón pagará la mitad de los daños y ambos renuncian a reclamarse nada más; Silvia solo firma un recibo al cobrar. Respecto de la forma, esa transacción extrajudicial:",
+  "options": [
+   "Es nula, porque la transacción exige constancia escrita para su existencia.",
+   "Es válida solo si después se eleva a documento público.",
+   "Es válida solo si el recibo menciona expresamente la palabra «transacción».",
+   "Es válida: rige la libertad de forma y el recibo sirve para probar la voluntad de transigir."
+  ],
+  "correct": 3,
+  "clave": "Rige la libertad de forma: la transacción extrajudicial puede celebrarse en cualquier forma, incluso oral, y el documento puede ser un mero recibo que prueba la voluntad de transigir. Solo si recae sobre derechos de un contrato formal ad substantiam requiere esa misma forma (no es el caso). El nombre que le den las partes es irrelevante.",
+  "pagina": 45,
+  "cita": "Rige la libertad de forma: la transacción extrajudicial «no es formal y puede celebrarse en cualquier forma», incluso oral"
+ },
+ {
+  "id": "a-m3-3.3-01",
+  "apdo": "3.3",
+  "stem": "En vida de su padre, Raúl acuerda con él que, a cambio de recibir ahora un piso, renuncia a cualquier reclamación sobre su legítima futura. ¿Qué validez tiene el pacto?",
+  "options": [
+   "Es válido como transacción, porque hay concesiones recíprocas.",
+   "Es anulable en el plazo de cuatro años desde la muerte del padre.",
+   "Es nulo: toda renuncia o transacción sobre la legítima futura es nula (art. 816 CC).",
+   "Es válido si consta en escritura pública, por tratarse de un acto de disposición."
+  ],
+  "correct": 2,
+  "clave": "Art. 816 CC: «toda renuncia o transacción sobre la legítima futura entre el que la debe y sus herederos forzosos es nula»; el heredero podrá reclamarla a la muerte del causante, trayendo a colación lo recibido. Es un veto de orden público (también art. 1271): nulidad absoluta, no anulabilidad, y la forma no la sana.",
+  "pagina": 46,
+  "cita": "«toda renuncia o transacción sobre la legítima futura entre el que la debe y sus herederos forzosos es nula»"
+ },
+ {
+  "id": "a-m3-3.3-02",
+  "apdo": "3.3",
+  "stem": "Tomás, que causó lesiones a Úrsula, transige con ella el pago de una indemnización a cambio de que no reclame la responsabilidad civil. ¿Qué efecto tiene esa transacción?",
+  "options": [
+   "Es válida en cuanto a la acción civil, pero no extingue la acción pública para la imposición de la pena.",
+   "Es nula, porque no se puede transigir sobre ninguna consecuencia de un delito.",
+   "Es válida y extingue tanto la acción civil como la acción penal.",
+   "Es válida solo si la aprueba el Ministerio Fiscal, que puede entonces archivar la causa."
+  ],
+  "correct": 0,
+  "clave": "Art. 1813 CC: «se puede transigir sobre la acción civil proveniente de un delito; pero no por eso se extinguirá la acción pública para la imposición de la pena legal». La acción penal no es transigible; la civil, sí, sin necesidad de aprobación del Fiscal.",
+  "pagina": 46,
+  "cita": "«se puede transigir sobre la acción civil proveniente de un delito; pero no por eso se extinguirá la acción pública para la imposición de la pena legal»"
+ },
+ {
+  "id": "a-m3-3.3-03",
+  "apdo": "3.3",
+  "stem": "¿Sobre cuál de las siguientes materias pueden transigir válidamente unos cónyuges?",
+  "options": [
+   "La existencia o validez del vínculo matrimonial.",
+   "La liquidación de su régimen económico matrimonial.",
+   "Los alimentos futuros que uno de ellos deba al otro.",
+   "La declaración de su separación o divorcio."
+  ],
+  "correct": 1,
+  "clave": "El art. 1814 veda transigir sobre el estado civil, las cuestiones matrimoniales y los alimentos futuros, pero las cuestiones matrimoniales vedadas son solo las de alcance sustantivo (existencia del vínculo, efectos personales, separación, nulidad y divorcio). Las consecuencias patrimoniales y el régimen económico matrimonial (su liquidación) sí son transigibles.",
+  "pagina": 46,
+  "cita": "Sus consecuencias patrimoniales y el régimen económico matrimonial (su liquidación) sí pueden transigirse, sin reserva legal"
+ },
+ {
+  "id": "a-m3-3.3-04",
+  "apdo": "3.3",
+  "stem": "Valentín y Ximena discuten si un contrato anterior entre ellos es nulo de pleno derecho; la nulidad es dudosa y la resuelven mediante una transacción. Años después, Valentín pretende anular la transacción alegando que aquel contrato era nulo. Según el TS (STS 14-5-1982):",
+  "options": [
+   "La transacción es nula, porque no se puede transigir sobre acciones de nulidad absoluta.",
+   "La transacción es anulable, porque Valentín pudo incurrir en error sobre la nulidad.",
+   "Valentín puede rescatar la nulidad en cualquier momento, porque la nulidad absoluta es imprescriptible.",
+   "Es admisible transigir sobre la posible invalidez precisamente porque es dudosa, y no cabe rescatarla después para destruir la transacción."
+  ],
+  "correct": 3,
+  "clave": "Es admisible transigir sobre la posible invalidez de un acto precisamente porque es dudosa; mientras no haya prueba irrefutable de la nulidad, no cabe inferirla ni rescatarla después para destruir la transacción (STS 14-5-1982). El error de derecho, además, queda excluido como causa de invalidez.",
+  "pagina": 46,
+  "cita": "es admisible transigir sobre la posible invalidez de un acto precisamente porque es dudosa"
+ },
+ {
+  "id": "a-m3-3.4-01",
+  "apdo": "3.4",
+  "stem": "¿Qué autor define la causa de la transacción como «dirimir controversias, autocomponiéndolas los propios interesados», considerando irrelevantes los motivos?",
+  "options": [
+   "Gullón Ballesteros.",
+   "Franzoni.",
+   "Díez-Picazo.",
+   "Albaladejo."
+  ],
+  "correct": 0,
+  "clave": "Es Gullón Ballesteros: la causa es «dirimir controversias, autocomponiéndolas los propios interesados»; los motivos son irrelevantes. Díez-Picazo habla de la finalidad de evitar o terminar el pleito como causa que da unidad a la figura; Franzoni, de la composición del litigio mediante recíprocas concesiones (causa compleja).",
+  "pagina": 47,
+  "cita": "Gullón Ballesteros: la causa es «dirimir controversias, autocomponiéndolas los propios interesados»; los motivos son irrelevantes."
+ },
+ {
+  "id": "a-m3-3.4-02",
+  "apdo": "3.4",
+  "stem": "Un antiguo distribuidor demanda a una empresa familiar. Antes del juicio, la empresa le abona íntegramente lo reclamado y el distribuidor, a cambio, desiste del pleito y se compromete a no dar publicidad al asunto, preservando la imagen de la empresa. ¿Puede haber transacción?",
+  "options": [
+   "No, porque las concesiones deben tener siempre contenido económico.",
+   "Sí: no se exige equivalencia ni que las concesiones sean económicas; pueden ser exclusivamente morales.",
+   "No, porque la falta de equivalencia entre las concesiones convierte el pacto en un allanamiento.",
+   "Sí, pero solo si se trata de una transacción judicial homologada por auto."
+  ],
+  "correct": 1,
+  "clave": "No se exige equivalencia ni igualdad entre las concesiones, ni que sean de orden económico: pueden ser exclusivamente morales, como ahorrarse la publicidad de un pleito (STS 8-7-1999) o preservar la imagen de una empresa familiar. Lo que sí debe existir siempre son concesiones mutuas; si una parte no da, promete ni cede nada, hay una mera renuncia de la otra.",
+  "pagina": 47,
+  "cita": "no se exige equivalencia ni igualdad entre las concesiones, ni que sean de orden económico: pueden ser exclusivamente morales"
+ },
+ {
+  "id": "a-m3-3.5-01",
+  "apdo": "3.5",
+  "stem": "Yago y Zoe transigen una disputa sobre las rentas de un arrendamiento e incluyen una cláusula en la que «renuncian a cualquier otro derecho que pudiera corresponderles». Después Zoe reclama a Yago la devolución de un préstamo sin relación con el arrendamiento. Según el art. 1815 CC:",
+  "options": [
+   "La renuncia general solo comprende los derechos relacionados con la disputa transigida, de modo que Zoe puede reclamar el préstamo.",
+   "La renuncia general comprende todos los derechos entre las partes, por la preferencia del sentido literal.",
+   "Zoe solo puede reclamar el préstamo si antes obtiene la resolución de la transacción.",
+   "La cláusula de renuncia general es nula y arrastra la nulidad de toda la transacción."
+  ],
+  "correct": 0,
+  "clave": "Art. 1815 CC: la transacción no comprende sino los objetos expresados determinadamente en ella o que por inducción necesaria deban reputarse comprendidos, y «la renuncia general de derechos se entiende sólo de los que tienen relación con la disputa sobre que ha recaído la transacción». Interpretación estricta del objeto; la cláusula no es nula, solo de alcance limitado.",
+  "pagina": 47,
+  "cita": "La renuncia general de derechos se entiende sólo de los que tienen relación con la disputa sobre que ha recaído la transacción"
+ },
+ {
+  "id": "a-m3-3.5-02",
+  "apdo": "3.5",
+  "stem": "Según el art. 1816 CC, la transacción:",
+  "options": [
+   "Tiene autoridad de cosa juzgada solo cuando es judicial y ha sido homologada por auto.",
+   "Permite acudir a la vía de apremio tanto si es judicial como extrajudicial, siempre que conste por escrito.",
+   "Tiene para las partes autoridad de cosa juzgada, pero la vía de apremio solo procede en la transacción judicial.",
+   "Tiene autoridad de cosa juzgada frente a todos, también frente a terceros ajenos al acuerdo."
+  ],
+  "correct": 2,
+  "clave": "Art. 1816 CC: «La transacción tiene para las partes la autoridad de la cosa juzgada; pero no procederá la vía de apremio sino tratándose del cumplimiento de la transacción judicial». La cosa juzgada se atribuye a toda transacción (judicial o extrajudicial), pero solo entre las partes y sus herederos; la ejecución directa es propia de la judicial.",
+  "pagina": 48,
+  "cita": "«La transacción tiene para las partes la autoridad de la cosa juzgada; pero no procederá la vía de apremio sino tratándose del cumplimiento de la transacción judicial»"
+ },
+ {
+  "id": "a-m3-3.6-01",
+  "apdo": "3.6",
+  "stem": "¿De qué plazo dispone quien pretende anular una transacción por haber consentido con dolo, violencia o error?",
+  "options": [
+   "Cuatro años (art. 1301 CC).",
+   "Quince años, por remisión al plazo general de las acciones personales.",
+   "Un año desde la celebración de la transacción.",
+   "Ninguno: la acción es imprescriptible."
+  ],
+  "correct": 0,
+  "clave": "La transacción con error, dolo, violencia o falsedad de documentos es anulable (art. 1817, que remite al art. 1265), y la acción tiene un plazo de 4 años (art. 1301). La imprescriptibilidad es propia de la nulidad absoluta. Además, los vicios no se presumen: hay que probarlos cumplidamente.",
+  "pagina": 49,
+  "cita": "Plazo de la acción: 4 años (art. 1301). Los vicios no se presumen: hay que probarlos cumplidamente"
+ },
+ {
+  "id": "a-m3-3.6-02",
+  "apdo": "3.6",
+  "stem": "Amparo transigió con Bruno sobre la interpretación de una norma que ambos discutían. Después pretende anular la transacción alegando que se equivocó sobre el sentido de esa norma. ¿Prospera su pretensión?",
+  "options": [
+   "Sí, si el error es esencial, aunque sea inexcusable.",
+   "Sí, si el error es excusable, aunque no sea esencial.",
+   "Sí, porque cualquier error vicia el consentimiento conforme al art. 1265 CC.",
+   "No, porque en la transacción se excluye el error de derecho."
+  ],
+  "correct": 3,
+  "clave": "Se excluye el error de derecho (SSTS 12-2-1898 y 20-3-1951): la discrepancia sobre el derecho es precisamente lo que da lugar a transigir. Solo cabe el error de hecho sobre el elemento objetivo de la relación, y además ha de ser esencial y excusable.",
+  "pagina": 49,
+  "cita": "Se excluye el error de derecho (STS 12-2-1898 y 20-3-1951): precisamente la discrepancia sobre el derecho es lo que da lugar a transigir"
+ },
+ {
+  "id": "a-m3-3.6-03",
+  "apdo": "3.6",
+  "stem": "Clara transigió con Damián sobre un pleito ignorando que ya había recaído en él sentencia firme favorable a ella. ¿Qué puede hacer Clara?",
+  "options": [
+   "Pedir la resolución de la transacción por incumplimiento (art. 1124 CC).",
+   "Pedir la rescisión de la transacción (art. 1819 CC).",
+   "Nada, porque la transacción tiene autoridad de cosa juzgada.",
+   "Instar la nulidad absoluta por falta de objeto."
+  ],
+  "correct": 1,
+  "clave": "Art. 1819 CC (al que remite el art. 1291.5º): si estando decidido un pleito por sentencia firme se transige por ignorar su existencia alguna de las partes, esta puede pedir que se rescinda la transacción. Si la sentencia fuera revocable no cabría. La resolución procede ante el incumplimiento, y la nulidad absoluta ante objeto prohibido o causa ilícita.",
+  "pagina": 49,
+  "cita": "se celebrase transacción sobre él por ignorar la existencia de la sentencia firme alguna de las partes interesadas, podrá ésta pedir que se rescinda la transacción"
+ },
+ {
+  "id": "a-m3-3.6-04",
+  "apdo": "3.6",
+  "stem": "Tras transigir con Elena sobre la propiedad de un cuadro, Fermín encuentra unos documentos que refuerzan su postura y que nadie conocía; Elena actuó de buena fe. ¿Puede Fermín atacar la transacción?",
+  "options": [
+   "Sí, puede pedir su rescisión por la aparición de documentos nuevos.",
+   "Sí, puede anularla por error esencial sobre el objeto de la transacción.",
+   "No: el descubrimiento de nuevos documentos no es causa de anulación ni de rescisión si no ha habido mala fe.",
+   "No, salvo que interponga la acción en el plazo de un año desde el hallazgo."
+  ],
+  "correct": 2,
+  "clave": "Art. 1818 CC: el descubrimiento de nuevos documentos no es causa de anulación o rescisión de la transacción si no ha habido mala fe; si la hubiera, habría dolo. Al haber actuado Elena de buena fe, Fermín no puede atacarla por esa vía.",
+  "pagina": 49,
+  "cita": "el descubrimiento de nuevos documentos no es causa de anulación o rescisión de la transacción si no ha habido mala fe"
+ },
+ {
+  "id": "a-m4-4.1-01",
+  "apdo": "4.1",
+  "stem": "¿A quién se considera padre de la justicia restaurativa, por ser el primero en hacer un compendio integral del modelo?",
+  "options": [
+   "A Nils Christie, autor de «Conflicts as property».",
+   "A Howard Zehr.",
+   "A Tony Marshall, autor de la definición más aceptada.",
+   "A John Braithwaite, autor de la teoría de la vergüenza reintegrativa."
+  ],
+  "correct": 1,
+  "clave": "Se considera padre de la JR a Howard Zehr, primero en hacer un compendio integral del modelo. Christie aporta el fundamento teórico (Conflicts as property), Marshall la definición más aceptada y Braithwaite la teoría de la vergüenza reintegrativa.",
+  "pagina": 50,
+  "cita": "se considera padre de la JR a Howard Zehr, primero en hacer un compendio integral del modelo."
+ },
+ {
+  "id": "a-m4-4.1-02",
+  "apdo": "4.1",
+  "stem": "¿Dónde y cuándo se sitúa el primer caso del modelo moderno de justicia restaurativa, en el que un tribunal ordenó una sentencia restaurativa para dos jóvenes autores de actos vandálicos?",
+  "options": [
+   "En Gran Bretaña, con el Victim Offender Reparation, en 1977.",
+   "En Wagga Wagga (Australia), con la conferencia policial, en 1991.",
+   "En Budapest, en el Congreso Internacional de Criminología, en 1993.",
+   "En Kitchener (Ontario, Canadá), en 1974."
+  ],
+  "correct": 3,
+  "clave": "El modelo moderno nace en Norteamérica en los setenta: primer caso en Kitchener (Ontario), 1974, del que surge el primer VORP. Gran Bretaña (1977) es el primer programa europeo; Wagga Wagga (1991) es la conferencia policial; en Budapest (1993) se acuña oficialmente el concepto.",
+  "pagina": 50,
+  "cita": "Primer caso: 1974, Kitchener (Ontario, Canadá): un tribunal ordenó una sentencia de JR para dos jóvenes autores de actos vandálicos"
+ },
+ {
+  "id": "a-m4-4.1-03",
+  "apdo": "4.1",
+  "stem": "¿Cómo concibe el delito la justicia restaurativa, frente a la justicia retributiva?",
+  "options": [
+   "Como una violación de personas y relaciones, reconociendo a la víctima y atendiendo sus necesidades.",
+   "Como un atentado contra valores abstractos en el que la víctima es casi solo fuente de prueba.",
+   "Como un asunto privado entre las partes, ajeno al control de la Administración de Justicia.",
+   "Como una ofensa al Estado, titular del ius puniendi y único protagonista de la respuesta."
+  ],
+  "correct": 0,
+  "clave": "La JR ve el delito como violación de personas y relaciones y reconoce a la víctima. La concepción del delito como atentado contra valores abstractos («neutralización de la víctima») y el protagonismo exclusivo del Estado son propios de la justicia retributiva; la JR tampoco privatiza el conflicto: la Administración de Justicia controla la legalidad.",
+  "pagina": 51,
+  "cita": "El delito como violación de personas y relaciones; reconoce a la víctima y atiende sus necesidades"
+ },
+ {
+  "id": "a-m4-4.2-01",
+  "apdo": "4.2",
+  "stem": "Lucía, víctima de un robo, firmó el consentimiento para participar en un proceso restaurativo, pero tras dos sesiones quiere dejarlo. ¿Puede hacerlo?",
+  "options": [
+   "No, una vez firmado el consentimiento debe continuar hasta que el mediador cierre el proceso.",
+   "Sí, pero solo con autorización del juez que derivó el asunto a mediación.",
+   "Sí, en cualquier momento, sin que abandonar el proceso tenga consecuencias jurídicas restrictivas.",
+   "Sí, pero el abandono se valorará como falta de colaboración a efectos de la responsabilidad civil."
+  ],
+  "correct": 2,
+  "clave": "La voluntariedad es imprescindible para víctima e infractor: nadie puede ser obligado a iniciar o mantenerse en el proceso, el consentimiento es revocable en cualquier momento (art. 15.3 EVD) y abandonar no puede tener consecuencias jurídicas restrictivas. No hace falta autorización judicial.",
+  "pagina": 51,
+  "cita": "Nadie puede ser obligado a iniciar, mantenerse o adoptar acuerdos perjudiciales; el consentimiento es revocable en cualquier momento"
+ },
+ {
+  "id": "a-m4-4.2-02",
+  "apdo": "4.2",
+  "stem": "¿Por qué se afirma que la justicia restaurativa es un medio complementario, y no alternativo, al sistema judicial?",
+  "options": [
+   "Porque solo puede utilizarse una vez dictada sentencia firme, en fase de ejecución.",
+   "Porque la Ley 5/2012 la configura como un trámite previo obligatorio al proceso penal.",
+   "Porque el mediador actúa por delegación del juez y su propuesta vincula al tribunal.",
+   "Para no vulnerar el principio de legalidad ni el monopolio estatal del ius puniendi."
+  ],
+  "correct": 3,
+  "clave": "La JR es complementaria para no vulnerar el principio de legalidad (art. 25 CE) ni el monopolio estatal del ius puniendi: los tribunales controlan, validan y dan o no eficacia a lo acordado. No se limita a la ejecución, la Ley 5/2012 excluye la mediación penal y el mediador no decide.",
+  "pagina": 52,
+  "cita": "la JR es un medio complementario al sistema judicial, no alternativo, para no vulnerar el principio de legalidad (art. 25 CE)"
+ },
+ {
+  "id": "a-m4-4.2-03",
+  "apdo": "4.2",
+  "stem": "Entre los rasgos de la justicia restaurativa que recoge Ayllón, ¿qué alcance tiene la reparación?",
+  "options": [
+   "Es exclusivamente económica, para no invadir el ámbito de la pena.",
+   "Es integral: no solo civil o económica, también psicológica y personal.",
+   "Se limita a la responsabilidad civil derivada del delito, fijada por el juez.",
+   "Es simbólica, porque la reparación material queda reservada al proceso civil."
+  ],
+  "correct": 1,
+  "clave": "Para Ayllón la reparación es integral, no solo civil o económica, sino también psicológica y personal. Las demás opciones la reducen a una sola dimensión.",
+  "pagina": 52,
+  "cita": "reparación integral, no solo civil o económica (también psicológica y personal)"
+ },
+ {
+  "id": "a-m4-4.3-01",
+  "apdo": "4.3",
+  "stem": "¿Por qué resultan imposibles en España los círculos de sentencia, en los que comunidad, víctimas, ofensores, juez, fiscal y policía consensúan un plan de sentencia que el juez se compromete a imponer?",
+  "options": [
+   "Por el principio de oportunidad.",
+   "Por el principio de igualdad entre las partes.",
+   "Por el principio de imparcialidad judicial.",
+   "Por el principio de confidencialidad."
+  ],
+  "correct": 2,
+  "clave": "Los círculos de sentencia son imposibles en España por el principio de imparcialidad judicial. Otras herramientas (VOM, VORP, mediación comunitaria, unidad de reunión familiar) plantean problemas en adultos por el principio de legalidad.",
+  "pagina": 53,
+  "cita": "Los círculos de sentencia son imposibles en España por el principio de imparcialidad judicial."
+ },
+ {
+  "id": "a-m4-4.3-02",
+  "apdo": "4.3",
+  "stem": "Ramón y Elena, vecinos de rellano, tienen un conflicto que ha dado lugar a un delito leve y van a seguir viéndose a diario. ¿Qué programa prioriza la reconciliación y resulta especialmente útil en estos casos?",
+  "options": [
+   "El círculo de sentencia, con juez, fiscal y comunidad.",
+   "La conferencia policial, dirigida por agentes de policía.",
+   "El programa VOM (Mediación Víctima-Ofensor).",
+   "El programa VORP (Reconciliación Víctima-Delincuente)."
+  ],
+  "correct": 3,
+  "clave": "El VORP prioriza la reconciliación y es útil si las partes deben seguir relacionándose (vecinos, parientes). El VOM se orienta al diálogo, la sanación de la víctima y la responsabilidad del infractor más que a la reconciliación.",
+  "pagina": 52,
+  "cita": "VORP: prioriza la reconciliación, útil si deben seguir relacionándose (vecinos, parientes)"
+ },
+ {
+  "id": "a-m4-4.4-01",
+  "apdo": "4.4",
+  "stem": "Dejando aparte la prohibición de la LO 1/2004, ¿qué norma contiene la primera referencia a la mediación penal de adultos en España?",
+  "options": [
+   "La LO 1/2015, de reforma del Código Penal.",
+   "La Ley 5/2012, de mediación en asuntos civiles y mercantiles.",
+   "La LO 5/2000, reguladora de la responsabilidad penal de los menores.",
+   "La Ley de Enjuiciamiento Criminal, tras su reforma de 2015."
+  ],
+  "correct": 0,
+  "clave": "La LO 1/2015 de reforma del CP es la primera referencia: el art. 84.1.1ª CP permite condicionar la suspensión al cumplimiento del acuerdo de mediación. La Ley 5/2012 excluye la mediación penal, la LORPM se refiere a menores y la LECrim no regula el procedimiento.",
+  "pagina": 53,
+  "cita": "LO 1/2015, de reforma del Código Penal: primera referencia a la mediación penal de adultos"
+ },
+ {
+  "id": "a-m4-4.4-02",
+  "apdo": "4.4",
+  "stem": "La letrada Marta quiere saber qué norma regula el procedimiento de mediación penal para adultos en España. ¿Qué debe concluir?",
+  "options": [
+   "Que lo regula la Ley 5/2012, aplicable también a la mediación penal en los delitos leves.",
+   "Que lo regula la LECrim desde la reforma de 2015, que fija sus fases y plazos.",
+   "Que no hay una ley de mediación penal y solo existen referencias escuetas y dispersas.",
+   "Que lo regula íntegramente el Estatuto de la Víctima, que fija sus fases y plazos."
+  ],
+  "correct": 2,
+  "clave": "En adultos no hay ley de mediación penal: reina un clima de «alegalidad» con referencias escuetas y dispersas, y su implantación ha dependido de proyectos piloto. La Ley 5/2012 la excluye y ni la LECrim ni otra ley regulan el procedimiento; el EVD solo reconoce el acceso a la JR y sus requisitos.",
+  "pagina": 53,
+  "cita": "Adultos: no hay una ley de mediación penal; reina un clima de «alegalidad» o «limbo legal», con referencias escuetas y dispersas"
+ },
+ {
+  "id": "a-m4-4.4-03",
+  "apdo": "4.4",
+  "stem": "Según la crítica de Navarrete, ¿qué principio omite el art. 15 del Estatuto de la Víctima, a diferencia del art. 7 de la Ley de mediación civil y mercantil?",
+  "options": [
+   "El principio de confidencialidad.",
+   "El principio de igualdad entre las partes.",
+   "El principio de voluntariedad.",
+   "La revocabilidad del consentimiento."
+  ],
+  "correct": 1,
+  "clave": "Navarrete critica que el art. 15 EVD omite la igualdad entre las partes, que sí garantiza el art. 7 LMACM. La confidencialidad (art. 15.2), el consentimiento de ambas partes (art. 15.1) y su revocabilidad (art. 15.3) sí están en el art. 15.",
+  "pagina": 54,
+  "cita": "Críticas (Navarrete): el art. 15 omite el principio de igualdad entre las partes (que sí garantiza el art. 7"
+ },
+ {
+  "id": "a-m4-4.5-01",
+  "apdo": "4.5",
+  "stem": "Según Barona, ¿cuál es la naturaleza de la mediación penal?",
+  "options": [
+   "Es un proceso heterocompositivo en el que el mediador actúa supra partes.",
+   "Es una alternativa al proceso que excluye la intervención de los tribunales.",
+   "Es un proceso jurisdiccional especial, al amparo del art. 117.3 CE.",
+   "Es un procedimiento, no un proceso, porque no hay función jurisdiccional."
+  ],
+  "correct": 3,
+  "clave": "Para Barona es una modalidad autocompositiva e intraprocesal: el mediador actúa intra partes y no decide; es un procedimiento, no un proceso, porque no hay función jurisdiccional (art. 117.3 CE). No es alternativa sino «perfecto complemento integrador» controlado por los tribunales.",
+  "pagina": 54,
+  "cita": "Es un procedimiento, no un proceso (no hay función jurisdiccional, art. 117.3 CE)."
+ },
+ {
+  "id": "a-m4-4.5-02",
+  "apdo": "4.5",
+  "stem": "Según Barona, ¿cómo termina la mediación penal?",
+  "options": [
+   "Con el acta firmada por las partes, que tiene por sí sola fuerza ejecutiva.",
+   "Con una decisión judicial: auto de sobreseimiento o sentencia de conformidad.",
+   "Con una propuesta vinculante del mediador que el juez debe ejecutar.",
+   "Con un decreto del Fiscal que pone fin al proceso sin intervención judicial."
+  ],
+  "correct": 1,
+  "clave": "La mediación termina con una decisión judicial: auto de sobreseimiento (oportunidad reglada) o sentencia de conformidad. Los tribunales controlan sus resultados y les dan o no eficacia; el mediador no decide.",
+  "pagina": 54,
+  "cita": "Termina con una decisión judicial: auto de sobreseimiento (oportunidad reglada) o sentencia de conformidad."
+ },
+ {
+  "id": "a-m4-4.5-03",
+  "apdo": "4.5",
+  "stem": "Andrés aceptó participar en una mediación penal que se cerró sin acuerdo. En el juicio oral, la acusación pide que se valore como prueba de cargo que aceptara mediar. ¿Es posible?",
+  "options": [
+   "No: ni la apertura ni el cierre de la mediación pueden valorarse como prueba.",
+   "Sí, como indicio de intervención en los hechos, junto con otras pruebas.",
+   "Sí, porque participar exige reconocer los hechos esenciales (art. 15.1.a EVD).",
+   "No, salvo que el acusado reconociera expresamente los hechos en las sesiones."
+  ],
+  "correct": 0,
+  "clave": "Para proteger la presunción de inocencia, ni la apertura ni el cierre de la mediación pueden valorarse como prueba y el juez no conoce su contenido (salvo los acuerdos) hasta el juicio oral; además rige la confidencialidad. Que participar implique un reconocimiento implícito es precisamente el riesgo que se quiere evitar.",
+  "pagina": 55,
+  "cita": "ni la apertura ni el cierre de la mediación pueden valorarse como prueba"
+ },
+ {
+  "id": "a-m4-4.6-01",
+  "apdo": "4.6",
+  "stem": "La víctima, Rosa, no quiere coincidir físicamente con el infractor, de modo que el mediador se reúne por separado con cada uno y transmite sus mensajes. ¿Qué clase de mediación es?",
+  "options": [
+   "Mediación preprocesal.",
+   "Mediación indirecta.",
+   "Mediación postsententiam.",
+   "Mediación directa, precedida de entrevistas individuales."
+  ],
+  "correct": 1,
+  "clave": "Por el tipo de negociación, la mediación indirecta es sucesiva, sin coincidencia física, y el mediador es el vehículo de transmisión de la información. La directa es face to face (aunque vaya precedida de entrevistas individuales); preprocesal y postsententiam son clases por el momento procesal.",
+  "pagina": 55,
+  "cita": "indirecta (sucesiva, sin coincidencia física; el mediador es el vehículo de transmisión de la información)"
+ },
+ {
+  "id": "a-m4-4.6-02",
+  "apdo": "4.6",
+  "stem": "¿En qué casos cabe la mediación penal preprocesal?",
+  "options": [
+   "En cualquier delito, siempre que la víctima lo pida antes de presentar la denuncia.",
+   "Solo en los delitos leves, por remisión expresa a la Ley 5/2012.",
+   "Excepcionalmente, donde rige el principio de disponibilidad (delitos privados).",
+   "En la mayoría de los casos: es la modalidad más común y la «vía complementaria perfecta»."
+  ],
+  "correct": 2,
+  "clave": "La mediación preprocesal es excepcional: solo donde rige el principio de disponibilidad, como en los delitos privados. La más común y «vía complementaria perfecta» es la intraprocesal. La Ley 5/2012 excluye la mediación penal.",
+  "pagina": 55,
+  "cita": "preprocesal (excepcional; solo donde rige el principio de disponibilidad, como los delitos privados)"
+ },
+ {
+  "id": "a-m4-4.6-03",
+  "apdo": "4.6",
+  "stem": "¿Quién puede derivar un asunto a mediación penal?",
+  "options": [
+   "Solo el juez, mediante auto, una vez incoado el procedimiento penal.",
+   "Solo el Ministerio Fiscal, en aplicación del principio de oportunidad reglada.",
+   "Solo la víctima, a través de la Oficina de Asistencia a las Víctimas del Delito.",
+   "Las partes o los operadores jurídicos, e incluso la policía."
+  ],
+  "correct": 3,
+  "clave": "La derivación puede hacerse por iniciativa de las partes o de los operadores jurídicos (juez, fiscal, LAJ), e incluso por las Fuerzas y Cuerpos de Seguridad. No está reservada a un solo sujeto.",
+  "pagina": 55,
+  "cita": "Derivación: por iniciativa de las partes o de los operadores jurídicos (juez, fiscal, LAJ), e incluso por las Fuerzas y Cuerpos de Seguridad"
+ },
+ {
+  "id": "a-m4-4.6-04",
+  "apdo": "4.6",
+  "stem": "En las fases del procedimiento de mediación penal que describe Barona, ¿en cuál se informa a las partes y se firma el documento de consentimiento?",
+  "options": [
+   "En la fase de aproximación o contacto.",
+   "En la fase de encuentro o acogida.",
+   "En la fase de acuerdo o negociación.",
+   "En la fase de ejecución."
+  ],
+  "correct": 0,
+  "clave": "En la fase 1 (aproximación o contacto) el equipo contacta con las partes, les informa y se firma el documento de consentimiento, con entrevistas individuales. En el encuentro o acogida hay entrevistas conjuntas o separadas; en el acuerdo se firma el documento con lo pactado; en la ejecución se cumple.",
+  "pagina": 55,
+  "cita": "El equipo contacta con las partes, les informa y se firma el documento de consentimiento (voluntariedad)."
+ },
+ {
+  "id": "a-m4-4.6-05",
+  "apdo": "4.6",
+  "stem": "La mediación dirigida por el mediador Héctor fracasa porque el infractor decide retirarse. ¿Qué debe remitir Héctor al juzgado?",
+  "options": [
+   "Un informe detallado con las causas del fracaso, para que el juez las valore.",
+   "Un informe breve, firmado solo por él, sin explicar por qué fracasó ni quién lo impidió.",
+   "El acta de las sesiones, firmada por ambas partes, con lo manifestado en ellas.",
+   "Nada: al no haber acuerdo, no comunica ninguna información al juzgado."
+  ],
+  "correct": 1,
+  "clave": "Si no hay acuerdo, el mediador informa al juez o fiscal respetando la confidencialidad: remite un informe breve, firmado solo por él, sin explicar por qué fracasó ni quién lo impidió. El acta firmada por las partes es la de reparación, cuando hay acuerdo.",
+  "pagina": 56,
+  "cita": "Si no hay acuerdo, el mediador remite un informe breve, firmado solo por él, sin explicar por qué fracasó ni quién lo impidió."
+ },
+ {
+  "id": "a-m4-4.6-06",
+  "apdo": "4.6",
+  "stem": "A Iván se le suspendió la ejecución de la pena de prisión condicionada al cumplimiento del acuerdo de mediación, pero deja de cumplirlo. ¿Qué consecuencia puede tener?",
+  "options": [
+   "Ninguna, porque el acuerdo de mediación carece de eficacia en el proceso penal.",
+   "La imposición de una nueva pena por desobediencia, en todo caso.",
+   "Que se pueda revocar la suspensión de la pena.",
+   "Que se anule la sentencia y se repita el juicio oral."
+  ],
+  "correct": 2,
+  "clave": "El incumplimiento del acuerdo tiene distinto efecto según el momento: en instrucción o enjuiciamiento no se aplica la atenuante; en ejecución se puede revocar la suspensión (arts. 80 y 84.1 CP).",
+  "pagina": 56,
+  "cita": "Incumplimiento: en instrucción o enjuiciamiento, no se aplica la atenuante; en ejecución, se puede revocar la suspensión."
+ },
+ {
+  "id": "a-m4-4.6-07",
+  "apdo": "4.6",
+  "stem": "En las experiencias de mediación penal del CGPJ, ¿qué formas de reparación fueron mayoritarias?",
+  "options": [
+   "Las simbólicas (cartas, disculpas, tratamientos, trabajos), en torno al 90 %.",
+   "Las materiales mediante indemnización, en torno al 90 %.",
+   "Las materiales de devolución de la cosa, en torno al 60 %.",
+   "Las mixtas, que combinan siempre indemnización y disculpa, en torno al 75 %."
+  ],
+  "correct": 0,
+  "clave": "La reparación simbólica (hacer o no hacer sin entregar dinero, art. 112 CP: carta, disculpas, desintoxicación, trabajos en beneficio de la comunidad) es mayoritaria: el 90 % en las experiencias del CGPJ. La forma la acuerdan libremente las partes.",
+  "pagina": 56,
+  "cita": "comunidad; son mayoritarias: el 90 % en las experiencias del CGPJ). La forma de reparación la acuerdan libremente las partes"
+ },
+ {
+  "id": "a-m4-4.6-08",
+  "apdo": "4.6",
+  "stem": "La defensa de Tomás propone como testigo a la mediadora que intervino en la mediación penal, para que declare sobre lo que dijo la víctima en las sesiones. ¿Qué debe resolverse?",
+  "options": [
+   "Que puede declarar, porque la confidencialidad solo vincula a las partes de la mediación.",
+   "Que puede declarar si ambas partes lo autorizan expresamente en el acto del juicio oral.",
+   "Que puede declarar sobre lo dicho, pero como perito y no como testigo.",
+   "Que solo cabe llamarla para aclarar si el acusado está dispuesto a compensar a la víctima."
+  ],
+  "correct": 3,
+  "clave": "Por la confidencialidad y el secreto profesional (art. 15.2 EVD), el mediador no puede ser propuesto como testigo; solo puede ser llamado para aclarar la disponibilidad del acusado a compensar a la víctima. La confidencialidad alcanza también a mediadores y profesionales.",
+  "pagina": 57,
+  "cita": "no puede ser propuesto como testigo; solo puede ser llamado para aclarar la disponibilidad del acusado a compensar a la víctima."
+ },
+ {
+  "id": "a-m4-4.6-09",
+  "apdo": "4.6",
+  "stem": "¿Cuál de los siguientes es un efecto que puede tener la mediación penal en fase de ejecución?",
+  "options": [
+   "El sobreseimiento por oportunidad reglada.",
+   "La anulación de la sentencia condenatoria firme.",
+   "Los informes favorables al indulto.",
+   "La sentencia de conformidad."
+  ],
+  "correct": 2,
+  "clave": "En ejecución, la mediación puede dar lugar a la suspensión de la pena condicionada al acuerdo (arts. 80 y 84.1 CP), a informes favorables al indulto (art. 4.4 CP), a la progresión de grado, la exclusión del periodo de seguridad o el adelanto de la libertad condicional. El sobreseimiento y la conformidad son efectos en instrucción y enjuiciamiento.",
+  "pagina": 56,
+  "cita": "Ejecución: suspensión de la pena condicionada al cumplimiento del acuerdo (arts. 80 y 84.1 CP); informes favorables al indulto (art. 4.4 CP)"
+ },
+ {
+  "id": "a-m4-4.7-01",
+  "apdo": "4.7",
+  "stem": "¿En qué precepto introdujo la LO 1/2004 la prohibición expresa de la mediación en violencia de género («en todos estos casos está vedada la mediación»)?",
+  "options": [
+   "En el art. 15.1.e) del Estatuto de la Víctima.",
+   "En el art. 87 ter.5 de la LOPJ.",
+   "En el art. 57.2 del Código Penal.",
+   "En el art. 84.1 del Código Penal."
+  ],
+  "correct": 1,
+  "clave": "El art. 44.5 LO 1/2004 introdujo el art. 87 ter.5 LOPJ, que veda la mediación. El art. 15.1.e) EVD solo la mantiene implícitamente (que la mediación no esté prohibida para el delito); el art. 57.2 CP regula la pena accesoria de prohibición de aproximación y el 84.1 CP la suspensión.",
+  "pagina": 58,
+  "cita": "su art. 44.5 introdujo el art. 87 ter.5 LOPJ: «en todos estos casos está vedada la mediación»"
+ },
+ {
+  "id": "a-m4-4.7-02",
+  "apdo": "4.7",
+  "stem": "¿Qué establece el Convenio de Estambul (Consejo de Europa, 2011, art. 48.1) en relación con la violencia contra la mujer?",
+  "options": [
+   "Recomienda prohibir la mediación en todos los casos de violencia contra la mujer.",
+   "Pide reforzar la «absoluta prohibición» de la mediación.",
+   "Obliga a prohibir los modos alternativos obligatorios de resolución.",
+   "Obliga a ofrecer la mediación a la víctima antes de la apertura del juicio."
+  ],
+  "correct": 2,
+  "clave": "El Convenio de Estambul (art. 48.1) obliga a prohibir los modos alternativos obligatorios de resolución. La recomendación de prohibir la mediación en todos los casos es del Manual de legislación de Naciones Unidas (2010); la «absoluta prohibición», del Pacto de Estado de 2017.",
+  "pagina": 58,
+  "cita": "el Convenio de Estambul (Consejo de Europa, 2011, art. 48.1) obliga a prohibir los modos alternativos obligatorios de resolución"
+ },
+ {
+  "id": "a-m4-4.7-03",
+  "apdo": "4.7",
+  "stem": "Según las críticas que recoge Álvarez Suárez, ¿alcanza la prohibición de mediar en violencia de género a la jurisdicción de menores?",
+  "options": [
+   "Sí, porque la prohibición es categórica y rige en todas las jurisdicciones penales.",
+   "Sí, salvo que la víctima de la violencia sea también menor de edad.",
+   "No, porque la LORPM excluye la violencia de género de su ámbito de aplicación.",
+   "No: la LORPM permite la conciliación en violencia de género cometida por un menor."
+  ],
+  "correct": 3,
+  "clave": "Entre las incoherencias de la prohibición está que no afecta a la jurisdicción de menores: la LORPM sí permite la conciliación en violencia de género cometida por un menor. La prohibición es categórica en su ámbito (competencias del Juzgado de Violencia sobre la Mujer), pero no se extiende a menores.",
+  "pagina": 58,
+  "cita": "no afecta a la jurisdicción de menores (la LORPM sí permite conciliación en violencia de género cometida por un menor)."
+ },
+ {
+  "id": "a-m4-4.7-04",
+  "apdo": "4.7",
+  "stem": "Sergio, reincidente en delitos de hurto, quiere acceder a un programa de mediación penal. Según Barona, ¿cuál es la situación de los reincidentes?",
+  "options": [
+   "Tienen el acceso restringido, no prohibido, para evitar que sea un mero medio de rebaja de pena.",
+   "Tienen la mediación prohibida por ley, igual que ocurre en los delitos de violencia de género.",
+   "Acceden en las mismas condiciones que cualquier otro infractor, sin restricción alguna.",
+   "Solo pueden acceder en fase de ejecución, nunca antes de la celebración del juicio oral."
+  ],
+  "correct": 0,
+  "clave": "Los reincidentes están entre los casos menos favorables: su acceso está restringido, no prohibido, para que la mediación no sea un mero instrumento de rebaja de pena. Solo la violencia de género está prohibida.",
+  "pagina": 58,
+  "cita": "reincidentes (acceso restringido, no prohibido, para que no sea un mero instrumento de rebaja de pena)"
+ },
+ {
+  "id": "a-m4-4.8-01",
+  "apdo": "4.8",
+  "stem": "Según Ríos Martín y Etxebarria, ¿de qué depende la viabilidad de los encuentros restaurativos en delitos de terrorismo?",
+  "options": [
+   "De la gravedad del delito: solo caben en delitos sin resultado de muerte.",
+   "De que el condenado haya cumplido una parte sustancial de la condena.",
+   "De la capacidad de las personas, no de la gravedad del delito.",
+   "De la concesión previa de beneficios penitenciarios al condenado."
+  ],
+  "correct": 2,
+  "clave": "La viabilidad de los encuentros no depende de la gravedad del delito sino de la capacidad de las personas. Exigen el cese definitivo e incondicional de la violencia y deben ser sinceros, individualizados y sin finalidades latentes (no se vinculan a beneficios penitenciarios).",
+  "pagina": 59,
+  "cita": "Su viabilidad no depende de la gravedad del delito sino de la capacidad de las personas."
+ },
+ {
+  "id": "a-m4-4.8-02",
+  "apdo": "4.8",
+  "stem": "En la preparación del victimario para los encuentros de la vía Nanclares, además del abandono emocional y formal del grupo criminal, ¿cuál es el otro hito obligado?",
+  "options": [
+   "Pedir perdón públicamente a la víctima en un acto institucional.",
+   "Indemnizar íntegramente a la víctima antes del primer encuentro.",
+   "Obtener el perdón de la víctima como condición del encuentro.",
+   "Devolver a la víctima la cualidad humana que le negó al «cosificarla»."
+  ],
+  "correct": 3,
+  "clave": "Los dos hitos obligados de la responsabilización del victimario son devolver a la víctima la cualidad humana que le negó al «cosificarla» y abandonar emocional y formalmente el grupo. El perdón no puede condicionarse ni buscarse como objetivo.",
+  "pagina": 59,
+  "cita": "devolver a la víctima la cualidad humana que le negó al «cosificarla» y el abandono emocional y formal del grupo criminal"
+ },
+ {
+  "id": "a-m4-4.8-03",
+  "apdo": "4.8",
+  "stem": "En la experiencia de encuentros restaurativos con condenados por terrorismo, ¿qué caracteriza a la reconciliación frente al perdón?",
+  "options": [
+   "Es el punto ideal de término, con una dimensión horizontal y dialógica.",
+   "Es un acto de pura gratuidad, vertical y asimétrico.",
+   "Equivale al olvido del daño sufrido por la víctima.",
+   "Es un objetivo obligatorio que el mediador debe verificar."
+  ],
+  "correct": 0,
+  "clave": "La reconciliación es el punto ideal de término: dimensión horizontal y dialógica, basada en la «reciprocidad democrática»; en terrorismo no basta el perdón. El perdón es el acto de pura gratuidad, vertical y asimétrico; no equivale al olvido ni puede condicionarse.",
+  "pagina": 60,
+  "cita": "es el punto ideal de término: dimensión horizontal y dialógica, basada en la «reciprocidad democrática»."
+ },
+ {
+  "id": "a-m4-4.9-01",
+  "apdo": "4.9",
+  "stem": "Álex, de 16 años, ha cometido un delito grave y se ha conciliado con la víctima. ¿Puede el Ministerio Fiscal desistir de la continuación del expediente conforme al art. 19 LORPM?",
+  "options": [
+   "Sí, porque la conciliación permite el desistimiento sea cual sea la gravedad del hecho.",
+   "No, porque el desistimiento solo cabe cuando el hecho sea delito menos grave o leve.",
+   "Sí, siempre que el Juez de Menores lo apruebe por tratarse de un delito grave.",
+   "No, porque en instrucción solo cabe la actividad educativa, no la conciliación."
+  ],
+  "correct": 1,
+  "clave": "El art. 19 LORPM permite al Fiscal desistir por conciliación, reparación o actividad educativa solo cuando el hecho sea delito menos grave o falta (delito leve), atendiendo en especial a la falta de violencia o intimidación graves. La aprobación del Juez se exige si la víctima es menor o incapaz, no para delitos graves.",
+  "pagina": 60,
+  "cita": "Solo cuando el hecho sea delito menos grave o falta (delito leve)."
+ },
+ {
+  "id": "a-m4-4.9-02",
+  "apdo": "4.9",
+  "stem": "Un menor infractor se ha conciliado con la víctima, que tiene 13 años, y el Fiscal se plantea desistir de la continuación del expediente. ¿Qué requisito adicional exige el art. 19.6 LORPM?",
+  "options": [
+   "El informe favorable de la entidad pública de protección de menores.",
+   "Ninguno, porque la conciliación con víctimas menores no está permitida.",
+   "La conformidad del Fiscal jefe de la sección de menores.",
+   "La aprobación del Juez de Menores."
+  ],
+  "correct": 3,
+  "clave": "Si la víctima es menor o incapaz, el desistimiento por conciliación requiere la aprobación del Juez de Menores (art. 19.6 LORPM). La conciliación no está excluida por ser menor la víctima.",
+  "pagina": 60,
+  "cita": "si la víctima es menor o incapaz, se requiere la aprobación del Juez de Menores (art. 19.6)."
+ },
+ {
+  "id": "a-m4-4.9-03",
+  "apdo": "4.9",
+  "stem": "Conforme al art. 51.2 LORPM, ¿qué efecto puede tener la conciliación del menor con la víctima en fase de ejecución?",
+  "options": [
+   "El archivo del expediente.",
+   "Dejar sin efecto la medida impuesta.",
+   "La reducción de la medida a la mitad de su duración.",
+   "Ninguno, porque la conciliación solo cabe en instrucción."
+  ],
+  "correct": 1,
+  "clave": "En ejecución, la conciliación del menor con la víctima podrá dejar sin efecto la medida impuesta (art. 51.2 LORPM). El archivo del expediente es el efecto en instrucción (art. 19).",
+  "pagina": 60,
+  "cita": "Art. 51.2 (fase de ejecución): la conciliación del menor con la víctima podrá dejar sin efecto la medida impuesta."
+ },
+ {
+  "id": "a-m4-4.9-04",
+  "apdo": "4.9",
+  "stem": "Pablo, de 15 años, reconoce ante la víctima el daño causado y se disculpa, y ella acepta las disculpas, sin que se pacte ninguna otra acción. ¿Qué nivel de composición de la LORPM se ha producido?",
+  "options": [
+   "La reparación.",
+   "La actividad educativa.",
+   "La conciliación.",
+   "La mediación comunitaria."
+  ],
+  "correct": 2,
+  "clave": "Hay conciliación cuando el menor reconoce el daño y se disculpa, y la víctima acepta. La reparación exige acciones en beneficio de la víctima o la comunidad efectivamente realizadas; la actividad educativa es el tercer nivel.",
+  "pagina": 60,
+  "cita": "conciliación (el menor reconoce el daño y se disculpa, y la víctima acepta)"
+ },
+ {
+  "id": "a-m4-4.9-05",
+  "apdo": "4.9",
+  "stem": "¿Cómo se organiza la mediación penal con menores en Andalucía?",
+  "options": [
+   "Con un modelo mixto: Equipos Externos contratados junto a los Equipos Técnicos de las Fiscalías.",
+   "La desarrolla en exclusiva el Equipo Técnico, con acento en el aprendizaje y la responsabilización del infractor.",
+   "Con Equipos Técnicos divididos, con el acento puesto en la atención y reparación a la víctima.",
+   "La desarrollan directamente los Fiscales de Menores de cada provincia, sin equipos de apoyo."
+  ],
+  "correct": 0,
+  "clave": "Andalucía sigue un modelo «mixto»: Equipos Externos contratados (entidades privadas sin ánimo de lucro) junto a los Equipos Técnicos de las Fiscalías. El Equipo Técnico centrado en el aprendizaje es el modelo vasco; los Equipos Técnicos divididos, el catalán.",
+  "pagina": 60,
+  "cita": "en Andalucía, Equipos Externos contratados (entidades privadas sin ánimo de lucro) junto a los Equipos Técnicos de las Fiscalías: modelo «mixto»"
+ },
+ {
+  "id": "a-m4-4.10-01",
+  "apdo": "4.10",
+  "stem": "¿Qué resultados se recogen de la experiencia de mediación en el centro penitenciario Madrid III desde 2005?",
+  "options": [
+   "100 mediaciones, 60 de ellas con resultado positivo y sin nuevas infracciones.",
+   "45 mediaciones, todas ellas con resultado positivo.",
+   "60 mediaciones, 30 de ellas con resultado positivo y sin nuevas infracciones.",
+   "60 mediaciones, 45 de ellas con resultado positivo y sin nuevas infracciones."
+  ],
+  "correct": 3,
+  "clave": "En Madrid III, desde 2005, hubo 60 mediaciones, 45 con resultado positivo y sin nuevas infracciones de los participantes.",
+  "pagina": 61,
+  "cita": "Experiencia en el centro penitenciario Madrid III desde 2005: 60 mediaciones, 45 con resultado positivo y sin nuevas infracciones de los participantes."
+ },
+ {
+  "id": "a-m4-4.10-02",
+  "apdo": "4.10",
+  "stem": "En el modelo de mediación penitenciaria de Ríos Martín, ¿cómo se desarrollan las sesiones de la fase de encuentro dialogado o negociación?",
+  "options": [
+   "En sesiones individuales semanales, sin que los internos lleguen a encontrarse.",
+   "En sesiones conjuntas espaciadas al menos tres días; no siempre se cierra con acuerdo.",
+   "En una única sesión conjunta, que debe terminar necesariamente con un acuerdo firmado.",
+   "En sesiones conjuntas diarias, presididas por el subdirector de régimen del centro."
+  ],
+  "correct": 1,
+  "clave": "La tercera fase (encuentro dialogado o negociación) consiste en sesiones conjuntas espaciadas al menos tres días, y no toda mediación tiene que cerrarse con acuerdo. El subdirector de régimen puede derivar el caso en la fase de acogida, pero no preside las sesiones.",
+  "pagina": 62,
+  "cita": "sesiones conjuntas espaciadas al menos tres días; no toda mediación tiene que cerrarse con acuerdo"
+ },
+ {
+  "id": "a-m4-4.10-03",
+  "apdo": "4.10",
+  "stem": "Raúl, interno en un centro penitenciario, participa con éxito en una mediación con la víctima de su delito. ¿Qué relevancia puede tener para su libertad condicional?",
+  "options": [
+   "Le da derecho a la libertad condicional de forma automática, sin necesidad de más requisitos.",
+   "Ninguna, porque la mediación penitenciaria solo tiene efectos en el régimen disciplinario.",
+   "Se valora positivamente como participación en programas de reparación a las víctimas.",
+   "Reduce a la mitad el tiempo de condena que se exige para poder acceder a ella."
+  ],
+  "correct": 2,
+  "clave": "Entre los beneficios para los internos está la valoración positiva para la libertad condicional por la «participación efectiva y favorable en programas de reparación a las víctimas» (art. 91.2 CP). No es automática ni reduce por sí misma el tiempo exigido.",
+  "pagina": 61,
+  "cita": "valoración positiva para la libertad condicional («participación efectiva y favorable en programas de reparación a las víctimas», art. 91.2 CP)"
+ }
+]

@@ -10,9 +10,12 @@ const CHUNKS = {
   civil: [['m1-2', ['1', '2']], ['m3-4', ['3', '4']], ['m5-6', ['5', '6']], ['m7-8', ['7', '8']]],
   procesal: [['b1', ['1']], ['b3a', ['3'], ['3.1', '3.2', '3.3', '3.4', '3.5', '3.6', '3.7']], ['b3b', ['3'], ['3.8', '3.9', '3.10', '3.11', '3.12', '3.13']], ['b2-5', ['2', '5']]],
   mercantil: [['t1a', ['1'], ['1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '1.7', '1.8']], ['t1b', ['1'], ['1.9', '1.10', '1.11', '1.12', '1.13', '1.14']], ['t2', ['2']], ['t3a', ['3'], ['3.1', '3.2', '3.3', '3.4', '3.5']], ['t3b', ['3'], ['3.6', '3.7', '3.8', '3.9']], ['t4a', ['4'], ['4.1', '4.2', '4.3']], ['t4b', ['4'], ['4.4', '4.5', '4.6', '4.7']], ['t5', ['5']], ['t6', ['6']]],
+  masc: [['m1', ['1']], ['m2', ['2']], ['m3', ['3']], ['m4', ['4']]],
+  deon: [['b1a', ['1', '2', '3']], ['b1b', ['4', '5', '6', 'I']], ['b2a', ['7', '8']], ['b2b', ['9', '10']], ['b2c', ['11', '12']], ['b3a', ['13', '14', '15']], ['b3b', ['16', '17']]],
 };
-const FILES = { civil: 'raw/ap-civil.txt', procesal: 'raw/ap-proc.txt', mercantil: 'raw/ap-merc.txt' };
-const TARGET = { civil: 100, procesal: 100, mercantil: 200 };
+const FILES = { civil: 'raw/ap-civil.txt', procesal: 'raw/ap-proc.txt', mercantil: 'raw/ap-merc.txt', masc: 'raw/ap-masc.txt', deon: 'raw/ap-deon.txt' };
+const TARGET = { civil: 100, procesal: 100, mercantil: 200, masc: 150, deon: 200 };
+const MIN = { deon: 1 }; // Deontología tiene 93 apartados: con 2 por apartado no quedaría margen para lo que más cae.
 
 const summary = [];
 const only = process.argv.slice(2);
@@ -22,15 +25,16 @@ for (const subj of Object.values(SUBJECTS).filter((x) => CHUNKS[x.id] && (!only.
   const allApdos = subj.topics.flatMap((t) => t.apdos.map(([id, title, page]) => ({ id, title, page, topic: t.id })));
   const freq = Object.fromEntries(allApdos.map((a) => [a.id, 0]));
   for (const q of data.questions) if (q.k === 'r' && q.a) freq[q.a] += q.src.length;
-  // Reparto: mínimo 2 por apartado y el resto en proporción a lo que cae.
+  // Reparto: mínimo 2 por apartado (o MIN) y el resto en proporción a lo que cae.
   const totalFreq = Object.values(freq).reduce((a, b) => a + b, 0);
-  const spare = TARGET[subj.id] - allApdos.length * 2;
-  const quota = Object.fromEntries(allApdos.map((a) => [a.id, 2 + Math.round((freq[a.id] / totalFreq) * spare)]));
+  const min = MIN[subj.id] ?? 2;
+  const spare = TARGET[subj.id] - allApdos.length * min;
+  const quota = Object.fromEntries(allApdos.map((a) => [a.id, min + Math.round((freq[a.id] / totalFreq) * spare)]));
 
   for (const [name, topics, only] of CHUNKS[subj.id]) {
     const apdos = allApdos.filter((a) => topics.includes(a.topic) && (!only || only.includes(a.id)));
     // Páginas de cada apartado: desde la suya hasta donde empieza el siguiente (incluida, por si la comparten).
-    const annex = pages.findIndex((p, i) => i > 4 && (/^Anexo · Las preguntas de examen/m.test(p.slice(0, 200)) || /^ANEXO\nLas \d+ preguntas de examen/.test(p.slice(0, 200))));
+    const annex = pages.findIndex((p, i) => i > 4 && (/^Anexo · Las preguntas de examen/m.test(p.slice(0, 200)) || /^ANEXO\nLas \d+ preguntas de examen/.test(p.slice(0, 200)) || /^A N E X O\nLas preguntas de examen/.test(p.slice(0, 200))));
     const wanted = new Set();
     for (const ap of apdos) {
       const after = allApdos[allApdos.indexOf(ap) + 1];

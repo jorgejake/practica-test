@@ -1,0 +1,407 @@
+[
+ {
+  "id": "d-b3a-13.1-01",
+  "apdo": "13.1",
+  "stem": "En un expediente disciplinario, el procurador Tomás sostiene que las normas del Código Deontológico aprobadas por el Consejo General son meras recomendaciones éticas y que su incumplimiento no puede fundar una sanción. ¿Tiene razón?",
+  "options": [
+   "No: según la STC 219/1989, son obligaciones de necesario cumplimiento basadas en potestades públicas delegadas.",
+   "Sí: solo la infracción de la LEC o del EGP, aprobados por norma estatal, puede fundar una sanción disciplinaria.",
+   "Sí: son orientaciones morales cuya infracción solo genera responsabilidad civil frente al cliente perjudicado.",
+   "No, pero solo si el Código Deontológico ha sido incorporado además a los estatutos del Colegio en que está colegiado."
+  ],
+  "correct": 0,
+  "clave": "STC 219/1989: las normas deontológicas aprobadas por los Colegios o sus Consejos no son simples orientaciones morales, sino obligaciones de necesario cumplimiento basadas en potestades públicas delegadas por la ley; su transgresión es el presupuesto de la potestad disciplinaria. No se limitan a la LEC o al EGP ni necesitan incorporarse a los estatutos colegiales.",
+  "pagina": 86,
+  "cita": "las normas deontológicas aprobadas por los Colegios o sus Consejos no son simples orientaciones morales, sino obligaciones de necesario cumplimiento"
+ },
+ {
+  "id": "d-b3a-13.1-02",
+  "apdo": "13.1",
+  "stem": "El procurador Mateo, recién colegiado, es expedientado por una conducta contraria al Código Deontológico y alega que desconocía esa norma. Además, su cliente le reprocha haber perdido el pleito pese a que Mateo actuó con toda diligencia. Señale la respuesta correcta según el Código Deontológico de los Procuradores:",
+  "options": [
+   "Puede alegar su desconocimiento si acredita buena fe, y su obligación es de medios, no de resultado.",
+   "No puede alegar su desconocimiento como excusa, y su obligación es de resultado, no de medios.",
+   "No puede alegar su desconocimiento como excusa, y su obligación es de medios, no de resultado.",
+   "Puede alegar su desconocimiento por ser recién colegiado, y su obligación es de resultado, no de medios."
+  ],
+  "correct": 2,
+  "clave": "Art. 3 CDP: el procurador no puede alegar en ningún caso su ignorancia de la normativa como excusa. Art. 4 CDP y art. 26.2 LEC: su obligación es de medios y no de resultado, por lo que perder el pleito pese a actuar diligentemente no le hace responsable.",
+  "pagina": 87,
+  "cita": "el procurador no puede alegar en ningún caso su ignorancia de la normativa como excusa. Su obligación es de medios y no de resultado"
+ },
+ {
+  "id": "d-b3a-13.2-01",
+  "apdo": "13.2",
+  "stem": "La procuradora Nerea, incorporada como ejerciente al Colegio de Procuradores de Burgos, recibe el encargo de representar a un cliente en un pleito que se sigue en Cádiz. ¿Qué necesita para poder actuar allí?",
+  "options": [
+   "Incorporarse también al Colegio de Procuradores de Cádiz como ejerciente antes de personarse.",
+   "Comunicar su actuación al Colegio de Cádiz y abonar la cuota de habilitación que este tenga fijada.",
+   "Actuar a través de un procurador de Cádiz, porque solo puede ejercer en el ámbito de su Colegio.",
+   "Nada más: con su incorporación a cualquier Colegio de España puede ejercer en todo el territorio nacional."
+  ],
+  "correct": 3,
+  "clave": "La Ley 25/2009 suprimió la territorialidad: el procurador puede ejercer en todo el territorio nacional con su incorporación a cualquier Colegio de Procuradores de España. No necesita una segunda colegiación, habilitación ni un procurador local.",
+  "pagina": 88,
+  "cita": "el procurador puede ejercer en todo el territorio nacional con su incorporación a cualquier Colegio de Procuradores de España"
+ },
+ {
+  "id": "d-b3a-13.3-01",
+  "apdo": "13.3",
+  "stem": "Andrés, graduado social en ejercicio, se incorpora como ejerciente al Colegio de Procuradores de Zaragoza sin dejar de ejercer como graduado social. ¿Es correcta su situación?",
+  "options": [
+   "Sí, porque la incompatibilidad de la Procura solo alcanza al ejercicio simultáneo de la Abogacía.",
+   "Sí, siempre que no represente como procurador a los clientes que asesore como graduado social.",
+   "No, porque el EGP declara incompatible la Procura con la profesión de graduado social.",
+   "No, salvo que ejerza ambas profesiones a través de una sociedad profesional multidisciplinar."
+  ],
+  "correct": 2,
+  "clave": "Además de la Abogacía, el EGP declara incompatibles con la Procura otras profesiones: gestor administrativo, graduado social y agente de negocios. No basta con separar clientes ni lo salva una sociedad profesional.",
+  "pagina": 88,
+  "cita": "Otras profesiones: gestor administrativo, graduado social y agente de negocios (EGP)."
+ },
+ {
+  "id": "d-b3a-13.3-02",
+  "apdo": "13.3",
+  "stem": "La procuradora Sonia, ejerciente, acepta un puesto de trabajo remunerado como administrativa en la secretaría del Colegio de Abogados de su ciudad. ¿Es compatible con el ejercicio de la Procura?",
+  "options": [
+   "Sí, porque la incompatibilidad solo alcanza al empleo remunerado en el propio Colegio de Procuradores.",
+   "No, porque el empleo remunerado en colegios profesionales, de Procuradores o de Abogados, es incompatible.",
+   "Sí, porque no ejerce la Abogacía, única profesión jurídica incompatible con la Procura.",
+   "No, salvo que obtenga la autorización previa de la Junta de Gobierno de su Colegio de Procuradores."
+  ],
+  "correct": 1,
+  "clave": "Entre las incompatibilidades de la Procura figura el empleo remunerado en colegios profesionales, tanto de Procuradores como de Abogados. No se limita al propio Colegio ni a la Abogacía, y no se prevé autorización que la levante.",
+  "pagina": 89,
+  "cita": "Empleo remunerado en colegios profesionales, de Procuradores o de Abogados."
+ },
+ {
+  "id": "d-b3a-13.3-03",
+  "apdo": "13.3",
+  "stem": "En una sociedad profesional de abogados y procuradores constituida al amparo de la disposición adicional octava de la Ley 2/2007, el socio Rubén, abogado, propone asumir también la representación procesal de los clientes que defiende para abaratar costes. ¿Es posible?",
+  "options": [
+   "Sí, porque la DA 8.ª permite el ejercicio simultáneo de ambas profesiones dentro de la sociedad.",
+   "Sí, siempre que los estatutos sociales lo prevean y el cliente lo consienta por escrito.",
+   "Sí, siempre que la sociedad esté inscrita en los registros de ambos Colegios profesionales.",
+   "No: se mantiene la incompatibilidad del ejercicio simultáneo de ambas profesiones por una misma persona."
+  ],
+  "correct": 3,
+  "clave": "La Ley 15/2021 (DA 8.ª Ley 2/2007) admite sociedades que presten servicios integrales de defensa y representación, pero mantiene la incompatibilidad del ejercicio simultáneo de ambas profesiones por una misma persona (LOPJ y LEC): cada socio sigue ejerciendo solo su profesión. Los estatutos deben garantizar la autonomía e independencia de quien defienda o represente, no permitir que una persona haga ambas cosas.",
+  "pagina": 89,
+  "cita": "manteniendo la incompatibilidad del ejercicio simultáneo de ambas profesiones por una misma persona (LOPJ y LEC)"
+ },
+ {
+  "id": "d-b3a-14.1-01",
+  "apdo": "14.1",
+  "stem": "A petición de un compañero, el procurador Hugo recoge en el juzgado un emplazamiento dirigido a un cliente de aquel, en un procedimiento en el que Hugo no está personado y sin poder ni hoja de encargo. Por su retraso en hacerlo llegar se causa un perjuicio. ¿Responde Hugo del encargo?",
+  "options": [
+   "No, porque sin poder ni hoja de encargo no existe mandato alguno entre Hugo y ese cliente.",
+   "Solo si el compañero le entregó una autorización escrita y firmada para recoger el emplazamiento.",
+   "Sí: hay aceptación tácita del mandato y, salvo renuncia expresa, responde del encargo.",
+   "No, porque los emplazamientos solo pueden recogerlos los funcionarios del Cuerpo de Auxilio Judicial."
+  ],
+  "correct": 2,
+  "clave": "Recoger un emplazamiento, citación o requerimiento por cuenta de otro procurador es un supuesto de aceptación tácita del mandato: salvo renuncia expresa, hay consentimiento implícito y se responde del encargo, aunque no haya poder ni hoja de encargo ni se exija autorización escrita.",
+  "pagina": 90,
+  "cita": "Salvo renuncia expresa, hay consentimiento implícito y se responde del encargo."
+ },
+ {
+  "id": "d-b3a-14.2-01",
+  "apdo": "14.2",
+  "stem": "El procurador Íñigo, que tiene un poder general para pleitos, acude a la audiencia previa y, siguiendo indicaciones verbales de su cliente, quiere allanarse a la demanda. ¿Puede hacerlo?",
+  "options": [
+   "Sí, porque el poder general comprende los actos procesales comprendidos de ordinario en el procedimiento.",
+   "No: para allanarse necesita poder especial (art. 25.2 LEC), que el art. 414.2 LEC exige en la audiencia previa.",
+   "Sí, si el abogado director del asunto presta su conformidad expresa en el propio acto de la audiencia.",
+   "No, porque el allanamiento solo puede hacerlo personalmente la parte, nunca su procurador."
+  ],
+  "correct": 1,
+  "clave": "El poder especial es necesario cuando la ley exige consentimiento expreso para disponer del objeto del proceso: renunciar, transigir, desistir, allanarse, someterse a arbitraje… (art. 25.2 LEC; art. 414.2 LEC en la audiencia previa). El poder general no basta ni lo suple la conformidad del abogado, y el procurador sí puede allanarse con poder especial.",
+  "pagina": 91,
+  "cita": "Poder especial: necesario cuando la ley exige consentimiento expreso para disponer del objeto del proceso: renunciar, transigir, desistir, allanarse"
+ },
+ {
+  "id": "d-b3a-14.3-01",
+  "apdo": "14.3",
+  "stem": "La procuradora Alba, designada de oficio para un beneficiario de justicia gratuita, pide practicar ella misma un acto de comunicación. La parte contraria sostiene que, sin mandato ni poder especial del representado, no puede hacerlo. Tras la LO 1/2025, ¿quién tiene razón?",
+  "options": [
+   "Alba: los procuradores del beneficiario pueden realizar válidamente todos los actos comprendidos de ordinario en la tramitación.",
+   "La contraria: el procurador de oficio solo puede practicar actos de comunicación si el beneficiario le otorga poder especial para ello.",
+   "La contraria: los actos de comunicación de un beneficiario corresponden siempre al Cuerpo de Auxilio Judicial.",
+   "Alba, pero solo si el Colegio de Procuradores autoriza expresamente esa concreta actuación."
+  ],
+  "correct": 0,
+  "clave": "Art. 25.1 LEC (redacción LO 1/2025): los procuradores de un beneficiario de justicia gratuita pueden realizar válidamente todos los actos procesales comprendidos, de ordinario, en la tramitación, lo que resuelve las dudas sobre actos de comunicación o lanzamientos. No necesitan poder especial ni autorización colegial específica.",
+  "pagina": 92,
+  "cita": "los procuradores de un beneficiario de justicia gratuita pueden realizar válidamente todos los actos procesales comprendidos, de ordinario, en la tramitación"
+ },
+ {
+  "id": "d-b3a-14.3-02",
+  "apdo": "14.3",
+  "stem": "El procurador Bruno, designado de oficio, percibió en su día la retribución del turno con cargo a fondos públicos. Al final del pleito, la contraria es condenada en costas y estas se le abonan a él conforme al art. 394.3 LEC. ¿Qué debe hacer con lo que cobró del turno?",
+  "options": [
+   "Nada: lo cobrado del turno de oficio y las costas son compatibles y acumulables.",
+   "Entregar las costas a su representado, pues los fondos públicos ya retribuyeron su trabajo.",
+   "Ingresar las costas en el Colegio de Procuradores, que las aplicará a compensar el gasto público del turno de oficio.",
+   "Devolver las cantidades que hubiera percibido con cargo a fondos públicos, como prevé el art. 394.3 LEC."
+  ],
+  "correct": 3,
+  "clave": "Art. 394.3 LEC (LO 1/2025): las costas a favor del beneficiario se abonan a los profesionales designados, que estarán obligados a devolver las cantidades eventualmente percibidas con cargo a fondos públicos; la oficina judicial lo comunica a los Colegios. No se acumulan, no van al cliente ni las cobra el Colegio.",
+  "pagina": 92,
+  "cita": "que estarán obligadas a devolver las cantidades eventualmente percibidas con cargo a fondos públicos"
+ },
+ {
+  "id": "d-b3a-14.4-01",
+  "apdo": "14.4",
+  "stem": "La procuradora Olga comunica por burofax a su poderdante que renuncia a la representación y acredita en autos esa notificación fehaciente. Según el art. 6 CDP, ¿cuándo se la tiene por apartada de la representación?",
+  "options": [
+   "En el mismo momento en que presenta en autos el escrito de renuncia.",
+   "Transcurridos 10 días desde la notificación fehaciente al poderdante.",
+   "Transcurridos 20 días desde que el tribunal la tiene por renunciada.",
+   "Solo cuando el poderdante designe un nuevo procurador que se persone en autos."
+  ],
+  "correct": 1,
+  "clave": "A diferencia del abogado, el procurador sigue en la representación hasta que conste en autos la notificación fehaciente; transcurridos 10 días desde esa notificación se le tiene por apartado (art. 6 CDP). Hasta entonces debe evitar perjuicios de imposible o difícil reparación (art. 22 CDP).",
+  "pagina": 93,
+  "cita": "Transcurridos 10 días desde esa notificación, se le tiene por apartado (art. 6 CDP)"
+ },
+ {
+  "id": "d-b3a-14.4-02",
+  "apdo": "14.4",
+  "stem": "Durante un juicio ordinario fallece Ernesto, poderdante del procurador Gonzalo, que aporta el certificado de defunción. ¿Qué ocurre a continuación?",
+  "options": [
+   "El LAJ suspende el procedimiento y Gonzalo debe pedir que continúe con los herederos o la herencia yacente, con poder de estos.",
+   "Gonzalo continúa con el mismo poder en nombre de la herencia hasta que concluya la instancia.",
+   "El proceso se archiva por extinción del mandato (art. 1732 CC), salvo que los herederos interpongan una nueva demanda en su nombre.",
+   "El tribunal requiere a los herederos para que designen nuevo procurador en el plazo de 10 días, sin suspender el procedimiento entretanto."
+  ],
+  "correct": 0,
+  "clave": "Fallecido el poderdante se extingue el mandato (art. 1732 CC) y se aplica el art. 16 LEC: el LAJ suspende el procedimiento y el procurador debe pedir que continúe con los herederos o la herencia yacente, aportando el poder de estos. El plazo de 10 días para designar otro procurador es para el fallecimiento del procurador.",
+  "pagina": 92,
+  "cita": "el LAJ suspende el procedimiento y el procurador debe pedir que continúe con los herederos o la herencia yacente"
+ },
+ {
+  "id": "d-b3a-14.4-03",
+  "apdo": "14.4",
+  "stem": "La procuradora Carmen representa a Metales del Norte, S.L. Durante el pleito, la junta general sustituye al administrador único que otorgó el poder. ¿Qué efecto tiene ese cambio sobre la representación de Carmen?",
+  "options": [
+   "Extingue el poder, y Carmen debe aportar uno nuevo otorgado por el nuevo administrador.",
+   "Suspende el procedimiento hasta que el nuevo administrador ratifique el poder otorgado.",
+   "No extingue el poder, salvo que los nuevos representantes lo revoquen.",
+   "Extingue el poder solo si el nuevo administrador no lo ratifica en el plazo de 10 días."
+  ],
+  "correct": 2,
+  "clave": "Art. 30.2 LEC: los cambios en el representante legal de una persona jurídica, masa patrimonial o ente sin personalidad no extinguen el poder, salvo revocación por los nuevos representantes. No hace falta ratificación ni nuevo poder.",
+  "pagina": 93,
+  "cita": "los cambios en el representante legal de una persona jurídica, masa patrimonial o ente sin personalidad no extinguen el poder, salvo revocación por los nuevos representantes"
+ },
+ {
+  "id": "d-b3a-14.4-04",
+  "apdo": "14.4",
+  "stem": "Luis revoca por escritura notarial el poder de su procurador Ángel y la presenta en el juzgado, sin acompañar apoderamiento alguno a favor de otro procurador, siendo preceptiva su intervención. ¿Surte efecto la revocación en el proceso?",
+  "options": [
+   "Sí, desde que la escritura de revocación consta en autos, con independencia de otro apoderamiento.",
+   "Sí, pero solo una vez transcurridos 10 días desde su presentación en el juzgado.",
+   "No, porque el poder para pleitos es irrevocable mientras no termine la instancia.",
+   "No, porque no surte efecto si no se acompaña el nuevo apoderamiento a favor de otro procurador."
+  ],
+  "correct": 3,
+  "clave": "Art. 30 LEC: la revocación expresa por escritura notarial no surte efecto en el proceso si no se acompaña el nuevo apoderamiento a favor de otro procurador (cuando es preceptivo). El poder no es irrevocable; simplemente la revocación sola no basta.",
+  "pagina": 92,
+  "cita": "Expresa: escritura notarial, que no surte efecto en el proceso si no se acompaña el nuevo apoderamiento a favor de otro procurador"
+ },
+ {
+  "id": "d-b3a-14.5-01",
+  "apdo": "14.5",
+  "stem": "La procuradora Rocío pacta con un cliente unos honorarios inferiores a los que resultarían del arancel. Un compañero la denuncia ante el Colegio alegando que el arancel fija cantidades mínimas. ¿Es correcta la actuación de Rocío?",
+  "options": [
+   "No, porque el RD 434/2024 fija unos derechos arancelarios mínimos de obligado cumplimiento.",
+   "Sí: se prohíben los derechos arancelarios mínimos y se puede pactar por debajo del arancel.",
+   "Sí, pero solo en las funciones privadas, como la mediación o la conciliación, que quedan fuera del arancel.",
+   "No, salvo que el cliente sea beneficiario de justicia gratuita o una persona física."
+  ],
+  "correct": 1,
+  "clave": "RD 434/2024 (avalado por la STS 312/2026): rige la libertad de pactos y los aranceles operan como máximos. Se prohíben los derechos arancelarios mínimos (art. 1 RD) y se puede pactar por debajo, también en las actuaciones procesales sujetas a arancel.",
+  "pagina": 94,
+  "cita": "Se prohíben los derechos arancelarios mínimos (art. 1 RD) y se puede pactar por debajo."
+ },
+ {
+  "id": "d-b3a-15.1-01",
+  "apdo": "15.1",
+  "stem": "El procurador Diego representa al demandante en un juicio ordinario que lleva tiempo paralizado. Para cumplir el art. 35 CDP debe impedir la caducidad de la instancia. ¿Qué plazos de inactividad la producen?",
+  "options": [
+   "Un año en primera instancia, igual que en segunda instancia.",
+   "Dos años en primera instancia, igual que en segunda instancia.",
+   "Un año en primera instancia; en segunda instancia, dos años.",
+   "Dos años en primera instancia; en segunda instancia, un año."
+  ],
+  "correct": 3,
+  "clave": "Art. 35 CDP: el procurador debe contribuir a la diligente tramitación e impedir la caducidad de la instancia (arts. 237 y ss. LEC): dos años sin actividad en primera instancia y uno en segunda instancia o pendiente de recurso extraordinario por infracción procesal o casación.",
+  "pagina": 96,
+  "cita": "dos años sin actividad en primera instancia, uno en segunda instancia o pendiente de recurso extraordinario por infracción procesal o casación"
+ },
+ {
+  "id": "d-b3a-15.1-02",
+  "apdo": "15.1",
+  "stem": "El procurador Félix interpone un recurso sin acreditar el poder de su representado, aunque el apoderamiento existe. El tribunal inadmite el recurso directamente, sin ofrecer ningún trámite. ¿Es conforme con la doctrina constitucional recogida en los apuntes?",
+  "options": [
+   "Sí, porque la acreditación del poder es un requisito insubsanable para poder acceder a cualquier recurso.",
+   "Sí, porque el control del acceso al recurso es externo y no obliga a ofrecer subsanación.",
+   "No, porque la falta de acreditación es subsanable y debe ofrecerse la subsanación antes de impedir el acceso.",
+   "No, pero solo porque se trata del acceso a la jurisdicción, que exige un control intenso."
+  ],
+  "correct": 2,
+  "clave": "La falta de acreditación del poder es subsanable (principio pro actione, art. 24 CE; STC 217/2005): debe darse la posibilidad de subsanar antes de impedir el acceso al proceso o al recurso. Distinto es la carencia absoluta de apoderamiento. Interponer un recurso es acceso al recurso, no a la jurisdicción, pero la subsanación se exige igualmente.",
+  "pagina": 96,
+  "cita": "debe darse la posibilidad de subsanar antes de impedir el acceso al proceso o al recurso"
+ },
+ {
+  "id": "d-b3a-15.2-01",
+  "apdo": "15.2",
+  "stem": "La procuradora Marta sufre una intervención quirúrgica urgente y lo acredita ante su Colegio de Procuradores. ¿Qué puede hacer el Colegio con las notificaciones dirigidas a ella?",
+  "options": [
+   "Suspender su reenvío por fuerza mayor durante un máximo de tres días hábiles.",
+   "Suspender su reenvío hasta el alta médica, cualquiera que sea su duración.",
+   "Nada: las notificaciones se tienen por hechas desde su recepción en la plataforma.",
+   "Suspender su reenvío durante un máximo de diez días hábiles, sin designar sustituto."
+  ],
+  "correct": 0,
+  "clave": "Art. 151.2 LEC (RDL 6/2023): no se tiene por hecha la notificación si el Colegio suspende el reenvío por fuerza mayor (enfermedad grave, intervención quirúrgica, defunción de un familiar) durante un máximo de tres días hábiles, designando un sustituto; después reenvía las notificaciones de forma escalonada.",
+  "pagina": 97,
+  "cita": "suspensión del reenvío por el Colegio por fuerza mayor durante un máximo de tres días hábiles (art. 151.2 LEC)"
+ },
+ {
+  "id": "d-b3a-15.2-02",
+  "apdo": "15.2",
+  "stem": "El procurador Sergio presenta un escrito sin haber dado traslado de copia a los procuradores personados. Advertida la omisión, pide que se le permita subsanarla. ¿Es posible?",
+  "options": [
+   "Sí, porque el art. 231 LEC permite subsanar cualquier omisión en el traslado de copias.",
+   "No: se puede subsanar el traslado defectuoso o incompleto, pero no el no realizado.",
+   "Sí, siempre que haga el traslado en papel dentro de los dos días siguientes.",
+   "No, porque ningún defecto en el traslado de copias es subsanable, ni siquiera el incompleto."
+  ],
+  "correct": 1,
+  "clave": "Arts. 276 y 277 LEC y art. 26.2.4.º LEC: el traslado de copias es simultáneo y telemático; no hacerlo puede causar la inadmisión del escrito. Se puede subsanar el traslado defectuoso (incompleto), pero no el no realizado, porque el art. 231 LEC solo cubre actos defectuosos.",
+  "pagina": 97,
+  "cita": "se puede subsanar el traslado defectuoso (incompleto), pero no el no realizado (el art. 231 LEC solo cubre actos defectuosos)"
+ },
+ {
+  "id": "d-b3a-15.2-03",
+  "apdo": "15.2",
+  "stem": "Según la STS 78/2005, de 18 de febrero, ¿en qué consiste la función del procurador respecto de las resoluciones judiciales que recibe?",
+  "options": [
+   "En recibirlas y transmitirlas diligentemente al abogado, como un servicio de mensajería cualificado y sin más análisis.",
+   "En recibirlas y transmitirlas; su análisis jurídico corresponde en exclusiva al abogado.",
+   "En recibirlas, transmitirlas y analizarlas lo suficiente para captar los perjuicios de una omisión y advertir de ello.",
+   "En analizarlas y decidir por sí mismo la estrategia procesal que deba seguirse en cada caso concreto del cliente."
+  ],
+  "correct": 2,
+  "clave": "STS 78/2005: el procurador no es un mero servicio de mensajería; su función comporta no solo la recepción y diligente transmisión de las resoluciones al abogado, sino también un análisis suficiente para captar los perjuicios que una omisión puede causar al cliente y advertirle. No decide la estrategia, que es del abogado.",
+  "pagina": 97,
+  "cita": "recepción y diligente transmisión de las resoluciones judiciales al abogado sino también un análisis de tales resoluciones suficiente al menos como para captar los perjuicios"
+ },
+ {
+  "id": "d-b3a-15.3-01",
+  "apdo": "15.3",
+  "stem": "La procuradora Noelia prepara cuatro demandas de reclamación de cantidad. Según los apuntes, ¿en cuál de ellas es obligatoria la tasa judicial (modelo 696)?",
+  "options": [
+   "La de una sociedad limitada que reclama 3.500 €.",
+   "La de una persona física que reclama 8.000 €.",
+   "La de una sociedad limitada que reclama 1.800 €.",
+   "La de una persona física que reclama 1.500 €."
+  ],
+  "correct": 0,
+  "clave": "Tasas (Ley 10/2012; modelo 696): obligatorias cuando demanda una persona jurídica y la reclamación supera 2.000 €. No las paga la persona física, ni la persona jurídica por debajo de esa cuantía. Sin fondos, el procurador está exento de pagarlas.",
+  "pagina": 98,
+  "cita": "obligatorias cuando demanda una persona jurídica y la reclamación supera 2.000 €"
+ },
+ {
+  "id": "d-b3a-15.3-02",
+  "apdo": "15.3",
+  "stem": "El procurador Víctor interpone un recurso de apelación para un cliente que no es beneficiario de justicia gratuita. ¿Qué depósito para recurrir debe constituirse?",
+  "options": [
+   "25 €, el mismo que para el recurso de reposición.",
+   "50 €, el fijado para la apelación y la casación.",
+   "50 € solo si la cuantía supera 2.000 €; si no, está exento.",
+   "Ninguno: tras el RDL 6/2023 solo se exige en casación."
+  ],
+  "correct": 1,
+  "clave": "DA 15.ª.7 LOPJ: 25 € para reposición y revisión, 50 € para apelación o casación; acreditación en dos días. Solo están exentos los beneficiarios de justicia gratuita. El RDL 6/2023 cambió ante quién se interpone la apelación, no el depósito.",
+  "pagina": 98,
+  "cita": "Depósitos para recurrir (DA 15.ª.7 LOPJ): 25 € para reposición y revisión, 50 € para apelación o casación"
+ },
+ {
+  "id": "d-b3a-15.3-03",
+  "apdo": "15.3",
+  "stem": "El día del juicio, el procurador Íker no comparece sin justificación, aunque sí acuden la demandada y su abogada. El juzgado se plantea tenerla por no comparecida. Según la STS (Pleno) 402/2016, ¿qué procede?",
+  "options": [
+   "Celebrar el juicio con la demandada asistida por su abogada, sin perjuicio de la responsabilidad en que incurra Íker.",
+   "Tenerla por no comparecida, porque el art. 432 LEC exige la asistencia de procurador y letrado.",
+   "Suspender el juicio y requerir a la demandada para que designe nuevo procurador en 10 días.",
+   "Celebrar el juicio, sin que la inasistencia genere responsabilidad alguna para Íker, al estar presente la abogada de la demandada."
+  ],
+  "correct": 0,
+  "clave": "STS (Pleno, Sala 1.ª) 402/2016: aunque el art. 432 LEC exige procurador y letrado, la inasistencia injustificada del procurador no priva al litigante presente y asistido de abogado de su defensa, pero puede generar responsabilidad estatutaria, contractual y disciplinaria judicial (art. 553.3.º LOPJ).",
+  "pagina": 98,
+  "cita": "la inasistencia injustificada del procurador puede generar responsabilidad estatutaria, contractual y disciplinaria judicial"
+ },
+ {
+  "id": "d-b3a-15.4-01",
+  "apdo": "15.4",
+  "stem": "El procurador Joaquín acude a practicar una citación en el domicilio del demandado y no hay nadie en la vivienda. Entrega la cédula en sobre cerrado a la vecina de enfrente, mayor de edad, advirtiéndole de su obligación de hacerla llegar al destinatario. ¿Es correcta su actuación?",
+  "options": [
+   "Sí, porque la entregó en sobre cerrado a una persona mayor de 14 años con la advertencia legal.",
+   "Sí, siempre que haga constar en la diligencia la identidad de la vecina y su relación de vecindad con el destinatario.",
+   "No, porque la cédula solo puede entregarse al propio destinatario en persona, nunca a terceros.",
+   "No: cabe entregarla a un empleado, familiar o conviviente mayor de 14 años o al conserje, pero nunca a un vecino."
+  ],
+  "correct": 3,
+  "clave": "Art. 161 LEC: si el destinatario no está en su domicilio, puede entregarse en sobre cerrado a un empleado, familiar o conviviente mayor de 14 años o al conserje, con las advertencias legales; nunca a un vecino. Si no hay nadie, hay que averiguar si vive allí y, en su caso, acudir a la averiguación de domicilio (art. 156 LEC).",
+  "pagina": 100,
+  "cita": "puede entregarse en sobre cerrado a un empleado, familiar o conviviente mayor de 14 años o al conserje"
+ },
+ {
+  "id": "d-b3a-15.4-02",
+  "apdo": "15.4",
+  "stem": "La procuradora Irene tiene encomendado un requerimiento que no puede practicar porque el domicilio facilitado no existe. ¿Qué debe hacer?",
+  "options": [
+   "Comunicarlo al tribunal en un máximo de 3 días (arts. 26.2.6.º y 151 LEC).",
+   "Comunicarlo al tribunal en un máximo de 10 días, junto con el nuevo domicilio del destinatario.",
+   "Comunicarlo solo a su poderdante, que decidirá si pide la averiguación de domicilio.",
+   "Publicarlo directamente por edictos en el TEJU, sin necesidad de comunicarlo al tribunal."
+  ],
+  "correct": 0,
+  "clave": "Si el procurador no puede cumplir un acto de comunicación o de ejecución, debe comunicarlo al tribunal (art. 26.2.6.º LEC) en un máximo de 3 días (art. 151 LEC). Los edictos en el TEJU son el último recurso, tras la averiguación de domicilio (art. 156 LEC).",
+  "pagina": 100,
+  "cita": "Si no puede cumplir un acto de comunicación o ejecución, debe comunicarlo al tribunal (art. 26.2.6.º LEC) en un máximo de 3 días (art. 151 LEC)."
+ },
+ {
+  "id": "d-b3a-15.5-01",
+  "apdo": "15.5",
+  "stem": "El procurador Alberto, con delegación expresa del tribunal, ha practicado unas actividades materiales de ejecución y presenta el escrito que acredita su cumplimiento sin firma de abogado. ¿Es correcto?",
+  "options": [
+   "No, porque todo escrito presentado en fase de ejecución requiere firma de letrado.",
+   "Sí, y no tiene que informar de nada a la dirección letrada, al tratarse de una función pública.",
+   "No, salvo que el LAJ le haya dispensado expresamente de la firma de letrado.",
+   "Sí: la firma de letrado no es preceptiva, aunque debe informar de su presentación a la dirección letrada."
+  ],
+  "correct": 3,
+  "clave": "Art. 31.2.3.º LEC: no es preceptiva la firma de letrado en los escritos que acrediten el cumplimiento de las actividades materiales de ejecución delegadas, pero el procurador debe informar de su presentación a la dirección letrada. No hace falta dispensa del LAJ.",
+  "pagina": 101,
+  "cita": "no es preceptiva la firma de letrado en los escritos que acrediten el cumplimiento de las actividades materiales de ejecución delegadas"
+ },
+ {
+  "id": "d-b3a-15.5-02",
+  "apdo": "15.5",
+  "stem": "La procuradora Eva quiere asumir las actividades materiales de ejecución en el proceso de su cliente. ¿Qué requisitos exige el art. 23 LEC?",
+  "options": [
+   "El consentimiento informado de la parte ejecutada y la autorización expresa del letrado de la Administración de Justicia.",
+   "La conformidad del abogado director del procedimiento y la comunicación previa al Colegio de Procuradores.",
+   "El consentimiento informado de su representado y la autorización expresa del tribunal, que debe solicitarse.",
+   "La autorización expresa del tribunal, que la concede de oficio sin necesidad de solicitud."
+  ],
+  "correct": 2,
+  "clave": "Art. 23 LEC: hacen falta el consentimiento informado del representado y la autorización expresa del tribunal (juez, jueza o tribunal, no el LAJ), que debe solicitarse. No depende de la parte contraria ni del abogado (art. 26.2.10.º LEC).",
+  "pagina": 101,
+  "cita": "Requisitos (art. 23 LEC): consentimiento informado del representado y autorización expresa del tribunal, que debe solicitarse."
+ }
+]

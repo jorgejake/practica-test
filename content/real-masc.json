@@ -1,0 +1,2792 @@
+[
+ {
+  "n": 1,
+  "code": "F24-A",
+  "date": "Febrero 2024",
+  "model": "Primera semana · Tipo A",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Los principios que presiden la mediación son:",
+    "options": [
+     "La voluntariedad y la confidencialidad.",
+     "Además de la voluntariedad y la confidencialidad, la imparcialidad y la neutralidad también son principios fundamentales.",
+     "En la mediación no están definidos unos principios fundamentales.",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 1,
+    "clave": "Voluntariedad y confidencialidad y, además, imparcialidad y neutralidad.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "La Directiva 2008/52/UE ¿Qué establece?",
+    "options": [
+     "La calidad y la solvente formación del profesional que debe conducirla y el carácter ejecutivo de los acuerdos resultantes",
+     "La confidencialidad y el efecto de la mediación sobre los plazos de caducidad y prescripción.",
+     "Se define como una “legislación marco”. Aunque se predica para litigios transfronterizos, ya que dispone que “nada debe impedir que los Estados miembros apliquen dichas disposiciones también a procedimientos de carácter nacional”.",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 3,
+    "clave": "Todas: calidad y formación del mediador y ejecutividad de los acuerdos; confidencialidad y efecto sobre caducidad y prescripción; «legislación marco» aplicable también a litigios nacionales.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "En el año 2020 se ha aprobado una Ley de Mediación Familiar Estatal.",
+    "options": [
+     "Es una Ley de mediación civil y familiar.",
+     "Se aprobó en el año 2019.",
+     "No es cierto el enunciado, hoy en día no se ha aprobado una Ley de Mediación Familiar Estatal.",
+     "Es cierto el enunciado."
+    ],
+    "correct": 2,
+    "clave": "Falso: no existe una ley estatal de mediación familiar.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "En el proceso de mediación las sesiones individuales tienen cuatro características:",
+    "options": [
+     "No es cierto, tienen 10 características.",
+     "Es cierto y son las siguientes: Cada parte se encuentra más tranquila, al no tener que soportar a la “parte contraria”, y en general se muestra más flexible y el - la participante se siente más libre y es más fácil llegar a cuáles son sus necesidades.",
+     "Además de b) La persona mediadora corre más riesgo de perder la imparcialidad, porque únicamente se encuentra en presencia de una de las partes",
+     "Además de b) y c), la persona mediadora puede instar a cada parte a que asuma su parte de responsabilidad, al no encontrarse la otra parte presente."
+    ],
+    "correct": 3,
+    "clave": "Son ciertas las cuatro: la opción que suma las de b) y c) (no son 10).",
+    "apdo": "M1·3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿La imparcialidad es un rasgo común a la mayoría de los mecanismos de resolución de conflictos en que un tercero interviene?",
+    "options": [
+     "No",
+     "Sí",
+     "Sí, e implica que el mediador no tiene que apoyar el interés o los puntos de vista de ninguna de las partes en conflicto, ni actuar en perjuicio de sus posiciones.",
+     "No, para garantizar la imparcialidad, se regula el conflicto de intereses."
+    ],
+    "correct": 2,
+    "clave": "Sí, e implica que el mediador no apoya el interés de ninguna parte ni actúa en perjuicio de sus posiciones (la opción más completa).",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En cuanto a su forma, se puede afirmar de la transacción que:",
+    "options": [
+     "Rige siempre la libertad de forma.",
+     "Exige para su existencia, en todo caso, su constancia escrita, no siendo posibles las transacciones orales.",
+     "Se trata de un contrato para cuya existencia se requiere su elevación a documento público.",
+     "Todo dependerá de la situación o relación jurídica previa discutida, pues si las partes transigen sobre derechos recogidos en un contrato formal ad substantiam la transacción requerirá esa misma forma."
+    ],
+    "correct": 3,
+    "clave": "Depende de la relación previa: si se transige sobre derechos de un contrato formal ad substantiam, requiere esa misma forma.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "La transacción logra que, mediante recíprocas concesiones, las partes superen una controversia jurídica previa que:",
+    "options": [
+     "Nace de un contrato anterior que les vinculaba (p. ej., una compraventa).",
+     "Surge una relación jurídica extracontractual que les vinculaba (p. ej., un accidente de tráfico).",
+     "Se deriva de una situación fáctica regulada por el Derecho con repercusiones jurídicas (p. ej., los límites de sus fincas).",
+     "Todas las anteriores son válidas."
+    ],
+    "correct": 3,
+    "clave": "Todas: un contrato anterior, una relación extracontractual o una situación fáctica regulada por el Derecho.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "La transacción será nula radicalmente cuando:",
+    "options": [
+     "Se ha transigido acerca de alimentos futuros.",
+     "Una de las partes que la ha consentido lo haya hecho por error.",
+     "Se ha transigido acerca del régimen económico matrimonial.",
+     "La a) y la c) son correctas."
+    ],
+    "correct": 0,
+    "clave": "Cuando se ha transigido sobre alimentos futuros (el régimen económico matrimonial es transigible y el error solo da anulabilidad).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "La transacción es:",
+    "options": [
+     "Un contrato unilateral.",
+     "Un contrato bilateral sinalagmático, en cuanto exige la equivalencia de contraprestaciones con el fin de superar el pleito presente o futuro.",
+     "Un contrato bilateral, al conllevar concesiones o sacrificios mutuos para los intervinientes con el fin de superar el litigio, pero no necesariamente sinalagmático.",
+     "Dependiendo de las situaciones controvertidas previas podrá tratarse, en unos casos, de un contrato unilateral, aunque en su mayoría se identifica con un contrato bilateral."
+    ],
+    "correct": 2,
+    "clave": "Contrato bilateral, por las concesiones mutuas, pero no necesariamente sinalagmático.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Para la mayor parte de la doctrina la causa de la transacción consiste en:",
+    "options": [
+     "La voluntad de las partes de superar la controversia previa o res litigiosa.",
+     "La voluntad de las partes de superar la res dubia presente en la situación o relación jurídica precedente.",
+     "Las recíprocas concesiones de las partes.",
+     "Ninguna de las respuestas son válidas."
+    ],
+    "correct": 0,
+    "clave": "La voluntad de las partes de superar la controversia previa o res litigiosa.",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Puede apreciarse la mediación penal como una circunstancia atenuante de la pena por reparación del daño?",
+    "options": [
+     "Sí, la atenuante de reparación del daño puede aplicarse como atenuante simple o muy cualificada.",
+     "No, porque el Código Penal únicamente prevé que el acuerdo de mediación pueda dar lugar a la suspensión de la ejecución de la pena.",
+     "Sí, pero únicamente cuando el delito cometido fuera leve o menos grave.",
+     "No, porque el catálogo de circunstancias atenuantes del Código Penal no incluye expresamente el proceso de mediación y, por ende, su consideración sería contraria al principio de legalidad."
+    ],
+    "correct": 0,
+    "clave": "Sí, como atenuante simple o muy cualificada.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La mediación penal está expresamente prohibida en materia de violencia de género, ¿puede salvarse dicha prohibición?",
+    "options": [
+     "Sí, porque la violencia de género se circunscribe al ámbito privado y, por tanto, el mero consentimiento de las partes permite que el conflicto pueda solucionarse satisfactoriamente a través de la mediación penal.",
+     "Sí, porque el Estatuto de la Víctima promueve el acceso de aquellas a los servicios de justicia restaurativa sin excluir los delitos cometidos en el ámbito de la violencia de género.",
+     "No, porque la prohibición legal es categórica y no se establece ninguna previsión de excepción a la misma.",
+     "No, pero la prohibición solo es aplicable a los delitos de entidad grave y menos grave, por lo que los de naturaleza leve sí pueden dar lugar al proceso de mediación penal."
+    ],
+    "correct": 2,
+    "clave": "No: la prohibición es categórica y no tiene excepciones.",
+    "apdo": "4.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Conforme a la Ley Orgánica reguladora de la responsabilidad penal de los menores, ¿quién puede ejercer el desistimiento de la continuación del expediente por conciliación o reparación entre el menor y la víctima?",
+    "options": [
+     "La propia víctima.",
+     "El Ministerio Fiscal.",
+     "El Juez de menores.",
+     "El Equipo Técnico."
+    ],
+    "correct": 1,
+    "clave": "El Ministerio Fiscal (oportunidad reglada).",
+    "apdo": "4.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "¿Qué garantía procesal puede verse afectada por la participación del presunto autor de un delito en el proceso de mediación penal?",
+    "options": [
+     "La presunción de inocencia, porque la participación en el proceso de mediación puede entenderse como un indicio de intervención en el hecho delictivo.",
+     "La garantía jurisdiccional del principio de legalidad, ya que la participación en el proceso de mediación penal excluye la competencia de los tribunales en la persecución del delito.",
+     "El principio de igualdad entre las partes, ya que en el ámbito de la mediación penal siempre hay una por encima de la otra que condiciona el resultado y el contenido de los acuerdos.",
+     "La garantía de confidencialidad, ya que el contenido del proceso de mediación penal será puesto en conocimiento del Juez cuando no se logre alcanzar un acuerdo."
+    ],
+    "correct": 0,
+    "clave": "La presunción de inocencia.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Conforme a lo establecido en el Estatuto de la Víctima, ¿qué requisitos debe satisfacer el infractor para poder acceder a los servicios de justicia restaurativa?",
+    "options": [
+     "Únicamente que haya prestado su consentimiento.",
+     "Únicamente que haya satisfecho la responsabilidad civil derivada del delito.",
+     "Que haya prestado su consentimiento y que haya reconocido los hechos esenciales de los que deriva su responsabilidad penal.",
+     "Que haya prestado su consentimiento, que haya reconocido los hecho esenciales de los que deriva su responsabilidad penal y que haya satisfecho la responsabilidad civil derivada del delito."
+    ],
+    "correct": 2,
+    "clave": "Consentimiento y reconocimiento de los hechos esenciales (no se exige haber pagado la responsabilidad civil).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "El sometimiento a arbitraje de las controversias suscitadas en materia societaria ofrece ventajas, tales como:",
+    "options": [
+     "Celeridad en la resolución del conflicto.",
+     "La particular especialización de los árbitros en las materias sometidas a su conocimiento",
+     "La reducción del coste económico.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: celeridad, especialización de los árbitros y menor coste.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "La autonomía de la voluntad en virtud de la que los socios de una sociedad expresan su decisión de someter las cuestiones litigiosas al arbitraje y acatar la decisión de los árbitros puede plasmarse",
+    "options": [
+     "Como acuerdo independiente en el Protocolo familiar (pacto).",
+     "En los Estatutos Sociales, como cláusula estatutaria.",
+     "Sólo en los Estatutos sociales de la sociedad familiar.",
+     "Son correctas las respuestas a) y b)"
+    ],
+    "correct": 3,
+    "clave": "a) y b): en el protocolo familiar (pacto) y en los estatutos (cláusula estatutaria).",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Indique la respuesta correcta sobre el arbitraje internacional:",
+    "options": [
+     "Las partes tienen su domicilio o residencia en diferentes Estados, o tienen nexos significativos con un ordenamiento jurídico extranjero.",
+     "Está regulado por convenios y tratados internacionales, tanto bilaterales como multilaterales.",
+     "Existen diferentes organismos que llevan a cabo los procesos arbitrales, entre los que se encuentran la Cámara de Comercio Internacional (CCI).",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: domicilios en distintos Estados o nexos con un ordenamiento extranjero; convenios bilaterales y multilaterales; organismos como la CCI.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "El arbitraje en materia de bienes culturales",
+    "options": [
+     "Está expresamente reconocido en normativa europea (Directiva 2014/60), que prevee el procedimiento de arbitraje al señalar que el Estado requerido a la devolución de un bien cultural que salió ilícitamente de otro Estado, pueda promover la solución del conflicto mediante arbitraje, cumpliendo una serie de requisitos establecidos en la norma.",
+     "No tiene reconocimiento expreso en ninguna normativa ni de la UE ni española",
+     "No es reconocido en ningún Convenio internacional ni por ninguna Institución u organismo especializados en bienes culturales",
+     "Sólo es de aplicación en supuestos de expolios de obras de arte y otros bienes culturales."
+    ],
+    "correct": 0,
+    "clave": "Está reconocido en la Directiva 2014/60: el Estado requerido puede promover el arbitraje.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Los conflictos en materia de bienes culturales",
+    "options": [
+     "Necesariamente deben resolverse en el marco de procedimientos judiciales, debido a la naturaleza del objeto del conflicto",
+     "Podrían resolverse extrajudicialmente a través de mediación conforme a la Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.",
+     "Se resuelven a través de procedimientos de arbitraje contemplados en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico español (LPHE), y normas autonómicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 1,
+    "clave": "Podrían resolverse extrajudicialmente mediante mediación conforme a la Ley 5/2012 (la LPHE no regula el arbitraje).",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 2,
+  "code": "F24-B",
+  "date": "Febrero 2024",
+  "model": "Segunda semana · Tipo C (nacional, UE y Guinea)",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "La Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles establece:",
+    "options": [
+     "“Como institución ordenada a la paz jurídica, [la mediación] contribuye a concebir a los tribunales de justicia en este sector del ordenamiento jurídico como un último remedio.",
+     "Además de a) incluye la mediación familiar.",
+     "Además de a) en caso de que no sea posible componer la situación por la mera voluntad de las partes”.",
+     "Ninguna de las respuestas son válidas."
+    ],
+    "correct": 2,
+    "clave": "Ley 5/2012 (exposición de motivos): la mediación contribuye a concebir los tribunales como último remedio «en caso de que no sea posible componer la situación por la mera voluntad de las partes». Es la opción que completa la cita.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "El concepto de mediación es:",
+    "options": [
+     "Es un proceso de tratamiento de conflictos en el que se cuenta con la ayuda de una tercera persona neutral que no ofrece la solución.",
+     "Además de a) un conflicto de propiedad de las partes y ellas son quienes tienen que generar las opciones y alternativas para desatascar la situación.",
+     "a) + b) El mediador y la mediadora lo que desean y hacen principalmente es ponerlas en relación y procurar que los lenguajes y “las compatibilidades” sean las máximas y minimizar, en todo lo posible, las incompatibilidades.",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 2,
+    "clave": "a) + b) + el mediador las pone en relación y maximiza las compatibilidades: la definición completa. No «todas», porque las opciones son acumulativas.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "El Objetivo de Desarrollo Sostenible 16 de la Agenda 2030 dispone que:",
+    "options": [
+     "Paz, Justicia, e Instituciones sólidas y que son necesarias las sociedades pacíficas, justas e inclusivas",
+     "La igualdad de género y el empoderamiento de las mujeres en la mediación",
+     "Luchar contra la pobreza",
+     "La educación de calidad para todos"
+    ],
+    "correct": 0,
+    "clave": "ODS 16: paz, justicia e instituciones sólidas; sociedades pacíficas, justas e inclusivas.",
+    "apdo": "M1·5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Principales aptitudes de un procurador en la mediación:",
+    "options": [
+     "Paciencia y empatía",
+     "Asertividad",
+     "Escucha activa y objetividad",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 3,
+    "clave": "Todas: paciencia y empatía, asertividad, escucha activa y objetividad.",
+    "apdo": "M1·6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "El enfoque transformativo en mediación surge a comienzo de los años ’90 en los Estados Unidos con la publicación de la obra “La promesa de mediación”.",
+    "options": [
+     "Según la Directiva Europea de Mediación",
+     "En opinión de Bush y Folger",
+     "No es cierta esta afirmación",
+     "No es válida ninguna de las respuestas"
+    ],
+    "correct": 1,
+    "clave": "Sí, en opinión de Bush y Folger (no según la Directiva europea).",
+    "apdo": "M1·2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En la relación existente entre transacción y negocio de fijación jurídica puede afirmarse que:",
+    "options": [
+     "La jurisprudencia española aplica analógicamente las normas de la transacción al negocio de fijación cuando los diferencia, si bien a menudo no los distingue con nitidez.",
+     "La transacción es un contrato atípico a diferencia del negocio de fijación que es típico.",
+     "Ambas figuras tienen en común la causa, en cuanto ambas se dirigen exclusivamente a eliminar la res dubia preexistente.",
+     "Son válidas la a) y b)."
+    ],
+    "correct": 0,
+    "clave": "La jurisprudencia aplica analógicamente las normas de la transacción al negocio de fijación, aunque a menudo no los distingue con nitidez.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "La transacción extrajudicial y la judicial se diferencian en que:",
+    "options": [
+     "La extrajudicial tiene naturaleza de auténtico contrato, mientras que la judicial pierde esta naturaleza por la intervención de la autoridad judicial.",
+     "La extrajudicial tiene lugar con antelación al inicio del procedimiento judicial, y la judicial se concluye iniciado ya el juicio.",
+     "La extrajudicial tiene lugar cuando las partes alcanzan su acuerdo antes o después del inicio del juicio sin intervención del juez, y sólo será judicial aquella transacción que iniciado el juicio concluya con el auto de homologación del juez.",
+     "En la extrajudicial las partes quedan obligadas a cumplir lo acordado y, en caso de incumplimiento, podrán acudir a la vía judicial; por el contrario, la judicial posee la fuerza de una sentencia."
+    ],
+    "correct": 2,
+    "clave": "Extrajudicial: acuerdo antes o después de iniciado el juicio, sin intervención del juez; judicial: la que, iniciado el juicio, concluye con auto de homologación.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "El acuerdo transaccional:",
+    "options": [
+     "Requiere concesiones recíprocas de las partes involucradas en el conflicto jurídico.",
+     "Puede consistir en una renuncia abdicativa de todas las pretensiones de una de las partes en favor de la otra.",
+     "Exige un perfecto equilibrio entre las concesiones de las partes intervinientes en el contrato.",
+     "No requiere una controversia jurídica previa entre las partes."
+    ],
+    "correct": 0,
+    "clave": "Requiere concesiones recíprocas (no cabe la renuncia abdicativa, no exige perfecto equilibrio y sí requiere controversia previa).",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Para poder concluir una transacción se requiere:",
+    "options": [
+     "Tener algún interés sobre la relación jurídica controvertida.",
+     "Tener capacidad de enajenación en todo caso.",
+     "Tener capacidad de disposición sobre la relación jurídica controvertida.",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 2,
+    "clave": "Capacidad de disposición sobre la relación jurídica controvertida.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "El principal efecto característico de una transacción judicial es:",
+    "options": [
+     "Tener la misma eficacia de cosa juzgada que una sentencia firme.",
+     "Que el auto de homologación del juez dota al acuerdo transaccional del carácter de documento público y la hace inimpugnable.",
+     "Que, al encontrarse el acuerdo transaccional homologado por la intervención del juez, lo convierte en título ejecutivo.",
+     "No es válida ninguna de las respuestas anteriores"
+    ],
+    "correct": 2,
+    "clave": "Que, homologada por el juez, se convierte en título ejecutivo (la cosa juzgada la tiene toda transacción, art. 1816 CC).",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Cuál de las siguientes afirmaciones es INCORRECTA?",
+    "options": [
+     "El principio de voluntariedad puede excluirse en el ámbito de la mediación penal, donde el Juez puede imponerle al infractor la obligación de participar en la misma.",
+     "La Justicia Restaurativa no ofrece un sistema alternativo a la justicia penal, pero sí puede complementar su respuesta al delito.",
+     "El origen de la Justicia Restaurativa se remonta a las tradiciones indígenas de Canadá, Australia, Nueva Zelanda y Estados Unidos.",
+     "La mediación penal es una herramienta no exclusiva y no excluyente de la Justicia Restaurativa, que puede valerse de muchas otras para alcanzar sus fines."
+    ],
+    "correct": 0,
+    "clave": "Es INCORRECTO que el juez pueda imponer al infractor la obligación de participar en la mediación.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "¿Incluye la Ley Orgánica reguladora de la responsabilidad penal de los menores alguna previsión sobre mediación penal?",
+    "options": [
+     "No, ya que la mediación penal está expresamente prohibida en el ámbito de los menores.",
+     "No, ya que, si bien no está prohibida, la mediación penal en el ámbito de los menores se rige por la aplicación subsidiaria de las normas propias del Derecho penal de adultos.",
+     "Sí, prevé que la mediación penal pueda llevarse a término únicamente en fase de instrucción.",
+     "Sí, prevé que la mediación penal pueda llevarse a término tanto en fase de instrucción como en fase de ejecución."
+    ],
+    "correct": 3,
+    "clave": "Sí, tanto en fase de instrucción como de ejecución.",
+    "apdo": "4.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "¿Qué texto legal prevé la creación de las Oficinas de Justicia Restaurativa?",
+    "options": [
+     "El Código Penal.",
+     "La Ley de Enjuiciamiento Criminal.",
+     "El Estatuto de la Víctima.",
+     "La Ley de Mediación en asuntos civiles y mercantiles."
+    ],
+    "correct": 2,
+    "clave": "El Estatuto de la Víctima (Ley 4/2015).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "En relación a los encuentros restaurativos entre víctimas y condenados por delitos de terrorismo en la vía Nanclares, ¿cuál de las siguientes afirmaciones es INCORRECTA?",
+    "options": [
+     "Los encuentros se llevaron a cabo tanto con víctimas y victimarios directos como con víctimas y victimarios no directos.",
+     "El proceso de atención a la víctima no perseguía que esta otorgase su perdón, que es un acto fundamentalmente vertical y asimétrico.",
+     "Los encuentros permitieron que las víctimas pudieran reprocharle a los victimarios el sufrimiento ocasionado por el delito.",
+     "La participación de los condenados en estos encuentros se fomentó a través de la concesión de beneficios penitenciarios."
+    ],
+    "correct": 3,
+    "clave": "Es INCORRECTO que la participación se fomentara con beneficios penitenciarios.",
+    "apdo": "4.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "¿Por garantía de qué principio se prohíbe la mediación penal en materia de violencia de género?",
+    "options": [
+     "Por garantía del principio de seguridad jurídica.",
+     "Por garantía del principio de igualdad entre las partes.",
+     "Por garantía del principio de proporcionalidad.",
+     "Por garantía del principio de legalidad en su vertiente jurisdiccional."
+    ],
+    "correct": 1,
+    "clave": "El principio de igualdad entre las partes.",
+    "apdo": "4.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "El arbitraje como medio de resolución extrajudicial de las controversias suscitadas en materia societaria presenta ventajas, tales como:",
+    "options": [
+     "Celeridad en la resolución del conflicto y la reducción del coste económico.",
+     "Discreción o falta de publicidad de la eventual falta de legalidad o, en su caso, de la omisión de la debida observancia al interés general, de las actuaciones de los miembros integrantes de cada sociedad en la adopción de sus acuerdos.",
+     "La particular especialización de los árbitros en las materias sometidas a su conocimiento",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: celeridad y menor coste, discreción o falta de publicidad, especialización de los árbitros.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "El arbitraje como método de resolución de conflictos presenta grandes diferencias con otros medios de resolución de conflictos no jurisdiccionales, como puede ser la mediación, la conciliación o la negociación:",
+    "options": [
+     "Mientras que en el arbitraje la voluntad de las partes se da únicamente en el momento inicial, en la mediación este principio se ha de dar durante todo el proceso, condicionando incluso al mismo, ya que en el momento en que ésta falte, el proceso de mediación ha de finalizar.",
+     "En el arbitraje la voluntariedad es inicial, ya que las partes son las que deciden libremente acudir a un proceso de arbitraje, eligiendo al árbitro o árbitros que intervienen.",
+     "Las partes se comprometen a acatar la decisión dada por el árbitro, denominada laudo arbitral.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: la voluntad en el arbitraje es inicial y en la mediación continua; las partes eligen ir al arbitraje y al árbitro; se comprometen a acatar el laudo.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "El arbitraje internacional como mecanismo para la resolución de conflictos comerciales",
+    "options": [
+     "Se caracteriza por la mayor simplicidad del procedimiento de resolución de disputas, así como su rapidez en relación con los procesos judiciales, y su flexibilidad para la elección de árbitro.",
+     "No permite la posibilidad de nombramiento de árbitros especialistas en la materia objeto de la disputa.",
+     "Las partes no pueden optar por la confidencialidad del proceso arbitral.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Se caracteriza por su simplicidad, rapidez y flexibilidad para elegir árbitro.",
+    "apdo": "2.4",
+    "marks": "MR",
+    "razonada": "El material del equipo docente no trata estos rasgos del arbitraje internacional (de ahí la marca M; en los apuntes, recuadro «fuera del material»), así que la respuesta se deduce. La a) recoge las ventajas que se atribuyen al arbitraje frente a los procesos judiciales: simplicidad, rapidez y flexibilidad para elegir árbitro, en la línea de las que el material sí da para el arbitraje societario (celeridad, especialización de los árbitros). La b) y la c) son falsas: precisamente una ventaja del arbitraje es poder nombrar árbitros especialistas en la materia, y la discreción o confidencialidad es otro de sus rasgos (apdo. 2.2). Siendo cierta la a), la d) («ninguna») también es falsa. Grado de seguridad: alto."
+   },
+   {
+    "n": 19,
+    "stem": "Indique la respuesta correcta:",
+    "options": [
+     "En el marco de la Organización Mundial del Comercio (OMC) se podría incluir la resolución extrajudicial de conflictos en materia de bienes culturales siempre que el Estado miembro que alegue infracción de un acuerdo establecido por la OMC especifique cuál se ha infringido.",
+     "La UNESCO ha promovido intensamente procedimientos de resolución extrajudicial de conflictos sobre bienes culturales, específicamente sobre restitución de bienes culturales ilícitamente transmitidos.",
+     "En el marco de la resolución de conflictos sobre bienes culturales, destaca la cooperación administrativa entre los Estados de la UE, que supone el intercambio de información entre los Estados; así como la acción de restitución, creada para evitar potenciales procesos judiciales para lograr la restitución de un bien cultural que abandonó ilícitamente un Estado miembro.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: OMC (si se especifica el acuerdo infringido), UNESCO (restitución) y cooperación administrativa y acción de restitución en la UE.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Los conflictos en materia de bienes culturales",
+    "options": [
+     "Pueden ser objeto de mediación y arbitraje en el marco de algunas instituciones y organismos internacionales, como la Corte Iberoamericana de Arbitraje y Mediación en la Industria de la Cultura.",
+     "Necesariamente deben resolverse en el marco de procedimientos judiciales, debido a la naturaleza del objeto del conflicto",
+     "Se resuelven a través de procedimientos de arbitraje contemplados en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico español (LPHE), y normas autonómicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Pueden ser objeto de mediación y arbitraje en instituciones como la Corte Iberoamericana de Arbitraje y Mediación en la Industria de la Cultura.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 3,
+  "code": "S24",
+  "date": "Septiembre 2024",
+  "model": "Nacional · Tipo A",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "¿Qué establece la Directiva 2008/52/UE?",
+    "options": [
+     "La calidad y la solvente formación del profesional que debe conducirla y el carácter ejecutivo de los acuerdos resultantes",
+     "La confidencialidad y el efecto de la mediación sobre los plazos de caducidad y prescripción.",
+     "Se define como una “legislación marco”, aunque se predica para litigios transfronterizos, ya que dispone que “nada debe impedir que los Estados miembros apliquen dichas disposiciones también a procedimientos de carácter nacional”.",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 3,
+    "clave": "Todas: calidad y formación del mediador y ejecutividad de los acuerdos; confidencialidad y efecto sobre caducidad y prescripción; «legislación marco» aplicable también a litigios nacionales.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "En el año 2020 se ha aprobado una Ley de Mediación Familiar Estatal en España.",
+    "options": [
+     "Es una Ley de mediación civil y familiar.",
+     "Se aprobó en el año 2019.",
+     "No es cierto el enunciado, hoy en día no se ha aprobado una Ley de Mediación Familiar Estatal en España.",
+     "Es cierto el enunciado."
+    ],
+    "correct": 2,
+    "clave": "Falso: no existe una ley estatal de mediación familiar.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "El concepto de mediación es:",
+    "options": [
+     "Es un proceso de tratamiento de conflictos en el que se cuenta con la ayuda de una tercera persona neutral que no ofrece la solución.",
+     "Además de a) un conflicto de propiedad de las partes y ellas son quienes tienen que generar las opciones y alternativas para desatascar la situación.",
+     "a) + b) El mediador y la mediadora lo que desean y hacen principalmente es ponerlas en relación y procurar que los lenguajes y “las compatibilidades” sean las máximas y minimizar, en todo lo posible, las incompatibilidades.",
+     "Todas las respuestas son válidas."
+    ],
+    "correct": 2,
+    "clave": "a) + b) + el mediador las pone en relación y maximiza las compatibilidades: la definición completa. No «todas», porque las opciones son acumulativas.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "El verdadero objetivo del enfoque transformativo de la mediación es:",
+    "options": [
+     "Promover en la práctica de la mediación la importancia de identificar, sostener y preservar una experiencia de las partes en conflicto realmente poderosa.",
+     "La cultura de paz en el mundo.",
+     "Además de a) el poder de la interacción humana para liberar el potencial de las personas en cambios hacia el fortalecimiento personal y el reconocimiento hacia los otros.",
+     "No está definido el enfoque transformativo."
+    ],
+    "correct": 2,
+    "clave": "Además de preservar una experiencia poderosa de las partes, el poder de la interacción humana para el fortalecimiento personal y el reconocimiento del otro (la cita completa).",
+    "apdo": "M1·2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿Cuáles son las principales aptitudes de un procurador en la mediación?",
+    "options": [
+     "Paciencia y empatía",
+     "Asertividad",
+     "Escucha activa y objetividad",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 3,
+    "clave": "Todas: paciencia y empatía, asertividad, escucha activa y objetividad.",
+    "apdo": "M1·6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "¿Quién se ocupa del desarrollo y la puesta en práctica del proceso de mediación en el ámbito penal juvenil?",
+    "options": [
+     "El Fiscal de Menores.",
+     "El Juez de Menores.",
+     "El Equipo Técnico o el Equipo Externo contratado al efecto.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 2,
+    "clave": "El Equipo Técnico o el Equipo Externo contratado al efecto.",
+    "apdo": "4.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "¿Qué diferencia hay entre la mediación penal y la conferencia restaurativa?",
+    "options": [
+     "Que la conferencia restaurativa incluye, no solo a las víctimas primarias del delito, sino también a las secundarias.",
+     "Que la mediación penal cuenta con la participación de un tercero del que se prescinde en las conferencias restaurativas.",
+     "Que la mediación penal se produce siempre entre la víctima y el victimario no directo, mientras que la conferencia restaurativa permite que el encuentro se produzca también entre víctimas y victimarios no directos.",
+     "Ninguna, solo que la mediación penal pasa a denominarse conferencia restaurativa cuando en la misma participan más de dos personas."
+    ],
+    "correct": 0,
+    "clave": "La conferencia restaurativa incluye también a las víctimas secundarias.",
+    "apdo": "4.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Conforme a lo establecido en el Estatuto de la Víctima, ¿cuál de los siguientes NO se establece como requisito para poder acceder a los servicios de justicia restaurativa?",
+    "options": [
+     "Que el procedimiento de mediación no entrañe un riesgo para la seguridad de la víctima, ni exista el peligro de que su desarrollo pueda causar nuevos perjuicios materiales o morales para la víctima.",
+     "Que tanto el infractor como la víctima hayan prestado su consentimiento.",
+     "Que el infractor haya abonado la responsabilidad civil derivada del delito.",
+     "Que la mediación no esté prohibida por la ley para el delito cometido."
+    ],
+    "correct": 2,
+    "clave": "NO es requisito que el infractor haya abonado la responsabilidad civil.",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "¿Qué principio del ámbito procesal penal otorga al Ministerio Fiscal, en relación con los acuerdos alcanzados por la vía de la mediación penal, la facultad de renunciar a la iniciación de un procedimiento penal o de poner término al ya iniciado?",
+    "options": [
+     "El principio de proporcionalidad.",
+     "El principio de oportunidad.",
+     "El principio de indisponibilidad de la acción penal.",
+     "El principio de legalidad."
+    ],
+    "correct": 1,
+    "clave": "El principio de oportunidad.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "¿En qué fase del procedimiento de mediación penal se realizan entrevistas conjuntas o separadas que tiendan a favorecer el acuerdo?",
+    "options": [
+     "Fase de aproximación o de contacto.",
+     "Fase de encuentro o de acogida.",
+     "Fase de acuerdo o negociación.",
+     "Fase de ejecución."
+    ],
+    "correct": 1,
+    "clave": "Fase de encuentro o de acogida.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "La existencia de una transacción requiere:",
+    "options": [
+     "Que las partes expresamente hagan constar en el acuerdo alcanzado que se trata de una transacción.",
+     "Contener todos los elementos esenciales propios del contrato de transacción, siendo irrelevante la denominación asignada por las partes.",
+     "Encontrase recogido el acuerdo, al menos, en un documento privado.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 1,
+    "clave": "Todos sus elementos esenciales, siendo irrelevante la denominación que le den las partes.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La transacción judicial es homologada:",
+    "options": [
+     "Por el juez por medio de providencia.",
+     "Por el juez en la sentencia, con efecto de cosa juzgada.",
+     "Por el letrado de la Administración de Justicia por decreto.",
+     "Por el juez por auto y es título ejecutivo."
+    ],
+    "correct": 3,
+    "clave": "Por el juez, por auto, y es título ejecutivo.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "En la relación existente entre transacción y negocio de fijación jurídica puede afirmarse que:",
+    "options": [
+     "La jurisprudencia española aplica analógicamente las normas de la transacción al negocio de fijación cuando los diferencia, si bien a menudo no los distingue con nitidez.",
+     "La transacción es un contrato atípico a diferencia del negocio de fijación que es típico.",
+     "Ambas figuras tienen en común el tratarse de contratos bilaterales.",
+     "Son válidas la a) y b)."
+    ],
+    "correct": 0,
+    "clave": "La jurisprudencia aplica analógicamente las normas de la transacción al negocio de fijación, aunque a menudo no los distingue con nitidez.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "La transacción conllevará nulidad absoluta cuando:",
+    "options": [
+     "Se ha transigido acerca de alimentos futuros.",
+     "Una de las partes que la ha consentido lo haya hecho por error.",
+     "Se ha transigido acerca del régimen económico matrimonial.",
+     "La a) y la b) son correctas."
+    ],
+    "correct": 0,
+    "clave": "Cuando se ha transigido sobre alimentos futuros (el régimen económico matrimonial es transigible y el error solo da anulabilidad).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "El error como causa invalidante de la transacción requiere:",
+    "options": [
+     "En la transacción, al tener como fin la superación de una controversia jurídica previa, no tiene cabida el error.",
+     "El error para ser invalidante ha de ser esencial, pudiendo ser o no excusable.",
+     "Ha de tratarse de un error excusable, sin necesidad de que sea esencial.",
+     "El error invalidante de la transacción tiene que ser esencial y excusable."
+    ],
+    "correct": 3,
+    "clave": "Tiene que ser esencial y excusable.",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "El sometimiento a arbitraje de las controversias suscitadas en materia societaria ofrece ventajas, tales como:",
+    "options": [
+     "Celeridad en la resolución del conflicto.",
+     "La particular especialización de los árbitros en las materias sometidas a su conocimiento",
+     "La reducción del coste económico.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: celeridad, especialización de los árbitros y menor coste.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "La autonomía de la voluntad en virtud de la que los socios de una sociedad expresan su decisión de someter las cuestiones litigiosas al arbitraje y acatar la decisión de los árbitros puede plasmarse",
+    "options": [
+     "Como acuerdo independiente en el Protocolo familiar (pacto).",
+     "En los Estatutos Sociales, como cláusula estatutaria.",
+     "Sólo en los Estatutos sociales de la sociedad familiar.",
+     "Son correctas las respuestas a) y b)"
+    ],
+    "correct": 3,
+    "clave": "a) y b): en el protocolo familiar (pacto) y en los estatutos (cláusula estatutaria).",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Indique la respuesta correcta sobre el arbitraje internacional:",
+    "options": [
+     "Las partes tienen su domicilio o residencia en diferentes Estados, o tienen nexos significativos con un ordenamiento jurídico extranjero.",
+     "Está regulado por convenios y tratados internacionales, tanto bilaterales como multilaterales.",
+     "Existen diferentes organismos que llevan a cabo los procesos arbitrales, entre los que se encuentran la Cámara de Comercio Internacional (CCI).",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: domicilios en distintos Estados o nexos con un ordenamiento extranjero; convenios bilaterales y multilaterales; organismos como la CCI.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "El arbitraje en materia de bienes culturales",
+    "options": [
+     "Está expresamente reconocido en normativa europea (Directiva 2014/60), que prevee el procedimiento de arbitraje al señalar que el Estado requerido a la devolución de un bien cultural que salió ilícitamente de otro Estado, pueda promover la solución del conflicto mediante arbitraje, cumpliendo una serie de requisitos establecidos en la norma.",
+     "No tiene reconocimiento expreso en ninguna normativa ni de la UE ni española",
+     "No es reconocido en ningún Convenio internacional ni por ninguna Institución u organismo especializados en bienes culturales",
+     "Sólo es de aplicación en supuestos de expolios de obras de arte y otros bienes culturales."
+    ],
+    "correct": 0,
+    "clave": "Está reconocido en la Directiva 2014/60: el Estado requerido puede promover el arbitraje.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Los conflictos en materia de bienes culturales",
+    "options": [
+     "Necesariamente deben resolverse en el marco de procedimientos judiciales, debido a la naturaleza del objeto del conflicto",
+     "Podrían resolverse extrajudicialmente a través de mediación conforme a la Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.",
+     "Se resuelven a través de procedimientos de arbitraje contemplados en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico español (LPHE), y normas autonómicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 1,
+    "clave": "Podrían resolverse extrajudicialmente mediante mediación conforme a la Ley 5/2012 (la LPHE no regula el arbitraje).",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 4,
+  "code": "F25-A",
+  "date": "Febrero 2025",
+  "model": "Primera semana · Tipo A",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "¿Qué establece la Directiva 2008/52/UE?",
+    "options": [
+     "La calidad y la solvente formación del profesional que debe conducirla y el carácter ejecutivo de los acuerdos resultantes",
+     "La confidencialidad y el efecto de la mediación sobre los plazos de caducidad y prescripción.",
+     "Se define como una “legislación marco”. Aunque se predica para litigios transfronterizos, ya que dispone que “nada debe impedir que los Estados miembros apliquen dichas disposiciones también a procedimientos de carácter nacional”.",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 3,
+    "clave": "Todas: calidad y formación del mediador y ejecutividad de los acuerdos; confidencialidad y efecto sobre caducidad y prescripción; «legislación marco» aplicable también a litigios nacionales.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "El concepto de mediación es:",
+    "options": [
+     "Es un proceso de tratamiento de conflictos en el que se cuenta con la ayuda de una tercera persona neutral que no ofrece la solución.",
+     "Además de a) un conflicto de propiedad de las partes y ellas son quienes tienen que generar las opciones y alternativas para desatascar la situación.",
+     "a) + b) El mediador y la mediadora lo que desean y hacen principalmente es ponerlas en relación y procurar que los lenguajes y “las compatibilidades” sean las máximas y minimizar, en todo lo posible, las incompatibilidades.",
+     "Todas las respuestas son válidas."
+    ],
+    "correct": 2,
+    "clave": "a) + b) + el mediador las pone en relación y maximiza las compatibilidades: la definición completa. No «todas», porque las opciones son acumulativas.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Los principios que rigen la mediación son:",
+    "options": [
+     "Voluntariedad.",
+     "Confidencialidad e imparcialidad",
+     "Neutralidad",
+     "Todas las anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: voluntariedad, confidencialidad, imparcialidad y neutralidad.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "En la mediación transformativa la desarrollan las partes y",
+    "options": [
+     "Pueden acompañar los abogados",
+     "Nunca pueden asistir los abogados",
+     "Los abogados de las partes pueden estar solo en los casos que decida el mediador",
+     "Los abogados de las partes pueden estar presentes en los casos en que éstas decidan."
+    ],
+    "correct": 3,
+    "clave": "Los abogados pueden estar presentes en los casos en que las partes lo decidan.",
+    "apdo": "M1·2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Los documentos de un proceso de mediación se puede aportar a un proceso jurisdiccional",
+    "options": [
+     "Nunca",
+     "Siempre en todo caso",
+     "Cuando se traten de asuntos de ámbito civil o mercantil",
+     "Solamente cuanto lo determinen expresamente las partes por escrito o sea requerido por el Juzgado penal mediante resolución motivada."
+    ],
+    "correct": 3,
+    "clave": "Solo si las partes lo determinan expresamente por escrito o lo requiere el juez penal por resolución motivada.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "El conflicto jurídico material previo que surge entre las partes con antelación a alcanzar una transacción puede consistir en:",
+    "options": [
+     "Una situación fáctica regulada por el Derecho con repercusiones jurídicas, por ejemplo, una discusión sobre los lindes de dos fincas.",
+     "Una relación jurídica extracontractual, por ejemplo, la delimitación de las consecuencias de un accidente de tráfico.",
+     "Un vínculo jurídico contractual, por ejemplo, se discute acerca de la extensión de las distintas obligaciones en un contrato de arrendamiento.",
+     "Todas las anteriores son válidas."
+    ],
+    "correct": 3,
+    "clave": "Todas: lindes de dos fincas, accidente de tráfico, contrato de arrendamiento.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "En la relación existente entre transacción y negocio de fijación jurídica puede afirmarse que:",
+    "options": [
+     "La jurisprudencia española aplica analógicamente las normas de la transacción al negocio de fijación cuando los diferencia, si bien a menudo no los distingue con nitidez.",
+     "La transacción es un contrato atípico a diferencia del negocio de fijación que es típico.",
+     "Ambas figuras tienen en común el tratarse de contratos bilaterales.",
+     "Son válidas la a) y b)."
+    ],
+    "correct": 0,
+    "clave": "La jurisprudencia aplica analógicamente las normas de la transacción al negocio de fijación, aunque a menudo no los distingue con nitidez.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "En cuanto a su forma, se puede afirmar de la transacción que:",
+    "options": [
+     "Rige siempre la libertad de forma.",
+     "Exige para su existencia, en todo caso, su constancia escrita, no siendo posibles las transacciones orales.",
+     "Se trata de un contrato para cuya existencia se requiere su elevación a documento público.",
+     "Todo dependerá de la situación o relación jurídica previa discutida, pues si las partes transigen sobre derechos recogidos en un contrato formal ad substantiam la transacción requerirá esa misma forma."
+    ],
+    "correct": 3,
+    "clave": "Depende de la relación previa: si se transige sobre derechos de un contrato formal ad substantiam, requiere esa misma forma.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "El acuerdo transaccional:",
+    "options": [
+     "Requiere concesiones recíprocas de las partes involucradas en el conflicto jurídico.",
+     "Puede consistir en una renuncia abdicativa de todas las pretensiones de una de las partes en favor de la otra.",
+     "Exige un perfecto equilibrio entre las concesiones de las partes intervinientes en el contrato.",
+     "No requiere una controversia jurídica previa entre las partes."
+    ],
+    "correct": 0,
+    "clave": "Requiere concesiones recíprocas (no cabe la renuncia abdicativa, no exige perfecto equilibrio y sí requiere controversia previa).",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Para poder concluir una transacción se requiere:",
+    "options": [
+     "Tener algún interés sobre la relación jurídica controvertida.",
+     "Tener capacidad de enajenación en todo caso.",
+     "Tener capacidad de disposición sobre la relación jurídica controvertida.",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 2,
+    "clave": "Capacidad de disposición sobre la relación jurídica controvertida.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Las principales ventajas del arbitraje como medio de resolución extrajudicial de las controversias suscitadas en materia societaria son, entre otras:",
+    "options": [
+     "Celeridad en la resolución del conflicto y la reducción del coste económico.",
+     "Discreción o falta de publicidad de la eventual falta de legalidad o, en su caso, de la omisión de la debida observancia al interés general, de las actuaciones de los miembros integrantes de cada sociedad en la adopción de sus acuerdos.",
+     "La particular especialización de los árbitros en las materias sometidas a su conocimiento",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: celeridad y menor coste, discreción o falta de publicidad, especialización de los árbitros.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "El arbitraje como método de resolución de conflictos presenta grandes diferencias con otros medios de resolución de conflictos no jurisdiccionales, como puede ser la mediación, la conciliación o la negociación:",
+    "options": [
+     "Mientras que en el arbitraje la voluntad de las partes se da únicamente en el momento inicial, en la mediación este principio se ha de dar durante todo el proceso, condicionando incluso al mismo, ya que en el momento en que ésta falte, el proceso de mediación ha de finalizar.",
+     "En el arbitraje la voluntariedad es inicial, ya que las partes son las que deciden libremente acudir a un proceso de arbitraje, eligiendo al árbitro o árbitros que intervienen.",
+     "Las partes se comprometen a acatar la decisión dada por el árbitro, denominada laudo arbitral.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: la voluntad en el arbitraje es inicial y en la mediación continua; las partes eligen ir al arbitraje y al árbitro; se comprometen a acatar el laudo.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "El arbitraje internacional como mecanismo para la resolución de conflictos comerciales",
+    "options": [
+     "Se caracteriza por la mayor simplicidad del procedimiento de resolución de disputas, así como su rapidez en relación con los procesos judiciales, y su flexibilidad para la elección de árbitro.",
+     "No permite la posibilidad de nombramiento de árbitros especialistas en la materia objeto de la disputa.",
+     "Las partes no pueden optar por la confidencialidad del proceso arbitral.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Se caracteriza por su simplicidad, rapidez y flexibilidad para elegir árbitro.",
+    "apdo": "2.4",
+    "marks": "MR",
+    "razonada": "Misma pregunta que F24-B 18. El material del equipo docente no trata estos rasgos del arbitraje internacional (de ahí la marca M; en los apuntes, recuadro «fuera del material»), así que la respuesta se deduce. La a) recoge las ventajas que se atribuyen al arbitraje frente a los procesos judiciales: simplicidad, rapidez y flexibilidad para elegir árbitro, en la línea de las que el material sí da para el arbitraje societario (celeridad, especialización de los árbitros). La b) y la c) son falsas: precisamente una ventaja del arbitraje es poder nombrar árbitros especialistas en la materia, y la discreción o confidencialidad es otro de sus rasgos (apdo. 2.2). Siendo cierta la a), la d) («ninguna») también es falsa. Grado de seguridad: alto."
+   },
+   {
+    "n": 14,
+    "stem": "Indique qué respuesta es correcta:",
+    "options": [
+     "En el marco de la Organización Mundial del Comercio (OMC) se podría incluir la resolución extrajudicial de conflictos en materia de bienes culturales siempre que el Estado miembro que alegue infracción de un acuerdo establecido por la OMC especifique cuál se ha infringido.",
+     "La UNESCO ha promovido intensamente procedimientos de resolución extrajudicial de conflictos sobre bienes culturales, específicamente sobre restitución de bienes culturales ilícitamente transmitidos.",
+     "En el marco de la resolución de conflictos sobre bienes culturales, destaca la cooperación administrativa entre los Estados de la UE, que supone el intercambio de información entre los Estados; así como la acción de restitución, creada para evitar potenciales procesos judiciales para lograr la restitución de un bien cultural que abandonó ilícitamente un Estado miembro.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: OMC (si se especifica el acuerdo infringido), UNESCO (restitución) y cooperación administrativa y acción de restitución en la UE.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Los conflictos suscitados en materia de bienes culturales",
+    "options": [
+     "Pueden ser objeto de mediación y arbitraje en el marco de algunas instituciones y organismos internacionales, como la Corte Iberoamericana de Arbitraje y Mediación en la Industria de la Cultura.",
+     "Necesariamente deben resolverse en el marco de procedimientos judiciales, debido a la naturaleza del objeto del conflicto",
+     "Se resuelven a través de procedimientos de arbitraje contemplados en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico español (LPHE), y normas autonómicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Pueden ser objeto de mediación y arbitraje en instituciones como la Corte Iberoamericana de Arbitraje y Mediación en la Industria de la Cultura.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿En qué fase del procedimiento penal puede proponerse acudir a la mediación?",
+    "options": [
+     "Puede proponerse en cualquier momento, incluso en fase de ejecución.",
+     "Únicamente puede proponerse en fase de instrucción, antes de la celebración del juicio.",
+     "Únicamente puede proponerse en fase de ejecución, después de recaer sentencia condenatoria.",
+     "Puede proponerse siempre antes de que el infractor sea detenido."
+    ],
+    "correct": 0,
+    "clave": "En cualquier momento, incluso en fase de ejecución.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "¿Es la mediación penal un proceso voluntario?",
+    "options": [
+     "Sí, salvo que el juez establezca su obligatoriedad para el victimario.",
+     "Sí, es voluntario para víctima y victimario.",
+     "No, solo es voluntario para el victimario.",
+     "No, solo es voluntario para la víctima."
+    ],
+    "correct": 1,
+    "clave": "Sí, es voluntaria para víctima y victimario.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "¿Cómo se garantiza la equidad entre las partes en el proceso de mediación penal?",
+    "options": [
+     "A través de la supervisión del juez, que asiste al proceso para tal fin.",
+     "A través de la intervención de un mediador, que facilita el proceso garantizando la igualdad entre las partes.",
+     "A través de la aplicación del régimen disciplinario que rige en los procesos de mediación.",
+     "A través de la supervisión del Ministerio Fiscal, que asiste al proceso para tal fin."
+    ],
+    "correct": 1,
+    "clave": "Con la intervención de un mediador que facilita el proceso garantizando la igualdad.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Cuál es la diferencia principal entre la justicia restaurativa y la justicia retributiva?",
+    "options": [
+     "Que la justicia retributiva se basa en la imposición de la pena y la justicia restaurativa no permite imponer sanciones.",
+     "Que la justicia retributiva se centra en castigar al victimario y la justicia restaurativa aspira a reparar el daño ocasionado por el delito.",
+     "Que la justicia restaurativa se aplica en todo tipo de delitos y la justicia retributiva excluye los que constituyen delitos de violencia de género.",
+     "Que la justicia retributiva obliga al victimario a decir la verdad y la justicia restaurativa permite que este mienta."
+    ],
+    "correct": 1,
+    "clave": "La retributiva se centra en castigar al victimario; la restaurativa aspira a reparar el daño.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Qué ocurre con el proceso de mediación si el victimario no está dispuesto a asumir su responsabilidad en los hechos delictivos?",
+    "options": [
+     "Que no puede celebrarse.",
+     "Que el proceso penal continuará como si nunca se hubiera intentado la mediación y no podrá volver a intentarse nunca más.",
+     "Que el mediador decidirá el acuerdo al que deban llegar las partes.",
+     "Que el victimario estará obligado a seguir participando en el proceso de mediación, conforme a lo aceptado por él mismo antes de que este empezase."
+    ],
+    "correct": 0,
+    "clave": "No puede celebrarse: el reconocimiento de los hechos esenciales es requisito (art. 15.1.a EVD).",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 5,
+  "code": "F25-B",
+  "date": "Febrero 2025",
+  "model": "Segunda semana · Tipo B",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Los principios que presiden la mediación son:",
+    "options": [
+     "La voluntariedad, la confidencialidad y la negociación.",
+     "La voluntariedad, la confidencialidad, la imparcialidad y la neutralidad son principios fundamentales.",
+     "En la mediación no están definidos unos principios fundamentales.",
+     "La libertad de expresión"
+    ],
+    "correct": 1,
+    "clave": "Voluntariedad y confidencialidad y, además, imparcialidad y neutralidad.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "En el proceso de mediación las sesiones individuales tienen cuatro características:",
+    "options": [
+     "No se hace referencia a ninguna característica.",
+     "Es cierto y son las siguientes: Cada parte se encuentra más tranquila, al no tener que soportar a la “parte contraria”, y en general se muestra más flexible y el - la participante se siente más libre y es más fácil llegar a cuáles son sus necesidades.",
+     "Además de b) La persona mediadora corre más riesgo de perder la imparcialidad, porque únicamente se encuentra en presencia de una de las partes",
+     "b) +c) La persona mediadora puede instar a cada parte a que asuma su parte de responsabilidad, al no encontrarse la otra parte presente."
+    ],
+    "correct": 3,
+    "clave": "Son ciertas las cuatro: la opción que suma las de b) y c) (no son 10).",
+    "apdo": "M1·3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Se entiende por mediación aquel medio de solución de controversias, cualquiera que sea su denominación, en que dos o más partes intentan voluntariamente alcanzar por sí mismas un acuerdo con la intervención de un mediador.",
+    "options": [
+     "Así la define la Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.",
+     "Es una definición de varios autores.",
+     "No hay una definición concisa de la mediación.",
+     "No son válidas ninguna de las anteriores"
+    ],
+    "correct": 0,
+    "clave": "Es la definición del art. 1 de la Ley 5/2012, no «de varios autores».",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "El verdadero objetivo del enfoque transformativo de la mediación es:",
+    "options": [
+     "Promover en la práctica de la mediación la importancia de identificar, sostener y preservar una experiencia de las partes en conflicto realmente poderosa.",
+     "La cultura de paz en el mundo.",
+     "Además de a) el poder de la interacción humana para liberar el potencial de las personas en cambios hacia el fortalecimiento personal y el reconocimiento hacia los otros.",
+     "No está definido el enfoque transformativo."
+    ],
+    "correct": 2,
+    "clave": "Además de preservar una experiencia poderosa de las partes, el poder de la interacción humana para el fortalecimiento personal y el reconocimiento del otro (la cita completa).",
+    "apdo": "M1·2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿Cuáles son las principales aptitudes de un procurador en la mediación?",
+    "options": [
+     "Paciencia y empatía",
+     "Asertividad",
+     "Escucha activa y objetividad",
+     "Todas las respuestas son válidas"
+    ],
+    "correct": 3,
+    "clave": "Todas: paciencia y empatía, asertividad, escucha activa y objetividad.",
+    "apdo": "M1·6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "La transacción logra que, mediante recíprocas concesiones, las partes superen una controversia jurídica previa que:",
+    "options": [
+     "Nace de un contrato anterior que les vinculaba (p. ej, una compraventa).",
+     "Surge una relación jurídica extracontractual que les vinculaba (p. ej., un accidente de tráfico).",
+     "Se deriva de una situación fáctica regulada por el Derecho con repercusiones jurídicas (p. ej., los límites de sus fincas).",
+     "Todas las anteriores son válidas."
+    ],
+    "correct": 3,
+    "clave": "Todas: un contrato anterior, una relación extracontractual o una situación fáctica regulada por el Derecho.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "La existencia de una transacción requiere:",
+    "options": [
+     "Que las partes expresamente hagan constar en el acuerdo alcanzado que se trata de una transacción.",
+     "Contener todos los elementos esenciales propios del contrato de transacción, siendo irrelevante la denominación asignada por las partes.",
+     "Encontrase recogido el acuerdo, al menos, en un documento privado.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 1,
+    "clave": "Todos sus elementos esenciales, siendo irrelevante la denominación que le den las partes.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "El error como causa invalidante de la transacción requiere:",
+    "options": [
+     "En la transacción, al tener como fin la superación de una controversia jurídica previa, no tiene cabida el error.",
+     "El error para ser invalidante ha de ser esencial, pudiendo ser o no excusable.",
+     "Ha de tratarse de un error excusable, sin necesidad de que sea esencial.",
+     "El error invalidante de la transacción tiene que ser esencial y excusable."
+    ],
+    "correct": 3,
+    "clave": "Tiene que ser esencial y excusable.",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "La transacción extrajudicial y la judicial se diferencian en que:",
+    "options": [
+     "La extrajudicial tiene naturaleza de auténtico contrato, mientras que la judicial pierde esta naturaleza por la intervención de la autoridad judicial.",
+     "La extrajudicial tiene lugar con antelación al inicio del procedimiento judicial, y la judicial se concluye iniciado ya el juicio.",
+     "La extrajudicial tiene lugar cuando las partes alcanzan su acuerdo antes o después del inicio del juicio sin intervención del juez, y sólo será judicial aquella transacción que iniciado el juicio concluya con el auto de homologación del juez.",
+     "En la extrajudicial las partes quedan obligadas a cumplir lo acordado y, en caso de incumplimiento, podrán acudir a la vía judicial; por el contrario, la judicial posee la fuerza de una sentencia."
+    ],
+    "correct": 2,
+    "clave": "Extrajudicial: acuerdo antes o después de iniciado el juicio, sin intervención del juez; judicial: la que, iniciado el juicio, concluye con auto de homologación.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "El principal efecto característico de una transacción judicial es:",
+    "options": [
+     "Convertir a la transacción en documento público directamente inscribible, en su caso, en el Registro de la Propiedad.",
+     "Que el auto de homologación del juez dota al acuerdo transaccional del carácter de documento público y la hace inimpugnable.",
+     "Que, al encontrarse el acuerdo transaccional homologado por la intervención del juez, lo convierte en título ejecutivo.",
+     "No es válida ninguna de las respuestas anteriores."
+    ],
+    "correct": 2,
+    "clave": "Que, homologada por el juez, se convierte en título ejecutivo (la cosa juzgada la tiene toda transacción, art. 1816 CC).",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Las principales ventajas de la aplicación del arbitraje a las controversias suscitadas en materia societaria, son, entre otras:",
+    "options": [
+     "Celeridad en la resolución del conflicto.",
+     "La particular especialización de los árbitros en las materias sometidas a su conocimiento",
+     "La reducción del coste económico.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: celeridad, especialización de los árbitros y menor coste.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La autonomía de la voluntad en virtud de la que los socios de una sociedad expresan su decisión de someter las cuestiones litigiosas al arbitraje y acatar la decisión de los árbitros puede plasmarse",
+    "options": [
+     "Como acuerdo independiente en el Protocolo familiar (pacto).",
+     "En los Estatutos Sociales, como cláusula estatutaria.",
+     "Sólo en los Estatutos sociales de la sociedad familiar.",
+     "Son correctas las respuestas a) y b)"
+    ],
+    "correct": 3,
+    "clave": "a) y b): en el protocolo familiar (pacto) y en los estatutos (cláusula estatutaria).",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "En relación al arbitraje internacional, indique qué respuesta es la correcta:",
+    "options": [
+     "Las partes tienen su domicilio o residencia en diferentes Estados, o tienen nexos significativos con un ordenamiento jurídico extranjero.",
+     "Está regulado por convenios y tratados internacionales, tanto bilaterales como multilaterales.",
+     "Existen diferentes organismos que llevan a cabo los procesos arbitrales, entre los que se encuentran la Cámara de Comercio Internacional (CCI).",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: domicilios en distintos Estados o nexos con un ordenamiento extranjero; convenios bilaterales y multilaterales; organismos como la CCI.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "El arbitraje en materia de bienes culturales",
+    "options": [
+     "Está expresamente reconocido en normativa europea (Directiva 2014/60), que prevé el procedimiento de arbitraje al señalar que el Estado requerido a la devolución de un bien cultural que salió ilícitamente de otro Estado, pueda promover la solución del conflicto mediante arbitraje, cumpliendo una serie de requisitos establecidos en la norma.",
+     "No tiene reconocimiento expreso en ninguna normativa ni de la UE ni española",
+     "No es reconocido en ningún Convenio internacional ni por ninguna Institución u organismo especializados en bienes culturales",
+     "Sólo es de aplicación en supuestos de expolios de obras de arte y otros bienes culturales."
+    ],
+    "correct": 0,
+    "clave": "Está reconocido en la Directiva 2014/60: el Estado requerido puede promover el arbitraje.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Indique la respuesta correcta en relación a los conflictos en materia de bienes culturales:",
+    "options": [
+     "Necesariamente deben resolverse en el marco de procedimientos judiciales, debido a la naturaleza del objeto del conflicto",
+     "Podrían resolverse extrajudicialmente a través de mediación conforme a la Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.",
+     "Se resuelven a través de procedimientos de arbitraje contemplados en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico español (LPHE), y normas autonómicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 1,
+    "clave": "Podrían resolverse extrajudicialmente mediante mediación conforme a la Ley 5/2012 (la LPHE no regula el arbitraje).",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Cómo se acuerda la reparación del daño ocasionado por el delito en los procesos de mediación penal?",
+    "options": [
+     "En todo caso, mediante el acuerdo que libremente alcancen las partes, siendo obligatorio que en él se prevea la compensación económica.",
+     "En todo caso, mediante el acuerdo que libremente alcancen las partes, siendo obligatorio que en él se prevea el cumplimiento de una pena de prisión.",
+     "En todo caso, mediante el acuerdo que libremente alcancen las partes, siendo obligatorio que en él se prevea el cumplimiento de trabajos en beneficio de la comunidad.",
+     "En todo caso, mediante el acuerdo que libremente alcancen las partes, sin que sea obligatorio incluir en él ninguna forma en particular de reparación."
+    ],
+    "correct": 3,
+    "clave": "Por acuerdo libre de las partes, sin que sea obligatoria ninguna forma concreta de reparación.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "En el marco del proceso penal, ¿qué implicaciones puede tener el acuerdo alcanzado por las partes en virtud de mediación?",
+    "options": [
+     "Que se aprecie la atenuante de reparación del daño, únicamente.",
+     "Que se dicte una sentencia absolutoria.",
+     "Que se aprecie la atenuante de reparación del daño o que el cumplimiento del acuerdo de mediación se erija como condición para suspender la ejecución de la pena de prisión.",
+     "Que el cumplimiento del acuerdo de mediación se erija como condición para suspender la ejecución de la pena de prisión, únicamente."
+    ],
+    "correct": 2,
+    "clave": "Atenuante de reparación del daño o condición para suspender la ejecución de la pena de prisión.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "¿Cuál es el rol del mediador en los procesos de mediación penal?",
+    "options": [
+     "Asistir al juez en el procedimiento penal que siga tras la mediación y, especialmente, en la imposición de la sentencia judicial.",
+     "Proveer asesoría legal a víctimas y victimarios durante el proceso de mediación penal.",
+     "Facilitar la comunicación y el acuerdo entre la víctima y el infractor, garantizando la equidad entre las partes.",
+     "Asistir a la fiscalía en el procedimiento penal que siga tras la mediación y, especialmente, en la elaboración del escrito de acusación."
+    ],
+    "correct": 2,
+    "clave": "Facilitar la comunicación y el acuerdo entre víctima e infractor, garantizando la equidad.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En el ámbito de la mediación penal, ¿quiénes constituyen las partes principales del proceso?",
+    "options": [
+     "La víctima y el victimario, con la asistencia de un mediador.",
+     "El victimario y su abogado, con la asistencia de la fiscalía y de un mediador.",
+     "La víctima y la fiscalía, con la asistencia de un mediador.",
+     "La víctima, el victimario y el juez, con la asistencia de un mediador."
+    ],
+    "correct": 0,
+    "clave": "La víctima y el victimario, con la asistencia de un mediador.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Cuál de las siguientes afirmaciones es CORRECTA?",
+    "options": [
+     "La mediación penal solo puede llevarse a término en delitos menores que no estén castigados con pena de prisión.",
+     "La mediación penal en España está prohibida por ley en todos los casos.",
+     "La mediación penal aspira a que la víctima y el victimario puedan alcanzar un acuerdo de reparación entre sí, al margen de la pena que el juez deba imponer.",
+     "La mediación penal puede ser obligatoria para el victimario si el juez se lo impone."
+    ],
+    "correct": 2,
+    "clave": "Aspira a que víctima y victimario alcancen un acuerdo de reparación, al margen de la pena que imponga el juez.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 6,
+  "code": "S25",
+  "date": "Septiembre 2025",
+  "model": "Tipo A",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "¿Cuál es la diferencia sustancial entre conciliación y mediación?",
+    "options": [
+     "Todo lo plasmado en el acuerdo de mediación es vinculante, mientras que en la conciliación no.",
+     "El conciliador puede proponer ciertas soluciones y las partes decidirán si aceptarlas, mientras que el mediador no.",
+     "En la conciliación las partes no tienen una comunicación directa, es el conciliador quién trabaja individualmente con cada una.",
+     "La conciliación siempre requiere homologación judicial."
+    ],
+    "correct": 1,
+    "clave": "El conciliador puede proponer soluciones, que las partes aceptan o no; el mediador no.",
+    "apdo": "M1·2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "¿Cómo se denomina la resolución vinculante y equiparable a una sentencia en el ámbito del arbitraje?",
+    "options": [
+     "Convenio",
+     "Laudo",
+     "Arbitrio",
+     "Acuerdo"
+    ],
+    "correct": 1,
+    "clave": "Laudo.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "En el arbitraje institucional, ¿cuál es el papel de la institución arbitral?",
+    "options": [
+     "Designar al árbitro, administrar el procedimiento y emitir el laudo.",
+     "Representar a las partes durante el procedimiento.",
+     "Proponer una solución conciliadora al conflicto.",
+     "Supervisar el cumplimiento forzoso del laudo."
+    ],
+    "correct": 0,
+    "clave": "Designar al árbitro, administrar el procedimiento y emitir el laudo.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Según el enfoque transformativo, el conflicto se entiende principalmente como:",
+    "options": [
+     "Un desacuerdo sobre intereses materiales.",
+     "Una crisis en la interacción humana.",
+     "Una lucha entre poder y recursos.",
+     "Un malentendido en la comunicación de las partes."
+    ],
+    "correct": 1,
+    "clave": "Una crisis en la interacción humana.",
+    "apdo": "M1·2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿Qué se entiende por “ensimismamiento”?",
+    "options": [
+     "Deseo de encontrar soluciones satisfactorias para uno mismo.",
+     "Proceso de introspección constructiva con uno mismo.",
+     "Retiro emocional y actitud defensiva hacia la otra parte.",
+     "Necesidad de cierta independencia para llevar a cabo la negociación."
+    ],
+    "correct": 2,
+    "clave": "Retiro emocional y actitud defensiva hacia la otra parte.",
+    "apdo": "M1·2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "La transacción logra que, mediante recíprocas concesiones, las partes superen una controversia jurídica previa que:",
+    "options": [
+     "Nace de un contrato anterior que les vinculaba (p. ej., una compraventa).",
+     "Surge una relación jurídica extracontractual que les vinculaba (p. ej., un accidente de tráfico).",
+     "Se deriva de una situación fáctica regulada por el Derecho con repercusiones jurídicas (p. ej., los límites de sus fincas).",
+     "Todas las anteriores son válidas."
+    ],
+    "correct": 3,
+    "clave": "Todas: un contrato anterior, una relación extracontractual o una situación fáctica regulada por el Derecho.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "El acuerdo transaccional:",
+    "options": [
+     "Requiere concesiones recíprocas de las partes involucradas en el conflicto jurídico.",
+     "Puede consistir en una renuncia abdicativa de todas las pretensiones de una de las partes en favor de la otra.",
+     "Exige un perfecto equilibrio entre las concesiones de las partes intervinientes en el contrato.",
+     "No requiere una controversia jurídica previa entre las partes."
+    ],
+    "correct": 0,
+    "clave": "Requiere concesiones recíprocas (no cabe la renuncia abdicativa, no exige perfecto equilibrio y sí requiere controversia previa).",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "La transacción será nula de pleno derecho (nulidad absoluta) cuando:",
+    "options": [
+     "El consentimiento de una de las partes esté viciado de dolo o error.",
+     "Recaiga sobre materia no disponible.",
+     "Su causa sea ilícita.",
+     "La b) y la c) son correctas."
+    ],
+    "correct": 3,
+    "clave": "b) y c): materia no disponible o causa ilícita (el dolo o el error solo la hacen anulable).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "El principal efecto característico de una transacción judicial es:",
+    "options": [
+     "Convertir a la transacción en documento público directamente inscribible, en su caso, en el Registro de la Propiedad.",
+     "Que el auto de homologación del juez dota al acuerdo transaccional del carácter de documento público y la hace inimpugnable.",
+     "Que, al encontrarse el acuerdo transaccional homologado por la intervención del juez, lo convierte en título ejecutivo.",
+     "No es válida ninguna de las respuestas anteriores."
+    ],
+    "correct": 2,
+    "clave": "Que, homologada por el juez, se convierte en título ejecutivo (la cosa juzgada la tiene toda transacción, art. 1816 CC).",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "El error como causa invalidante de la transacción requiere:",
+    "options": [
+     "En la transacción, al tener como fin la superación de una controversia jurídica previa, no tiene cabida el error.",
+     "El error para ser invalidante ha de ser esencial, pudiendo ser o no excusable.",
+     "Ha de tratarse de un error excusable, sin necesidad de que sea esencial.",
+     "El error invalidante de la transacción tiene que ser esencial y excusable."
+    ],
+    "correct": 3,
+    "clave": "Tiene que ser esencial y excusable.",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Las principales ventajas del arbitraje como medio de resolución extrajudicial de las controversias suscitadas en materia societaria son, entre otras:",
+    "options": [
+     "Celeridad en la resolución del conflicto y la reducción del coste económico.",
+     "Discreción o falta de publicidad de la eventual falta de legalidad o, en su caso, de la omisión de la debida observancia al interés general, de las actuaciones de los miembros integrantes de cada sociedad en la adopción de sus acuerdos.",
+     "La particular especialización de los árbitros en las materias sometidas a su conocimiento",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: celeridad y menor coste, discreción o falta de publicidad, especialización de los árbitros.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "El arbitraje como método de resolución de conflictos presenta grandes diferencias con otros medios de resolución de conflictos no jurisdiccionales, como puede ser la mediación, la conciliación o la negociación:",
+    "options": [
+     "Mientras que en el arbitraje la voluntad de las partes se da únicamente en el momento inicial, en la mediación este principio se ha de dar durante todo el proceso, condicionando incluso al mismo, ya que en el momento en que ésta falte, el proceso de mediación ha de finalizar.",
+     "En el arbitraje la voluntariedad es inicial, ya que las partes son las que deciden libremente acudir a un proceso de arbitraje, eligiendo al árbitro o árbitros que intervienen.",
+     "Las partes se comprometen a acatar la decisión dada por el árbitro, denominada laudo arbitral.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: la voluntad en el arbitraje es inicial y en la mediación continua; las partes eligen ir al arbitraje y al árbitro; se comprometen a acatar el laudo.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "El arbitraje internacional como mecanismo para la resolución de conflictos comerciales",
+    "options": [
+     "Se caracteriza por la mayor simplicidad del procedimiento de resolución de disputas, así como su rapidez en relación con los procesos judiciales, y su flexibilidad para la elección de árbitro.",
+     "No permite la posibilidad de nombramiento de árbitros especialistas en la materia objeto de la disputa.",
+     "Las partes no pueden optar por la confidencialidad del proceso arbitral.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Se caracteriza por su simplicidad, rapidez y flexibilidad para elegir árbitro.",
+    "apdo": "2.4",
+    "marks": "MR",
+    "razonada": "Misma pregunta que F24-B 18 y F25-A 13. El material del equipo docente no trata estos rasgos del arbitraje internacional (de ahí la marca M; en los apuntes, recuadro «fuera del material»), así que la respuesta se deduce. La a) recoge las ventajas que se atribuyen al arbitraje frente a los procesos judiciales: simplicidad, rapidez y flexibilidad para elegir árbitro, en la línea de las que el material sí da para el arbitraje societario (celeridad, especialización de los árbitros). La b) y la c) son falsas: precisamente una ventaja del arbitraje es poder nombrar árbitros especialistas en la materia, y la discreción o confidencialidad es otro de sus rasgos (apdo. 2.2). Siendo cierta la a), la d) («ninguna») también es falsa. Grado de seguridad: alto."
+   },
+   {
+    "n": 14,
+    "stem": "Indique qué respuesta es correcta:",
+    "options": [
+     "En el marco de la Organización Mundial del Comercio (OMC) se podría incluir la resolución extrajudicial de conflictos en materia de bienes culturales siempre que el Estado miembro que alegue infracción de un acuerdo establecido por la OMC especifique cuál se ha infringido.",
+     "La UNESCO ha promovido intensamente procedimientos de resolución extrajudicial de conflictos sobre bienes culturales, específicamente sobre restitución de bienes culturales ilícitamente transmitidos.",
+     "En el marco de la resolución de conflictos sobre bienes culturales, destaca la cooperación administrativa entre los Estados de la UE, que supone el intercambio de información entre los Estados; así como la acción de restitución, creada para evitar potenciales procesos judiciales para lograr la restitución de un bien cultural que abandonó ilícitamente un Estado miembro.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: OMC (si se especifica el acuerdo infringido), UNESCO (restitución) y cooperación administrativa y acción de restitución en la UE.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Los conflictos suscitados en materia de bienes culturales",
+    "options": [
+     "Pueden ser objeto de mediación y arbitraje en el marco de algunas instituciones y organismos internacionales, como la Corte Iberoamericana de Arbitraje y Mediación en la Industria de la Cultura.",
+     "Necesariamente deben resolverse en el marco de procedimientos judiciales, debido a la naturaleza del objeto del conflicto",
+     "Se resuelven a través de procedimientos de arbitraje contemplados en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico español (LPHE), y normas autonómicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Pueden ser objeto de mediación y arbitraje en instituciones como la Corte Iberoamericana de Arbitraje y Mediación en la Industria de la Cultura.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Cómo se acuerda la reparación del daño ocasionado por el delito en los procesos de mediación penal?",
+    "options": [
+     "En todo caso, mediante el acuerdo que libremente alcancen las partes, siendo obligatorio que en él se prevea la compensación económica.",
+     "En todo caso, mediante el acuerdo que libremente alcancen las partes, siendo obligatorio que en él se prevea el cumplimiento de una pena de prisión.",
+     "En todo caso, mediante el acuerdo que libremente alcancen las partes, siendo obligatorio que en él se prevea el cumplimiento de trabajos en beneficio de la comunidad.",
+     "En todo caso, mediante el acuerdo que libremente alcancen las partes, sin que sea obligatorio incluir en él ninguna forma en particular de reparación."
+    ],
+    "correct": 3,
+    "clave": "Por acuerdo libre de las partes, sin que sea obligatoria ninguna forma concreta de reparación.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "En el marco del proceso penal, ¿qué implicaciones puede tener el acuerdo alcanzado por las partes en virtud de mediación?",
+    "options": [
+     "Que se aprecie la atenuante de reparación del daño, únicamente.",
+     "Que se dicte una sentencia absolutoria.",
+     "Que se aprecie la atenuante de reparación del daño o que el cumplimiento del acuerdo de mediación se erija como condición para suspender la ejecución de la pena de prisión.",
+     "Que el cumplimiento del acuerdo de mediación se erija como condición para suspender la ejecución de la pena de prisión, únicamente."
+    ],
+    "correct": 2,
+    "clave": "Atenuante de reparación del daño o condición para suspender la ejecución de la pena de prisión.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "¿Cuál es el rol del mediador en los procesos de mediación penal?",
+    "options": [
+     "Asistir al juez en el procedimiento penal que siga tras la mediación y, especialmente, en la imposición de la sentencia judicial.",
+     "Proveer asesoría legal a víctimas y victimarios durante el proceso de mediación penal.",
+     "Facilitar la comunicación y el acuerdo entre la víctima y el infractor, garantizando la equidad entre las partes.",
+     "Asistir a la fiscalía en el procedimiento penal que siga tras la mediación y, especialmente, en la elaboración del escrito de acusación."
+    ],
+    "correct": 2,
+    "clave": "Facilitar la comunicación y el acuerdo entre víctima e infractor, garantizando la equidad.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En el ámbito de la mediación penal, ¿quiénes constituyen las partes principales del proceso?",
+    "options": [
+     "La víctima y el victimario, con la asistencia de un mediador.",
+     "El victimario y su abogado, con la asistencia de la fiscalía y de un mediador.",
+     "La víctima y la fiscalía, con la asistencia de un mediador.",
+     "La víctima, el victimario y el juez, con la asistencia de un mediador."
+    ],
+    "correct": 0,
+    "clave": "La víctima y el victimario, con la asistencia de un mediador.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Cuál de las siguientes afirmaciones es CORRECTA?",
+    "options": [
+     "La mediación penal solo puede llevarse a término en delitos menores que no estén castigados con pena de prisión.",
+     "La mediación penal en España está prohibida por ley en todos los casos.",
+     "La mediación penal aspira a que la víctima y el victimario puedan alcanzar un acuerdo de reparación entre sí, al margen de la pena que el juez deba imponer.",
+     "La mediación penal puede ser obligatoria para el victimario si el juez se lo impone."
+    ],
+    "correct": 2,
+    "clave": "Aspira a que víctima y victimario alcancen un acuerdo de reparación, al margen de la pena que imponga el juez.",
+    "apdo": "4.6",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 7,
+  "code": "F26-A",
+  "date": "Febrero 2026",
+  "model": "Primera semana · Modelo A",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Según la normativa española y europea, la mediación se define como:",
+    "options": [
+     "Un acto de conciliación obligatorio previo al juicio.",
+     "Un procedimiento estructurado, voluntario y confidencial para alcanzar acuerdos con ayuda de un mediador.",
+     "Un arbitraje no vinculante.",
+     "Una negociación informal sin reglas."
+    ],
+    "correct": 1,
+    "clave": "Procedimiento estructurado, voluntario y confidencial para alcanzar acuerdos con ayuda de un mediador.",
+    "apdo": "1.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "¿Qué norma constituye la base estatal de la mediación en asuntos civiles y mercantiles?",
+    "options": [
+     "Ley 15/2009.",
+     "Ley 1/2025.",
+     "Ley 5/2012.",
+     "Directiva 2008/52/CE."
+    ],
+    "correct": 2,
+    "clave": "La Ley 5/2012 (la Ley 15/2009 es catalana y la Directiva 2008/52, europea).",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "¿Qué suprimió la Ley 34/1984 respecto a la antigua LEC de 1881?",
+    "options": [
+     "La figura del mediador.",
+     "La conciliación como requisito obligatorio para interponer demandas declarativas.",
+     "El arbitraje como alternativa judicial.",
+     "La ejecutividad de los acuerdos."
+    ],
+    "correct": 1,
+    "clave": "La conciliación como requisito obligatorio para interponer demandas declarativas.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Uno de los principales problemas detectados por la UE para el escaso desarrollo de la mediación es:",
+    "options": [
+     "La falta de normas estatales.",
+     "La baja formación técnica de los abogados.",
+     "La falta de una cultura de mediación.",
+     "El exceso de mediadores en el mercado."
+    ],
+    "correct": 2,
+    "clave": "La falta de una cultura de mediación.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "La voluntariedad en mediación implica que:",
+    "options": [
+     "El mediador decide si el proceso continúa.",
+     "Las partes deben asistir obligatoriamente a todas las sesiones.",
+     "Las partes pueden desistir en cualquier momento.",
+     "Existe obligación de aceptar el acuerdo final."
+    ],
+    "correct": 2,
+    "clave": "Las partes pueden desistir en cualquier momento.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Las principales ventajas del arbitraje como medio de resolución extrajudicial de las controversias suscitadas en materia societaria son, entre otras:",
+    "options": [
+     "Celeridad en la resolución del conflicto y la reducción del coste económico.",
+     "Discreción o falta de publicidad de la eventual falta de legalidad o, en su caso, de la omisión de la debida observancia al interés general, de las actuaciones de los miembros integrantes de cada sociedad en la adopción de sus acuerdos.",
+     "La particular especialización de los árbitros en las materias sometidas a su conocimiento.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: celeridad y menor coste, discreción o falta de publicidad, especialización de los árbitros.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Indique qué respuesta es correcta:",
+    "options": [
+     "En el marco de la Organización Mundial del Comercio (OMC) se podría incluir la resolución extrajudicial de conflictos en materia de bienes culturales siempre que el Estado miembro que alegue infracción de un acuerdo establecido por la OMC especifique cuál se ha infringido.",
+     "La UNESCO ha promovido intensamente procedimientos de resolución extrajudicial de conflictos sobre bienes culturales, específicamente sobre restitución de bienes culturales ilícitamente transmitidos.",
+     "En el marco de la resolución de conflictos sobre bienes culturales, destaca la cooperación administrativa entre los Estados de la UE, que supone el intercambio de información entre los Estados; así como la acción de restitución, creada para evitar potenciales procesos judiciales para lograr la restitución de un bien cultural que abandonó ilícitamente un Estado miembro.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: OMC (si se especifica el acuerdo infringido), UNESCO (restitución) y cooperación administrativa y acción de restitución en la UE.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "El arbitraje como medio de resolución extrajudicial de un conflicto:",
+    "options": [
+     "Tiene carácter heterocompositivo, siendo un tercero, independiente de las partes e imparcial, quien resuelve el conflicto planteado.",
+     "Es un mecanismo de autocomposición, como la mediación y la transacción.",
+     "No puede ser empleado para resolver extrajudicialmente conflictos sobre bienes culturales.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Es heterocompositivo: un tercero independiente e imparcial resuelve el conflicto.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Conforme a la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, los Medios adecuados de solución de controversias (MASC):",
+    "options": [
+     "Se aplican a los asuntos civiles y mercantiles, incluidos los conflictos transfronterizos.",
+     "No se aplican en las materias laboral, penal y concursal.",
+     "No se aplican en los asuntos de cualquier naturaleza, con independencia del orden jurisdiccional ante el que deban ventilarse, en los que una de las partes sea una entidad perteneciente al sector público.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: civil y mercantil, incluidos los transfronterizos; no en lo laboral, penal y concursal; no si una parte es del sector público.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "La Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, establece que:",
+    "options": [
+     "En el orden jurisdiccional civil, con carácter general, para que sea admisible la demanda, se considerará requisito de procedibilidad acudir previamente a algún medio adecuado de solución de controversias de los previstos en la Ley 1/2025, o a cualquier otro medio adecuado de solución de controversias previsto en otras normas.",
+     "Para entender cumplido el requisito de procedibilidad, habrá de existir una identidad entre el objeto de la negociación y el objeto del litigio, aun cuando las pretensiones que pudieran ejercitarse, en su caso, en vía judicial sobre dicho objeto, pudieran variar.",
+     "Existen varios tipos de actividad negociadora, como son, entre otros, la mediación, la conciliación, la opinión neutral de una persona experta independiente, la oferta vinculante confidencial, la negociación que se desarrolle directamente por las partes, o entre sus abogados.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: requisito de procedibilidad en el orden civil; identidad de objeto entre negociación y litigio; varios tipos de actividad negociadora.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "El contrato de transacción y el negocio de fijación jurídica:",
+    "options": [
+     "Son figuras distintas, pese a que la jurisprudencia española aplica analógicamente las normas de la transacción al negocio de fijación.",
+     "Son la misma figura jurídica al partir de un mismo presupuesto y desarrollar idéntica función.",
+     "Son distintos en cuanto a su presupuesto, causa y naturaleza, entre otras razones.",
+     "Son válidas la a) y c)."
+    ],
+    "correct": 3,
+    "clave": "a) y c): son figuras distintas en presupuesto, causa y naturaleza, aunque la jurisprudencia aplique analógicamente las normas de la transacción.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La transacción judicial es homologada:",
+    "options": [
+     "Por el juez por medio de providencia.",
+     "Por el juez en la sentencia, con efecto de cosa juzgada.",
+     "Por el letrado de la Administración de Justicia por decreto.",
+     "Por el juez por auto y es título ejecutivo."
+    ],
+    "correct": 3,
+    "clave": "Por el juez, por auto, y es título ejecutivo.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "En cuanto a su forma, se puede afirmar de la transacción que:",
+    "options": [
+     "Rige siempre la libertad de forma.",
+     "Exige para su existencia, en todo caso, su constancia escrita, no siendo posibles las transacciones orales.",
+     "Se trata de un contrato para cuya existencia se requiere su elevación a documento público.",
+     "Todo dependerá de la situación o relación jurídica previa discutida, pues si las partes transigen sobre derechos recogidos en un contrato formal ad substantiam la transacción requerirá esa misma forma."
+    ],
+    "correct": 3,
+    "clave": "Depende de la relación previa: si se transige sobre derechos de un contrato formal ad substantiam, requiere esa misma forma.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "El acuerdo transaccional:",
+    "options": [
+     "Requiere concesiones recíprocas de las partes involucradas en el conflicto jurídico.",
+     "Puede consistir en una renuncia abdicativa de todas las pretensiones de una de las partes en favor de la otra.",
+     "Exige un perfecto equilibrio entre las concesiones de las partes intervinientes en el contrato.",
+     "No requiere una controversia jurídica previa entre las partes."
+    ],
+    "correct": 0,
+    "clave": "Requiere concesiones recíprocas (no cabe la renuncia abdicativa, no exige perfecto equilibrio y sí requiere controversia previa).",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Para poder concluir una transacción se requiere:",
+    "options": [
+     "Tener algún interés sobre la relación jurídica controvertida.",
+     "Tener capacidad de enajenación en todo caso.",
+     "Tener capacidad de disposición sobre la relación jurídica controvertida.",
+     "Todas las respuestas son válidas."
+    ],
+    "correct": 2,
+    "clave": "Capacidad de disposición sobre la relación jurídica controvertida.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿En qué ley se establece por primera vez la prohibición expresa de la mediación en casos de violencia de género?",
+    "options": [
+     "En la Ley de Enjuiciamiento Criminal.",
+     "En la Ley Orgánica 1/2004.",
+     "En la Ley 4/2015, del Estatuto de la Víctima.",
+     "En la Ley 5/2012, de Mediación Civil y Mercantil."
+    ],
+    "correct": 1,
+    "clave": "La LO 1/2004, de violencia de género.",
+    "apdo": "4.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "¿Cuál es uno de los principios esenciales de la justicia restaurativa?",
+    "options": [
+     "El perdón del ofendido.",
+     "La voluntariedad.",
+     "La obligación de acuerdo.",
+     "La exclusión de la víctima."
+    ],
+    "correct": 1,
+    "clave": "La voluntariedad.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "¿Cuál de las siguientes pretende el modelo de responsabilidad de la Ley Orgánica de Responsabilidad Penal del Menor?",
+    "options": [
+     "Aumentar las penas de internamiento.",
+     "Exonerar de consecuencias jurídicas a los menores.",
+     "Combinar la sanción penal con la educación y la responsabilización del infractor.",
+     "Crear centros de reclusión especiales."
+    ],
+    "correct": 2,
+    "clave": "Combinar la sanción penal con la educación y la responsabilización del infractor.",
+    "apdo": "4.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Qué efecto puede tener la mediación documentada sobre el proceso penal?",
+    "options": [
+     "El agravamiento de la pena por reincidencia.",
+     "El archivo automático del procedimiento penal.",
+     "La aplicación de la atenuante de reparación del daño.",
+     "La conversión de la pena en multa."
+    ],
+    "correct": 2,
+    "clave": "La atenuante de reparación del daño.",
+    "apdo": "4.10",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Cuál de las siguientes afirmaciones puede predicarse con respecto de la justicia retributiva o punitiva?",
+    "options": [
+     "Que es suficiente para garantizar la verdad.",
+     "Que neutraliza el conflicto de forma definitiva.",
+     "Que tiene capacidades limitadas para satisfacer a las víctimas.",
+     "Que debe sustituir a la justicia restaurativa."
+    ],
+    "correct": 2,
+    "clave": "Tiene capacidades limitadas para satisfacer a las víctimas.",
+    "apdo": "4.1",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 8,
+  "code": "F26-B",
+  "date": "Febrero 2026",
+  "model": "Segunda semana · Modelo B",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Una diferencia entre mediación familiar y civil/mercantil es que:",
+    "options": [
+     "En la familiar no pueden intervenir abogados.",
+     "En la civil y mercantil pueden asistir los letrados junto a sus clientes.",
+     "La mediación familiar es siempre obligatoria.",
+     "La mercantil no permite caucus."
+    ],
+    "correct": 1,
+    "clave": "En la civil y mercantil pueden asistir los letrados junto a sus clientes.",
+    "apdo": "M1·4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "¿Qué ODS se relaciona con paz, justicia e instituciones sólidas?",
+    "options": [
+     "ODS 4.",
+     "ODS 10.",
+     "ODS 16.",
+     "ODS 2."
+    ],
+    "correct": 2,
+    "clave": "ODS 16.",
+    "apdo": "M1·5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "¿Qué efecto jurídico tiene el inicio de un proceso de mediación?",
+    "options": [
+     "Anula cualquier procedimiento judicial.",
+     "Suspende o interrumpe plazos de prescripción y caducidad.",
+     "Obliga a aceptar un acuerdo.",
+     "Impide acudir posteriormente al arbitraje."
+    ],
+    "correct": 1,
+    "clave": "Suspende o interrumpe los plazos de prescripción y caducidad.",
+    "apdo": "M1·3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "¿Qué cualidad destacada del Procurador favorece su idoneidad?",
+    "options": [
+     "Autoridad legal para dictar acuerdos.",
+     "Experiencia en litigación emocional.",
+     "Paciencia, empatía y objetividad.",
+     "Especialización obligatoria en mediación."
+    ],
+    "correct": 2,
+    "clave": "Paciencia, empatía y objetividad.",
+    "apdo": "M1·6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "En el ámbito universitario, la Ley de Convivencia Universitaria permite:",
+    "options": [
+     "Prohibir la mediación.",
+     "Evitar cualquier procedimiento disciplinario.",
+     "Suspender procesos disciplinarios para intentar mediación.",
+     "Imponer acuerdos obligatorios."
+    ],
+    "correct": 2,
+    "clave": "Suspender los procesos disciplinarios para intentar la mediación.",
+    "apdo": "M1·5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "El arbitraje como método de resolución de conflictos presenta grandes diferencias con otros medios de resolución de conflictos no jurisdiccionales, como puede ser la mediación, la conciliación o la negociación:",
+    "options": [
+     "Mientras que en el arbitraje la voluntad de las partes se da únicamente en el momento inicial, en la mediación este principio se ha de dar durante todo el proceso, condicionando incluso al mismo, ya que en el momento en que ésta falte, el proceso de mediación ha de finalizar.",
+     "En el arbitraje la voluntariedad es inicial, ya que las partes son las que deciden libremente acudir a un proceso de arbitraje, eligiendo al árbitro o árbitros que intervienen.",
+     "Las partes se comprometen a acatar la decisión dada por el árbitro, denominada laudo arbitral.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: la voluntad en el arbitraje es inicial y en la mediación continua; las partes eligen ir al arbitraje y al árbitro; se comprometen a acatar el laudo.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Los conflictos suscitados en materia de bienes culturales:",
+    "options": [
+     "Pueden ser objeto de mediación y arbitraje en el marco de algunas instituciones y organismos internacionales, como la Corte Iberoamericana de Arbitraje y Mediación en la Industria de la Cultura.",
+     "Necesariamente deben resolverse en el marco de procedimientos judiciales, debido a la naturaleza del objeto del conflicto.",
+     "Se resuelven a través de procedimientos de arbitraje contemplados en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico español (LPHE), y normas autonómicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Pueden ser objeto de mediación y arbitraje en instituciones como la Corte Iberoamericana de Arbitraje y Mediación en la Industria de la Cultura.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Conforme al art. 8 de la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia:",
+    "options": [
+     "Todas las actuaciones de negociación en el marco de un medio adecuado de solución de controversias deben realizarse por medios telemáticos de forma obligatoria.",
+     "Las partes podrán acordar que todas o alguna de las actuaciones de negociación en el marco de un medio adecuado de solución de controversias, se lleven a cabo por medios telemáticos, por videoconferencia u otro medio análogo de transmisión de la voz o la imagen, siempre que quede garantizada la identidad de los intervinientes y el respeto a las normas previstas en este título y, en su caso, a la normativa de desarrollo específicamente contemplada para la mediación.",
+     "Cuando el objeto de controversias sea una reclamación de cantidad que no exceda de tres mil euros, se desarrollará preferentemente por medios telemáticos, salvo que el empleo de éstos no sea posible para alguna de las partes.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 1,
+    "clave": "Las partes pueden acordar actuaciones telemáticas garantizando la identidad (no son obligatorias, y el umbral de la vía telemática preferente es de 600 €, no de 3.000).",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Conforme a la Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia, el documento que recoja el acuerdo alcanzado por las partes en virtud de un proceso de negociación (MASC), deberá:",
+    "options": [
+     "Incluir la identidad y el domicilio de las partes y, en su caso, la identidad de sus abogadas y abogados y de la tercera persona neutral que haya intervenido.",
+     "Incluir el lugar y fecha en que se suscribe, las obligaciones que cada parte asume y que se ha seguido un procedimiento de negociación ajustado a las previsiones de la ley.",
+     "Incluir la firma de las partes y, en su caso, la de sus representantes.",
+     "Todas las respuestas son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: identidad y domicilio, lugar y fecha, obligaciones asumidas y firma.",
+    "apdo": "2.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Las principales ventajas de la aplicación del arbitraje a las controversias suscitadas en materia societaria, son, entre otras:",
+    "options": [
+     "Celeridad en la resolución del conflicto.",
+     "La particular especialización de los árbitros en las materias sometidas a su conocimiento.",
+     "La reducción del coste económico.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: celeridad, especialización de los árbitros y menor coste.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "La transacción logra que, mediante recíprocas concesiones, las partes superen una controversia jurídica previa que:",
+    "options": [
+     "Nace de un contrato anterior que les vinculaba (p. ej., una compraventa).",
+     "Surge una relación jurídica extracontractual que les vinculaba (p. ej., un accidente de tráfico).",
+     "Se deriva de una situación fáctica regulada por el Derecho con repercusiones jurídicas (p. ej., los límites de sus fincas).",
+     "Todas las anteriores son válidas."
+    ],
+    "correct": 3,
+    "clave": "Todas: un contrato anterior, una relación extracontractual o una situación fáctica regulada por el Derecho.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La existencia de una transacción requiere:",
+    "options": [
+     "Que las partes expresamente hagan constar en el acuerdo alcanzado que se trata de una transacción.",
+     "Contener todos los elementos esenciales propios del contrato de transacción, siendo irrelevante la denominación asignada por las partes.",
+     "Encontrase recogido el acuerdo, al menos, en un documento privado.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 1,
+    "clave": "Todos sus elementos esenciales, siendo irrelevante la denominación que le den las partes.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "El error como causa invalidante de la transacción requiere:",
+    "options": [
+     "En la transacción, al tener como fin la superación de una controversia jurídica previa, no tiene cabida el error.",
+     "El error para ser invalidante ha de ser esencial, pudiendo ser o no excusable.",
+     "Ha de tratarse de un error excusable, sin necesidad de que sea esencial.",
+     "El error invalidante de la transacción tiene que ser esencial y excusable."
+    ],
+    "correct": 3,
+    "clave": "Tiene que ser esencial y excusable.",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "La transacción extrajudicial y la judicial se diferencian en que:",
+    "options": [
+     "La extrajudicial tiene naturaleza de auténtico contrato, mientras que la judicial pierde esta naturaleza por la intervención de la autoridad judicial.",
+     "La extrajudicial tiene lugar con antelación al inicio del procedimiento judicial, y la judicial se concluye iniciado ya el juicio.",
+     "La extrajudicial tiene lugar cuando las partes alcanzan su acuerdo antes o después del inicio del juicio sin intervención del juez, y sólo será judicial aquella transacción que iniciado el juicio concluya con el auto de homologación del juez.",
+     "En la extrajudicial las partes quedan obligadas a cumplir lo acordado y, en caso de incumplimiento, podrán acudir a la vía judicial; por el contrario, la judicial posee la fuerza de una sentencia."
+    ],
+    "correct": 2,
+    "clave": "Extrajudicial: acuerdo antes o después de iniciado el juicio, sin intervención del juez; judicial: la que, iniciado el juicio, concluye con auto de homologación.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "El principal efecto característico de una transacción judicial es:",
+    "options": [
+     "Convertir a la transacción en documento público directamente inscribible, en su caso, en el Registro de la Propiedad.",
+     "Que el auto de homologación del juez dota al acuerdo transaccional del carácter de documento público y la hace inimpugnable.",
+     "Que, al encontrarse el acuerdo transaccional homologado por la intervención del juez, lo convierte en título ejecutivo.",
+     "No es válida ninguna de las respuestas anteriores."
+    ],
+    "correct": 2,
+    "clave": "Que, homologada por el juez, se convierte en título ejecutivo (la cosa juzgada la tiene toda transacción, art. 1816 CC).",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Cuál de las siguientes afirmaciones es correcta respecto de la mediación penal?",
+    "options": [
+     "Sustituye completamente al proceso penal.",
+     "Es un mecanismo extrajudicial sin control judicial.",
+     "Es complementaria al proceso y controlada por tribunales.",
+     "Elimina la necesidad de pena en todos los casos."
+    ],
+    "correct": 2,
+    "clave": "Es complementaria al proceso y controlada por los tribunales.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "¿Qué organismo internacional recomienda prohibir explícitamente la mediación en casos de violencia contra la mujer?",
+    "options": [
+     "El Tribunal Europeo de Derechos Humanos.",
+     "La Corte Penal Internacional.",
+     "Las Naciones Unidas.",
+     "El Parlamento Europeo."
+    ],
+    "correct": 2,
+    "clave": "Las Naciones Unidas.",
+    "apdo": "4.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "¿Cuál fue la primera norma que permitió introducir la conciliación y reparación en la jurisdicción de menores?",
+    "options": [
+     "La Ley Orgánica 5/2000, reguladora de la responsabilidad penal de los menores.",
+     "La Ley Orgánica 4/1992, sobre reforma de la Ley reguladora de la Competencia y el Procedimiento de los Juzgados de Menores.",
+     "La Ley Orgánica 8/2006, por la que se modifica la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.",
+     "La Ley Orgánica 1/1996, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil."
+    ],
+    "correct": 1,
+    "clave": "La LO 4/1992.",
+    "apdo": "4.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Cuál es la primera fase del procedimiento de mediación penal?",
+    "options": [
+     "La elaboración del acuerdo.",
+     "La sesión conjunta.",
+     "La fase de acogida e información.",
+     "La evaluación final del proceso."
+    ],
+    "correct": 2,
+    "clave": "La fase de acogida e información.",
+    "apdo": "4.10",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Para que un exintegrante de un grupo terrorista participe en un encuentro restaurativo debe:",
+    "options": [
+     "Haber obtenido beneficios penitenciarios previos.",
+     "Haberse desvinculado formal y emocionalmente de la organización.",
+     "Firmar una declaración pública de arrepentimiento político.",
+     "Haber cumplido más de dos tercios de su condena."
+    ],
+    "correct": 1,
+    "clave": "Haberse desvinculado formal y emocionalmente de la organización.",
+    "apdo": "4.8",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 9,
+  "code": "S26",
+  "date": "Septiembre 2026",
+  "model": "Modelo A",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,25 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "¿Cuál es la diferencia entre imparcialidad y neutralidad en el mediador?",
+    "options": [
+     "Son equivalentes según la ley.",
+     "Imparcialidad es no favorecer a nadie; neutralidad es no imponer soluciones.",
+     "Neutralidad implica no escuchar a las partes; imparcialidad sí.",
+     "Imparcialidad es técnica y neutralidad es emocional."
+    ],
+    "correct": 1,
+    "clave": "Imparcialidad: no favorecer a nadie; neutralidad: no imponer soluciones.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "¿Qué técnica consiste en replantear la información desde otro enfoque?",
+    "options": [
+     "Escucha activa.",
+     "Reformulación o reencuadre.",
+     "Preguntas cerradas.",
+     "Connotación negativa."
+    ],
+    "correct": 1,
+    "clave": "Reformulación o reencuadre.",
+    "apdo": "M1·2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "El modelo de mediación que se centra en las narrativas e historias del conflicto es:",
+    "options": [
+     "Modelo Transformativo.",
+     "Modelo Circular-Narrativo.",
+     "Modelo Harvard.",
+     "Modelo Evaluativo."
+    ],
+    "correct": 1,
+    "clave": "Modelo circular-narrativo.",
+    "apdo": "M1·2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "¿Cuál de las siguientes no es una forma de iniciar la mediación?",
+    "options": [
+     "Por instancia de parte.",
+     "Por derivación judicial.",
+     "Por previsión contractual.",
+     "Por obligatoriedad impuesta por el mediador."
+    ],
+    "correct": 3,
+    "clave": "La «obligatoriedad impuesta por el mediador» no es una forma de iniciarla (sí la instancia de parte, la derivación judicial y la previsión contractual).",
+    "apdo": "M1·3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "El acuerdo de mediación puede adquirir fuerza ejecutiva cuando:",
+    "options": [
+     "Lo firma solamente el mediador.",
+     "Se notifica al Ayuntamiento.",
+     "Se eleva a escritura pública.",
+     "Se registra en el Colegio de Abogados."
+    ],
+    "correct": 2,
+    "clave": "Cuando se eleva a escritura pública.",
+    "apdo": "M1·3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Puede afirmarse:",
+    "options": [
+     "El carácter informal y flexible de la mediación frente al arbitraje, puesto que en la mediación son las partes las que, bajo la orientación del mediador, van desarrollando el proceso de acuerdo a sus necesidades, a la situación en la que se encuentren, mientras que el proceso de arbitraje está totalmente institucionalizado y programado, y se celebra bajo las normas establecidas en la ley.",
+     "En la mediación son las partes las que dirimen y ponen fin al conflicto existente entre ambas, llegando a una solución adoptada por ambas y a un acuerdo consensuado.",
+     "Las respuestas a) y b) son correctas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 2,
+    "clave": "a) y b): la mediación es informal y flexible frente al arbitraje, y en ella son las partes las que ponen fin al conflicto.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Indique la respuesta correcta:",
+    "options": [
+     "La cláusula arbitral incluida en el protocolo familiar tiene una eficacia meramente contractual, con efectos exclusivamente entre los que participaron en el mismo.",
+     "La cláusula arbitral incorporada en los estatutos de la sociedad produce efectos no sólo frente a todos los socios presentes en ese momento, sino también frente a los futuros socios que accedan a la sociedad.",
+     "Las respuestas a) y b) son correctas.",
+     "No se permite la introducción de cláusulas arbitrales en sociedades de carácter familiar."
+    ],
+    "correct": 2,
+    "clave": "a) y b): la cláusula del protocolo es contractual; la estatutaria vincula a socios presentes y futuros.",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "El arbitraje como medio de resolución extrajudicial de un conflicto:",
+    "options": [
+     "Tiene carácter heterocompositivo, siendo un tercero, independiente de las partes e imparcial, quien resuelve el conflicto planteado.",
+     "Es un mecanismo de autocomposición, como la mediación y la transacción.",
+     "No puede ser empleado para resolver extrajudicialmente conflictos sobre bienes culturales.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Es heterocompositivo: un tercero independiente e imparcial resuelve el conflicto.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Los conflictos en materia de bienes culturales:",
+    "options": [
+     "Necesariamente deben resolverse en el marco de procedimientos judiciales, debido a la naturaleza del objeto del conflicto.",
+     "Podrían resolverse extrajudicialmente a través de mediación conforme a la Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.",
+     "Se resuelven a través de procedimientos de arbitraje contemplados en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico español (LPHE), y normas autonómicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 1,
+    "clave": "Podrían resolverse extrajudicialmente mediante mediación conforme a la Ley 5/2012 (la LPHE no regula el arbitraje).",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "¿Cuál de las siguientes afirmaciones es correcta respecto del arbitraje internacional?",
+    "options": [
+     "El arbitraje internacional está regulado por convenios y tratados internacionales, tanto bilaterales como multilaterales.",
+     "El Tribunal arbitral no tiene obligación de adoptar una posición neutral para la resolución de las controversias, por lo que no necesariamente está desvinculado de los órganos judiciales de los países de los que son naturales las partes involucradas.",
+     "Las partes no pueden en ningún caso optar por la confidencialidad del proceso arbitral.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 0,
+    "clave": "Está regulado por convenios y tratados internacionales, bilaterales y multilaterales.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "En la relación existente entre transacción y negocio de fijación jurídica puede afirmarse que:",
+    "options": [
+     "La jurisprudencia española aplica analógicamente las normas de la transacción al negocio de fijación cuando los diferencia, si bien a menudo no los distingue con nitidez.",
+     "La transacción es un contrato atípico a diferencia del negocio de fijación que es típico.",
+     "Ambas figuras tienen en común el tratarse de contratos bilaterales.",
+     "Son válidas la a) y b)."
+    ],
+    "correct": 0,
+    "clave": "La jurisprudencia aplica analógicamente las normas de la transacción al negocio de fijación, aunque a menudo no los distingue con nitidez.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La transacción conllevará nulidad absoluta cuando:",
+    "options": [
+     "Se ha transigido acerca de alimentos futuros.",
+     "Una de las partes que la ha consentido lo haya hecho por error.",
+     "Se ha transigido acerca del régimen económico matrimonial.",
+     "La a) y la b) son correctas."
+    ],
+    "correct": 0,
+    "clave": "Cuando se ha transigido sobre alimentos futuros (el régimen económico matrimonial es transigible y el error solo da anulabilidad).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "La transacción es:",
+    "options": [
+     "Un contrato unilateral.",
+     "Un contrato bilateral sinalagmático, en cuanto exige la equivalencia de contraprestaciones con el fin de superar el pleito presente o futuro.",
+     "Un contrato bilateral, al conllevar concesiones o sacrificios mutuos para los intervinientes con el fin de superar el litigio, pero no necesariamente sinalagmático.",
+     "Dependiendo de las situaciones controvertidas previas podrá tratarse, en unos casos, de un contrato unilateral, aunque en su mayoría se identifica con un contrato bilateral."
+    ],
+    "correct": 2,
+    "clave": "Contrato bilateral, por las concesiones mutuas, pero no necesariamente sinalagmático.",
+    "apdo": "3.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "La transacción será nula de pleno derecho (nulidad absoluta) cuando:",
+    "options": [
+     "El consentimiento de una de las partes esté viciado de dolo o error.",
+     "Recaiga sobre materia no disponible.",
+     "Su causa sea ilícita.",
+     "La b) y la c) son correctas."
+    ],
+    "correct": 3,
+    "clave": "b) y c): materia no disponible o causa ilícita (el dolo o el error solo la hacen anulable).",
+    "apdo": "3.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "El conflicto jurídico material previo que surge entre las partes con antelación a alcanzar una transacción puede consistir en:",
+    "options": [
+     "Una situación fáctica regulada por el Derecho con repercusiones jurídicas, por ejemplo, una discusión sobre los lindes de dos fincas.",
+     "Una relación jurídica extracontractual, por ejemplo, la delimitación de las consecuencias de un accidente de tráfico.",
+     "Un vínculo jurídico contractual, por ejemplo, se discute acerca de la extensión de las distintas obligaciones en un contrato de arrendamiento.",
+     "Todas las anteriores son válidas."
+    ],
+    "correct": 3,
+    "clave": "Todas: lindes de dos fincas, accidente de tráfico, contrato de arrendamiento.",
+    "apdo": "3.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Cuál fue una de las principales razones de la prohibición inicial de la mediación en el ámbito de la violencia de género?",
+    "options": [
+     "Reducir el número de denuncias.",
+     "Evitar que la violencia de género fuera tratada como un asunto privado.",
+     "Proteger al agresor de la intervención judicial.",
+     "Garantizar acuerdos automáticos entre las partes."
+    ],
+    "correct": 1,
+    "clave": "Evitar que la violencia de género se tratara como un asunto privado.",
+    "apdo": "4.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "¿Cuál de los siguientes es un beneficio de la mediación para las personas que cumplen una pena privativa de libertad?",
+    "options": [
+     "La eliminación de las sanciones disciplinarias que pudieran tener.",
+     "La reducción de sus niveles de ansiedad y tensión emocional.",
+     "El acceso inmediato al régimen de vida del tercer grado.",
+     "La atenuación de la pena mediante la apreciación de la reparación del daño."
+    ],
+    "correct": 1,
+    "clave": "La reducción de sus niveles de ansiedad y tensión emocional.",
+    "apdo": "4.10",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "La mediación penal favorece especialmente:",
+    "options": [
+     "Al aumento de las penas imponibles.",
+     "A la exclusión de la víctima en el proceso.",
+     "A la responsabilización, reeducación y prevención de la reincidencia por parte del infractor.",
+     "A la privatización de los servicios de justicia juvenil."
+    ],
+    "correct": 2,
+    "clave": "La responsabilización, reeducación y prevención de la reincidencia del infractor.",
+    "apdo": "4.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Con respecto al perdón del ofendido en el ámbito de la mediación penal:",
+    "options": [
+     "Es un objetivo obligatorio del proceso.",
+     "Debe ser verificado por el mediador antes de empezar el proceso.",
+     "Es el resultado de un proceso personal y, por tanto, no puede condicionarse.",
+     "Es equivalente al olvido del daño sufrido."
+    ],
+    "correct": 2,
+    "clave": "Es el resultado de un proceso personal y no puede condicionarse.",
+    "apdo": "4.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "En el proceso penal de menores español, el desistimiento como manifestación del principio de oportunidad reglada consiste en una decisión discrecional (pero no arbitraria) de:",
+    "options": [
+     "La propia víctima.",
+     "El Equipo Técnico.",
+     "El Juez de Menores.",
+     "El Ministerio Fiscal."
+    ],
+    "correct": 3,
+    "clave": "El Ministerio Fiscal (oportunidad reglada).",
+    "apdo": "4.9",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ }
+]

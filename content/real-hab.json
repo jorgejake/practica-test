@@ -1,0 +1,2792 @@
+[
+ {
+  "n": 1,
+  "code": "F24-A",
+  "date": "Febrero 2024",
+  "model": "Primera semana",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Los errores no restan En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "El lenguaje de la argumentación jurídica es de tipo:",
+    "options": [
+     "Prescriptivo",
+     "Justificativo",
+     "Descriptivo",
+     "Desiderativo"
+    ],
+    "correct": 1,
+    "clave": "Justificativo: el libro opone el lenguaje justificativo de la argumentación a los usos descriptivos o prescriptivos.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Las concepciones formalistas de la argumentación jurídica:",
+    "options": [
+     "Consideran que la corrección de una argumentación jurídica no es tan importante como su capacidad de persuasión.",
+     "Giran en torno a las premisas de la argumentación jurídica, por encima de las inferencias y de la conclusión.",
+     "Atienden al sentido pragmático de la argumentación jurídica.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 3,
+    "clave": "Ninguna: las concepciones formalistas se centran en la validez de la inferencia (dimensión sintáctica); la a es pragmático-retórica y la c, pragmática.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Según Quintiliano, los niveles o partes de la Retórica son:",
+    "options": [
+     "Inventio, dispositio, elocutio, memoria y actio.",
+     "Inventio, dispositio, elocutio y actio.",
+     "Inventio, dispositio, elocutio y memoria.",
+     "Inventio, dispositio y elocutio."
+    ],
+    "correct": 0,
+    "clave": "Para Quintiliano son cinco: inventio, dispositio, elocutio, memoria y actio.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "¿Es correcto afirmar que toda retórica envuelve un acto comunicativo?",
+    "options": [
+     "No, porque depende del contexto comunicacional.",
+     "No, porque puede existir retórica sin comunicación.",
+     "Sí, siempre.",
+     "Á veces, porque no toda comunicación es necesariamente retórica."
+    ],
+    "correct": 2,
+    "clave": "Sí, siempre: la vinculación entre Retórica y comunicación es esencial.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "La distinción entre “Retórica sofista” y “Retórica filosófica” fue postulada por:",
+    "options": [
+     "Aristóteles",
+     "Hipias",
+     "Platón",
+     "Cicerón"
+    ],
+    "correct": 2,
+    "clave": "Platón (en el Fedro) distinguió la retórica sofista de la filosófica.",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "Los tópicos son:",
+    "options": [
+     "Figuras retóricas",
+     "Enunciados descriptivos",
+     "Géneros retóricos",
+     "Lugares comunes"
+    ],
+    "correct": 3,
+    "clave": "Los tópicos (topoi) son lugares comunes.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "En el género judicial, la determinación del “estado de la causa” forma parte del discurso jurídico en general. ¿En qué parte en concreto?",
+    "options": [
+     "“Inventio” o invención.",
+     "“Dispositio” o disposición.",
+     "“Narratio” o narración.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "El estado de la causa se fija en la inventio (la narratio no es una parte artis, sino parte de la dispositio).",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "¿Qué es la refutación en un discurso jurídico?",
+    "options": [
+     "La manera de ordenar los argumentos del discurso.",
+     "La operación retórica consistente en probar que los argumentos empleados de contrario para sostener la hipótesis de la contraparte no son verosímiles.",
+     "Lo que los latinos denominaban “peroratio”.",
+     "Una técnica para representar un discurso jurídico."
+    ],
+    "correct": 1,
+    "clave": "Refutación: probar que los argumentos del contrario no son verosímiles (a = dispositio; c = epílogo; d = actio).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Desde Quintiliano, las tres funciones del orador son:",
+    "options": [
+     "Enseñar (“docere”), actuar (“actio”) y deleitar (“delectare”).",
+     "Conmover (“movere”), actuar (“actio”) y deleitar (“delectare”).",
+     "Enseñar (“docere”), conmover (“movere”) y deleitar (“delectare”).",
+     "Conmover (“movere”), actuar (“actio”) y deleitar (“delectare”)."
+    ],
+    "correct": 2,
+    "clave": "Funciones del orador: docere, movere y delectare; la actio es una parte de la Retórica, no una función.",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Puede presentar Asunción una denuncia contra su vecina Almudena en dependencias policiales, sin necesidad de acudir asistida de Letrado?",
+    "options": [
+     "En ningún caso podrá presentar denuncia en dependencias policiales.",
+     "Sí. La denuncia podrá hacerse por escrito o de palabra, personalmente o por medio de mandatario con poder especial.",
+     "No. La denuncia se presentará siempre por medio de Procurador con poder bastante y suscrita por letrado.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correct": 1,
+    "clave": "Sí: la denuncia se hace por escrito o de palabra, personalmente o por mandatario con poder especial.",
+    "apdo": "4.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "La querella se presentará siempre:",
+    "options": [
+     "Por medio de Procurador con poder bastante y suscrita por Letrado.",
+     "Por medio de Abogado, sin que sea preceptiva la intervención del Procurador.",
+     "Por medio de mandatario con poder especial.",
+     "Las tres respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "La querella se presenta siempre por procurador con poder bastante y suscrita por letrado.",
+    "apdo": "4.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Matías, procurador de los tribunales, interpone querella en nombre su representado, contra Agustín por un delito de falsedad en documento público. La querella habrá de ser interpuesta:",
+    "options": [
+     "Ante cualquier dependencia o puesto de los distintos miembros que integran las Fuerzas y Cuerpos de la Seguridad del Estado.",
+     "Ante el Juzgado de Instrucción competente.",
+     "Ante la Audiencia Provincial competente.",
+     "Ante el Ministerio Público."
+    ],
+    "correct": 1,
+    "clave": "La querella por falsedad se interpone ante el juzgado de instrucción competente.",
+    "apdo": "4.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Señale cuál de las siguientes afirmaciones es correcta:",
+    "options": [
+     "Cuando se mande abrir el juicio oral, el/la Letrado/a de la Administración de Justicia comunicará la causa al Fiscal y a la acusación particular, si la hubiera, para que en el término de cinco días califiquen por escrito los hechos.",
+     "Cuando se mande abrir el juicio oral, el/la Letrado/a de la Administración de Justicia decidirá si comunica la causa, en primer lugar, al Ministerio Público o si, por el contrario, considera más oportuno que sea la acusación particular la encargada de calificar, en primer lugar, los hechos.",
+     "Cuando se mande abrir el juicio oral, el/la Letrado/a de la Administración de Justicia comunicará la causa al Fiscal para que en el término de cinco días califiquen por escrito los hechos.",
+     "Cuando se mande abrir el juicio oral, el/la Letrado/a de la Administración de Justicia comunicará la causa al o a los procesados para que, en el plazo de un mes, redacten su escrito de defensa."
+    ],
+    "correct": 2,
+    "clave": "Abierto el juicio oral, la causa se comunica al Fiscal para que califique en cinco días (art. 649 LECrim).",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "En la ejecutoria 11/2022, la Sección 23 de la Audiencia Provincial de Madrid dicta Auto que acuerda no haber lugar a la suspensión de la pena privativa de libertad interesada por la defensa letrada del condenado Guillermo. Contra dicha resolución deciden interponer recurso de súplica. Señale la respuesta correcta:",
+    "options": [
+     "Se interpondrá frente al tribunal que hubiera dictado el Auto.",
+     "Frente al Auto denegatorio de la suspensión de la pena privativa de libertad no cabe interponer recurso de súplica.",
+     "Se interpondrá siempre en escrito autorizado con firma de letrado.",
+     "Son correctas la a y c."
+    ],
+    "correct": 3,
+    "clave": "a y c: la súplica se presenta ante el tribunal que dictó el auto y por escrito con firma de letrado.",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Debe expresarse lo que se pide en una demanda civil de algún modo concreto?",
+    "options": [
+     "No, puesto que el Juez lo deducirá de lo expuesto en los hechos y fundamentos de derecho.",
+     "Sí, con claridad y precisión, tal y como exige el artículo 399.1 LEC.",
+     "No, como consecuencia del principio antiformalista que rige para la interposición de la demanda.",
+     "No, puesto que la LEC no lo indica."
+    ],
+    "correct": 1,
+    "clave": "Lo que se pida se fija con claridad y precisión (art. 399.1 LEC).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "¿Qué fundamentos de derecho deben incluirse en una demanda de juicio ordinario?",
+    "options": [
+     "Los que se refieran al asunto de fondo, tal y como señala el artículo 399.4 LEC.",
+     "Los relativos a la capacidad de las partes, representación de ellas o del procurador, jurisdicción, competencia y clase de juicio en que se deba sustanciar la demanda, tal y como señala el artículo 399.4 LEC.",
+     "Los señalados en las respuestas a) y b), pudiendo incluir otros de los que pueda depender la validez del juicio y la procedencia de una sentencia sobre el fondo, tal y como señala el artículo 399.4 LEC.",
+     "Los que decida libremente el demandante, pues la LEC no recoge previsión alguna al respecto."
+    ],
+    "correct": 2,
+    "clave": "Fundamentos de fondo y procesales, y otros de los que dependa la validez del juicio (art. 399.4 LEC).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "En un procedimiento de Separación o Divorcio de mutuo acuerdo, además del escrito de demanda, se deberá aportar al Juzgado juntamente con dicha demanda:",
+    "options": [
+     "Tan sólo el certificado de inscripción del matrimonio y de nacimiento de los hijos, si los hubiera.",
+     "Sólo será necesario acompañar a la demanda el Convenio Regulador de sus relaciones futuras, suscrito por ambos cónyuges.",
+     "Siempre será necesario acompañar a la demanda, los documentos indicados en las respuestas marcadas con las letras a) y b), así como cualquier otro documento en el que las partes funden su derecho.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 2,
+    "clave": "Certificados de matrimonio y nacimiento, convenio regulador y demás documentos en que se funde el derecho.",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Quien pretenda solicitar medidas cautelares en un procedimiento ordinario:",
+    "options": [
+     "Deberá proponer la prueba que estime necesaria, en el mismo escrito de solicitud de las medidas cautelares, obligatoriamente.",
+     "Podrá proponer la prueba de que intente valerse posteriormente a presentar el escrito de solicitud de las medidas cautelares.",
+     "No es necesario proponer prueba alguna ni acreditar nada ante el Juzgado, sino tan solo prestar la caución que el Juez estime conveniente, con el fin de paliar posibles perjuicios derivados de la adopción de tales medidas.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 0,
+    "clave": "La prueba se propone en el mismo escrito de solicitud de las medidas cautelares (art. 732.2 LEC).",
+    "apdo": "4.7",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "En un procedimiento ordinario de reclamación de cantidad la parte demandada presenta escrito de allanamiento a las pretensiones contenidas en la demanda e interesa, en el propio escrito, la no imposición de las costas procesales, de conformidad con lo establecido en el art. 395 LEC. Señale la respuesta correcta:",
+    "options": [
+     "El demandado no puede presentar escrito de allanamiento a las pretensiones del demandante.",
+     "El demandado puede presentar escrito de allanamiento, pero en ningún caso podrá solicitar la no imposición de las costas procesales.",
+     "El demandado puede presentar escrito de allanamiento en el que, al propio tiempo, solicite la no imposición de las costas procesales.",
+     "El demandado habrá de presentar dos escritos; uno de allanamiento y otro interesando la no imposición de las costas."
+    ],
+    "correct": 2,
+    "clave": "Cabe pedir la no imposición de costas en el mismo escrito de allanamiento (art. 395 LEC).",
+    "apdo": "4.5",
+    "marks": "M",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 2,
+  "code": "F24-B",
+  "date": "Febrero 2024",
+  "model": "Segunda semana",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Los errores no restan En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Las concepciones pragmáticas de la argumentación jurídica:",
+    "options": [
+     "Entienden que debe anteponerse el consenso entre las partes tras un proceso reglado de deliberación entre ellas.",
+     "Parten de la necesidad de que las argumentaciones entre las partes no contravengan la racionalidad del sistema jurídico.",
+     "Consideran que lo más importante es la corrección lógico-formal de la argumentación jurídica.",
+     "En realidad, no son concepciones de la argumentación jurídica en sentido estricto,"
+    ],
+    "correct": 0,
+    "clave": "Las concepciones pragmáticas anteponen el consenso entre las partes tras un proceso reglado de deliberación.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Según Wróblewski, la justificación externa de la argumentación jurídica:",
+    "options": [
+     "Se ubica en el ámbito de las premisas de la argumentación.",
+     "Tiene que ver exclusivamente con su corrección lógico-formal.",
+     "No es relevante a la hora de evaluar si está o no justificada plenamente.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "La justificación externa se ubica en las premisas; la corrección lógico-formal es la justificación interna.",
+    "apdo": "1.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "La “Nueva Retórica” de Perelman:",
+    "options": [
+     "Es heredera directa de la Retórica platónica.",
+     "Es una teoría que reduce lo jurídico a una práctica argumentativa de naturaleza retórica.",
+     "Se opone frontalmente a las concepciones iusnaturalistas.",
+     "Viene a ser una actualización de los principios jurisprudenciales romanos."
+    ],
+    "correct": 1,
+    "clave": "La Nueva Retórica reduce lo jurídico a una práctica argumentativa de naturaleza retórica (heredera de Aristóteles, no de Platón).",
+    "apdo": "2.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Las implicaciones entre Retórica y Verdad pueden ser:",
+    "options": [
+     "De carácter deontológico.",
+     "De carácter técnico-formal.",
+     "De carácter jurídico.",
+     "De carácter natural."
+    ],
+    "correct": 0,
+    "clave": "De carácter deontológico: la Retórica «preñada de moralidad», regida por la honestidad.",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿Es correcto afirmar que toda retórica envuelve un acto comunicativo?",
+    "options": [
+     "No, porque depende del contexto comunicacional.",
+     "No, porque puede existir retórica sin comunicación.",
+     "Sí, siempre.",
+     "A veces, porque no toda comunicación es necesariamente retórica."
+    ],
+    "correct": 2,
+    "clave": "Sí, siempre: la vinculación entre Retórica y comunicación es esencial.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En el género judicial, la determinación del “estado de la causa” forma parte del discurso jurídico en general. ¿En qué parte en concreto?",
+    "options": [
+     "“Inventio” o invención.",
+     "“Dispositio” o disposición.",
+     "“Narratio” o narración.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "El estado de la causa se fija en la inventio (la narratio no es una parte artis, sino parte de la dispositio).",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "El autor del Tratado “Institutionis Oratoriae” es:",
+    "options": [
+     "Cicerón.",
+     "Tácito.",
+     "Gayo.",
+     "Quintiliano."
+    ],
+    "correct": 3,
+    "clave": "La Institutio oratoria es de Quintiliano (Cicerón escribió De oratore).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Según Aristóteles, ¿qué es un entimema?",
+    "options": [
+     "Una metáfora proferida en un discurso jurídico,",
+     "El argumento que se deriva de las premisas y que se enuncia en forma de silogismo.",
+     "Un argumento probable y persuasivo.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 2,
+    "clave": "Para Aristóteles el entimema es el «silogismo retórico», un argumento probable y persuasivo.",
+    "apdo": "3.13",
+    "marks": "MR",
+    "razonada": "El libro de Gómez García define el entimema como un silogismo en el que se suprime una premisa o la conclusión, pero no recoge la definición de Aristóteles. Para Aristóteles el entimema es el «silogismo retórico»: un razonamiento construido sobre premisas probables o verosímiles y orientado a persuadir, que es lo que dice la c). La b) no encaja porque el entimema no se enuncia como un silogismo completo, y la a) confunde con una figura. Grado de seguridad: alto."
+   },
+   {
+    "n": 9,
+    "stem": "Aquella parte de la emisión del discurso que afecta al aspecto, vestimenta, gestos y movimientos del orador, se denomina:",
+    "options": [
+     "Elocutio.",
+     "Inventio.",
+     "Dispositio.",
+     "Actio."
+    ],
+    "correct": 3,
+    "clave": "La actio: aspecto, vestimenta, gestos y movimientos del orador.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Puede presentar Maite una denuncia frente a Mario en dependencias policiales por un presunto delito de acoso?",
+    "options": [
+     "Sí, en tanto acuda asistida por un Abogado.",
+     "En ningún caso. La denuncia ha de interponerse ante un órgano judicial.",
+     "Sí. La denuncia puede presentarse ante cualquier dependencia o puesto de los distintos miembros que integran las Fuerzas y Cuerpos de la Seguridad del Estado.",
+     "Las tres respuestas anteriores son incorrectas."
+    ],
+    "correct": 2,
+    "clave": "Sí: la denuncia puede presentarse en cualquier dependencia de las Fuerzas y Cuerpos de Seguridad.",
+    "apdo": "4.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "El escrito de calificación se limitará a determinar en conclusiones precisas y numeradas:",
+    "options": [
+     "Los hechos punibles que resulten del sumario y la identificación de su presunto o presuntos responsables.",
+     "Los hechos punibles que resulten del sumario, su calificación legal, la participación que en ellos hubieren tenido el procesado o procesados, las circunstancias atenuantes o agravantes del delito o eximentes de responsabilidad criminal y las penas en que hayan incurrido el procesado o procesados.",
+     "La calificación legal de los hechos y la participación que en ellos hubieren tenido el procesado o procesados.",
+     "Las tres respuestas anteriores son incorrectas."
+    ],
+    "correct": 1,
+    "clave": "Calificación: hechos, calificación legal, participación, circunstancias y penas (art. 650 LECrim).",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Señale la respuesta correcta:",
+    "options": [
+     "El escrito de formalización del recurso de apelación se presentará ante el órgano que dictó la resolución que se impugne.",
+     "El recurso de apelación solo podrá ser interpuesto por el Ministerio Fiscal.",
+     "El recurrente habrá de exponer, ordenadamente, las alegaciones sobre quebrantamiento de las normas y garantías procesales, error en la apreciación de las pruebas o infracción de normas del ordenamiento jurídico en las que se base la impugnación.",
+     "Son correctas la a y c."
+    ],
+    "correct": 3,
+    "clave": "a y c: la apelación penal se formaliza ante el órgano que dictó la resolución, con alegaciones ordenadas (art. 790 LECrim).",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "¿Necesita el perjudicado por un hecho punible asistencia letrada para presentar una denuncia en el juzgado?",
+    "options": [
+     "Sí.",
+     "No.",
+     "Siempre en los delitos perseguibles a instancia de parte.",
+     "Las respuestas a y c son correctas."
+    ],
+    "correct": 1,
+    "clave": "No: para denunciar no hace falta asistencia letrada.",
+    "apdo": "4.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Elena ha sido víctima de un delito de agresión sexual y quiere denunciar el hecho y ejercer la acusación debidamente personada. Indique la opción correcta que puede utilizar:",
+    "options": [
+     "Puede interponer querella por sí sola, sin necesidad de abogado ni procurador.",
+     "Puede interponer querella por medio de procurador con poder bastante, sin necesidad de letrado.",
+     "Puede interponer querella suscrita por un letrado, sin necesidad de procurador.",
+     "Puede interponer querella por medio de procurador con poder bastante y suscrita por letrado."
+    ],
+    "correct": 3,
+    "clave": "Querella por procurador con poder bastante y suscrita por letrado.",
+    "apdo": "4.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "La defensa Letrada de María interpone recurso de apelación contra la sentencia dictada por el Juzgado de 1.ª instancia 17 de Sevilla en el procedimiento: divorcio contencioso 345/2021. En la interposición del recurso la parte apelante habrá de exponer:",
+    "options": [
+     "De manera sucinta los motivos por los que considera que la sentencia atacada no se ajusta a los intereses de su representada.",
+     "Cuál es la resolución apelada.",
+     "Las alegaciones en que se base la impugnación, además de citar la resolución apelada y los pronunciamientos que se impugnan.",
+     "Las alegaciones en que se base la impugnación y la resolución apelada, sin que sea necesario exponer los pronunciamientos que se impugnan."
+    ],
+    "correct": 2,
+    "clave": "Apelación civil: alegaciones, resolución apelada y pronunciamientos que se impugnan (art. 458.2 LEC).",
+    "apdo": "4.10",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Respecto a los hechos incluidos en una demanda presentada ante un Juzgado de Primera Instancia:",
+    "options": [
+     "El legislador exige que se narren de forma ordenada y clara, para facilitar su admisión o negación por el demandado al contestar.",
+     "El legislador exige que se narren de forma ordenada y clara, para facilitar su admisión o negación por el Juez a la hora de acordar la práctica de la prueba.",
+     "El legislador no establece exigencia alguna respecto al modo en que han de narrarse.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Hechos narrados ordenada y claramente para facilitar su admisión o negación por el demandado (art. 399.3 LEC).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "La contestación a la demanda civil se redactará:",
+    "options": [
+     "De la forma prevenida para la demanda en el artículo 399 LEC.",
+     "De la forma prevenida para la demanda, sólo si incluye una demanda reconvencional.",
+     "De la forma que el demandado considere oportuna, pues la LEC no recoge norma al respecto.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "La contestación se redacta en la forma prevenida para la demanda (art. 399 LEC).",
+    "apdo": "4.5",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Pueden solicitarse las medidas provisionales coetáneas a una solicitud de divorcio contencioso mediante Otrosí de la demanda principal de divorcio?",
+    "options": [
+     "Sí se pueden solicitar mediante un Otrosí de la demanda principal de divorcio.",
+     "No. Será necesario solicitarlas mediante una demanda independiente.",
+     "No. Las medidas provisionales coetáneas habrán de solicitarse a través de una demanda independiente y en los treinta días siguientes, se deberá presentar la demanda de divorcio.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Las medidas provisionales coetáneas se piden por otrosí de la demanda de divorcio (art. 773.1 LEC).",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Al redactar la contestación a una demanda de juicio ordinario, la parte demandada ha de tener en cuenta que:",
+    "options": [
+     "Debe negar o admitir los hechos aducidos por el actor.",
+     "Sólo debe referirse a los hechos que pretenda negar.",
+     "Sólo debe referirse a los hechos que admita.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "El demandado debe negar o admitir los hechos aducidos por el actor.",
+    "apdo": "4.5",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 3,
+  "code": "S24",
+  "date": "Septiembre 2024",
+  "model": "Convocatoria ordinaria",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Los errores no restan En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Las concepciones pragmáticas de la argumentación jurídica:",
+    "options": [
+     "Entienden que debe anteponerse el consenso entre las partes tras un proceso reglado de deliberación entre ellas.",
+     "Parten de la necesidad de que las argumentaciones entre las partes no contravengan la racionalidad del sistema jurídico.",
+     "Consideran que lo más importante es la corrección lógico-formal de la argumentación jurídica.",
+     "En realidad, no son concepciones de la argumentación jurídica en sentido estricto."
+    ],
+    "correct": 0,
+    "clave": "Las concepciones pragmáticas anteponen el consenso entre las partes tras un proceso reglado de deliberación.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "La distinción entre “Retórica sofista” y “Retórica filosófica” fue postulada por:",
+    "options": [
+     "Aristóteles",
+     "Hipias",
+     "Platón",
+     "Cicerón"
+    ],
+    "correct": 2,
+    "clave": "Platón (en el Fedro) distinguió la retórica sofista de la filosófica.",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Las implicaciones entre Retórica y Verdad pueden ser:",
+    "options": [
+     "De carácter deontológico.",
+     "De carácter técnico-formal.",
+     "De carácter jurídico.",
+     "De carácter natural."
+    ],
+    "correct": 0,
+    "clave": "De carácter deontológico: la Retórica «preñada de moralidad», regida por la honestidad.",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Los tópicos son:",
+    "options": [
+     "Figuras retóricas",
+     "Enunciados descriptivos",
+     "Géneros retóricos",
+     "Lugares comunes"
+    ],
+    "correct": 3,
+    "clave": "Los tópicos (topoi) son lugares comunes.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "En el género judicial, la determinación del “estado de la causa” forma parte del discurso jurídico en general. ¿En qué parte en concreto?",
+    "options": [
+     "“Inventio” o invención.",
+     "“Dispositio” o disposición.",
+     "“Narratio” o narración.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "El estado de la causa se fija en la inventio (la narratio no es una parte artis, sino parte de la dispositio).",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "¿Qué es la refutación en un discurso jurídico?",
+    "options": [
+     "La manera de ordenar los argumentos del discurso.",
+     "La operación retórica consistente en probar que los argumentos empleados de contrario para sostener la hipótesis de la contraparte no son verosímiles.",
+     "Lo que los latinos denominaban “peroratio”.",
+     "Una técnica para representar un discurso jurídico."
+    ],
+    "correct": 1,
+    "clave": "Refutación: probar que los argumentos del contrario no son verosímiles (a = dispositio; c = epílogo; d = actio).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "El autor del Tratado “Institutionis Oratoriae” es:",
+    "options": [
+     "Cicerón.",
+     "Tácito.",
+     "Gayo.",
+     "Quintiliano."
+    ],
+    "correct": 3,
+    "clave": "La Institutio oratoria es de Quintiliano (Cicerón escribió De oratore).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "En la elocución (“elocutio”) se distinguen los siguientes estilos o registros retóricos:",
+    "options": [
+     "El sublime (o alto), el medio y el sencillo (o bajo).",
+     "El conciso, el exacto y el anárquico.",
+     "El sublime (o alto), el conciso y el sencillo (o bajo).",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Estilos de la elocutio: sublime (alto), medio y sencillo (bajo).",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Aquella parte de la emisión del discurso que afecta al aspecto, vestimenta, gestos y movimientos del orador, se denomina:",
+    "options": [
+     "Elocutio.",
+     "Inventio.",
+     "Dispositio.",
+     "Actio."
+    ],
+    "correct": 3,
+    "clave": "La actio: aspecto, vestimenta, gestos y movimientos del orador.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Puede presentar Maite una denuncia frente a Mario en dependencias policiales por un presunto delito de acoso?",
+    "options": [
+     "Sí, en tanto acuda asistida por un Abogado.",
+     "En ningún caso. La denuncia ha de interponerse ante un órgano judicial.",
+     "Sí. La denuncia puede presentarse ante cualquier dependencia o puesto de los distintos miembros que integran las Fuerzas y Cuerpos de la Seguridad del Estado.",
+     "Las tres respuestas anteriores son incorrectas."
+    ],
+    "correct": 2,
+    "clave": "Sí: la denuncia puede presentarse en cualquier dependencia de las Fuerzas y Cuerpos de Seguridad.",
+    "apdo": "4.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "El escrito de calificación se limitará a determinar en conclusiones precisas y numeradas:",
+    "options": [
+     "Los hechos punibles que resulten del sumario y la identificación de su presunto o presuntos responsables",
+     "Los hechos punibles que resulten del sumario, su calificación legal, la participación que en ellos hubieren tenido el procesado o procesados, las circunstancias atenuantes o agravantes del delito «o eximentes de responsabilidad criminal y las penas en que hayan incurrido el procesado o procesados.",
+     "La calificación legal de los hechos y la participación que en ellos hubieren tenido el procesado o procesados.",
+     "Las tres respuestas anteriores son incorrectas."
+    ],
+    "correct": 1,
+    "clave": "Calificación: hechos, calificación legal, participación, circunstancias y penas (art. 650 LECrim).",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "El Juzgado Penal 5 de Madrid ha dictado sentencia en virtud de la cual condena a Gustavo como autor de un delito de daños a la pena de prisión de 1 año y dos meses. La defensa letrada de Gustavo decide recurrir la sentencia:",
+    "options": [
+     "El recurso de apelación se interpondrá mediante escrito, debidamente autorizado con firma de abogado y procurador, presentado ante el órgano judicial que dictó la resolución.",
+     "El recurso de apelación podrá interponerse de forma oral o escrita, sin que sea preceptiva la intervención de procurador.",
+     "El recurso de apelación se presentará ante la Audiencia Provincial de Madrid",
+     "Las tres respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Apelación por escrito con firma de abogado y procurador, ante el órgano que dictó la sentencia.",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Señale la respuesta correcta en relación con el recurso de apelación en el proceso penal:",
+    "options": [
+     "El escrito de formalización del recurso de apelación se presentará ante el órgano que dictó la resolución que se impugne.",
+     "El recurso de apelación solo podrá ser interpuesto por el Ministerio Fiscal.",
+     "El recurrente habrá de exponer, ordenadamente, las alegaciones sobre quebrantamiento de las normas y garantías procesales, error en la apreciación de las pruebas o infracción de normas del ordenamiento jurídico en las que se base la impugnación.",
+     "Son correctas la a y c."
+    ],
+    "correct": 3,
+    "clave": "a y c: la apelación penal se formaliza ante el órgano que dictó la resolución, con alegaciones ordenadas (art. 790 LECrim).",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "El recurso de apelación contra la sentencia dictada por el juzgado de lo penal exige:",
+    "options": [
+     "Intervención de abogado, pero no del procurador.",
+     "Intervención del abogado que ostenta la representación del acusado en el procedimiento abreviado.",
+     "Intervención exclusiva del abogado cuando la condena sea por delito leve.",
+     "Intervención de abogado y procurador."
+    ],
+    "correct": 3,
+    "clave": "La apelación contra la sentencia de lo penal exige abogado y procurador.",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "La defensa Letrada de María interpone recurso de apelación contra la sentencia dictada por el Juzgado de 1.ª instancia 17 de Sevilla en el procedimiento: divorcio contencioso 345/2021. En la interposición del recurso la parte apelante habrá de exponer:",
+    "options": [
+     "De manera sucinta los motivos por los que considera que la sentencia atacada no se ajusta a los intereses de su representada.",
+     "Cuál es la resolución apelada.",
+     "Las alegaciones en que se base la impugnación, además de citar la resolución apelada y los pronunciamientos que se impugnan.",
+     "Las alegaciones en que se base la impugnación y la resolución apelada, sin que sea necesario exponer los pronunciamientos que se impugnan."
+    ],
+    "correct": 2,
+    "clave": "Apelación civil: alegaciones, resolución apelada y pronunciamientos que se impugnan (art. 458.2 LEC).",
+    "apdo": "4.10",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Señale qué elementos exige el artículo 399.1 LEC que se expongan en una demanda:",
+    "options": [
+     "Los fundamentos de derecho, la prueba propuesta y lo que se pida.",
+     "Los hechos, los fundamentos de derecho y lo que se pida.",
+     "Los hechos y los fundamentos de derecho.",
+     "El artículo 399 1 LEC no hace referencia al contenido de la demanda."
+    ],
+    "correct": 1,
+    "clave": "Art. 399.1 LEC: hechos, fundamentos de derecho y lo que se pida.",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "¿Qué fundamentos de derecho deben incluirse en una demanda de juicio ordinario?",
+    "options": [
+     "Los que se refieran al asunto de fondo, tal y como señala el artículo 399.4 LEC.",
+     "Los relativos a la capacidad de las partes, representación de ellas o del procurador, jurisdicción, competencia y clase de juicio en que se deba sustanciar la demanda, tal y como señala el artículo 399.4 LEC.",
+     "Los señalados en las respuestas a) y b), pudiendo incluir otros de los que pueda depender la validez del juicio y la procedencia de una sentencia sobre el fondo, tal y como señala el artículo 399.4 LEC.",
+     "Los que decida libremente el demandante, pues la LEC no recoge previsión alguna al respecto."
+    ],
+    "correct": 2,
+    "clave": "Fundamentos de fondo y procesales, y otros de los que dependa la validez del juicio (art. 399.4 LEC).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Sí en una demanda de juicio ordinario pretendemos diferentes pronunciamientos judiciales, ¿cómo debemos expresarlos?",
+    "options": [
+     "Con la debida separación, tal y como exige el artículo 399.5 LEC.",
+     "Con la debida separación, formulando tantos escritos de demanda como pronunciamientos pretendamos, tal y como exige el artículo 399. 5 LEC",
+     "Como consecuencia del principio antiformalista que rige para la interposición de la demanda, no existe requisito alguno.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Varios pronunciamientos: en la misma demanda, con la debida separación (art. 399.5 LEC).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "En un procedimiento de separación o divorcio de mutuo acuerdo, además del escrito de demanda, se deberá aportar al Juzgado juntamente con dicha demanda:",
+    "options": [
+     "Tan sólo el certificado de inscripción del matrimonio y de nacimiento de los hijos, si los hubiera.",
+     "Sólo será necesario acompañar a la demanda el Convenio Regulador de sus relaciones futuras, suscrito por ambos cónyuges.",
+     "Siempre será necesario acompañar a la demanda, los documentos indicados en las respuestas marcadas con las letras a) y b), así como cualquier otro documento en el que las partes funden su derecho.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 2,
+    "clave": "Certificados de matrimonio y nacimiento, convenio regulador y demás documentos en que se funde el derecho.",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 4,
+  "code": "F25-A",
+  "date": "Febrero 2025",
+  "model": "Primera semana · Nacional",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Las concepciones formalistas de la argumentación jurídica:",
+    "options": [
+     "Consideran que la corrección de una argumentación jurídica no es tan importante como su capacidad de persuasión.",
+     "Giran en torno a las premisas de la argumentación jurídica, por encima de las inferencias y de la conclusión.",
+     "Atienden al sentido pragmático de la argumentación jurídica.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 3,
+    "clave": "Ninguna: las concepciones formalistas se centran en la validez de la inferencia (dimensión sintáctica); la a es pragmático-retórica y la c, pragmática.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Según Quintiliano, los niveles o partes de la Retórica son:",
+    "options": [
+     "Inventio, dispositio, elocutio, memoria y actio.",
+     "Inventio, dispositio, elocutio y actio.",
+     "Inventio, dispositio, elocutio y memoria.",
+     "Inventio, dispositio y elocutio."
+    ],
+    "correct": 0,
+    "clave": "Para Quintiliano son cinco: inventio, dispositio, elocutio, memoria y actio.",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Los géneros retóricos clásicos son:",
+    "options": [
+     "Taxativo, deliberativo y judicial.",
+     "Deliberativo, apofántico y judicial.",
+     "Deliberativo, demostrativo y judicial.",
+     "Taxativo, deliberativo y epidíctico."
+    ],
+    "correct": 2,
+    "clave": "Géneros clásicos: deliberativo, demostrativo (o epidíctico) y judicial.",
+    "apdo": "2.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Los tópicos son:",
+    "options": [
+     "Figuras retóricas",
+     "Enunciados descriptivos",
+     "Géneros retóricos",
+     "Lugares comunes"
+    ],
+    "correct": 3,
+    "clave": "Los tópicos (topoi) son lugares comunes.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "¿En qué se diferencia un auditorio “homogéneo” de un auditorio “heterogéneo”?",
+    "options": [
+     "El auditorio “homogéneo” puede estar compuesto por una sola persona y el auditorio “heterogéneo” siempre está compuesto por un conjunto de personas.",
+     "Á veces puede ocurrir que un auditorio “heterogéneo” esté formado por una sola persona y un auditorio “homogéneo”, sin embargo, siempre está formado por un conjunto de personas.",
+     "En realidad, no existen diferencias entre ambos en la práctica, puesto que se trata de una distinción en el plano puramente teórico.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 3,
+    "clave": "Ninguna: ambos auditorios son conjuntos de personas (la diferencia es si comparten vínculos) y la distinción sí tiene trascendencia práctica.",
+    "apdo": "2.13",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En el género judicial, la determinación del “estado de la causa” forma parte del discurso jurídico en general. ¿En qué parte en concreto?",
+    "options": [
+     "“Inventio” o invención.",
+     "“Dispositio” o disposición.",
+     "“Narratio” o narración.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "El estado de la causa se fija en la inventio (la narratio no es una parte artis, sino parte de la dispositio).",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "¿Qué es la refutación en un discurso jurídico?",
+    "options": [
+     "La manera de ordenar los argumentos del discurso.",
+     "La operación retórica consistente en probar que los argumentos empleados de contrario para sostener la hipótesis de la contraparte no son verosímiles.",
+     "Lo que los latinos denominaban “peroratio”.",
+     "Una técnica para representar un discurso jurídico."
+    ],
+    "correct": 1,
+    "clave": "Refutación: probar que los argumentos del contrario no son verosímiles (a = dispositio; c = epílogo; d = actio).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Las pruebas “atécnicas” o “inartificiales” son:",
+    "options": [
+     "Aquellas que, por su propia naturaleza, le vienen dadas de suyo a la parte procesal que las afirma sin que requieran de ningún esfuerzo argumentativo especial.",
+     "Aquellas que, por su propia naturaleza, exigen un especial esfuerzo argumentativo por parte de quien las propone.",
+     "Aquellas que, por su propia naturaleza, son las únicas susceptibles de ser admitidas por parte de un tribunal en el marco de un proceso judicial.",
+     "Aquellas que, por su propia naturaleza, ofrecen un escaso grado de veracidad en relación con los hechos que pretenden probar."
+    ],
+    "correct": 0,
+    "clave": "Pruebas atécnicas: vienen dadas de suyo, sin esfuerzo argumentativo especial.",
+    "apdo": "3.9",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "En la elocución (“elocutio”) se distinguen los siguientes estilos o registros retóricos:",
+    "options": [
+     "El sublime (o alto), el medio y el sencillo (o bajo).",
+     "El conciso, el exacto y el anárquico.",
+     "El sublime (o alto), el conciso y el sencillo (o bajo).",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Estilos de la elocutio: sublime (alto), medio y sencillo (bajo).",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "María presenta ante el Juzgado de Familia una Demanda de Divorcio, en la cual es ella únicamente la que lo solicita, con el consentimiento de su esposo José. ¿Es necesario e imprescindible que ambos esposos interpongan de manera conjunta la demanda, figurando ambos como demandantes del divorcio?",
+    "options": [
+     "No es necesario, tan sólo deberá interponer la demanda María, ya que ella es quien únicamente solicita el divorcio con el consentimiento de su marido José.",
+     "Sí, ambos cónyuges deben interponer la demanda de forma conjunta.",
+     "María no puede interponer la demanda de Divorcio ella sola, ni siquiera con el consentimiento de su esposo.",
+     "Todas las anteriores respuestas son incorrectas"
+    ],
+    "correct": 0,
+    "clave": "Basta con que la interponga María: cabe por un cónyuge con el consentimiento del otro (art. 777.1 LEC).",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "¿Pueden solicitarse las medidas provisionales coetáneas a una solicitud de divorcio contencioso mediante Otrosí de la demanda principal de divorcio?",
+    "options": [
+     "Sí se pueden solicitar mediante un Otrosí de la demanda principal de divorcio.",
+     "No. Será necesario solicitarlas mediante una demanda independiente.",
+     "No. Las medidas provisionales coetáneas habrán de solicitarse a través de una demanda independiente y en los treinta días siguientes, se deberá presentar la demanda de divorcio.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Las medidas provisionales coetáneas se piden por otrosí de la demanda de divorcio (art. 773.1 LEC).",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "¿Cuál es la finalidad principal del “Otrosí digo” en los escritos procesales?",
+    "options": [
+     "Introducir peticiones subsidiarias o adicionales",
+     "Añadir antecedentes de hecho relevantes.",
+     "Modificar la fundamentación jurídica del escrito.",
+     "Despedir el escrito con fórmulas protocolarias."
+    ],
+    "correct": 0,
+    "clave": "El «otrosí digo» sirve para introducir peticiones subsidiarias o adicionales.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "El escrito de solicitud de inicio de un expediente de jurisdicción voluntaria necesita ir acompañado de:",
+    "options": [
+     "El documento acreditativo del pago de la tasa para el ejercicio de la potestad jurisdiccional.",
+     "No precisa que se aporte con el escrito de solicitud de inicio del expediente ningún documento.",
+     "Se han de presentar los documentos de interés para el expediente, incluidos informes periciales.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 2,
+    "clave": "Jurisdicción voluntaria: se acompañan los documentos e informes de interés para el expediente (art. 14 LJV).",
+    "apdo": "4.8",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "En un procedimiento monitorio, ¿qué ocurre si el deudor no responde al requerimiento en el plazo establecido?",
+    "options": [
+     "El procedimiento se archiva.",
+     "Se dicta sentencia condenatoria en su contra.",
+     "Se considera reconocida la deuda y se inicia la ejecución.",
+     "Se remite el asunto a un Tribunal superior."
+    ],
+    "correct": 2,
+    "clave": "Si el deudor no paga ni se opone, se pone fin al monitorio y se pasa a la ejecución (art. 816 LEC).",
+    "apdo": "4.8",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Qué documentos debe acompañar siempre la querella presentada por un abogado?",
+    "options": [
+     "La certificación del abogado colegiado.",
+     "El poder para pleitos o una referencia a su existencia.",
+     "La notificación de la Fiscalía.",
+     "El auto de admisión del juzgado."
+    ],
+    "correct": 1,
+    "clave": "A la querella se acompaña el poder para pleitos a favor de procurador, o referencia a su existencia.",
+    "apdo": "4.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "¿Qué debe contener obligatoriamente el apartado de hechos del escrito de acusación?",
+    "options": [
+     "Un relato detallado de los hechos que se imputan al acusado.",
+     "Las pruebas que serán propuestas en el juicio.",
+     "La propuesta de pena.",
+     "Los datos de identificación del abogado defensor."
+    ],
+    "correct": 0,
+    "clave": "Los hechos del escrito de acusación: un relato detallado de los hechos imputados.",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "¿Qué elemento formal debe constar siempre en la ejecutoria penal?",
+    "options": [
+     "La firma del juez que dictó la sentencia inicial.",
+     "Una referencia explícita a la sentencia firme.",
+     "La identificación completa del acusado y sus antecedentes penales.",
+     "La solicitud de suspensión de la pena."
+    ],
+    "correct": 1,
+    "clave": "La ejecutoria contiene siempre una referencia explícita a la sentencia firme (art. 141 LECrim).",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Qué es imprescindible incluir en el escrito del recurso de apelación penal?",
+    "options": [
+     "La solicitud de la ejecución de la pena.",
+     "Una solicitud de suspensión de las costas.",
+     "La exposición razonada de los motivos por los que se impugna la sentencia.",
+     "La identificación del abogado defensor."
+    ],
+    "correct": 2,
+    "clave": "En la apelación penal es imprescindible exponer razonadamente los motivos de impugnación.",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Puede presentar Isabel una denuncia frente a Juan en dependencias policiales por un presunto delito de acoso?",
+    "options": [
+     "Sí, en tanto acuda asistida por un Abogado.",
+     "En ningún caso. La denuncia ha de interponerse ante un órgano judicial.",
+     "Sí. La denuncia puede presentarse ante cualquier dependencia o puesto de los distintos miembros que integran las Fuerzas y Cuerpos de la Seguridad del Estado.",
+     "Las tres respuestas anteriores son incorrectas."
+    ],
+    "correct": 2,
+    "clave": "Sí: la denuncia puede presentarse en cualquier dependencia de las Fuerzas y Cuerpos de Seguridad.",
+    "apdo": "4.11",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 5,
+  "code": "F25-B",
+  "date": "Febrero 2025",
+  "model": "Segunda semana · Nacional y resto de Europa",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Según Wróblewski, la justificación externa de la argumentación jurídica:",
+    "options": [
+     "Se ubica en el ámbito de las premisas de la argumentación.",
+     "Tiene que ver exclusivamente con su corrección lógico-formal.",
+     "No es relevante a la hora de evaluar si está o no justificada plenamente.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "La justificación externa se ubica en las premisas; la corrección lógico-formal es la justificación interna.",
+    "apdo": "1.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Las implicaciones entre Retórica y Verdad pueden ser:",
+    "options": [
+     "De carácter deontológico.",
+     "De carácter técnico-formal.",
+     "De carácter jurídico.",
+     "De carácter natural."
+    ],
+    "correct": 0,
+    "clave": "De carácter deontológico: la Retórica «preñada de moralidad», regida por la honestidad.",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Las concepciones pragmáticas de la argumentación jurídica:",
+    "options": [
+     "Entienden que debe anteponerse el consenso entre las partes tras un proceso reglado de deliberación entre ellas.",
+     "Parten de la necesidad de que las argumentaciones entre las partes no contravengan la racionalidad del sistema jurídico.",
+     "Consideran que lo más importante es la corrección lógico-formal de la argumentación jurídica.",
+     "En realidad, no son concepciones de la argumentación jurídica en sentido estricto."
+    ],
+    "correct": 0,
+    "clave": "Las concepciones pragmáticas anteponen el consenso entre las partes tras un proceso reglado de deliberación.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Aquella parte de la emisión del discurso que afecta al aspecto, vestimenta, gestos y movimientos del orador, se denomina:",
+    "options": [
+     "Elocutio.",
+     "Inventio.",
+     "Dispositio.",
+     "Actio."
+    ],
+    "correct": 3,
+    "clave": "La actio: aspecto, vestimenta, gestos y movimientos del orador.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "En el género judicial, la determinación del “estado de la causa” forma parte del discurso jurídico en general. ¿En qué parte en concreto?",
+    "options": [
+     "“Inventio” o invención.",
+     "“Dispositio” o disposición.",
+     "“Narratio” o narración.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "El estado de la causa se fija en la inventio (la narratio no es una parte artis, sino parte de la dispositio).",
+    "apdo": "3.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "El autor del Tratado “Institutionis Oratoriae” es:",
+    "options": [
+     "Cicerón.",
+     "Tácito.",
+     "Gayo.",
+     "Quintiliano."
+    ],
+    "correct": 3,
+    "clave": "La Institutio oratoria es de Quintiliano (Cicerón escribió De oratore).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "Según Aristóteles, ¿qué es un entimema?",
+    "options": [
+     "Una metáfora proferida en un discurso jurídico.",
+     "El argumento que se deriva de las premisas y que se enuncia en forma de silogismo.",
+     "Un argumento probable y persuasivo.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 2,
+    "clave": "Para Aristóteles el entimema es el «silogismo retórico», un argumento probable y persuasivo.",
+    "apdo": "3.13",
+    "marks": "MR",
+    "razonada": "Misma pregunta que F24-B 8: para Aristóteles el entimema es el «silogismo retórico», un argumento probable y persuasivo (c). Grado de seguridad: alto."
+   },
+   {
+    "n": 8,
+    "stem": "Conceptualmente, Retórica y Oratoria se relacionan del siguiente modo:",
+    "options": [
+     "No tienen nada que ver.",
+     "La Oratoria es más amplia que la Retórica.",
+     "La Retórica es más amplia que la Oratoria.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 2,
+    "clave": "La Retórica es más amplia que la Oratoria.",
+    "apdo": "2.10",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Los tropos son figuras retóricas consistentes en:",
+    "options": [
+     "Otorgar a una palabra un significado distinto al que le corresponde convencionalmente, aunque sin perder totalmente la alusión o referencia a tal significado convencional.",
+     "Alterar los diferentes modos de ordenación sintáctica, contraviniendo sus estructuras habituales, con el fin de obtener un efecto buscado.",
+     "Cambiar la estructura de los vocablos recurriendo a procedimientos como la supresión, adición o transposición de las letras que los componen.",
+     "Variar por completo el significado de una palabra para conseguir un determinado fin."
+    ],
+    "correct": 0,
+    "clave": "Tropo: dar a una palabra un significado distinto del convencional sin perder la referencia a él (b = figuras de construcción; c = metaplasmos).",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿En qué parte de la querella se debe identificar al órgano judicial competente?",
+    "options": [
+     "En el encabezamiento.",
+     "En los fundamentos de derecho.",
+     "En el apartado de hechos.",
+     "En las conclusiones."
+    ],
+    "correct": 0,
+    "clave": "El órgano competente se identifica en el encabezamiento de la querella.",
+    "apdo": "4.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "En el escrito de acusación ¿qué elemento formal se incluye en los fundamentos jurídicos?",
+    "options": [
+     "La descripción del lugar de los hechos.",
+     "La calificación jurídica de los hechos imputados.",
+     "El listado de testigos que declararán en juicio.",
+     "La petición de absolución."
+    ],
+    "correct": 1,
+    "clave": "En los fundamentos jurídicos del escrito de acusación va la calificación jurídica de los hechos.",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Tras leer los escritos de calificación presentados tanto por el Ministerio Fiscal como por la acusación particular, nuestro cliente está totalmente disconforme con todas las conclusiones en ellos planteadas. En el escrito que presentemos en su defensa, deberemos:",
+    "options": [
+     "Manifestar por su orden, por conclusiones numeradas y correlativas a las de la calificación que a él se refiera, si está o no conforme con cada una, o en otro caso consignar los puntos de divergencia.",
+     "Manifestar por su orden, por conclusiones numeradas y correlativas a las de la calificación que a él se refiera, únicamente aquéllas con las que esté conforme.",
+     "Manifestar por su orden, por conclusiones numeradas y correlativas a las de la calificación que a él se refiera, únicamente aquéllas con las que no esté conforme.",
+     "Manifestar en una conclusión única la completa disconformidad con los escritos del Ministerio Fiscal y de la acusación particular."
+    ],
+    "correct": 0,
+    "clave": "Escrito de defensa: conclusiones numeradas y correlativas, conforme o no con cada una (art. 652 LECrim).",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "¿Qué elemento debe incluirse siempre en el encabezamiento de un escrito forense?",
+    "options": [
+     "La firma del Abogado.",
+     "El órgano judicial al que se dirige el escrito.",
+     "El número de teléfono del cliente.",
+     "La dirección del procurador."
+    ],
+    "correct": 1,
+    "clave": "En el encabezamiento debe figurar siempre el órgano judicial al que se dirige el escrito.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "En los recursos, ¿qué elemento formal no puede faltar en el encabezamiento?",
+    "options": [
+     "El interés procesal del recurso.",
+     "La calificación jurídica de los hechos.",
+     "La resolución que se impugna y el órgano ante el que se presenta.",
+     "La transcripción literal de la resolución recurrida."
+    ],
+    "correct": 2,
+    "clave": "En el encabezamiento del recurso: la resolución impugnada y el órgano ante el que se presenta.",
+    "apdo": "4.10",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "María presenta ante el Juzgado de Familia una Demanda de Divorcio, en la cual es ella únicamente la que lo solicita, con el consentimiento de su esposo José. ¿Es necesario e imprescindible que ambos esposos interpongan de manera conjunta la demanda, figurando ambos como demandantes del divorcio?",
+    "options": [
+     "No es necesario, tan sólo deberá interponer la demanda María, ya que ella es quien únicamente solicita el divorcio con el consentimiento de su marido José.",
+     "Sí, ambos cónyuges deben interponer la demanda de forma conjunta.",
+     "María no puede interponer la demanda de Divorcio ella sola, ni siquiera con el consentimiento de su esposo.",
+     "Todas las anteriores respuestas son incorrectas"
+    ],
+    "correct": 0,
+    "clave": "Basta con que la interponga María: cabe por un cónyuge con el consentimiento del otro (art. 777.1 LEC).",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "En un proceso de Separación o Divorcio de Mutuo Acuerdo, será necesario aportar junto con el escrito de demanda la siguiente documentación:",
+    "options": [
+     "Sólo será preciso presentar junto con la demanda el Convenio Regulador de sus relaciones futuras, suscrito por ambos cónyuges.",
+     "Será preciso aportar junto con la demanda el Certificado de inscripción del Matrimonio y de nacimiento de los hijos, si los hubiere, el Convenio Regulador de sus relaciones futuras, suscrito por ambos cónyuges, así como cualquier otro documento en que las partes funden su derecho.",
+     "Sólo será preciso acompañar a la demanda, el Certificado de inscripción del Matrimonio y de nacimiento de los hijos, si los hubiere.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 1,
+    "clave": "Certificados de matrimonio y nacimiento, convenio regulador y demás documentos en que se funde el derecho.",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "En un procedimiento monitorio, ¿qué ocurre si el deudor no responde al requerimiento en el plazo establecido?",
+    "options": [
+     "El procedimiento se archiva.",
+     "Se dicta sentencia condenatoria en su contra.",
+     "Se considera reconocida la deuda y se inicia la ejecución.",
+     "Se remite el asunto a un Tribunal superior."
+    ],
+    "correct": 2,
+    "clave": "Si el deudor no paga ni se opone, se pone fin al monitorio y se pasa a la ejecución (art. 816 LEC).",
+    "apdo": "4.8",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Qué requisito formal debe cumplirse en la demanda de un juicio verbal?",
+    "options": [
+     "Incluir solo los fundamentos de derecho sin necesidad de narrar los hechos.",
+     "No incluir la cuantía del procedimiento.",
+     "Narrar de manera clara y sucinta los hechos y pretensiones.",
+     "Aportar únicamente la identificación del abogado del demandado."
+    ],
+    "correct": 2,
+    "clave": "Demanda de juicio verbal: narrar de manera clara y sucinta los hechos y pretensiones.",
+    "apdo": "4.4",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Se han de exponer en el escrito de demanda todos los hechos que fundamentan lo que se pide al tribunal?",
+    "options": [
+     "Sí, porque si no se alegan en la demanda no se podrán alegar en otro momento del proceso, salvo que se trate de hechos nuevos o de hechos que eran desconocidos al formular la demanda.",
+     "No, se puede esperar a que se conteste la demanda y, a la vista de lo que se alegue en el escrito de contestación, se podrá alegar en la audiencia previa cualquier hecho que se hubiese omitido en el escrito de demanda.",
+     "No, basta con que los hechos se deduzcan del contenido de los documentos aportados con el escrito de demanda para que el Juez los deba tener en cuenta al resolver sobre la petición del demandante.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 0,
+    "clave": "Hay que alegar todos los hechos en la demanda; después solo los nuevos o de nueva noticia (art. 400 LEC).",
+    "apdo": "4.4",
+    "marks": "M",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 6,
+  "code": "S25",
+  "date": "Septiembre 2025",
+  "model": "Nacional-UE-Guinea · Original",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error −0,20 En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "El lenguaje de la argumentación jurídica es de tipo:",
+    "options": [
+     "Prescriptivo",
+     "Justificativo",
+     "Descriptivo",
+     "Desiderativo"
+    ],
+    "correct": 1,
+    "clave": "Justificativo: el libro opone el lenguaje justificativo de la argumentación a los usos descriptivos o prescriptivos.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Las concepciones materialistas de la argumentación jurídica:",
+    "options": [
+     "Consideran que la corrección de una argumentación jurídica reside en su sentido práctico.",
+     "Estiman que la corrección de una argumentación jurídica no es tan importante como su capacidad de persuasión.",
+     "Niegan toda pretensión de corrección lógico-formal de la argumentación jurídica para ser persuasiva.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 3,
+    "clave": "Ninguna: las materialistas priorizan la verdad y la justicia (dimensión semántica); a y b son ideas pragmáticas, y no niegan la corrección formal.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "Los tópicos son:",
+    "options": [
+     "Figuras retóricas",
+     "Enunciados descriptivos",
+     "Géneros retóricos",
+     "Lugares comunes"
+    ],
+    "correct": 3,
+    "clave": "Los tópicos (topoi) son lugares comunes.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "¿En qué se diferencia un auditorio “homogéneo” de un auditorio “heterogéneo”?",
+    "options": [
+     "El auditorio “homogéneo” puede estar compuesto por una sola persona y el auditorio “heterogéneo” siempre está compuesto por un conjunto de personas.",
+     "Á veces puede ocurrir que un auditorio “heterogéneo” esté formado por una sola persona y un auditorio “homogéneo”, sin embargo, siempre está formado por un conjunto de personas.",
+     "En realidad, no existen diferencias entre ambos en la práctica, puesto que se trata de una distinción en el plano puramente teórico.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 3,
+    "clave": "Ninguna: ambos auditorios son conjuntos de personas (la diferencia es si comparten vínculos) y la distinción sí tiene trascendencia práctica.",
+    "apdo": "2.13",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "La narración (“narratio”) en el discurso consiste en:",
+    "options": [
+     "El grado de claridad que tiene el discurso.",
+     "La comunicación objetiva de los hechos acontecidos al auditorio.",
+     "La comunicación interesada de los hechos al auditorio por parte del orador en la forma en que le sea más favorable.",
+     "La comunicación clara de los hechos acontecidos, al margen del interés que pudiera tener el orador en ellos."
+    ],
+    "correct": 2,
+    "clave": "Narratio: comunicación interesada de los hechos, de la forma más favorable al orador.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "¿Qué es la refutación en un discurso jurídico?",
+    "options": [
+     "La manera de ordenar los argumentos del discurso.",
+     "La operación retórica consistente en probar que los argumentos empleados de contrario para sostener la hipótesis de la contraparte no son verosímiles.",
+     "Lo que los latinos denominaban “peroratio”.",
+     "Una técnica para representar un discurso jurídico."
+    ],
+    "correct": 1,
+    "clave": "Refutación: probar que los argumentos del contrario no son verosímiles (a = dispositio; c = epílogo; d = actio).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "En la elocución (“elocutio”) se distinguen los siguientes estilos o registros retóricos:",
+    "options": [
+     "El sublime (o alto), el medio y el sencillo (o bajo).",
+     "El conciso, el exacto y el anárquico.",
+     "El sublime (0 alto), el conciso y el sencillo (o bajo).",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Estilos de la elocutio: sublime (alto), medio y sencillo (bajo).",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Aquella parte de la emisión del discurso que afecta al aspecto, vestimenta, gestos y movimientos del orador, se denomina:",
+    "options": [
+     "Elocutio.",
+     "Inventio.",
+     "Dispositio.",
+     "Actio."
+    ],
+    "correct": 3,
+    "clave": "La actio: aspecto, vestimenta, gestos y movimientos del orador.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Según Wróblewski, la justificación externa de la argumentación jurídica:",
+    "options": [
+     "Se ubica en el ámbito de las premisas de la argumentación.",
+     "Tiene que ver exclusivamente con su corrección lógico-formal.",
+     "No es relevante a la hora de evaluar si está o no justificada plenamente.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "La justificación externa se ubica en las premisas; la corrección lógico-formal es la justificación interna.",
+    "apdo": "1.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Qué documentos debe acompañar siempre la querella presentada por un abogado?",
+    "options": [
+     "La certificación del abogado colegiado.",
+     "El poder bastante para pleitos a favor de Procurador, o una referencia a su existencia.",
+     "La notificación de la Fiscalía.",
+     "El auto de admisión del juzgado."
+    ],
+    "correct": 1,
+    "clave": "A la querella se acompaña el poder para pleitos a favor de procurador, o referencia a su existencia.",
+    "apdo": "4.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "¿Ante qué autoridad puede presentarse una denuncia penal?",
+    "options": [
+     "Solo ante el juez competente.",
+     "Ante el Juzgado, el Ministerio Fiscal o la Policía.",
+     "Exclusivamente ante el Ministerio Fiscal.",
+     "Únicamente ante la Audiencia Provincial."
+    ],
+    "correct": 1,
+    "clave": "La denuncia puede presentarse ante el Juzgado, el Ministerio Fiscal o la Policía.",
+    "apdo": "4.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "Tras leer los escritos de calificación presentados tanto por el Ministerio Fiscal como por la acusación particular, nuestro cliente está totalmente disconforme con todas las conclusiones en ellos planteadas. En el escrito que presentemos en su defensa, deberemos:",
+    "options": [
+     "Manifestar por su orden, por conclusiones numeradas y correlativas a las de la calificación que a él se refiera, si está o no conforme con cada una, o en otro caso consignar los puntos de divergencia.",
+     "Manifestar por su orden, por conclusiones numeradas y correlativas a las de la calificación que a él se refiera, únicamente aquéllas con las que esté conforme.",
+     "Manifestar por su orden, por conclusiones numeradas y correlativas a las de la calificación que a él se refiera, únicamente aquéllas con las que no esté conforme.",
+     "Manifestar en una conclusión única la completa disconformidad con los escritos del Ministerio Fiscal y de la acusación particular."
+    ],
+    "correct": 0,
+    "clave": "Escrito de defensa: conclusiones numeradas y correlativas, conforme o no con cada una (art. 652 LECrim).",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "¿Qué órgano resuelve un recurso de apelación contra una sentencia penal dictada por un Juzgado Penal?",
+    "options": [
+     "El Tribunal Supremo.",
+     "La Audiencia Provincial.",
+     "El Tribunal Constitucional.",
+     "El Juzgado de Instrucción."
+    ],
+    "correct": 1,
+    "clave": "La apelación contra la sentencia del Juzgado de lo Penal la resuelve la Audiencia Provincial.",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "¿Qué elemento formal debe constar siempre en la ejecutoria penal?",
+    "options": [
+     "La firma del juez que dictó la sentencia inicial.",
+     "Una referencia explícita a la sentencia firme.",
+     "La identificación completa del acusado y sus antecedentes penales.",
+     "La solicitud de suspensión de la pena."
+    ],
+    "correct": 1,
+    "clave": "La ejecutoria contiene siempre una referencia explícita a la sentencia firme (art. 141 LECrim).",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "¿Cuál es la finalidad principal del “Otrosí digo” en los escritos procesales?",
+    "options": [
+     "Introducir peticiones subsidiarias o adicionales.",
+     "Añadir antecedentes de hecho relevantes.",
+     "Modificar la fundamentación jurídica del escrito.",
+     "Despedir el escrito con fórmulas protocolarias."
+    ],
+    "correct": 0,
+    "clave": "El «otrosí digo» sirve para introducir peticiones subsidiarias o adicionales.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "La incomparecencia del demandado en juicio verbal debidamente citado se considera:",
+    "options": [
+     "Una nulidad de actuaciones que debe apreciarse de oficio.",
+     "Una causa de inadmisión de la demanda.",
+     "Una actitud procesal de rebeldía, pero no impide que se dicte sentencia.",
+     "Un supuesto de allanamiento."
+    ],
+    "correct": 2,
+    "clave": "La incomparecencia del demandado citado es rebeldía y no impide dictar sentencia.",
+    "apdo": "4.5",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "En un procedimiento de Nulidad, Separación o Divorcio, de tipo contencioso instado por uno solo de los cónyuges, el actor no solicita en su demanda ningún tipo de medidas provisionales a adoptar por el juez mientras dura la tramitación del proceso. En tal caso.",
+    "options": [
+     "El cónyuge demandado, en su contestación a la demanda, puede solicitar la adopción de medidas, siempre que no se hubieran adoptado con anterioridad a la iniciación del procedimiento.",
+     "Ál no haberse solicitado por la parte actora en su escrito de demanda la adopción de ningún tipo de medidas provisionales, ha precluido el momento procesal de solicitarlas, y ya ninguna de las partes podrá pedirlas.",
+     "El cónyuge demandado podrá solicitar la adopción de medidas provisionales solo si formula reconvención al contestar a la demanda.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "El demandado puede pedir medidas en la contestación si no se adoptaron antes (art. 773.4 LEC).",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "¿Cuál de los siguientes requisitos es necesario para que prospere la petición inicial de proceso monitorio?",
+    "options": [
+     "Que el acreedor aporte al menos dos testigos.",
+     "Que la deuda esté reconocida en documento público.",
+     "Que la deuda sea dineraria, líquida, vencida y exigible.",
+     "Que el acreedor aporte un aval bancario."
+    ],
+    "correct": 2,
+    "clave": "Monitorio: deuda dineraria, líquida, vencida y exigible (art. 812 LEC).",
+    "apdo": "4.8",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Qué debe de incluir necesariamente el “suplico” de la demanda civil para que el juzgado pueda pronunciarse sobre el fondo del asunto?",
+    "options": [
+     "La exposición de la doctrina jurisprudencial aplicable.",
+     "Una relación detallada de los hechos probados.",
+     "Una petición expresa, clara y congruente con los fundamentos.",
+     "La enumeración completa de los documentos aportados."
+    ],
+    "correct": 2,
+    "clave": "El suplico exige una petición expresa, clara y congruente con los fundamentos (art. 399.1 LEC).",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 7,
+  "code": "F26-A",
+  "date": "Febrero 2026",
+  "model": "Primera semana",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Los errores no restan En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Las concepciones materialistas de la argumentación jurídica:",
+    "options": [
+     "Consideran que la corrección de una argumentación jurídica reside en su sentido práctico.",
+     "Estiman que la corrección de una argumentación jurídica no es tan importante como su capacidad de persuasión.",
+     "Niegan toda pretensión de corrección lógico-formal de la argumentación jurídica para ser persuasiva.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 3,
+    "clave": "Ninguna: las materialistas priorizan la verdad y la justicia (dimensión semántica); a y b son ideas pragmáticas, y no niegan la corrección formal.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Los tópicos son:",
+    "options": [
+     "Figuras retóricas.",
+     "Enunciados descriptivos.",
+     "Géneros retóricos.",
+     "Lugares comunes."
+    ],
+    "correct": 3,
+    "clave": "Los tópicos (topoi) son lugares comunes.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "La narración (“narratio”) en el discurso consiste en:",
+    "options": [
+     "El grado de claridad que tiene el discurso.",
+     "La comunicación objetiva de los hechos acontecidos al auditorio.",
+     "La comunicación interesada de los hechos al auditorio por parte del orador en la forma en que le sea más favorable.",
+     "La comunicación clara de los hechos acontecidos, al margen del interés que pudiera tener el orador en ellos."
+    ],
+    "correct": 2,
+    "clave": "Narratio: comunicación interesada de los hechos, de la forma más favorable al orador.",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "Aquella parte de la emisión del discurso que afecta al aspecto, vestimenta, gestos y movimientos del orador, se denomina:",
+    "options": [
+     "Elocutio.",
+     "Inventio.",
+     "Dispositio.",
+     "Actio."
+    ],
+    "correct": 3,
+    "clave": "La actio: aspecto, vestimenta, gestos y movimientos del orador.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Desde Quintiliano, las tres funciones del orador son:",
+    "options": [
+     "Enseñar (“docere”), actuar (“actio”) y deleitar (“delectare”).",
+     "Conmover (“movere”), actuar (“actio”) y deleitar (“delectare”).",
+     "Enseñar (“docere”), conmover (“movere”) y deleitar (“delectare”).",
+     "Conmover (“movere”), actuar (“actio”) y deleitar (“delectare”)."
+    ],
+    "correct": 2,
+    "clave": "Funciones del orador: docere, movere y delectare; la actio es una parte de la Retórica, no una función.",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "En la elocución (“elocutio”) se distinguen los siguientes estilos o registros retóricos:",
+    "options": [
+     "El sublime (o alto), el medio y el sencillo (o bajo).",
+     "El conciso, el exacto y el anárquico.",
+     "El sublime (0 alto), el conciso y el sencillo (o bajo).",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Estilos de la elocutio: sublime (alto), medio y sencillo (bajo).",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "El lenguaje de la argumentación jurídica es de tipo:",
+    "options": [
+     "Prescriptivo.",
+     "Justificativo.",
+     "Descriptivo.",
+     "Desiderativo."
+    ],
+    "correct": 1,
+    "clave": "Justificativo: el libro opone el lenguaje justificativo de la argumentación a los usos descriptivos o prescriptivos.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "¿Qué es la refutación en un discurso jurídico?:",
+    "options": [
+     "La manera de ordenar los argumentos del discurso.",
+     "La operación retórica consistente en probar que los argumentos empleados de contrario para sostener la hipótesis de la contraparte no son verosímiles.",
+     "Lo que los latinos denominaban “peroratio”.",
+     "Una técnica para representar un discurso jurídico."
+    ],
+    "correct": 1,
+    "clave": "Refutación: probar que los argumentos del contrario no son verosímiles (a = dispositio; c = epílogo; d = actio).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Según Wróblewski, la justificación externa de la argumentación jurídica:",
+    "options": [
+     "Se ubica en el ámbito de las premisas de la argumentación.",
+     "Tiene que ver exclusivamente con su corrección lógico-formal.",
+     "No es relevante a la hora de evaluar si está o no justificada plenamente.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "La justificación externa se ubica en las premisas; la corrección lógico-formal es la justificación interna.",
+    "apdo": "1.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "Carla presenta ante el Juzgado de Familia una demanda de Divorcio, en la cual es ella únicamente quien lo solicita, con el consentimiento de su esposo José. ¿Es necesario e imprescindible que ambos esposos se personen ante el Tribunal de Instancia asistidos cada uno por su propio Letrado y representados cada uno por su propio Procurador?",
+    "options": [
+     "Sí, ambos cónyuges, Carla y José, deben personarse necesariamente en el procedimiento ante el Juzgado asistidos cada uno por su propio Letrado y representados cada uno por su propio Procurador.",
+     "No es necesario ni imprescindible que ambos se personen en el procedimiento asistidos cada uno por su propio Letrado y representados cada uno por su propio Procurador, sino tan solo Carla, ya que es ella quien únicamente presenta la demanda y solicita el divorcio con el consentimiento de José.",
+     "Carla y José, deben personarse necesariamente en el procedimiento ante el Juzgado asistidos cada uno por un Letrado y representados cada uno un por Procurador, si bien pueden ser los mismos profesionales quienes asistan y representen a ambos esposos.",
+     "Todas las anteriores respuestas son incorrectas"
+    ],
+    "correct": 1,
+    "clave": "Solo Carla, que es quien presenta la demanda con el consentimiento de José.",
+    "apdo": "4.6",
+    "marks": "MR",
+    "razonada": "El art. 777.1 LEC permite pedir el divorcio de mutuo acuerdo por ambos cónyuges o por uno con el consentimiento del otro. Si solo Carla presenta la demanda, ella es la única parte demandante y es la única que debe comparecer con abogado y procurador; José se limita a ratificar su consentimiento. La c) describe el caso de la demanda presentada por ambos, que pueden compartir profesionales (art. 750.2 LEC), y la a) exige profesionales distintos a cada uno. Grado de seguridad: medio-alto."
+   },
+   {
+    "n": 12,
+    "stem": "¿Qué fundamentos de derecho deben incluirse en una demanda de juicio ordinario?",
+    "options": [
+     "Los que se refieran al asunto de fondo, tal y como señala el artículo 399.4 LEC.",
+     "Los relativos a la capacidad de las partes, representación de ellas o del procurador, jurisdicción, competencia y clase de juicio en que se deba sustanciar la demanda, tal y como señala el artículo 399.4 LEC.",
+     "Los señalados en las respuestas a) y b), pudiendo incluir otros de los que pueda depender la validez del juicio y la procedencia de una sentencia sobre el fondo, tal y como señala el artículo 399.4 LEC.",
+     "Los que decida libremente el demandante, pues la LEC no recoge previsión alguna al respecto."
+    ],
+    "correct": 2,
+    "clave": "Fundamentos de fondo y procesales, y otros de los que dependa la validez del juicio (art. 399.4 LEC).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "¿Qué se debe hacer cuando no se cuenta con una copia de un documento en el momento de contestar a la demanda y no se puede obtener copia de ese documento en el plazo concedido para contestar la demanda?",
+    "options": [
+     "Se ha de indicar en el escrito de contestación a la demanda el lugar en el que el documento se encuentre.",
+     "Se ha de describir el contenido del documento.",
+     "No se puede hacer nada, no se tiene el documento.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Si no se dispone del documento, se indica el lugar en que se encuentra (art. 265.2 LEC).",
+    "apdo": "4.4",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "Una comunidad de propietarios de Alcorcón ha decidido iniciar un procedimiento monitorio contra uno de los vecinos cuya cuota mensual impagada asciende a 3.000 euros. Señale la opción correcta:",
+    "options": [
+     "Para la presentación de la petición inicial del procedimiento monitorio no será preciso valerse de procurador y abogado.",
+     "En el caso de que el vecino deudor formule oposición, este escrito deberá ir firmado por abogado y procurador porque la cuantía es superior a 2.000 euros.",
+     "En el supuesto de que el vecino deudor no se oponga y se inste despacho de ejecución, será necesaria intervención de abogado y procurador porque la cuantía es superior a 2.000 euros.",
+     "Todas las respuestas anteriores son correctas"
+    ],
+    "correct": 3,
+    "clave": "Todas: la petición inicial del monitorio no requiere profesionales; la oposición y la ejecución, sí, por superar 2.000 €.",
+    "apdo": "4.3",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Claudia, abogada en ejercicio, ha sido ingresada de urgencia en el hospital. Laura, Procuradora en ejercicio y representante procesal de la parte actora en el juicio verbal en el que intervienen ambas, va a presentar un escrito de suspensión de la vista que tienen mañana sin la firma de Claudia, dado que ella no puede firmar. ¿Es válido?",
+    "options": [
+     "Cuando la suspensión de vistas o actuaciones que se pretenda se funde en causas que se refieran especialmente al abogado, este deberá firmar el escrito necesariamente para que sea admitido a trámite.",
+     "Cuando la suspensión de vistas o actuaciones que se pretenda se funde en causas que se refieran especialmente al abogado, solo tendrá que firmar el procurador el escrito, en cualquier caso.",
+     "Cuando la suspensión de vistas o actuaciones que se pretenda se funde en causas que se refieran especialmente al abogado, el escrito podrá presentarse sin firma.",
+     "Cuando la suspensión de vistas o actuaciones que se pretenda se funde en causas que se refieran especialmente al abogado también deberá este firmar el escrito, si fuera posible."
+    ],
+    "correct": 3,
+    "clave": "Si la suspensión se debe a causas del abogado, también debe firmar este, «si fuera posible» (art. 31.2.2.º LEC).",
+    "apdo": "4.3",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "Señale la respuesta correcta en relación con la denuncia:",
+    "options": [
+     "Si la denuncia se hace por escrito, deberá estar firmada por el denunciante de forma autógrafa o manuscrita.",
+     "La denuncia no necesita firmarse por el denunciante, al igual que sucede en relación con el querellante en la querella.",
+     "No se admite la denuncia telemática, sino que obligatoriamente tiene que presentarse de manera presencial por el denunciante.",
+     "Las respuestas b) y c) son correctas."
+    ],
+    "correct": 0,
+    "clave": "La denuncia escrita la firma el denunciante de forma autógrafa (art. 266 LECrim).",
+    "apdo": "4.11",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "El escrito de calificación se limitará a determinar en conclusiones precisas y numeradas:",
+    "options": [
+     "Los hechos punibles que resulten del sumario y la identificación de su presunto o presuntos responsables.",
+     "Los hechos punibles que resulten del sumario, su calificación legal, la participación que en ellos hubieren tenido el procesado o procesados, las circunstancias atenuantes o agravantes del delito o eximentes de responsabilidad criminal y las penas en que hayan incurrido el procesado o procesados.",
+     "La calificación legal de los hechos y la participación que en ellos hubieren tenido el procesado o procesados.",
+     "Las tres respuestas anteriores son incorrectas."
+    ],
+    "correct": 1,
+    "clave": "Calificación: hechos, calificación legal, participación, circunstancias y penas (art. 650 LECrim).",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Señale la respuesta correcta en relación con el recurso de apelación en el proceso penal:",
+    "options": [
+     "El escrito de formalización del recurso de apelación se presentará ante el órgano que dictó la resolución que se impugne.",
+     "El recurso de apelación solo podrá ser interpuesto por el Ministerio Fiscal.",
+     "El recurrente habrá de exponer, ordenadamente, las alegaciones sobre quebrantamiento de las normas y garantías procesales, error en la apreciación de las pruebas o infracción de normas del ordenamiento jurídico en las que se base la impugnación.",
+     "Las respuestas a) y c) son correctas."
+    ],
+    "correct": 3,
+    "clave": "a y c: la apelación penal se formaliza ante el órgano que dictó la resolución, con alegaciones ordenadas (art. 790 LECrim).",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "En un procedimiento abreviado, se ha dado traslado al investigado para formular escrito de defensa, ¿el escrito debe estar firmado por abogado y procurador?",
+    "options": [
+     "Sí, dado que ambos profesionales son preceptivos en esa fase del procedimiento.",
+     "Tan solo será necesario que el escrito vaya firmado por el abogado del investigado.",
+     "El escrito de defensa tan solo debe ir firmado por el investigado con firma manuscrita.",
+     "Tan solo será necesario que el escrito vaya firmado por el procurador del investigado."
+    ],
+    "correct": 0,
+    "clave": "En el abreviado, tras la apertura del juicio oral, son preceptivos abogado y procurador (art. 784 LECrim).",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "Señale la respuesta correcta en relación con el recurso de apelación en el proceso penal:",
+    "options": [
+     "El escrito de formalización del recurso de apelación se presentará ante el órgano que dictó la resolución que se impugne.",
+     "El recurso de apelación solo podrá ser interpuesto por el Ministerio Fiscal.",
+     "El recurrente habrá de exponer, ordenadamente, las alegaciones sobre quebrantamiento de las normas y garantías procesales, error en la apreciación de las pruebas o infracción de normas del ordenamiento jurídico en las que se base la impugnación.",
+     "Son correctas la a) y c)."
+    ],
+    "correct": 3,
+    "clave": "a y c: la apelación penal se formaliza ante el órgano que dictó la resolución, con alegaciones ordenadas (art. 790 LECrim).",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 8,
+  "code": "F26-B",
+  "date": "Febrero 2026",
+  "model": "Segunda semana",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Los errores no restan En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "La “Nueva Retórica” de Perelman:",
+    "options": [
+     "Es heredera directa de la Retórica platónica.",
+     "Es una teoría que reduce lo jurídico a una práctica argumentativa de naturaleza retórica.",
+     "Se opone frontalmente a las concepciones iusnaturalistas.",
+     "Viene a ser una actualización de los principios jurisprudenciales romanos."
+    ],
+    "correct": 1,
+    "clave": "La Nueva Retórica reduce lo jurídico a una práctica argumentativa de naturaleza retórica (heredera de Aristóteles, no de Platón).",
+    "apdo": "2.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "¿Es correcto afirmar que toda retórica envuelve un acto comunicativo?",
+    "options": [
+     "No, porque depende del contexto comunicacional.",
+     "No, porque puede existir retórica sin comunicación.",
+     "Sí, siempre.",
+     "A veces, porque no toda comunicación es necesariamente retórica."
+    ],
+    "correct": 2,
+    "clave": "Sí, siempre: la vinculación entre Retórica y comunicación es esencial.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "¿Qué es la refutación en un discurso jurídico?:",
+    "options": [
+     "La manera de ordenar los argumentos del discurso.",
+     "La operación retórica consistente en probar que los argumentos empleados de contrario para sostener la hipótesis de la contraparte no son verosímiles.",
+     "Lo que los latinos denominaban “peroratio”.",
+     "Una técnica para representar un discurso jurídico."
+    ],
+    "correct": 1,
+    "clave": "Refutación: probar que los argumentos del contrario no son verosímiles (a = dispositio; c = epílogo; d = actio).",
+    "apdo": "3.5",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Las concepciones pragmáticas de la argumentación jurídica:",
+    "options": [
+     "Entienden que debe anteponerse el consenso entre las partes tras un proceso reglado de deliberación entre ellas.",
+     "Parten de la necesidad de que las argumentaciones entre las partes no contravengan la racionalidad del sistema jurídico.",
+     "Consideran que lo más importante es la corrección lógico-formal de la argumentación jurídica.",
+     "En realidad, no son concepciones de la argumentación jurídica en sentido estricto."
+    ],
+    "correct": 0,
+    "clave": "Las concepciones pragmáticas anteponen el consenso entre las partes tras un proceso reglado de deliberación.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "La distinción entre “Retórica sofista” y “Retórica filosófica” fue postulada por:",
+    "options": [
+     "Aristóteles.",
+     "Hipias.",
+     "Platón.",
+     "Cicerón."
+    ],
+    "correct": 2,
+    "clave": "Platón (en el Fedro) distinguió la retórica sofista de la filosófica.",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "El autor del Tratado “Institutionis Oratoriae” es:",
+    "options": [
+     "Cicerón.",
+     "Tácito.",
+     "Gayo.",
+     "Quintiliano."
+    ],
+    "correct": 3,
+    "clave": "La Institutio oratoria es de Quintiliano (Cicerón escribió De oratore).",
+    "apdo": "2.1",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Las implicaciones entre Retórica y Verdad pueden ser:",
+    "options": [
+     "De carácter deontológico.",
+     "De carácter técnico-formal.",
+     "De carácter jurídico.",
+     "De carácter natural."
+    ],
+    "correct": 0,
+    "clave": "De carácter deontológico: la Retórica «preñada de moralidad», regida por la honestidad.",
+    "apdo": "2.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Entre los precursores de la teoría de la argumentación jurídica se encuentra Luis Recaséns Siches, el cual entendía que la argumentación jurídica se desenvuelve bajo:",
+    "options": [
+     "Un criterio de sistematicidad racional cuasi-matemática.",
+     "Una idea anárquica de la interpretación jurídica.",
+     "Lo que el autor denominaba “lógos de lo razonable”.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 2,
+    "clave": "Recaséns Siches: el «logos de lo razonable», frente a la racionalidad cuasi-matemática.",
+    "apdo": "1.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "Los tópicos son:",
+    "options": [
+     "Figuras retóricas.",
+     "Enunciados descriptivos.",
+     "Géneros retóricos.",
+     "Lugares comunes."
+    ],
+    "correct": 3,
+    "clave": "Los tópicos (topoi) son lugares comunes.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Pueden solicitarse las medidas provisionales coetáneas a una solicitud de divorcio contencioso mediante Otrosí de la demanda principal de divorcio?",
+    "options": [
+     "Sí, se pueden solicitar mediante un Otrosí de la demanda principal de divorcio.",
+     "No, será necesario solicitarlas mediante una demanda independiente.",
+     "No, las medidas provisionales coetáneas habrán de solicitarse a través de una demanda independiente y en los treinta días siguientes, se deberá presentar la demanda de divorcio.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Las medidas provisionales coetáneas se piden por otrosí de la demanda de divorcio (art. 773.1 LEC).",
+    "apdo": "4.6",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "En el escrito mediante el cual se solicite la adopción de determinadas medidas cautelares en un Juicio Ordinario:",
+    "options": [
+     "Se habrán de formular con claridad y precisión qué medidas son las que se solicitan y se habrá de justificar, asimismo, que concurren los requisitos exigidos por la ley para su adopción. Además, se habrán de acompañar los documentos que apoyen la petición o se ofrecerá la práctica de otros medios para acreditar los presupuestos que avalen la adopción de dichas medidas.",
+     "No será necesario que la parte interesada en su adopción justifique ningún requisito para que las medidas cautelares sean adoptadas por el juez, ya que será éste quien las adopte de oficio siempre y en todo caso, cuando el propio Juzgador entienda que, de no aplicarlas, peligraría la efectividad de la tutela judicial.",
+     "La ley exige que quien solicita la adopción de medidas cautelares preste caución especificando en el escrito de petición, de qué tipo se ofrece a constituirla, y justificando el importe que propone.",
+     "Son correctas las respuestas a) y c)"
+    ],
+    "correct": 3,
+    "clave": "a y c: claridad, justificación de los requisitos y documentos; y ofrecimiento de caución (art. 732 LEC).",
+    "apdo": "4.7",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "¿Hay que fundamentar jurídicamente el escrito de solicitud de inicio del expediente de jurisdicción voluntaria?",
+    "options": [
+     "No hay que fundamentar jurídicamente la solicitud si se trata de un supuesto en el que no es preceptiva la intervención de abogado y se utiliza un impreso normalizado o formulario para llevar a cabo la solicitud.",
+     "Sí, siempre hay que fundamentar jurídicamente los escritos de solicitud de inicio del expediente porque en este tipo de procedimientos siempre ha de intervenir un abogado.",
+     "Sólo hay que fundamentar los escritos cuando se dirigen a un Juzgado de lo Mercantil.",
+     "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "No hace falta fundamentación jurídica si no es preceptivo abogado y se usa impreso normalizado (art. 14 LJV).",
+    "apdo": "4.8",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "A toda demanda o contestación en el proceso civil habrán de acompañarse:",
+    "options": [
+     "Los documentos en que las partes funden su derecho a la tutela judicial que pretenden.",
+     "No es necesario aportar ningún documento adicional, ya que podrá presentarse en cualquier caso en un momento posterior.",
+     "Los dictámenes periciales, exigiéndose así también para aquella de las partes que sea titular del derecho de asistencia jurídica gratuita.",
+     "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Se acompañan los documentos en que las partes funden su derecho (art. 265.1.1.º LEC).",
+    "apdo": "4.4",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "¿En qué supuestos NO es preceptiva la firma de abogado?",
+    "options": [
+     "Para los escritos que tengan por objeto personarse en juicio.",
+     "Para solicitar medidas urgentes con anterioridad al juicio o pedir la suspensión urgente de vistas o actuaciones.",
+     "Para los escritos que tengan por objeto acreditar ante la Oficina judicial o Tribunal el cumplimiento de las actividades materiales del proceso de ejecución que les hayan sido expresamente delegadas a los procuradores.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correct": 3,
+    "clave": "Todas: a y b son excepciones del art. 31.2 LEC a la firma de abogado, y la pregunta solo admite una respuesta.",
+    "apdo": "4.3",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "En el caso de que la denuncia sea verbal:",
+    "options": [
+     "No se permite la denuncia verbal, siempre tiene que presentarse por escrito.",
+     "No se exige firma.",
+     "Debe extenderse un acta por la autoridad o funcionario que la recibiere, en la que se expresarán cuantas noticias tenga el denunciante relativas al hecho denunciado y a sus circunstancias, firmándola ambos.",
+     "No se requiere la identidad de la persona del denunciador."
+    ],
+    "correct": 2,
+    "clave": "Denuncia verbal: acta extendida por quien la recibe, firmada por ambos (art. 267 LECrim).",
+    "apdo": "4.11",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "Para la presentación de la querella:",
+    "options": [
+     "Se hará siempre por medio de Procurador con poder bastante y suscrita por Letrado.",
+     "Si se desconoce el nombre, apellidos y vecindad del querellado, se deberá hacer su designación por las señas que mejor pudieran darle a conocer.",
+     "Se requiere la firma del querellante, acompañada solo de la firma del procurador con poder especial para formular la querella.",
+     "Las respuestas a) y b) son correctas."
+    ],
+    "correct": 3,
+    "clave": "a y b: procurador con poder bastante y firma de letrado; querellado desconocido designado por sus señas (art. 277 LECrim).",
+    "apdo": "4.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "El recurso de apelación contra la sentencia dictada por la Sala de lo Penal del Tribunal de Instancia (antiguo Juzgado de lo Penal) exige:",
+    "options": [
+     "Intervención del abogado, pero no del procurador.",
+     "Intervención del abogado que ostenta la representación del acusado en el procedimiento abreviado.",
+     "Intervención exclusiva del abogado cuando la condena sea por delito leve.",
+     "Intervención de abogado y procurador."
+    ],
+    "correct": 3,
+    "clave": "La apelación contra la sentencia de lo penal exige abogado y procurador.",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Luis es citado en calidad de investigado para declarar en unas Diligencias Previas por un delito de robo. ¿Cómo deberá comparecer en el proceso?",
+    "options": [
+     "Podrá comparecer por si solo, sin abogado ni procurador.",
+     "Deberá comparecer con asistencia de letrado, no siendo necesaria la intervención de procurador hasta el trámite de apertura del juicio oral.",
+     "Deberá comparecer con asistencia de letrado, si bien deberá nombrar inmediatamente a un procurador a efectos de notificaciones y traslados de documentos.",
+     "Deberá designar necesariamente en esa fase del proceso a un abogado y a un procurador que le represente; si no lo hace, se le nombrarán de oficio."
+    ],
+    "correct": 1,
+    "clave": "Investigado en diligencias previas: con letrado; procurador no necesario hasta la apertura del juicio oral (art. 768 LECrim).",
+    "apdo": "4.13",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "¿Es posible interponer el recurso de reforma oralmente?",
+    "options": [
+     "Sí, en cualquier caso.",
+     "Sí, pero únicamente en los casos que así lo autorice el Letrado de la Administración de Justicia.",
+     "No, deben interponerse siempre por escrito, autorizado con la firma del letrado.",
+     "Sí, pero únicamente en los casos que así lo autorice el Juez que conozca de la causa."
+    ],
+    "correct": 2,
+    "clave": "La reforma no cabe oralmente: siempre por escrito con firma de letrado (art. 221 LECrim).",
+    "apdo": "4.14",
+    "marks": "M",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ },
+ {
+  "n": 9,
+  "code": "S26",
+  "date": "Septiembre 2026",
+  "model": "Nacional, resto de Europa y Guinea Ecuatorial",
+  "rule": "20 preguntas 60 minutos Sin material Acierto +0,50 Error: no consta En blanco 0",
+  "items": [
+   {
+    "n": 1,
+    "stem": "El lenguaje de la argumentación jurídica es de tipo:",
+    "options": [
+     "Prescriptivo.",
+     "Justificativo.",
+     "Descriptivo.",
+     "Desiderativo."
+    ],
+    "correct": 1,
+    "clave": "Justificativo: el libro opone el lenguaje justificativo de la argumentación a los usos descriptivos o prescriptivos.",
+    "apdo": "1.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 2,
+    "stem": "Entre los precursores de la teoría de la argumentación jurídica se encuentra Luis Recaséns Siches, el cual entendía que la argumentación jurídica se desenvuelve bajo:",
+    "options": [
+     "Un criterio de sistematicidad racional cuasi-matemática.",
+     "Una idea anárquica de la interpretación jurídica.",
+     "Lo que el autor denominaba “lógos de lo razonable”.",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 2,
+    "clave": "Recaséns Siches: el «logos de lo razonable», frente a la racionalidad cuasi-matemática.",
+    "apdo": "1.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 3,
+    "stem": "La “Nueva Retórica” de Perelman:",
+    "options": [
+     "Es heredera directa de la Retórica platónica.",
+     "Es una teoría que reduce lo jurídico a una práctica argumentativa de naturaleza retórica.",
+     "Se opone frontalmente a las concepciones iusnaturalistas.",
+     "Viene a ser una actualización de los principios jurisprudenciales romanos."
+    ],
+    "correct": 1,
+    "clave": "La Nueva Retórica reduce lo jurídico a una práctica argumentativa de naturaleza retórica (heredera de Aristóteles, no de Platón).",
+    "apdo": "2.8",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 4,
+    "stem": "¿Es correcto afirmar que toda retórica envuelve un acto comunicativo?",
+    "options": [
+     "No, porque depende del contexto comunicacional.",
+     "No, porque puede existir retórica sin comunicación.",
+     "Sí, siempre.",
+     "A veces, porque no toda comunicación es necesariamente retórica."
+    ],
+    "correct": 2,
+    "clave": "Sí, siempre: la vinculación entre Retórica y comunicación es esencial.",
+    "apdo": "2.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 5,
+    "stem": "Los tópicos son:",
+    "options": [
+     "Figuras retóricas.",
+     "Enunciados descriptivos.",
+     "Géneros retóricos.",
+     "Lugares comunes."
+    ],
+    "correct": 3,
+    "clave": "Los tópicos (topoi) son lugares comunes.",
+    "apdo": "2.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 6,
+    "stem": "¿En qué se diferencia un auditorio “homogéneo” de un auditorio “heterogéneo”?",
+    "options": [
+     "El auditorio “homogéneo” puede estar compuesto por una sola persona y el auditorio “heterogéneo” siempre está compuesto por un conjunto de personas.",
+     "Á veces puede ocurrir que un auditorio “heterogéneo” esté formado por una sola persona y un auditorio “homogéneo”, sin embargo, siempre está formado por un conjunto de personas.",
+     "En realidad, no existen diferencias entre ambos en la práctica, puesto que se trata de una distinción en el plano puramente teórico.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correct": 3,
+    "clave": "Ninguna: ambos auditorios son conjuntos de personas (la diferencia es si comparten vínculos) y la distinción sí tiene trascendencia práctica.",
+    "apdo": "2.13",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 7,
+    "stem": "En la elocución (“elocutio”) se distinguen los siguientes estilos o registros retóricos:",
+    "options": [
+     "El sublime (o alto), el medio y el sencillo (o bajo).",
+     "El conciso, el exacto y el anárquico.",
+     "El sublime (o alto), el conciso y el sencillo (o bajo).",
+     "Ninguna de las anteriores es correcta."
+    ],
+    "correct": 0,
+    "clave": "Estilos de la elocutio: sublime (alto), medio y sencillo (bajo).",
+    "apdo": "3.6",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 8,
+    "stem": "Las concepciones pragmáticas de la argumentación jurídica:",
+    "options": [
+     "Entienden que debe anteponerse el consenso entre las partes tras un proceso reglado de deliberación entre ellas.",
+     "Parten de la necesidad de que las argumentaciones entre las partes no contravengan la racionalidad del sistema jurídico.",
+     "Consideran que lo más importante es la corrección lógico-formal de la argumentación jurídica.",
+     "En realidad, no son concepciones de la argumentación jurídica en sentido estricto."
+    ],
+    "correct": 0,
+    "clave": "Las concepciones pragmáticas anteponen el consenso entre las partes tras un proceso reglado de deliberación.",
+    "apdo": "1.3",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 9,
+    "stem": "Aquella parte de la emisión del discurso que afecta al aspecto, vestimenta, gestos y movimientos del orador, se denomina:",
+    "options": [
+     "Elocutio.",
+     "Inventio.",
+     "Dispositio.",
+     "Actio."
+    ],
+    "correct": 3,
+    "clave": "La actio: aspecto, vestimenta, gestos y movimientos del orador.",
+    "apdo": "3.7",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 10,
+    "stem": "En relación con la oratoria forense, la Ley Orgánica del Poder Judicial establece la siguiente obligación para el Presidente del Tribunal o juez (art. 190, 1.º):",
+    "options": [
+     "Dirigir con firmeza el proceso.",
+     "Dar la palabra a cada una de las partes, según entienda que corresponde en cada momento de la vista oral.",
+     "Suspender la vista oral si se producen altercados en la sala.",
+     "Mantener el orden en la sala."
+    ],
+    "correct": 3,
+    "clave": "Art. 190.1 LOPJ: corresponde al Presidente o al Juez mantener el orden en la Sala.",
+    "apdo": "2.14",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 11,
+    "stem": "¿Puede un Procurador presentar un escrito sin firma de Abogado?",
+    "options": [
+     "No, en todo caso, los escritos deberán llevar la firma de Abogado, pues, de lo contrario, se tendrán por no presentados, a todos los efectos.",
+     "No, y tampoco podrá redactarlo, dado que los Procuradores no están legalmente habilitados para elaborar ningún tipo de escrito.",
+     "Como norma general, toda solicitud deberá ir firmada por el Abogado, salvo que el escrito tenga por objeto solicitar la práctica de la Tasación de Costas.",
+     "Como norma general, toda solicitud deberá ir firmada por el Abogado, si bien hay excepciones en las que no es preceptiva su firma, tales como que el escrito tenga por objeto personarse en juicio o solicitar medidas urgentes con anterioridad al juicio, o solicitar la suspensión urgente de una vista o actuación procesal, por ejemplo, por enfermedad grave del Abogado."
+    ],
+    "correct": 3,
+    "clave": "Regla general: firma de abogado; excepciones: personarse, medidas urgentes antes del juicio, suspensión urgente de vistas (art. 31.2 LEC).",
+    "apdo": "4.3",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 12,
+    "stem": "¿Cuáles son los cinco elementos esenciales que conforman la estructura de un escrito de trámite?",
+    "options": [
+     "Introducción, hechos, fundamentos, petición y anexos.",
+     "Encabezamiento, cuerpo, suplico, fecha y firma.",
+     "NIG, órgano judicial, cuerpo, suplico y notificación.",
+     "Título, antecedentes, cuerpo, suplico y notificación."
+    ],
+    "correct": 1,
+    "clave": "Escrito de trámite: encabezamiento, cuerpo, suplico, fecha y firma.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 13,
+    "stem": "De conformidad con la Ley de Enjuiciamiento Civil, el apoderamiento del Procurador puede efectuarse:",
+    "options": [
+     "El apoderamiento del Procurador únicamente puede otorgarse ante Notario.",
+     "El apoderamiento del Procurador puede practicarse ante Notario o ante el Letrado de la Administración de Justicia, de forma presencial en todo caso.",
+     "El apoderamiento del Procurador puede practicarse bien mediante comparecencia electrónica; bien ante Notario; bien por comparecencia personal, sea presencial o electrónica, ante el Letrado de la Administración de Justicia de cualquier Oficina Judicial.",
+     "El apoderamiento del Procurador puede practicarse ante Notario o por comparecencia personal, sea presencial o por medios electrónicos, siempre que se otorgue ante el Letrado de la Administración de Justicia de la Oficina Judicial que esté conociendo del asunto."
+    ],
+    "correct": 2,
+    "clave": "Poder: comparecencia electrónica, notario o comparecencia ante el LAJ de cualquier oficina judicial (art. 24 LEC).",
+    "apdo": "4.3",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 14,
+    "stem": "La Dirección Letrada de María interpone un recurso de apelación contra una sentencia dictada por el Tribunal de Instancia, Sección de lo Civil, Plaza n.º 17 de Sevilla, en el procedimiento de divorcio contencioso n.º 345/2021. En la interposición del recurso, la parte apelante habrá de exponer:",
+    "options": [
+     "De forma sucinta, los motivos por los que considera que la sentencia apelada no se ajusta a Derecho, sin necesidad de identificar la resolución recurrida.",
+     "Únicamente los datos de identificación de la resolución que se recurre, procediendo el Juez de oficio a revisar su adecuación a Derecho.",
+     "Las alegaciones en las que se base la impugnación, además de citar la resolución apelada y los pronunciamientos particulares que se impugnan.",
+     "Las alegaciones en las que se base la impugnación y la resolución apelada, sin que sea necesario identificar los pronunciamientos que se impugnan."
+    ],
+    "correct": 2,
+    "clave": "Apelación civil: alegaciones, resolución apelada y pronunciamientos que se impugnan (art. 458.2 LEC).",
+    "apdo": "4.10",
+    "marks": "M",
+    "razonada": null
+   },
+   {
+    "n": 15,
+    "stem": "Respecto de los hechos incluidos en una demanda presentada ante un Tribunal de Instancia, Sección de lo Civil:",
+    "options": [
+     "El legislador exige que se narren de forma ordenada y clara, para facilitar su admisión o negación por el demandado al contestar.",
+     "El legislador exige que se narren de forma ordenada y clara, para facilitar su admisión o negación por el Juez a la hora de resolver sobre el asunto.",
+     "El legislador no establece exigencia alguna respecto del modo en que han de narrarse los hechos de la demanda.",
+     "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correct": 0,
+    "clave": "Hechos narrados ordenada y claramente para facilitar su admisión o negación por el demandado (art. 399.3 LEC).",
+    "apdo": "4.4",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 16,
+    "stem": "La querella:",
+    "options": [
+     "Se presentará siempre por medio de Procurador con poder general y suscrita por Abogado, sin que sea precisa la firma del querellante en ningún caso al comparecer asistido de profesionales del Derecho.",
+     "Se presentará siempre por medio de Procurador con poder bastante y suscrita por Abogado. Deberá contener la firma del querellante o la de otra persona a su ruego si no supiere o no pudiere firmar cuando el Procurador no tuviese poder especial para formular la querella.",
+     "Deberá interponerse, a través de Abogado y Procurador con poder bastante, en un plazo máximo de diez días naturales desde los hechos.",
+     "Se presentará siempre por medio de Abogado, siendo facultativa la intervención del Procurador en el orden penal."
+    ],
+    "correct": 1,
+    "clave": "Procurador con poder bastante y abogado; firma del querellante si el procurador no tiene poder especial (art. 277 LECrim).",
+    "apdo": "4.12",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 17,
+    "stem": "La denuncia:",
+    "options": [
+     "Solo podrá realizarse por escrito.",
+     "No requerirá la identificación del denunciante.",
+     "Contendrá la identificación de la persona denunciante y la narración del hecho. Igualmente, si fueran conocidas, contendrá la identificación de las personas que lo hayan cometido y de quienes lo hayan presenciado o tengan información sobre él.",
+     "Solo podrá realizarse verbalmente y con poder especial."
+    ],
+    "correct": 2,
+    "clave": "Contenido: identificación del denunciante, narración del hecho y, si se conocen, autores y testigos (art. 265 LECrim).",
+    "apdo": "4.11",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 18,
+    "stem": "Dentro de la estructura del escrito, ¿cuál es el propósito de la sección denominada 'Suplico'?",
+    "options": [
+     "Detallar los hechos que fundamentan la petición del cliente.",
+     "Pedir disculpas por errores cometidos en escritos presentados anteriormente.",
+     "Solicitar formalmente al órgano judicial que admita a trámite el escrito y realice las actuaciones que en él se solicitan.",
+     "Enumerar los documentos que se anexan al escrito."
+    ],
+    "correct": 2,
+    "clave": "El suplico pide formalmente al órgano que admita el escrito y realice lo solicitado.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 19,
+    "stem": "Ana, Abogada en ejercicio, está preparando su primer escrito procesal, ¿qué información deberá consignar en el encabezamiento del mismo?",
+    "options": [
+     "Con carácter general, el órgano judicial al que va dirigido el escrito, la identificación de las partes intervinientes y de los profesionales que las asisten, así como los datos de identificación del procedimiento.",
+     "La identificación completa de las partes, junto con la exposición sucinta de los principales hechos y fundamentos de Derecho.",
+     "Con carácter general, el órgano judicial al que va dirigido el escrito, así como los datos del procedimiento, sin indicación de la información de las partes, dado que los escritos judiciales han de estar anonimizados para su presentación.",
+     "La identificación del órgano judicial al que va dirigido el escrito, junto con la expresión de lo solicitado de forma sucinta y sin perjuicio de un posterior desarrollo en el cuerpo del mismo."
+    ],
+    "correct": 0,
+    "clave": "Encabezamiento: órgano, identificación de las partes y de sus profesionales y datos del procedimiento.",
+    "apdo": "4.2",
+    "marks": "",
+    "razonada": null
+   },
+   {
+    "n": 20,
+    "stem": "María desea interponer una demanda de reclamación de cantidad de 8.000 euros. Acude únicamente a un Abogado para que redacte y presente la demanda, sin otorgar poder a ningún Procurador, al considerar que no es necesario:",
+    "options": [
+     "La demanda puede presentarse válidamente, al tratarse de una cuantía inferior a 15.000€.",
+     "Está equivocada. La intervención del Procurador es obligatoria por razón de la cuantía.",
+     "En este caso, solo sería necesario el Procurador si el demandado se opusiera.",
+     "Está en lo cierto. Además, no solo puede prescindir del Procurador, sino también del Abogado, siendo la cuantía a partir de la cual es preceptiva la intervención de estos profesionales de 15.000€."
+    ],
+    "correct": 1,
+    "clave": "Con 8.000 € el procurador es obligatorio: solo puede prescindirse de él hasta 2.000 € (art. 23 LEC).",
+    "apdo": "4.3",
+    "marks": "M",
+    "razonada": null
+   }
+  ],
+  "problems": []
+ }
+]

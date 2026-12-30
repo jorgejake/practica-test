@@ -1,0 +1,287 @@
+[
+  {
+    "id": "d-b2c-11.1-01",
+    "apdo": "11.1",
+    "stem": "¿A quién corresponde fijar los requisitos mínimos de formación y especialización que deben reunir los abogados para prestar el servicio de asistencia jurídica gratuita (art. 25 LAJG)?",
+    "options": [
+      "Al Ministerio de Justicia, coordinado con las CC. AA. y previo informe del CGAE.",
+      "A la Junta de Gobierno de cada Colegio, mediante sus Normas reguladoras del Turno de Oficio.",
+      "Al Consejo General de la Abogacía Española, previo informe de las Comisiones de AJG.",
+      "A la Comisión Central de Asistencia Jurídica Gratuita, oído el Ministerio Fiscal."
+    ],
+    "correct": 0,
+    "clave": "Art. 25 LAJG: formación y especialización regladas, con requisitos mínimos fijados por el Ministerio de Justicia, en coordinación con las CC. AA. y previo informe del CGAE. La Junta de Gobierno regula el funcionamiento y las designaciones del turno (art. 78.3.e EGAE), no los requisitos mínimos; el CGAE solo informa; la Comisión de AJG no tiene esa función.",
+    "pagina": 75,
+    "cita": "requisitos mínimos fijados por el Ministerio de Justicia, coordinado con las CC. AA. y previo informe del CGAE"
+  },
+  {
+    "id": "d-b2c-11.2-01",
+    "apdo": "11.2",
+    "stem": "El letrado Tomás es designado de oficio para defender a un investigado por un delito de lesiones y, al estudiar las actuaciones, descubre que la víctima es un amigo íntimo suyo. ¿Qué debe hacer?",
+    "options": [
+      "Presentar ante la Comisión de Asistencia Jurídica Gratuita, en 15 días, un informe de insostenibilidad.",
+      "Plantear la excusa por motivo personal y justo en 3 días desde la notificación, que resolverá el Decano.",
+      "Renunciar a la defensa comunicándolo al juzgado y al cliente con antelación suficiente.",
+      "Plantear la excusa ante la Comisión de Asistencia Jurídica Gratuita en los 15 días siguientes."
+    ],
+    "correct": 1,
+    "clave": "La excusa por motivo personal y justo solo cabe en el orden penal: plazo de 3 días desde la notificación de la designación y la resuelve el Decano en 5 días (art. 31 LAJG; art. 33.4 Reglamento). La amistad íntima con la víctima es un ejemplo de motivo. La insostenibilidad no cabe en el penal respecto del investigado; no hay libertad de renuncia en la designación colegial (art. 50.4 EGAE); la excusa no se plantea ante la Comisión.",
+    "pagina": 77,
+    "cita": "Plazo: 3 días desde la notificación de la designación; la aprecia y resuelve el Decano del Colegio en 5 días."
+  },
+  {
+    "id": "d-b2c-11.2-02",
+    "apdo": "11.2",
+    "stem": "La letrada Marta, designada de oficio para interponer una demanda civil, comunica en plazo a la Comisión de Asistencia Jurídica Gratuita que considera insostenible la pretensión. El Colegio emite dictamen coincidente, pero el Ministerio Fiscal la estima defendible. ¿Qué ocurre?",
+    "options": [
+      "Se desestima el derecho del solicitante, porque basta con que el Colegio coincida con la abogada.",
+      "Marta recupera la defensa y queda obligada a interponer la demanda sin nuevo plazo.",
+      "Se nombra un segundo abogado, para quien la defensa es obligatoria sin poder alegar insostenibilidad.",
+      "Se nombra un segundo abogado, que dispone a su vez de 15 días para formular insostenibilidad."
+    ],
+    "correct": 2,
+    "clave": "La Comisión pide dictamen al Colegio y, si coincide con el del abogado, informe al Fiscal. Solo si ambos la consideran indefendible se desestima el derecho. Si el Colegio o el Fiscal la estiman defendible, se nombra un segundo abogado, que está obligado a defender y no puede formular insostenibilidad. Marta quedó automáticamente apartada al formularla.",
+    "pagina": 76,
+    "cita": "Si el Colegio o el Fiscal la estiman defendible, se nombra un segundo abogado, para quien la defensa es obligatoria (no puede formular insostenibilidad)."
+  },
+  {
+    "id": "d-b2c-11.2-03",
+    "apdo": "11.2",
+    "stem": "El letrado Rubén, designado de oficio, solicita dentro de plazo la interrupción del plazo para formular la insostenibilidad por falta de documentación, pero la Comisión de Asistencia Jurídica Gratuita estima suficiente la documentación disponible. ¿Qué consecuencia tiene?",
+    "options": [
+      "La Comisión requiere al interesado para que aporte la documentación en un máximo de 10 días.",
+      "Rubén queda obligado a asumir la defensa sin posibilidad ya de formular insostenibilidad.",
+      "Se archiva la solicitud de asistencia jurídica gratuita del justiciable.",
+      "Se inadmite la interrupción y el plazo se reanuda desde la notificación de la inadmisión."
+    ],
+    "correct": 3,
+    "clave": "Si la Comisión estima suficiente la documentación disponible, inadmite la interrupción y el plazo se reanuda desde la notificación de la inadmisión. El requerimiento de 10 días al interesado y el archivo si no aporta la documentación son lo que ocurre cuando la interrupción se admite; Rubén conserva el resto del plazo para formular la insostenibilidad.",
+    "pagina": 76,
+    "cita": "Si la Comisión estima suficiente la documentación disponible, inadmite la interrupción y el plazo se reanuda desde la notificación de la inadmisión."
+  },
+  {
+    "id": "d-b2c-11.3-01",
+    "apdo": "11.3",
+    "stem": "El letrado Iván, de guardia en el turno de oficio, recibe del Colegio el encargo de asistir a un detenido que no ha designado abogado. ¿En qué plazo debe acudir (art. 520.5 LECrim)?",
+    "options": [
+      "Con la máxima premura y en un plazo máximo de 8 horas desde el encargo.",
+      "Con la máxima premura y en un plazo máximo de 3 horas desde el encargo.",
+      "Dentro de las 24 horas de la guardia, antes de que el detenido pase a disposición judicial.",
+      "En un plazo máximo de 72 horas, coincidente con el límite de la detención preventiva."
+    ],
+    "correct": 1,
+    "clave": "Art. 520.5 LECrim: si el detenido no designó abogado (o el elegido rehúsa o no es hallado), el Colegio nombra uno de oficio, que acudirá con la máxima premura y en un plazo máximo de 3 horas desde el encargo; si no comparece, se designa otro, sin perjuicio de la responsabilidad disciplinaria del primero. Las 24 horas son la duración de la guardia, no el plazo para acudir.",
+    "pagina": 77,
+    "cita": "uno de oficio, que acudirá con la máxima premura y en un plazo máximo de 3 horas desde el encargo"
+  },
+  {
+    "id": "d-b2c-11.4-01",
+    "apdo": "11.4",
+    "stem": "Rosa, beneficiaria de la asistencia jurídica gratuita, es condenada en costas. Dos años después obtiene ingresos superiores al doble del módulo del art. 3 LAJG. Su abogado de oficio, Alberto, quiere cobrarle. Señale la respuesta correcta (art. 36.2 LAJG):",
+    "options": [
+      "Rosa pagará sus costas y las de la contraria, pero debe declararlo la Comisión por resolución motivada, previa audiencia.",
+      "Alberto puede reclamarle directamente sus honorarios desde que constate la mejora de fortuna de Rosa.",
+      "Rosa no pagará nada, porque la mejor fortuna solo se tiene en cuenta en el año siguiente a la sentencia.",
+      "Rosa pagará solo las costas de la contraria, nunca los honorarios de su propio abogado de oficio."
+    ],
+    "correct": 0,
+    "clave": "Art. 36.2 LAJG: condenado en costas el beneficiario, pagará las suyas y las de la contraria si en los tres años siguientes viniere a mejor fortuna (ingresos superiores al doble del módulo del art. 3 o alteración sustancial). Lo declara la Comisión por resolución motivada, previa audiencia, no el abogado. El plazo es de tres años, no uno, y alcanza también las costas propias.",
+    "pagina": 78,
+    "cita": "Lo declara la Comisión por resolución motivada, previa audiencia (no el abogado)."
+  },
+  {
+    "id": "d-b2c-11.4-02",
+    "apdo": "11.4",
+    "stem": "Una aseguradora es condenada en costas en el pleito que le ganó Benito, beneficiario de la asistencia jurídica gratuita. La aseguradora se opone a la tasación alegando que Benito fue defendido por un abogado de oficio retribuido con fondos públicos. ¿Tiene razón?",
+    "options": [
+      "Sí: al cobrar el abogado del baremo público, la contraria solo abona los derechos del procurador.",
+      "Sí, salvo que el abogado de oficio renuncie antes a la compensación con cargo a fondos públicos.",
+      "No del todo: paga las costas, pero limitadas a la tercera parte de lo obtenido por Benito.",
+      "No: la condenada paga las costas de la defensa del beneficiario sin poder alegar la intervención de oficio."
+    ],
+    "correct": 3,
+    "clave": "Art. 36.1 LAJG: si se condena en costas a la parte contraria, esta paga las costas de la defensa del beneficiario sin poder alegar que intervino un abogado de oficio, porque el beneficio es personal del justiciable. El límite del tercio es del art. 36.3 (sentencia sin costas y beneficiario vencedor), que opera frente al propio cliente.",
+    "pagina": 78,
+    "cita": "esta paga las costas de la defensa del beneficiario, sin poder alegar que intervino un abogado de oficio (el beneficio es personal)."
+  },
+  {
+    "id": "d-b2c-11.4-03",
+    "apdo": "11.4",
+    "stem": "La Comisión de Asistencia Jurídica Gratuita, previa audiencia, revoca el derecho reconocido a Ernesto al descubrir que ocultó ingresos determinantes. ¿Puede su abogado de oficio cobrarle honorarios?",
+    "options": [
+      "Solo los devengados desde la fecha de la revocación, no los anteriores.",
+      "Sí: todos los devengados desde la concesión, y Ernesto debe reembolsar las demás prestaciones.",
+      "No, porque la revocación solo rehabilita el cobro si la aprecia el juez en la resolución final.",
+      "Sí, pero con el límite de la tercera parte de lo que Ernesto obtenga en el pleito."
+    ],
+    "correct": 1,
+    "clave": "La revocación del derecho (art. 19 LAJG; art. 21 Reglamento) rehabilita el cobro: procede por falseamiento u ocultación de datos determinantes (la revoca la Comisión, previa audiencia) o por abuso de derecho, temeridad, mala fe o fraude de ley apreciados por el juez. Obliga a pagar todos los honorarios devengados desde la concesión y a reembolsar las demás prestaciones. El límite del tercio es del art. 36.3.",
+    "pagina": 78,
+    "cita": "Obliga a pagar todos los honorarios devengados desde la concesión y a reembolsar las demás prestaciones."
+  },
+  {
+    "id": "d-b2c-11.5-01",
+    "apdo": "11.5",
+    "stem": "La letrada Nuria es sancionada por una infracción grave consistente en el incumplimiento injustificado de un encargo de designación colegial (art. 125.k EGAE). ¿Qué consecuencia tiene sobre su adscripción al turno de oficio?",
+    "options": [
+      "Ninguna automática: la exclusión del turno solo se impone por infracciones muy graves.",
+      "Exclusión del turno de uno a dos años, por tratarse de una actuación de oficio.",
+      "Exclusión del turno de seis meses a menos de un año, aparejada en todo caso a la sanción.",
+      "Exclusión potestativa del turno por un tiempo no superior a seis meses."
+    ],
+    "correct": 2,
+    "clave": "Las sanciones por infracciones graves o muy graves relacionadas con actuaciones de oficio llevan aparejada en todo caso la exclusión del turno (art. 42.b LAJG). Art. 127.4 EGAE: grave, de seis meses a menos de un año; muy grave, de uno a dos años; en las leves puede imponerse exclusión no superior a seis meses.",
+    "pagina": 79,
+    "cita": "grave, de seis meses a menos de un año; muy grave, de uno a dos años; leve, puede imponerse exclusión no superior a seis meses."
+  },
+  {
+    "id": "d-b2c-12.1-01",
+    "apdo": "12.1",
+    "stem": "El letrado Pablo renuncia sin causa justificada a la defensa de su cliente cinco días antes de la vista. ¿Puede el juzgado ante el que se siguen las actuaciones corregirle disciplinariamente?",
+    "options": [
+      "No: la renuncia es una cuestión deontológica cuya sanción corresponde en exclusiva al Colegio.",
+      "Sí, y puede imponerle la suspensión del ejercicio en el ámbito de ese partido judicial.",
+      "No, porque la LOPJ solo sanciona la renuncia producida dentro de las 48 horas previas a la vista.",
+      "Sí: es conducta corregible (art. 553 LOPJ), con apercibimiento o multa y previa audiencia."
+    ],
+    "correct": 3,
+    "clave": "Art. 553 LOPJ: es sancionable renunciar injustificadamente a la defensa o representación dentro de los siete días anteriores al juicio o vista. La corrige la autoridad ante la que se siguen las actuaciones (art. 552) con apercibimiento o multa, siempre con audiencia del interesado (art. 554); cabe recurso de audiencia en justicia en 5 días. El juez no impone suspensión del ejercicio.",
+    "pagina": 80,
+    "cita": "renunciar injustificadamente a la defensa o representación dentro de los siete días anteriores al juicio o vista."
+  },
+  {
+    "id": "d-b2c-12.2-01",
+    "apdo": "12.2",
+    "stem": "Un cliente presenta una queja contra el abogado Hugo, miembro de la Junta de Gobierno del Colegio de la Abogacía de Sevilla, por su actuación en un pleito tramitado en Sevilla. Salvo norma autonómica o estatutaria distinta, ¿quién ejerce la potestad disciplinaria?",
+    "options": [
+      "La Junta de Gobierno del Colegio de Sevilla, con abstención de Hugo en la deliberación.",
+      "El Consejo General de la Abogacía Española.",
+      "La Comisión Deontológica del Colegio de Sevilla, por ser Hugo parte de la Junta.",
+      "La Sala de Gobierno del Tribunal Superior de Justicia de Andalucía."
+    ],
+    "correct": 1,
+    "clave": "La regla general es la Junta de Gobierno del Colegio en cuyo ámbito se desarrolle la actuación (art. 120 EGAE), pero sobre los miembros del CGAE, de las Juntas de Gobierno y de los Consejos Autonómicos la potestad es del CGAE, salvo norma autonómica o estatutaria distinta.",
+    "pagina": 81,
+    "cita": "Sobre los miembros del CGAE, de las Juntas de Gobierno y de los Consejos Autonómicos, la potestad es del CGAE, salvo norma autonómica o estatutaria distinta."
+  },
+  {
+    "id": "d-b2c-12.2-02",
+    "apdo": "12.2",
+    "stem": "La Junta de Gobierno quiere sancionar a la letrada Elena por una conducta que considera contraria a la dignidad de la profesión, pero que no está descrita como infracción en el Estatuto General de la Abogacía. ¿Puede hacerlo?",
+    "options": [
+      "No: por el principio de tipicidad solo son infracciones las conductas descritas en el Estatuto.",
+      "Sí, calificándola como infracción leve por analogía con la más próxima del Estatuto.",
+      "Sí, si lo acuerda la Junta por mayoría y la sanción es proporcionada a la gravedad.",
+      "Sí, siempre que la conducta haya causado perjuicios a terceros o a la profesión."
+    ],
+    "correct": 0,
+    "clave": "Tipicidad (art. 121 EGAE): solo son infracciones las conductas descritas en el Estatuto, clasificadas en muy graves, graves y leves. La proporcionalidad (art. 123) y los perjuicios a terceros o a la profesión sirven para graduar la sanción de una infracción típica, no para crear infracciones; tampoco cabe la analogía.",
+    "pagina": 81,
+    "cita": "solo son infracciones las conductas descritas en el Estatuto, clasificadas en muy graves, graves y leves."
+  },
+  {
+    "id": "d-b2c-12.3-01",
+    "apdo": "12.3",
+    "stem": "El letrado Óscar comete una infracción grave por incomparecencia injustificada con perjuicio para su cliente (art. 125.ñ EGAE). ¿Cuál de estas sanciones puede imponerle el Colegio (art. 127.2 EGAE)?",
+    "options": [
+      "Suspensión del ejercicio durante dieciocho meses.",
+      "Multa de 800 €.",
+      "Multa de 3.000 €.",
+      "Expulsión del Colegio."
+    ],
+    "correct": 2,
+    "clave": "Art. 127.2 EGAE: las infracciones graves se sancionan con suspensión de más de 15 días sin exceder de un año o multa de 1.001 a 10.000 €. La multa de 800 € está en el tramo de las leves (hasta 1.000 €); la suspensión de más de un año y la expulsión corresponden a las muy graves (127.1).",
+    "pagina": 81,
+    "cita": "Suspensión de más de 15 días sin exceder de un año o multa de 1.001 a 10.000 €"
+  },
+  {
+    "id": "d-b2c-12.4-01",
+    "apdo": "12.4",
+    "stem": "La letrada Sonia cometió hace ocho meses una infracción disciplinaria leve, sin que hasta la fecha se haya iniciado ningún procedimiento contra ella. Un compañero presenta ahora la denuncia. ¿Qué ocurre?",
+    "options": [
+      "La infracción está prescrita, porque las leves prescriben a los seis meses de su comisión.",
+      "Puede sancionarse, porque las infracciones leves prescriben al año de su comisión.",
+      "Puede sancionarse, porque la prescripción de dos años es común a todas las infracciones.",
+      "Puede sancionarse, porque el plazo solo empieza a correr desde que el Colegio conoce los hechos."
+    ],
+    "correct": 0,
+    "clave": "Prescripción de infracciones (art. 136 EGAE): muy graves, 3 años; graves, 2 años; leves, 6 meses. El plazo corre desde que se cometieron y solo lo interrumpe la iniciación del procedimiento con conocimiento del interesado. Transcurridos ocho meses sin procedimiento, la infracción leve está prescrita.",
+    "pagina": 82,
+    "cita": "Infracciones: el plazo corre desde que se cometieron; lo interrumpe la iniciación del procedimiento con conocimiento del interesado"
+  },
+  {
+    "id": "d-b2c-12.4-02",
+    "apdo": "12.4",
+    "stem": "Iniciado con su conocimiento un expediente disciplinario contra el abogado Raúl, el procedimiento queda paralizado dos meses por causa que no le es imputable. ¿Qué efecto tiene sobre la prescripción de la infracción?",
+    "options": [
+      "Ninguno: iniciado el procedimiento, la prescripción queda interrumpida hasta su resolución.",
+      "Produce la caducidad del expediente y el archivo de las actuaciones.",
+      "El plazo de prescripción se reanuda, al estar paralizado más de un mes sin culpa de Raúl.",
+      "El plazo de prescripción vuelve a contarse íntegro desde el día de la paralización."
+    ],
+    "correct": 2,
+    "clave": "Art. 136 EGAE: el plazo de prescripción de las infracciones lo interrumpe la iniciación del procedimiento con conocimiento del interesado, pero se reanuda si el procedimiento está paralizado más de un mes por causa no imputable al colegiado. Los apuntes hablan de reanudación, no de nuevo cómputo íntegro ni de caducidad.",
+    "pagina": 82,
+    "cita": "se reanuda si el procedimiento está paralizado más de un mes por causa no imputable al colegiado."
+  },
+  {
+    "id": "d-b2c-12.4-03",
+    "apdo": "12.4",
+    "stem": "Gonzalo cumplió una sanción de suspensión del ejercicio de dieciocho meses por infracción muy grave y no ha incurrido después en nueva responsabilidad. ¿Cuándo puede cancelarse la anotación (art. 138 EGAE)?",
+    "options": [
+      "Al año desde el día siguiente al cumplimiento de la sanción.",
+      "A los cinco años desde la firmeza de la resolución sancionadora.",
+      "A los dos años desde la comisión de los hechos sancionados.",
+      "A los tres años desde el día siguiente al cumplimiento de la sanción."
+    ],
+    "correct": 3,
+    "clave": "Art. 138 EGAE: la cancelación cuenta desde el día siguiente al cumplimiento de la sanción, de oficio o a petición del sancionado: 6 meses (apercibimiento, suspensión hasta 15 días o multa hasta 1.000 €); 1 año (suspensión de más de 15 días hasta un año o multa de 1.001 a 10.000 €); 3 años (suspensión de más de un año hasta dos); 5 años (expulsión).",
+    "pagina": 83,
+    "cita": "desde el día siguiente al cumplimiento de la sanción, de oficio o a petición del sancionado"
+  },
+  {
+    "id": "d-b2c-12.4-04",
+    "apdo": "12.4",
+    "stem": "Incoado un expediente disciplinario contra la letrada Inés, la Junta de Gobierno debe nombrar instructor. ¿Quién de los siguientes NO podría ser nombrado?",
+    "options": [
+      "Un miembro de la Comisión Deontológica del Colegio.",
+      "Un antiguo miembro de la Junta de Gobierno.",
+      "Un colegiado con quince años de ejercicio.",
+      "Un colegiado con siete años de ejercicio que nunca ha formado parte de esos órganos."
+    ],
+    "correct": 3,
+    "clave": "Art. 133 EGAE: el instructor se nombra entre los miembros de la Junta de Gobierno o de la Comisión Deontológica, ex miembros de la Junta o colegiados con más de diez años de ejercicio. Un colegiado con siete años que no pertenece ni ha pertenecido a esos órganos no reúne ningún requisito.",
+    "pagina": 82,
+    "cita": "se nombra instructor entre los miembros de la Junta de Gobierno o de la Comisión Deontológica, ex miembros de la Junta o colegiados con más de diez años de ejercicio"
+  },
+  {
+    "id": "d-b2c-12.4-05",
+    "apdo": "12.4",
+    "stem": "La Junta de Gobierno impone a la letrada Lucía una sanción de suspensión del ejercicio. ¿Desde cuándo es ejecutiva la sanción (art. 134 EGAE)?",
+    "options": [
+      "Desde que es firme en vía administrativa.",
+      "Desde su notificación a la sancionada, aunque quepa recurso.",
+      "Desde que es firme en vía judicial, tras el contencioso-administrativo.",
+      "Desde que el CGAE la comunica a todos los Colegios de España."
+    ],
+    "correct": 0,
+    "clave": "Art. 134 EGAE: las sanciones son ejecutivas cuando son firmes en vía administrativa. Las ejecuta el órgano que las impone, que debe comunicarlas al CGAE para que informe a todos los Colegios y Consejos Autonómicos; esa comunicación no condiciona la ejecutividad. Producen efecto en el ámbito de todos los Colegios de España.",
+    "pagina": 82,
+    "cita": "Ejecución (art. 134 EGAE): las sanciones son ejecutivas cuando son firmes en vía administrativa."
+  },
+  {
+    "id": "d-b2c-12.5-01",
+    "apdo": "12.5",
+    "stem": "El cliente de la letrada Irene pierde su pleito y la demanda por responsabilidad civil, sosteniendo que, al no haberse obtenido el resultado pretendido, es Irene quien debe probar que actuó con diligencia. ¿Tiene razón?",
+    "options": [
+      "Sí: en los contratos de servicios profesionales se presume la culpa del profesional.",
+      "No: la obligación es de medios, y es el perjudicado quien debe probar la negligencia.",
+      "Sí: la obligación del abogado es de resultado y se invierte la carga de la prueba.",
+      "No, porque la responsabilidad del abogado solo puede exigirse ante el Colegio."
+    ],
+    "correct": 1,
+    "clave": "El contrato abogado-cliente es en general de arrendamiento de servicios (arts. 1583 a 1587 CC): obligación de medios y no de resultado, de modo que el perjudicado debe probar la negligencia, sin inversión de la carga de la prueba. El parámetro es la lex artis. La responsabilidad civil se exige ante los tribunales conforme a la legislación ordinaria, no ante el Colegio.",
+    "pagina": 84,
+    "cita": "la obligación es de medios y no de resultado: el perjudicado debe probar la negligencia (no se invierte la carga de la prueba)."
+  }
+]
